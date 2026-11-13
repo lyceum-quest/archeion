@@ -48,7 +48,8 @@ kaifile = Std.kaifile([
 	# this machine's Claude Code login; see scripts/generate/Backend.roc). Works
 	# can switch between runs; costs.tsv records each call's backend.
 	# SIGINT is ignored so Ctrl-C stops the current stage and the loop reports;
-	# see ../roc-issues/improvements/IMPROVEMENT-002-basic-cli-sigint-handling.
+	# see ../roc-issues/archive/IMPROVEMENT-002-basic-cli-sigint-handling. basic-cli 0.26.0's Signal module
+	# handles Ctrl-C, so drop --ignore-signal=INT once loop.roc moves from basic-cli 0.22.2 to it.
 	Task("generate", [Use("dev"), Run(["env", "--ignore-signal=INT", "roc", "scripts/generate/loop.roc"])]),
 
 	Task("check-loop", [Use("dev"), Run(["roc", "check", "scripts/generate/loop.roc"])]),

@@ -8,8 +8,8 @@ import cli.Stdout
 # resuming from that folder's checkpoints. Every new sentence makes model calls: paid API calls on the `api` backend,
 # or `claude -p` calls on this machine's Claude Code login on the `subscription` backend (see BackendConfig).
 # Kai starts this loop with SIGINT ignored and each stage restores it, so Ctrl-C kills only the running stage and
-# the loop can print its summary. basic-cli cannot observe SIGINT yet; remove this once it can
-# (../roc-issues/improvements/IMPROVEMENT-002-basic-cli-sigint-handling).
+# the loop can print its summary. basic-cli 0.22.2 cannot observe SIGINT; 0.26.0's Signal module can, so remove this
+# after moving to it (../roc-issues/archive/IMPROVEMENT-002-basic-cli-sigint-handling).
 LoopConfig : { input : Str, model : Str }
 # A work config either carries full prompts (used verbatim) or a context paragraph appended to base.json's shared prompts.
 Prompted : { translate : { prompt : Str }, gloss : { prompt : Str } }
