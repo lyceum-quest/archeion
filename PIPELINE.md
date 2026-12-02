@@ -33,6 +33,12 @@ as before:
    Run it again after each apo session: everything from apo's first token on is replaced.
 4. `kai workflow release-staging`, then `release-production`, as for any work.
 
+To start a work rather than continue one, give apo the whole OGA file and run
+`kai run adopt-apo -- <apo-output>/<work>/<model> conllu/generated/<work>-<model> --new <oga-input> <title>`, with the OGA
+input as a path from this repository (`../OGA/...`); it writes the work's `config.json`. Then
+`kai run lyceum-import-config -- conllu/generated/<work>-<model>` adds its Lyceum import config. A work needs its OGA
+citations in `data/oga/refs/` first (`kai run vendor-oga-refs`).
+
 apo's passages have an empty `literal`, which Lyceum shows as no literal translation. `config.json` keeps describing
 the work's first generation; each `apo/<first token>/output.conllu` names the model and
 apo version of the sentences from that token on. A later session needs no earlier workspace: start its text at the

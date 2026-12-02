@@ -9,30 +9,54 @@ import cli.Stdout
 # sentence. Sentences and passages from apo's first token on replace any already there, so it can run again after each
 # apo session. apo writes no literal translations: its passages get an empty `literal`, and its sentences none.
 # apo's output folder is copied to <work-folder>/apo/<first token>/ as the record of what made those sentences.
-# Usage: roc scripts/adopt-apo.roc <apo-output-dir> <conllu/generated/work-model>
+# With --new it starts a work instead: the folder must not exist yet, and it gets the config.json the import, preload
+# and release read (the OGA input, as a path from this repository, the model from apo's output, and the title).
+# Usage: roc scripts/adopt-apo.roc <apo-output-dir> <conllu/generated/work-model> [--new <oga-input> <title>]
 Unit : { label : Str, prose : Str, ref : Str, tokens : List(Str) }
 
 main! = |args| match List.map(List.drop_first(args, 1), OsStr.display) {
-	[apo_dir, work_dir] => {
-		read! = |path| Path.read_utf8!(Path.utf8(path)).map_ok(|text| Str.replace_each(text, "\r\n", "\n"))
-		apo_output = read!("${apo_dir}/output.conllu")?
-		apo_units = read!("${apo_dir}/units.jsonl")?
-		work_output = read!("${work_dir}/output.conllu")?
-		work_units = read!("${work_dir}/units.jsonl")?
-		adopted = adopt(work_output, work_units, apo_output, apo_units)?
-		Path.write_utf8!(Path.utf8("${work_dir}/output.conllu"), adopted.output)?
-		Path.write_utf8!(Path.utf8("${work_dir}/units.jsonl"), adopted.units)?
-		# One folder per apo session, named by the token it starts at, so a later session keeps an earlier one's record.
-		session = "${work_dir}/apo/${adopted.first}"
-		_ = Path.create_all!(Path.utf8(session))
-		for name in ["output.conllu", "units.jsonl", "replies.jsonl"] {
-			if Path.is_file!(Path.utf8("${apo_dir}/${name}")) ?? Bool.False {
-				Path.write_utf8!(Path.utf8("${session}/${name}"), read!("${apo_dir}/${name}")?)?
+	[apo_dir, work_dir] => adopt_into!(apo_dir, work_dir, Err(Continue))
+	[apo_dir, work_dir, "--new", input, title] => adopt_into!(apo_dir, work_dir, Ok({ input, title }))
+	_ => Err(Usage("adopt-apo.roc <apo-output-dir> <conllu/generated/work-model> [--new <oga-input> <title>]"))
+}
+
+read! = |path| Path.read_utf8!(Path.utf8(path)).map_ok(|text| Str.replace_each(text, "\r\n", "\n"))
+
+adopt_into! : Str, Str, Try({ input : Str, title : Str }, [Continue]) => Try({}, _)
+adopt_into! = |apo_dir, work_dir, new| {
+	apo_output = read!("${apo_dir}/output.conllu")?
+	apo_units = read!("${apo_dir}/units.jsonl")?
+	work = match new {
+		Err(Continue) => { output: read!("${work_dir}/output.conllu")?, units: read!("${work_dir}/units.jsonl")? }
+		Ok(start) => {
+			if Path.exists!(Path.utf8(work_dir)) ?? Bool.True {
+				return Err(WorkExists(work_dir))
 			}
+			_ = Path.create_all!(Path.utf8(work_dir))?
+			model = header(apo_output, "# model = ")?
+			config = Json.to_str_try({ input: start.input, model, title: start.title, generator: header(apo_output, "# generator = ")? })?
+			Path.write_utf8!(Path.utf8("${work_dir}/config.json"), "${config}\n")?
+			{ output: "", units: "" }
 		}
-		Stdout.line!("${work_dir}: ${U64.to_str(adopted.kept)} sentences kept, ${U64.to_str(adopted.added)} from apo (from ${adopted.first})")
 	}
-	_ => Err(Usage("adopt-apo.roc <apo-output-dir> <conllu/generated/work-model>"))
+	adopted = adopt(work.output, work.units, apo_output, apo_units)?
+	Path.write_utf8!(Path.utf8("${work_dir}/output.conllu"), adopted.output)?
+	Path.write_utf8!(Path.utf8("${work_dir}/units.jsonl"), adopted.units)?
+	# One folder per apo session, named by the token it starts at, so a later session keeps an earlier one's record.
+	session = "${work_dir}/apo/${adopted.first}"
+	_ = Path.create_all!(Path.utf8(session))
+	for name in ["output.conllu", "units.jsonl", "replies.jsonl"] {
+		if Path.is_file!(Path.utf8("${apo_dir}/${name}")) ?? Bool.False {
+			Path.write_utf8!(Path.utf8("${session}/${name}"), read!("${apo_dir}/${name}")?)?
+		}
+	}
+	Stdout.line!("${work_dir}: ${U64.to_str(adopted.kept)} sentences kept, ${U64.to_str(adopted.added)} from apo (from ${adopted.first})")
+}
+
+# The value of a comment apo writes once at the top of its output, such as "# model = ".
+header = |text, prefix| match List.keep_if(Str.split_on(text, "\n"), |line| Str.starts_with(line, prefix)) {
+	[line, ..] => Ok(Str.drop_prefix(line, prefix))
+	[] => Err(NoHeader(prefix))
 }
 
 # Header comments apo writes once per file or per sentence that Archeion's works do not carry.

@@ -117,7 +117,7 @@ kaifile = Std.kaifile([
 
 	Task("check-lyceum-import-config-tool", [Use("dev"), Run(["roc", "check", "scripts/lyceum-import-config.roc"])]),
 
-	# kai run adopt-apo -- <apo-output-dir> <conllu/generated/work-model>: a stopgap that continues a generated work with
+	# kai run adopt-apo -- <apo-output-dir> <conllu/generated/work-model> [--new <oga-input> <title>]: a stopgap that continues a generated work with
 	# apo's output for later sentences of the same text (see PIPELINE.md), so it imports and releases as before.
 	Task("adopt-apo", [Use("dev"), Run(["roc", "scripts/adopt-apo.roc"])]),
 
