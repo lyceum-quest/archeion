@@ -134,7 +134,13 @@ deploy_locked! = |host, url, source, expected| {
 			Err(problem)
 		}
 		Ok(_) => match install!(host, url, incoming, expected) {
-			Ok(_) => Ok({})
+			Ok(_) => {
+				match prune!(host) {
+					Ok(_) => {}
+					Err(problem) => Stderr.line!("Deployed, but old deployment directories were not removed: ${Str.inspect(problem)}") ?? {}
+				}
+				Ok({})
+			}
 			Err(problem) => {
 				match rollback!(host, url, backup, baseline) {
 					Ok(_) => Stderr.line!("Previous database pair restored; backups retained: ${backup}") ?? {}
@@ -163,6 +169,44 @@ install! = |host, url, incoming, expected| {
 	_ = start_healthy!(host, url)?
 	verify!(host, data, expected)
 }
+
+# Every deploy retains its directory (the incoming pair and the pair it replaced, over 3 GB). After a deploy succeeds,
+# all but the newest keep_deploys are removed, so the data disk does not fill: on 2026-12-02 nine filled staging's
+# 40 GB, and a deploy failed halfway.
+keep_deploys = 2
+
+prune! = |host| {
+	listing = remote!(host, ["find", data, "-maxdepth", "1", "-type", "d", "-name", ".aristos-deploy.*", "-printf", "%T@ %p\\n"])?
+	for dir in stale_deploys(listing, keep_deploys) {
+		_ = remote!(host, ["rm", "-rf", "--", dir])?
+	}
+	Ok({})
+}
+
+# The deployment directories in `find -printf "%T@ %p"` output beyond the newest `keep`, oldest last. A path not made
+# by mktemp's template here is never returned.
+stale_deploys = |listing, keep| {
+	dirs = List.keep_oks(
+		Str.split_on(Str.trim(listing), "\n"),
+		|line| match Str.split_first(line, " ") {
+			Ok({ before, after }) => {
+				seconds = U64.from_str(List.first(Str.split_on(before, ".")) ?? "") ?? 0
+				if deploy_dir(after) Ok({ seconds, dir: after }) else Err(NotADeployDir)
+			}
+			Err(_) => Err(NotADeployDir)
+		},
+	)
+	List.sort_with(dirs, |a, b| if a.seconds > b.seconds Before else if a.seconds < b.seconds After else Same) |> List.drop_first(keep) |> List.map(|d| d.dir)
+}
+
+deploy_dir = |path| {
+	name = Str.drop_prefix(path, "${data}/.aristos-deploy.")
+	name != path and name != "" and List.all(Str.to_utf8(name), |byte| (byte >= 97 and byte <= 122) or (byte >= 65 and byte <= 90) or (byte >= 48 and byte <= 57))
+}
+
+expect stale_deploys("100.5 /var/lib/lyceum/data/.aristos-deploy.aaa\n300.1 /var/lib/lyceum/data/.aristos-deploy.ccc\n200.9 /var/lib/lyceum/data/.aristos-deploy.bbb", 2) == ["/var/lib/lyceum/data/.aristos-deploy.aaa"]
+
+expect stale_deploys("1 /var/lib/lyceum/data/.aristos-deploy.a/..\n2 /tmp/x\n3 /var/lib/lyceum/data/.aristos-deploy.b", 0) == ["/var/lib/lyceum/data/.aristos-deploy.b"]
 
 rollback! = |host, url, backup, baseline| {
 	_ = services!(host, "stop")?
