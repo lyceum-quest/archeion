@@ -7,6 +7,13 @@ dates.
 
 ## [Unreleased]
 
+<!-- release draft (Archeion's changelog.roc): what changed since release-2026.11.04. Describe it in the entries below, in reader language (Internal for the rest), then delete this comment.
+Commits:
+- db9994d data: Luke 3-10 through apo 0.1.0 (claude-sonnet-5)
+- 77dba2f docs: point the SIGINT workaround at the archived IMPROVEMENT-002
+- 44a0a92 data: publish v2026.11.04 from Lyceum production
+-->
+
 ## [2026-11-04]
 
 ### Added
