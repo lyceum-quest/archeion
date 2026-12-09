@@ -58,6 +58,11 @@ kaifile = Std.kaifile([
 
 	Task("check-gloss", [Use("dev"), Run(["roc", "check", "scripts/generate/gloss.roc"])]),
 
+	# kai run check-passages [-- <conllu/generated/work-model>...]: fails naming every passage (units.jsonl) of the generated
+	# works that leaves out a whole sentence or is under 0.6 of the length its sentences' translations lead to expect
+	# (scripts/generate/Coverage.roc, the check generate applies to passage replies).
+	Task("check-passages", [Use("dev"), Run(["roc", "scripts/generate/check-passages.roc"])]),
+
 	# kai run lint -- <dir>: checks the .conllu files under <dir>. Nothing passes yet: it predates the generated
 	# works and expects a `# global.columns` header they lack.
 	Task("lint", [Use("dev"), Run(["roc", "scripts/lint.roc"])]),
@@ -191,10 +196,12 @@ kaifile = Std.kaifile([
 	# Needs LYCEUM_DEPLOY_PRODUCTION=1, ARCHEION_PUSH=1, and ARCHEION_GITHUB_RELEASE=1.
 	# A release, staging first: bring Lyceum's data up to date with Archeion (committed and pushed in the website
 	# repository), deploy it to Lyceum staging, and stage Lyceum Study with the same data. Nothing is published; look
-	# at both staging sites, then promote with release-production.
+	# at both staging sites, then promote with release-production. It stops first if a passage leaves out a sentence
+	# (check-passages).
 	Workflow(
 		"release-staging",
 		[
+			RunTask("check-passages", []),
 			RunTask("check-sync-lyceum-tool", []),
 			RunTask("check-study-tool", []),
 			RunTask("check-changelog-tool", []),

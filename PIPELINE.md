@@ -16,8 +16,10 @@ environment or a git-ignored `.env` (copy `.env.example`).
 `output.conllu`, `units.jsonl` (passages with token IDs and prose and literal translations), `config.json` (model,
 source, prompts), and `costs.tsv`. It resumes from its checkpoints; missing work makes model calls. A passage made of
 whole sentences is their translations joined, with no call; any other is sent as one group per sentence, and a reply
-that leaves out a sentence (`scripts/generate/Coverage.roc`) is rejected and retried. Work configs are
-in `scripts/generate/works/`. `RESEARCH.md` and `experiments/` record how the prompts and models were chosen.
+that leaves out a sentence (`scripts/generate/Coverage.roc`) is rejected and retried. `kai run check-passages`
+applies the same check to every generated work (`release-staging` runs it first) and names each passage that fails.
+Work configs are in `scripts/generate/works/`. `RESEARCH.md` and `experiments/` record how the prompts and models
+were chosen.
 
 ### Continuing a work with apo (stopgap)
 
