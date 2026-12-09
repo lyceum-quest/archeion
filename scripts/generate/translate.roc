@@ -7,6 +7,8 @@ import http.Request
 import http.Response
 import Backend
 # Translation stage of scripts/generate/loop.roc. Reads the work config's shared API settings and its `translate` section.
+# The input is a CoNLL-U file of sentences, or one passage request as JSON (loop.roc writes it), whose translations are
+# written as comments only.
 Config : { allow_fallbacks : Bool, api_key_env : Str, base_url : Str, model : Str, send_temperature : Bool, structured_schema : Bool, temperature : Dec, translate : { max_tokens : U64, prompt : Str } }
 Completion : { choices : List({ message : { content : Str } }) }
 ConlluRow : { deprel : Str, deps : Str, feats : Str, form : Str, head : Str, id : Str, lemma : Str, misc : Str, upos : Str, xpos : Str }
@@ -34,8 +36,9 @@ complete! : List(Str), Config, Str, Str, Str, U64, List(Str) => Try(List(Str), _
 complete! = |blocks, config, key, backend, scratch, index, found| match blocks {
 	[] => Ok(found)
 	[block, .. as rest] => {
-		input = semantic_input!(block, index)?
-		context = Json.to_str_try(input)?
+		# A passage request from loop.roc is its JSON already; a sentence is a CoNLL-U block.
+		passage = Str.starts_with(block, "{")
+		context = if passage block else Json.to_str_try(semantic_input!(block, index)?)?
 		stage = config.translate
 		schema = { additionalProperties: Bool.False, properties: { literal_translation: { minLength: 1, type: "string" }, prose_translation: { minLength: 1, type: "string" } }, required: ["prose_translation", "literal_translation"], type: "object" }
 		body = if config.structured_schema {
@@ -59,7 +62,7 @@ complete! = |blocks, config, key, backend, scratch, index, found| match blocks {
 		translation : Translation
 		translation = Json.parse(structured_content(content))?
 		_ = (if single_line(translation.prose_translation) and single_line(translation.literal_translation) { Ok({}) } else { Err(InvalidTranslation(index)) })?
-		complete!(rest, config, key, backend, scratch, index + 1, List.append(found, add_translations(block, translation, index)))
+		complete!(rest, config, key, backend, scratch, index + 1, List.append(found, add_translations(if passage "" else block, translation, index)))
 	}
 }
 structured_content = |content| if Str.starts_with(content, "```json\n") and Str.ends_with(content, "\n```") {

@@ -4,6 +4,7 @@ import cli.OsStr
 import cli.Path
 import cli.Stderr
 import cli.Stdout
+import Coverage
 # Translates and glosses the first N sentences of a work's CoNLL-U input into conllu/generated/<work>-<model>/,
 # resuming from that folder's checkpoints. Every new sentence makes model calls: paid API calls on the `api` backend,
 # or `claude -p` calls on this machine's Claude Code login on the `subscription` backend (see BackendConfig).
@@ -12,6 +13,8 @@ import cli.Stdout
 # after moving to it (../roc-issues/archive/IMPROVEMENT-002-basic-cli-sigint-handling).
 LoopConfig : { input : Str, model : Str }
 # A work config either carries full prompts (used verbatim) or a context paragraph appended to base.json's shared prompts.
+# Passages use base.json's passage prompt with the work's context, so a config of full prompts that translates passages
+# needs a context too.
 Prompted : { translate : { prompt : Str }, gloss : { prompt : Str } }
 WorkConfig : { input : Str, title : Str, model : Str, base_url : Str, api_key_env : Str, allow_fallbacks : Bool, send_temperature : Bool, structured_schema : Bool, temperature : Dec, context : Str, translate : { max_tokens : U64 }, gloss : { max_tokens : U64 } }
 # Every resolved-config field that determines generated output.
@@ -19,7 +22,7 @@ Pinned : { input : Str, model : Str, base_url : Str, api_key_env : Str, allow_fa
 Passage : { ref : Str, label : Str, tokens : List(Str) }
 # The fields the translate stage reads; passage translation swaps in the passage prompt.
 StageConfig : { allow_fallbacks : Bool, api_key_env : Str, base_url : Str, model : Str, send_temperature : Bool, structured_schema : Bool, temperature : Dec, translate : { max_tokens : U64, prompt : Str } }
-UnitInstruction : { unit_instruction : Str }
+PassagePrompt : { passage : Str }
 BasePrompts : { translate : Str, gloss : Str }
 base_prompts = "scripts/generate/base.json"
 ByokUsage : { usage : { cost : Dec, is_byok : Bool, cost_details : { upstream_inference_cost : Dec } } }
@@ -164,7 +167,7 @@ process! = |job, sources, translated, glossed_count, index, cost| match sources 
 translate! = |job, source, index, cost| {
 	current = "${job.out}/.scratch/current.conllu"
 	_ = Path.write_utf8!(Path.utf8(current), "${source}\n")?
-	spent = run_stage!(job, "translate", "${job.out}/config.json", current, sentence_step(job, index, "translate"), cost, 1)?
+	spent = run_stage!(job, "translate", "${job.out}/config.json", current, sentence_step(job, index, "translate"), cost, 1, accept_any)?
 	result = Path.read_utf8!(Path.utf8("${job.out}/.scratch/translate-output.conllu"))?
 	translated = Str.replace_first(result, "# sentence_id = 1", "# sentence_id = ${U64.to_str(index)}")
 	_ = append_text!("${job.out}/translations.conllu", block_chunk!("${job.out}/translations.conllu", translated)?)?
@@ -173,12 +176,13 @@ translate! = |job, source, index, cost| {
 gloss! = |job, source, index, cost| {
 	current = "${job.out}/.scratch/current.conllu"
 	_ = Path.write_utf8!(Path.utf8(current), "${source}\n")?
-	spent = run_stage!(job, "gloss", "${job.out}/config.json", current, sentence_step(job, index, "gloss"), cost, 1)?
+	spent = run_stage!(job, "gloss", "${job.out}/config.json", current, sentence_step(job, index, "gloss"), cost, 1, accept_any)?
 	result = Path.read_utf8!(Path.utf8("${job.out}/.scratch/gloss-output.conllu"))?
 	_ = append_text!("${job.out}/output.conllu", block_chunk!("${job.out}/output.conllu", result)?)?
 	Ok(spent)
 }
-run_stage! = |job, stage, config_path, current, step, cost, attempt| {
+# `accept` checks the stage output; an output it rejects is retried like a failed call.
+run_stage! = |job, stage, config_path, current, step, cost, attempt, accept| {
 	_ = progress!(job, step, cost, attempt)?
 	scratch = "${job.out}/.scratch"
 	# Passage translations run the translate stage with the passage prompt; costs are recorded as `unit`.
@@ -189,7 +193,14 @@ run_stage! = |job, stage, config_path, current, step, cost, attempt| {
 	result = Cmd.new_str("env").args_str(["--default-signal=INT", "timeout", "--foreground", "180", "roc", "${stage_dir}/${script}.roc", config_path, current, scratch, job.backend]).exec_output!()
 	spent = cost + record_cost!(job.out, stage, step.index, job.backend, response)?
 	match result {
-		Ok(_) => Ok(spent)
+		Ok(_) => match accept(Path.read_utf8!(Path.utf8("${scratch}/${script}-output.conllu"))?) {
+			Ok(_) => Ok(spent)
+			Err(problem) => if attempt >= max_attempts {
+				Err(StageFailed("${step.label} failed after ${U64.to_str(attempt)} attempt(s): ${problem}"))
+			} else {
+				run_stage!(job, stage, config_path, current, step, spent, attempt + 1, accept)
+			}
+		}
 		Err(error) => {
 			described = Str.inspect(error)
 			if Str.contains(described, "killed by signal") {
@@ -197,11 +208,12 @@ run_stage! = |job, stage, config_path, current, step, cost, attempt| {
 			} else if attempt >= max_attempts or List.any(["InvalidGloss(", "CopiedGreekForm", "MissingGloss", "UnknownGlossIds", "MissingApiKey", "PathErr(NotFound"], |name| Str.contains(described, name)) {
 				Err(StageFailed("${step.label} failed after ${U64.to_str(attempt)} attempt(s): ${failure_text(error)}"))
 			} else {
-				run_stage!(job, stage, config_path, current, step, spent, attempt + 1)
+				run_stage!(job, stage, config_path, current, step, spent, attempt + 1, accept)
 			}
 		}
 	}
 }
+accept_any = |_output| Ok({})
 failure_text = |error| match error {
 	NonZeroExitCode(failure) => {
 		lines = List.keep_if(List.map(Str.split_on(failure.stderr_utf8_lossy, "\n"), Str.trim), |line| line != "")
@@ -344,38 +356,77 @@ block_tokens = |block| List.keep_oks(Str.split_on(block, "\n"), |line|
 			_ => Err(NotARow)
 		}
 	})
-# Translates each wanted passage not yet in units.jsonl, from its glossed rows and the sentences it belongs to.
+# Translates each wanted passage not yet in units.jsonl. A passage of whole sentences is their translations joined, with
+# no call. Any other goes to the model as one group per sentence it has tokens in (the sentence's Greek and
+# translations, whether the passage holds all of it, and the passage's rows from it, named by token ID so they are
+# unique in the request), and a reply that leaves out a sentence (Coverage.check) is rejected and retried.
 process_units! = |job, config_text, cost| {
+	done = read_unit_refs!(job.out)?
+	if List.all(job.wanted, |passage| List.contains(done, passage.ref)) {
+		return Ok({})
+	}
 	stage : StageConfig
 	stage = Json.parse(config_text)?
-	base : UnitInstruction
+	# The passage prompt is base.json's with the work's context, which a config of full prompts must add.
+	work : Try({ context : Str }, _)
+	work = Json.parse(config_text)
+	context = match work {
+		Ok(found) => Ok(found.context)
+		Err(_) => Err(MissingContext(job.config_path))
+	}?
+	base : PassagePrompt
 	base = Json.parse(Path.read_utf8!(Path.utf8(base_prompts))?)?
-	unit_config = Json.to_str_try({ ..stage, translate: { max_tokens: stage.translate.max_tokens, prompt: "${stage.translate.prompt} ${base.unit_instruction}" } })?
+	unit_config = Json.to_str_try({ ..stage, translate: { max_tokens: stage.translate.max_tokens, prompt: "${base.passage} Text context: ${context}" } })?
 	_ = bind_unit_config!(job.out, unit_config)?
 	glossed = read_blocks!("${job.out}/output.conllu")?
 	translated = read_blocks!("${job.out}/translations.conllu")?
-	contexts = List.map2(glossed, pad(translated, List.len(glossed)), |block, translation| { block, tokens: block_tokens(block), greek: greek_text(block), prose: comment_value(translation, "prose_translation"), literal: comment_value(translation, "literal_translation") })
-	done = read_unit_refs!(job.out)?
-	units!(job, job.wanted, 1, done, contexts, cost)
+	contexts = List.map2(glossed, pad(translated, List.len(glossed)), |block, translation| { block, tokens: block_tokens(block), greek: greek_text(block), prose: Str.trim(comment_value(translation, "prose_translation")), literal: Str.trim(comment_value(translation, "literal_translation")) })
+	sentences = List.map(contexts, |c| { tokens: c.tokens, prose: c.prose, literal: c.literal })
+	units!(job, job.wanted, 1, done, { contexts, sentences, owner: Coverage.owners(sentences) }, cost)
 }
 pad = |items, count| if List.len(items) >= count items else pad(List.append(items, ""), count)
-units! = |job, passages, index, done, contexts, cost| match passages {
+units! = |job, passages, index, done, text, cost| match passages {
 	[] => Ok({})
 	[passage, .. as rest] => if List.contains(done, passage.ref) {
-		units!(job, rest, index + 1, done, contexts, cost)
+		units!(job, rest, index + 1, done, text, cost)
 	} else {
-		owners = List.keep_if(contexts, |context| List.any(passage.tokens, |token| List.contains(context.tokens, token)))
-		rows = List.join(List.map(owners, |context| List.map(List.keep_if(Str.split_on(context.block, "\n"), |line| !Str.starts_with(line, "#") and List.contains(passage.tokens, row_token(line))), ungloss)))
-		comments = List.concat(["# passage = ${passage.label}"], List.join(List.map(owners, |context| ["# context_sentence_greek = ${context.greek}", "# context_sentence_translation = ${context.prose}", "# context_sentence_literal_translation = ${context.literal}"])))
-		current = "${job.out}/.scratch/current.conllu"
-		_ = Path.write_utf8!(Path.utf8(current), "${Str.join_with(List.concat(comments, rows), "\n")}\n")?
-		step = { index, done: index - 1, total: job.requested, label: "passage ${passage.label}" }
-		spent = run_stage!(job, "unit", "${job.out}/units.config.json", current, step, cost, 1)?
-		result = Path.read_utf8!(Path.utf8("${job.out}/.scratch/translate-output.conllu"))?
-		line = Json.to_str_try({ ref: passage.ref, label: passage.label, tokens: passage.tokens, prose: comment_value(result, "prose_translation"), literal: comment_value(result, "literal_translation") })?
+		parts = Coverage.parts(text.sentences, text.owner, passage.tokens)
+		made = match Coverage.joined(parts) {
+			Ok(joined) => Ok({ translation: joined, cost })
+			Err(_) => {
+				current = "${job.out}/.scratch/passage.json"
+				_ = Path.write_utf8!(Path.utf8(current), "${Json.to_str_try(passage_input(passage, parts, text.contexts))?}\n")?
+				step = { index, done: index - 1, total: job.requested, label: "passage ${passage.label}" }
+				spent = run_stage!(job, "unit", "${job.out}/units.config.json", current, step, cost, 1, |output| Coverage.check(parts, reply(output)))?
+				Ok({ translation: reply(Path.read_utf8!(Path.utf8("${job.out}/.scratch/translate-output.conllu"))?), cost: spent })
+			}
+		}?
+		line = Json.to_str_try({ ref: passage.ref, label: passage.label, tokens: passage.tokens, prose: made.translation.prose, literal: made.translation.literal })?
 		_ = append_text!("${job.out}/units.jsonl", "${line}\n")?
-		units!(job, rest, index + 1, List.append(done, passage.ref), contexts, spent)
+		units!(job, rest, index + 1, List.append(done, passage.ref), text, made.cost)
 	}
+}
+reply = |output| { prose: comment_value(output, "prose_translation"), literal: comment_value(output, "literal_translation") }
+passage_contract = "The passage may hold several sentences, whole or in part; sentences lists them in order. Translate every token in every sentence's tokens, in order, as one continuous passage. Translate a sentence marked whole in full. Of a sentence not marked whole, translate only its tokens listed here, using its greek and translations as context. Return a JSON object with prose_translation and literal_translation strings."
+passage_input = |passage, parts, contexts| {
+	passage: passage.label,
+	sentences: List.keep_oks(parts, |part| List.get(contexts, part.index).map_ok(|context| sentence_group(passage, part, context))),
+	output_contract: passage_contract,
+}
+# A sentence's rows in the passage, without glosses; IDs and heads are token IDs (`t_N`, or `e_N` for a head that is
+# an OGA placeholder row), since each sentence numbers its rows from 1.
+sentence_group = |passage, part, context| {
+	lines = List.keep_if(Str.split_on(context.block, "\n"), |line| !Str.starts_with(line, "#"))
+	ids = Dict.from_list(List.map(lines, |line| (List.first(Str.split_on(line, "\t")) ?? "", row_token(line))))
+	rows = List.keep_oks(lines, |line| if List.contains(passage.tokens, row_token(line)) {
+		match Str.split_on(ungloss(line), "\t") {
+			[id, form, lemma, upos, xpos, feats, head, deprel, deps, misc] => Ok({ deprel, deps, feats, form, head: Dict.get(ids, head) ?? head, id: Dict.get(ids, id) ?? id, lemma, misc, upos, xpos })
+			_ => Err(NotARow)
+		}
+	} else {
+		Err(Outside)
+	})
+	{ greek: context.greek, translation: context.prose, literal_translation: context.literal, whole: Coverage.whole(part), tokens: rows }
 }
 # The passage prompt is pinned like config.json: resuming with a changed prompt would mix translations.
 bind_unit_config! = |out, content| {

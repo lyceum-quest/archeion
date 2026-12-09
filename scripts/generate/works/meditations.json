@@ -1,6 +1,7 @@
 {
   "input": "../OGA/opera_graeca_adnotata_v0.2.0/workspace/conllu/tlg0562.tlg001.perseus-grc2.tok01_sentence-seg01_annotated_lemma.conllu",
   "title": "Marcus Aurelius, Meditations",
+  "context": "These blocks come from Book 1 of Marcus Aurelius' Meditations: an elliptical first-person list of lessons from his family and teachers, in which the governing idea [I learned] is often absent. Render it as idiomatic first-person English.",
   "model": "claude-sonnet-5",
   "base_url": "https://api.ppq.ai/v1",
   "api_key_env": "PPQ_API_KEY",
