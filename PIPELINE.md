@@ -37,7 +37,10 @@ as before:
    Run it again after each apo session: everything from apo's first token on is replaced.
 4. `kai workflow release-staging`, then `release-production`, as for any work.
 
-To start a work rather than continue one, give apo the whole OGA file and run
+To start a work rather than continue one, `kai run apo-work -- <oga-input> <work> <title> <works-dir>` writes the
+whole work as apo reads it: the OGA text, each token's passage as `scripts/Passages.roc` groups it (with its label,
+which apo reads from a third column since db5718a), and `apo/works/<work>/context.md`. Then run apo (db5718a or
+later, which translates every sentence of a passage), and
 `kai run adopt-apo -- <apo-output>/<work>/<model> conllu/generated/<work>-<model> --new <oga-input> <title>`, with the OGA
 input as a path from this repository (`../OGA/...`); it writes the work's `config.json`. Then
 `kai run lyceum-import-config -- conllu/generated/<work>-<model>` adds its Lyceum import config. A work needs its OGA
