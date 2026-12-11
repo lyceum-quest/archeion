@@ -128,6 +128,12 @@ kaifile = Std.kaifile([
 
 	Task("check-adopt-apo-tool", [Use("dev"), Run(["roc", "check", "scripts/adopt-apo.roc"])]),
 
+	# kai run apo-work -- <oga-input.conllu> <work> <title> <works-dir>: writes a work as apo reads it (the OGA text, its
+	# passages as Passages.roc groups them, and apo/works/<work>/context.md), so apo makes the passages generate would.
+	Task("apo-work", [Use("dev"), Run(["roc", "scripts/apo-work.roc"])]),
+
+	Task("check-apo-work-tool", [Use("dev"), Run(["roc", "check", "scripts/apo-work.roc"])]),
+
 	# Export SQL by default. Configs: scripts/lyceum-{import,replace}.example.json. The databases are
 	# LYCEUM_WEBSITE_DIR/data/{texts,editions}.db (see .env.example).
 	# LYCEUM_IMPORT_CONFIG selects the config; LYCEUM_IMPORT_APPLY=1 writes.
