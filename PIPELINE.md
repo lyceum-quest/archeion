@@ -66,6 +66,49 @@ The archive `aristos-preload.tar.zst` is reproducible (sorted entries, zero mtim
 same commit always gives the same SHA-256. Pin it in Lyceum Study by setting `preload.lock.json` to the release's URL and
 checksum.
 
+## Difficulty (metron)
+
+metron (μέτρον, "measure"; a Roc package in `metron/package/` and its CLI, `metron/cli/main.roc`) scores how hard
+each passage and work is to read. To measure the works of a folder, such as the ones Lyceum serves:
+
+```sh
+kai run metron -- difficulty conllu/lyceum difficulty.json   # every <work>-<model>/ of the folder; stdout without a file
+```
+
+The JSON names its formula (`difficulty-v1`), weights, and the mean and standard deviation of each metric, then has a
+record per work and per passage (`work`, `ref`, `words`, the metrics, `score`). From the CoNLL-U, counting running
+words (UPOS other than `u`, OGA placeholder rows excluded):
+
+- `rare_share`: share of words whose lemma is not among the 500 most frequent lemmas of all the works measured.
+- `need95`, `need98` (works): distinct lemmas, the work's most frequent first, a learner starting from none needs to
+  know 95% / 98% of its words; names count as known. OGA lowercases lemmas, so a name is a lemma written with a
+  capital in most of its occurrences that do not open a sentence or follow punctuation.
+- `dependency_distance`: mean |HEAD − ID| over words with HEAD > 0.
+- `crossing_share` (hyperbaton): share of those arcs that cross another arc of the same sentence.
+- `sentence_length`: words per sentence; for a passage, the mean length of the sentences it has words in.
+- `hard_forms`: per word, optatives + perfects and pluperfects + 0.5 × participles.
+
+A passage's `score` z-scores the five passage metrics over every passage measured, weights them 0.50 `rare_share`,
+0.15 `dependency_distance`, 0.10 `crossing_share`, 0.10 `sentence_length`, 0.15 `hard_forms` (`composite`), and
+reports the result as a percentile: 0 is the easiest passage, 100 the hardest. A work's `score` is the word-weighted
+mean of its passages'. Scores are relative to the works measured together.
+The weights and settings are at the top of `metron/package/Difficulty.roc`; refitting them names a new version.
+
+### Jev decisions
+
+TypeSafe's Jev answers closed multiple-choice questions with probabilities. These are paid calls; they read
+`TYPESAFE_API_KEY` from the environment or `.env`, print JSON on stdout, and on failure print a message on stderr and
+exit 1 (2 for bad usage), so another program can run them:
+
+```sh
+# { "state": any JSON, "questions": { "<name>": { "type": "choice", "instructions": "...", "criteria": { "<option>": "..." } } } }
+kai run metron -- decide request.json        # or - (or nothing) for stdin; prints { "answers": ..., "usage": ... }
+# { "kind": "meaning" | "phrase" | "translation", "greek", "context", "references": [...], "answer" }
+kai run metron -- grade answer.json          # prints { "verdict": "correct" | "partly_correct" | "incorrect", "confidence", "probabilities" }
+```
+
+`grade` judges the meaning of the learner's answer against the references, not its wording.
+
 ## CoNLL-U visualizer preload
 
 The visualizer at conllu.lyceum.quest preloads the treebanks listed in `conllu/conllu-viz.json` (its

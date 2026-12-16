@@ -6,7 +6,8 @@
 - Do not commit unless explicitly instructed. Never push, publish a release, create an issue, or open a pull request
   unless explicitly instructed.
 - If asked why a problem occurs, explain it so the developer can fix it. Do not edit files unless asked.
-- Never run a task that makes paid model calls (`generate` with an `api` backend, the experiments) unless asked.
+- Never run a task that makes paid model calls (`generate` with an `api` backend, the experiments,
+  `metron decide` and `grade`) unless asked.
 
 ## Data
 

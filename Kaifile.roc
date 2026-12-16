@@ -88,6 +88,14 @@ kaifile = Std.kaifile([
 
 	Task("check-preload-tool", [Use("dev"), Run(["roc", "check", "scripts/build-corpus-preload.roc"])]),
 
+	# kai run metron -- difficulty <works-dir> [<output.json>] | decide [<request.json> | -] | grade [<answer.json> | -]
+	# (metron/cli/main.roc; see PIPELINE.md). difficulty scores every passage and work of <works-dir> with
+	# difficulty-v1; decide and grade make paid TypeSafe Jev calls
+	# (TYPESAFE_API_KEY from the environment or .env) and print JSON.
+	Task("metron", [Use("dev"), Run(["roc", "metron/cli/main.roc", "--"])]),
+
+	Task("check-metron", [Use("dev"), Run(["roc", "check", "metron/cli/main.roc"])]),
+
 	# Builds the committed works' preload into ARCHEION_RELEASE_DIR/preload-<version>/ and tags preload-<version>.
 	Task("release-preload", [Use("dev"), Run(["roc", "scripts/release-preload.roc", "build", "aristos"])]),
 
