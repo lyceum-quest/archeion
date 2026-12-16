@@ -83,14 +83,15 @@ kaifile = Std.kaifile([
 	Task("check-cite-tool", [Use("dev"), Run(["roc", "check", "scripts/cite.roc"])]),
 
 	# Bundles every conllu/generated/<work>-<model>/ folder with output.conllu and config.json as corpus <work>,
-	# including partially generated works, into preload/ (git-ignored) for inspection; releases build their own.
+	# including partially generated works, with their difficulty (metron), into preload/ (git-ignored) for inspection;
+	# releases build their own.
 	Task("preload", [Use("dev"), Run(["roc", "scripts/build-corpus-preload.roc", "preload", "conllu/generated"])]),
 
 	Task("check-preload-tool", [Use("dev"), Run(["roc", "check", "scripts/build-corpus-preload.roc"])]),
 
 	# kai run metron -- difficulty <works-dir> [<output.json>] | decide [<request.json> | -] | grade [<answer.json> | -]
 	# (metron/cli/main.roc; see PIPELINE.md). difficulty scores every passage and work of <works-dir> with
-	# difficulty-v1; decide and grade make paid TypeSafe Jev calls
+	# difficulty-v1, as the preload's difficulty.json does; decide and grade make paid TypeSafe Jev calls
 	# (TYPESAFE_API_KEY from the environment or .env) and print JSON.
 	Task("metron", [Use("dev"), Run(["roc", "metron/cli/main.roc", "--"])]),
 
@@ -116,6 +117,7 @@ kaifile = Std.kaifile([
 		"preload-release",
 		[
 			RunTask("check-preload-tool", []),
+			RunTask("check-metron", []),
 			RunTask("check-cite-tool", []),
 			RunTask("check-release-preload-tool", []),
 			RunTask("check-lint-tool", []),

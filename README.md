@@ -26,7 +26,7 @@ The assets are organized as follows:
 | [`conllu/`](conllu/) | Ancient Greek [CoNLL-U](https://universaldependencies.org/format.html) dependency treebank data: the Lyceum Editions served on lyceum.quest (`conllu/lyceum/`), and the treebanks the [CoNLL-U visualizer](https://github.com/lyceum-quest/conllu-viz) loads (Aesop's fables, Aristotle's *Poetics*, Xenophon's *Anabasis*). | [`conllu/README.md`](conllu/README.md) |
 | [`conllu/generated/`](conllu/generated/) | Every generated work (`<work>-<model>/`): glosses, translations, passages, and generation costs. | [`PIPELINE.md`](PIPELINE.md) |
 | [`scripts/`](scripts/), [`data/oga/`](data/oga/) | Our pipeline code for generating text with LLMs, and for importing, releasing, and deploying it. It uses [OGA](https://github.com/OperaGraecaAdnotata/OGA) as a base. [`experiments/`](experiments/) and [`RESEARCH.md`](RESEARCH.md) record how prompts and models were chosen. | [`PIPELINE.md`](PIPELINE.md) |
-| [`metron/`](metron/) | μέτρον, "measure": how hard each work and passage is to read (difficulty-v1), and TypeSafe Jev decisions, such as grading a learner's answer. A Roc package and its CLI. | [`PIPELINE.md`](PIPELINE.md#difficulty-metron) |
+| [`metron/`](metron/) | μέτρον, "measure": how hard each work and passage is to read (difficulty-v1, carried in the Lyceum Study preload), and TypeSafe Jev decisions, such as grading a learner's answer. A Roc package and its CLI. | [`PIPELINE.md`](PIPELINE.md#difficulty-metron) |
 | [`releases/`](releases/) | One manifest per release: database checksums, the Lyceum Editions included, and the source commits they came from. The release artifacts themselves (`.db` files, CoNLL-U, preloads) are attached to the [GitHub Releases](https://github.com/lyceum-quest/archeion/releases). | [`releases/`](releases/) |
 | [`orchestrator/`](orchestrator/) | Our archived first attempt to build a pipeline to test AI generated Ancient Greek assets. These are historical snapshots with raw sources, structured text, interlinear output. Read more about the experiment [here](https://blu.cx/posts/articles/2026-03-31-lyceum-pipeline/). | [`orchestrator/README.md`](orchestrator/README.md) |
 
@@ -41,7 +41,7 @@ Runtime database files are distributed through GitHub Releases rather than check
 
 Releases made by `publish-archeion` carry all four databases, compressed with zstd (`zstd -d texts.db.zst`), with `SHA256SUMS.txt` and a `manifest.json` listing each database's checksum before compression. Download current artifacts from the [latest release](https://github.com/lyceum-quest/archeion/releases/latest). See [`db/`](db/) for schema notes, inventories, and regeneration policy.
 
-Two smaller kinds of release carry what the apps preload: `preload-vYYYY.MM.DD` (`aristos-preload.tar.zst`: every generated work with its passages and lemma index, for Lyceum Study) and `conllu-viz-vYYYY.MM.DD` (the CoNLL-U visualizer's treebanks).
+Two smaller kinds of release carry what the apps preload: `preload-vYYYY.MM.DD` (`aristos-preload.tar.zst`: every generated work with its passages, lemma index and difficulty, for Lyceum Study) and `conllu-viz-vYYYY.MM.DD` (the CoNLL-U visualizer's treebanks).
 
 ## How data gets here
 

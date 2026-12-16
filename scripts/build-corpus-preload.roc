@@ -1,10 +1,14 @@
-app [main!] { pf: platform "https://github.com/roc-lang/basic-cli/releases/download/0.22.2/9zUBxb1LtXYVc4eR4hAtd1WQDwBYDhM6HQdZz1UFCm2m.tar.zst" }
+app [main!] {
+	metron: "../metron/package/main.roc",
+	pf: platform "https://github.com/roc-lang/basic-cli/releases/download/0.22.2/9zUBxb1LtXYVc4eR4hAtd1WQDwBYDhM6HQdZz1UFCm2m.tar.zst",
+}
 
 import pf.OsStr
 import pf.Path
 import pf.Stderr
 import pf.Stdout
 import Citation
+import metron.Difficulty
 
 main! : List(OsStr) => Try({}, _)
 main! = |args| {
@@ -94,9 +98,11 @@ write_preload! = |output_dir, specs| {
 	corpora_dir = output_dir.join("corpora")
 	corpora_dir.create_all!()?
 	write_assets!(assets, corpora_dir)?
-	manifest = "{\"version\":1,\"lemmasPath\":\"lemmas.json\",\"corpora\":[${Str.join_with(assets.map(asset_json), ",")}]}\n"
+	manifest = "{\"version\":1,\"lemmasPath\":\"lemmas.json\",\"difficultyPath\":\"difficulty.json\",\"corpora\":[${Str.join_with(assets.map(asset_json), ",")}]}\n"
 	output_dir.join("corpora.json").write_utf8!(manifest)?
 	output_dir.join("lemmas.json").write_utf8!(lemmas_json(assets))?
+	# metron's difficulty-v1 of every passage and work, measured over this preload's works together.
+	output_dir.join("difficulty.json").write_utf8!(Difficulty.report(List.map(assets, |asset| { id: asset.id, conllu: asset.content, units: asset.units.units })))?
 	Stdout.line!("wrote ${output_dir.display()}: ${assets.len().to_str()} corpus asset(s)")?
 	Ok({})
 }
@@ -347,12 +353,12 @@ units! = |corpus_path, content| {
 	text = units_path.read_utf8!() ? |_| InvalidCorpus(corpus_path, "missing ${units_path.display()}; run the generation loop to translate its canonical passages")
 	lines = List.keep_if(List.map(Str.split_on(text, "\n"), Str.trim), |line| line != "")
 	glossed = glossed_tokens(content.split_on("\n"), Dict.empty())
-	check_units!(units_path, lines, glossed, [], [], [])
+	check_units!(units_path, lines, glossed, [], [], [], [])
 }
 
-check_units! = |units_path, lines, glossed, refs, occurrences, passages|
+check_units! = |units_path, lines, glossed, refs, occurrences, passages, units|
 	match lines {
-		[] => Ok({ lines: lines_of(refs), refs: List.map(refs, |unit| unit.ref), occurrences, passages })
+		[] => Ok({ lines: lines_of(refs), refs: List.map(refs, |unit| unit.ref), occurrences, passages, units })
 		[line, .. as rest] => {
 			parsed : Try({ ref : Str, tokens : List(Str) }, _)
 			parsed = Json.parse(line)
@@ -365,7 +371,7 @@ check_units! = |units_path, lines, glossed, refs, occurrences, passages|
 							rows = List.map(unit.tokens, |token| Dict.get(glossed, token) ?? { form: "", lemma: "", gloss: "" })
 							found = unit_occurrences(unit.ref, rows, 1.U64, occurrences)
 							passage = { ref: unit.ref, text: passage_text(rows, "", Bool.False) }
-							check_units!(units_path, rest, glossed, List.append(refs, { ref: unit.ref, line }), found, List.append(passages, passage))
+							check_units!(units_path, rest, glossed, List.append(refs, { ref: unit.ref, line }), found, List.append(passages, passage), List.append(units, unit))
 						}
 					}
 			}

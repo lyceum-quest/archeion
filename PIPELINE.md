@@ -54,7 +54,8 @@ token after the work's last.
 ## Lyceum Study preload
 
 The preload is every generated work as Lyceum Study loads it: `corpora.json` (version 1), `corpora/<work>.conllu`,
-`corpora/<work>.units.json`, and `lemmas.json`. `kai run preload` builds it into `preload/` for inspection.
+`corpora/<work>.units.json`, `lemmas.json`, and `difficulty.json` (named by `corpora.json`'s `difficultyPath`; see
+[Difficulty](#difficulty-metron)). `kai run preload` builds it into `preload/` for inspection.
 
 ```sh
 kai workflow preload-release                # check the tools, build from the committed works, tag preload-vYYYY.MM.DD
@@ -69,7 +70,8 @@ checksum.
 ## Difficulty (metron)
 
 metron (μέτρον, "measure"; a Roc package in `metron/package/` and its CLI, `metron/cli/main.roc`) scores how hard
-each passage and work is to read. To measure the works of a folder, such as the ones Lyceum serves:
+each passage and work is to read. The preload measures its works together into `difficulty.json`; to measure other
+works, such as the ones Lyceum serves:
 
 ```sh
 kai run metron -- difficulty conllu/lyceum difficulty.json   # every <work>-<model>/ of the folder; stdout without a file
@@ -91,7 +93,7 @@ words (UPOS other than `u`, OGA placeholder rows excluded):
 A passage's `score` z-scores the five passage metrics over every passage measured, weights them 0.50 `rare_share`,
 0.15 `dependency_distance`, 0.10 `crossing_share`, 0.10 `sentence_length`, 0.15 `hard_forms` (`composite`), and
 reports the result as a percentile: 0 is the easiest passage, 100 the hardest. A work's `score` is the word-weighted
-mean of its passages'. Scores are relative to the works measured together.
+mean of its passages'. Scores are relative to the works measured together, so the preload's and another set's differ.
 The weights and settings are at the top of `metron/package/Difficulty.roc`; refitting them names a new version.
 
 ### Jev decisions
