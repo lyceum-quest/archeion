@@ -131,7 +131,9 @@ A source's `kind` is one of three. A `dataset` is something records are copied o
 OpenBible, PeriodO, museum APIs, Commons). A `reference` is something facts are cited from but not copied (Wikipedia,
 the SEP, a library catalogue). `editorial` is pinax's own reading. Editorial statements are the identification of a
 name in the text with a place, an artwork chosen to illustrate a work, or a composition place inferred from an
-author's life. They need a `note` saying what was decided and why, and they carry Archeion's licence (CC BY-SA 4.0).
+author's life. They need a `note` saying what was decided and why, and they are released under CC0 1.0, the most permissive
+licence the inputs allow: they are pinax's own statements and copy no wording from any source (a `quote` from a
+reference stays under that reference's terms), so nothing obliges share-alike. Archeion's texts keep their own licence.
 Most links in the sample are editorial. That is expected: the authorities give the entities, and the connections to
 passages are pinax's contribution.
 
