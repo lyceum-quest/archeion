@@ -97,6 +97,19 @@ kaifile = Std.kaifile([
 
 	Task("check-metron", [Use("dev"), Run(["roc", "check", "metron/cli/main.roc"])]),
 
+	# kai run pinax -- validate [<data-dir> [<works-dir>]] | build <data-dir> <works-dir> <out-dir>
+	# (pinax/cli/main.roc; see docs/plans/pinax/README.md). pinax links each work to its people, places, manuscripts,
+	# artworks, events, periods and images, with provenance and licence on every record. Not in any release yet.
+	Task("pinax", [Use("dev"), Run(["roc", "pinax/cli/main.roc", "--"])]),
+
+	# Checks pinax/data against the schema, the allowed licences and the generated works' passage refs.
+	Task("pinax-validate", [Use("dev"), Run(["roc", "pinax/cli/main.roc", "--", "validate", "pinax/data", "conllu/generated"])]),
+
+	# Validates, then writes pinax.json and a bundle per work (pinax/<work>.json) into pinax/build/ (git-ignored).
+	Task("pinax-build", [Use("dev"), Run(["roc", "pinax/cli/main.roc", "--", "build", "pinax/data", "conllu/generated", "pinax/build"])]),
+
+	Task("check-pinax", [Use("dev"), Run(["roc", "check", "pinax/cli/main.roc"])]),
+
 	# Builds the committed works' preload into ARCHEION_RELEASE_DIR/preload-<version>/ and tags preload-<version>.
 	Task("release-preload", [Use("dev"), Run(["roc", "scripts/release-preload.roc", "build", "aristos"])]),
 

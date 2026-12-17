@@ -111,6 +111,18 @@ kai run metron -- grade answer.json          # prints { "verdict": "correct" | "
 
 `grade` judges the meaning of the learner's answer against the references, not its wording.
 
+## Context (pinax)
+
+pinax (πίναξ, "catalogue"; a Roc package in `pinax/package/` and its CLI, `pinax/cli/main.roc`) links each work to
+its authors, places, manuscripts, artworks, events, periods and images, by passage, with the source and licence of
+every record. Its data is in `pinax/data/`; it is not in any release yet. The design, schema and what wiring it into
+the preload takes are in [`docs/plans/pinax/README.md`](docs/plans/pinax/README.md).
+
+```sh
+kai run pinax-validate   # check pinax/data against the schema, the allowed licences and conllu/generated's refs
+kai run pinax-build      # validate, then write pinax.json and a bundle per work into pinax/build/
+```
+
 ## CoNLL-U visualizer preload
 
 The visualizer at conllu.lyceum.quest preloads the treebanks listed in `conllu/conllu-viz.json` (its

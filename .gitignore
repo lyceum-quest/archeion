@@ -16,6 +16,10 @@ __pycache__/
 # Built by `kai run preload` for inspection; releases build their own
 /preload/
 
+# pinax: bundles built by `kai run pinax-build`, and cached copies of its media (see docs/plans/pinax/README.md)
+/pinax/build/
+/pinax/media/
+
 # Roc script executables
 /scripts/build-corpus-preload
 /scripts/lint
