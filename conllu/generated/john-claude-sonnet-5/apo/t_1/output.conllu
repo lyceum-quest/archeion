@@ -1,0 +1,1346 @@
+# newdoc id = john
+# generator = apo 0.1.0
+# model = claude-sonnet-5
+# config_sha256 = 099c23fe5814b9d124992bcbc62cbae998c9b245953ed38548c1753a618bc0cb
+# sent_id = john-1
+# text = ΕΝ ΑΡΧΗ ἦν ὁ λόγος , καὶ ὁ λόγος ἦν πρὸς τὸν θεόν , καὶ θεὸς ἦν ὁ λόγος .
+# sentence_id = 1
+# translation_lang = en
+# prose_translation = In the beginning was the Word, and the Word was with God, and the Word was God.
+1	ΕΝ	ἐν	n	n-s---fn-	Case=n|Gender=m|Number=s	3	PNOM	_	t_1|gloss=in
+2	ΑΡΧΗ	αρχη	n	n-s---fn-	Case=n|Gender=f|Number=s	3	PNOM	_	t_2|gloss=beginning
+3	ἦν	εἰμί	v	v3siia---	Mood=i|Number=s|Person=3|Tense=i|Voice=a	15	PRED	_	t_3|gloss=was
+4	ὁ	ὁ	l	l-s---mn-	Case=n|Gender=m|Number=s	5	ATR	_	t_4|gloss=the
+5	λόγος	λόγος	n	n-s---mn-	Case=n|Gender=m|Number=s	3	SBJ	_	t_5|gloss=Word
+6	,	,	u	u--------	_	0	AuxX	_	t_6|gloss=,
+7	καὶ	καί	c	c--------	_	15	AuxY	_	t_7|gloss=and
+8	ὁ	ὁ	l	l-s---mn-	Case=n|Gender=m|Number=s	9	ATR	_	t_8|gloss=the
+9	λόγος	λόγος	n	n-s---mn-	Case=n|Gender=m|Number=s	10	SBJ	_	t_9|gloss=Word
+10	ἦν	εἰμί	v	v3siia---	Mood=i|Number=s|Person=3|Tense=i|Voice=a	15	PRED	_	t_10|gloss=was
+11	πρὸς	πρός	r	r--------	_	10	AuxP	_	t_11|gloss=with
+12	τὸν	ὁ	l	l-s---ma-	Case=a|Gender=m|Number=s	13	ATR	_	t_12|gloss=the
+13	θεόν	θεός	n	n-s---ma-	Case=a|Gender=m|Number=s	11	PNOM	_	t_13|gloss=God
+14	,	,	u	u--------	_	6	AuxX	_	t_14|gloss=,
+15	καὶ	καί	c	c--------	_	6	COORD	_	t_15|gloss=and
+16	θεὸς	θεός	n	n-s---mn-	Case=n|Gender=m|Number=s	17	PNOM	_	t_16|gloss=God
+17	ἦν	εἰμί	v	v3siia---	Mood=i|Number=s|Person=3|Tense=i|Voice=a	15	PRED	_	t_17|gloss=was
+18	ὁ	ὁ	l	l-s---mn-	Case=n|Gender=m|Number=s	19	ATR	_	t_18|gloss=the
+19	λόγος	λόγος	n	n-s---mn-	Case=n|Gender=m|Number=s	17	SBJ	_	t_19|gloss=Word
+20	.	.	u	u--------	_	6	AuxK	_	t_20|gloss=.
+
+# sent_id = john-2
+# text = Οὗτος ἦν ἐν ἀρχῇ πρὸς τὸν θεόν .
+# sentence_id = 2
+# translation_lang = en
+# prose_translation = He was in the beginning with God.
+1	Οὗτος	οὗτος	p	p-s---mn-	Case=n|Gender=m|Number=s	2	SBJ	_	t_21|gloss=this-one
+2	ἦν	εἰμί	v	v3siia---	Mood=i|Number=s|Person=3|Tense=i|Voice=a	0	PRED	_	t_22|gloss=was
+3	ἐν	ἐν	r	r--------	_	2	AuxP	_	t_23|gloss=in
+4	ἀρχῇ	ἀρχή	n	n-s---fd-	Case=d|Gender=f|Number=s	3	PNOM	_	t_24|gloss=beginning
+5	πρὸς	πρός	r	r--------	_	2	AuxP	_	t_25|gloss=with
+6	τὸν	ὁ	l	l-s---ma-	Case=a|Gender=m|Number=s	7	ATR	_	t_26|gloss=the
+7	θεόν	θεός	n	n-s---ma-	Case=a|Gender=m|Number=s	5	PNOM	_	t_27|gloss=God
+8	.	.	u	u--------	_	2	AuxK	_	t_28|gloss=.
+
+# sent_id = john-3
+# text = πάντα διʼ αὐτοῦ ἐγένετο , καὶ χωρὶς αὐτοῦ ἐγένετο οὐ δὲ ἕν .
+# sentence_id = 3
+# translation_lang = en
+# prose_translation = All things came into being through him, and without him not one thing came into being.
+1	πάντα	πᾶς	a	a-p---nn-	Case=n|Gender=n|Number=p	4	SBJ	_	t_29|gloss=all-things
+2	διʼ	διά	r	r--------	_	4	AuxP	_	t_30|gloss=through
+3	αὐτοῦ	αὐτός	p	p-s---mg-	Case=g|Gender=m|Number=s	2	PNOM	_	t_31|gloss=him
+4	ἐγένετο	γίγνομαι	v	v3saim---	Mood=i|Number=s|Person=3|Tense=a|Voice=m	6	PRED	_	t_32|gloss=came-into-being
+5	,	,	u	u--------	_	0	AuxX	_	t_33|gloss=,
+6	καὶ	καί	c	c--------	_	5	COORD	_	t_34|gloss=and
+7	χωρὶς	χωρίς	r	r--------	_	9	AuxP	_	t_35|gloss=without
+8	αὐτοῦ	αὐτός	p	p-s---mg-	Case=g|Gender=m|Number=s	7	PNOM	_	t_36|gloss=him
+9	ἐγένετο	γίγνομαι	v	v3saim---	Mood=i|Number=s|Person=3|Tense=a|Voice=m	6	PRED	_	t_37|gloss=came-into-being
+10	οὐ	οὐ	d	d--------	_	12	AuxZ	_	t_38|gloss=not
+11	δὲ	δέ	c	c--------	_	10	AuxY	_	t_39|gloss=but
+12	ἕν	εἷς	m	m-s---nn-	Case=n|Gender=n|Number=s	9	SBJ	_	t_40|gloss=one-thing
+13	.	.	u	u--------	_	5	AuxK	_	t_41|gloss=.
+
+# sent_id = john-4
+# text = ὃ γέγονεν ἐν αὐτῷ ζωὴ ἦν , καὶ ἡ ζωὴ ἦν τὸ φῶς τῶν ἀνθρώπων ·
+# sentence_id = 4
+# translation_lang = en
+# prose_translation = What has come to be in him was life, and the life was the light of men;
+1	ὃ	ὅς	p	p-s---nn-	Case=n|Gender=n|Number=s	2	SBJ	_	t_42|gloss=what
+2	γέγονεν	γίγνομαι	v	v3sria---	Mood=i|Number=s|Person=3|Tense=r|Voice=a	6	SBJ	_	t_43|gloss=has-come-to-be
+3	ἐν	ἐν	r	r--------	_	6	AuxP	_	t_44|gloss=in
+4	αὐτῷ	αὐτός	p	p-s---md-	Case=d|Gender=m|Number=s	3	PNOM	_	t_45|gloss=him
+5	ζωὴ	ζωή	n	n-s---fn-	Case=n|Gender=f|Number=s	6	SBJ	_	t_46|gloss=life
+6	ἦν	εἰμί	v	v3siia---	Mood=i|Number=s|Person=3|Tense=i|Voice=a	8	PRED	_	t_47|gloss=was
+7	,	,	u	u--------	_	0	AuxX	_	t_48|gloss=,
+8	καὶ	καί	c	c--------	_	7	COORD	_	t_49|gloss=and
+9	ἡ	ὁ	l	l-s---fn-	Case=n|Gender=f|Number=s	10	ATR	_	t_50|gloss=the
+10	ζωὴ	ζωή	n	n-s---fn-	Case=n|Gender=f|Number=s	11	SBJ	_	t_51|gloss=life
+11	ἦν	εἰμί	v	v3siia---	Mood=i|Number=s|Person=3|Tense=i|Voice=a	8	PRED	_	t_52|gloss=was
+12	τὸ	ὁ	l	l-s---nn-	Case=n|Gender=n|Number=s	13	ATR	_	t_53|gloss=the
+13	φῶς	φάος	n	n-s---nn-	Case=n|Gender=n|Number=s	11	PNOM	_	t_54|gloss=light
+14	τῶν	ὁ	l	l-p---mg-	Case=g|Gender=m|Number=p	15	ATR	_	t_55|gloss=of-the
+15	ἀνθρώπων	ἄνθρωπος	n	n-p---mg-	Case=g|Gender=m|Number=p	13	ATR	_	t_56|gloss=men
+16	·	·	u	u--------	_	7	AuxK	_	t_57|gloss=·
+
+# sent_id = john-5
+# text = καὶ τὸ φῶς ἐν τῇ σκοτίᾳ φαίνει , καὶ ἡ σκοτία αὐτὸ οὐ κατέλαβεν .
+# sentence_id = 5
+# translation_lang = en
+# prose_translation = And the light shines in the darkness, and the darkness did not overcome it.
+1	καὶ	καί	d	d--------	_	7	AuxY	_	t_58|gloss=and
+2	τὸ	ὁ	l	l-s---nn-	Case=n|Gender=n|Number=s	3	ATR	_	t_59|gloss=the
+3	φῶς	φάος	n	n-s---nn-	Case=n|Gender=n|Number=s	7	SBJ	_	t_60|gloss=light
+4	ἐν	ἐν	r	r--------	_	7	AuxP	_	t_61|gloss=in
+5	τῇ	ὁ	l	l-s---fd-	Case=d|Gender=f|Number=s	6	ATR	_	t_62|gloss=the
+6	σκοτίᾳ	σκοτία	n	n-s---fd-	Case=d|Gender=f|Number=s	4	ADV	_	t_63|gloss=darkness
+7	φαίνει	φαίνω	v	v3spia---	Mood=i|Number=s|Person=3|Tense=p|Voice=a	9	PRED	_	t_64|gloss=shines
+8	,	,	u	u--------	_	0	AuxX	_	t_65|gloss=,
+9	καὶ	καί	c	c--------	_	8	COORD	_	t_66|gloss=and
+10	ἡ	ὁ	l	l-s---fn-	Case=n|Gender=f|Number=s	11	ATR	_	t_67|gloss=the
+11	σκοτία	σκοτία	n	n-s---fn-	Case=n|Gender=f|Number=s	14	SBJ	_	t_68|gloss=darkness
+12	αὐτὸ	αὐτός	p	p-s---na-	Case=a|Gender=n|Number=s	14	OBJ	_	t_69|gloss=it
+13	οὐ	οὐ	d	d--------	_	14	AuxZ	_	t_70|gloss=not
+14	κατέλαβεν	καταλαμβάνω	v	v3saia---	Mood=i|Number=s|Person=3|Tense=a|Voice=a	9	PRED	_	t_71|gloss=overcame
+15	.	.	u	u--------	_	8	AuxK	_	t_72|gloss=.
+
+# sent_id = john-6
+# text = Ἐγένετο ἄνθρωπος ἀπεσταλμένος παρὰ θεοῦ , ὄνομα αὐτῷ Ἰωάνης ·
+# sentence_id = 6
+# translation_lang = en
+# prose_translation = There was a man sent from God, named John.
+1	Ἐγένετο	γίγνομαι	v	v3saim---	Mood=i|Number=s|Person=3|Tense=a|Voice=m	0	PRED	_	t_73|gloss=there-was
+2	ἄνθρωπος	ἄνθρωπος	n	n-s---mn-	Case=n|Gender=m|Number=s	1	SBJ	_	t_74|gloss=a-man
+3	ἀπεσταλμένος	ἀποστέλλω	v	v-srpemn-	Case=n|Gender=m|Mood=p|Number=s|Tense=r|Voice=e	2	ATR	_	t_75|gloss=having-been-sent
+4	παρὰ	παρά	r	r--------	_	3	AuxP	_	t_76|gloss=from
+5	θεοῦ	θεός	n	n-s---mg-	Case=g|Gender=m|Number=s	4	ADV	_	t_77|gloss=God
+6	,	,	u	u--------	_	1	AuxX	_	t_78|gloss=,
+7	ὄνομα	ὄνομα	n	n-s---na-	Case=a|Gender=n|Number=s	2	ATR	_	t_79|gloss=name
+8	αὐτῷ	αὐτός	p	p-s---md-	Case=d|Gender=m|Number=s	7	ATR	_	t_80|gloss=to-him
+9	Ἰωάνης	ἰωάνη	n	n-s---mn-	Case=n|Gender=m|Number=s	2	ATR	_	t_81|gloss=John
+10	·	·	u	u--------	_	1	AuxK	_	t_82|gloss=·
+
+# sent_id = john-7
+# text = οὗτος ἦλθεν εἰς μαρτυρίαν , ἵνα μαρτυρήσῃ περὶ τοῦ φωτός , ἵνα πάντες πιστεύσωσιν διʼ αὐτοῦ .
+# sentence_id = 7
+# translation_lang = en
+# prose_translation = This man came for testimony, so that he might testify about the light, that all might believe through him.
+1	οὗτος	οὗτος	p	p-s---mn-	Case=n|Gender=m|Number=s	2	SBJ	_	t_83|gloss=this-man
+2	ἦλθεν	ἔρχομαι	v	v3saia---	Mood=i|Number=s|Person=3|Tense=a|Voice=a	0	PRED	_	t_84|gloss=came
+3	εἰς	εἰς	r	r--------	_	2	AuxP	_	t_85|gloss=for
+4	μαρτυρίαν	μαρτυρία	n	n-s---fa-	Case=a|Gender=f|Number=s	3	OBJ	_	t_86|gloss=testimony
+5	,	,	u	u--------	_	2	AuxX	_	t_87|gloss=,
+6	ἵνα	ἵνα	c	c--------	_	2	AuxC	_	t_88|gloss=so-that
+7	μαρτυρήσῃ	μαρτυρέω	v	v3sasa---	Mood=s|Number=s|Person=3|Tense=a|Voice=a	6	ADV	_	t_89|gloss=he-might-testify
+8	περὶ	περί	r	r--------	_	7	AuxP	_	t_90|gloss=concerning
+9	τοῦ	ὁ	l	l-s---mg-	Case=g|Gender=m|Number=s	10	ATR	_	t_91|gloss=the
+10	φωτός	φώς	n	n-s---mg-	Case=g|Gender=m|Number=s	8	ADV	_	t_92|gloss=light
+11	,	,	u	u--------	_	2	AuxX	_	t_93|gloss=,
+12	ἵνα	ἵνα	c	c--------	_	7	AuxC	_	t_94|gloss=so-that
+13	πάντες	πᾶς	a	a-p---mn-	Case=n|Gender=m|Number=p	14	SBJ	_	t_95|gloss=all
+14	πιστεύσωσιν	πιστεύω	v	v3pasa---	Mood=s|Number=p|Person=3|Tense=a|Voice=a	12	ADV	_	t_96|gloss=might-believe
+15	διʼ	διά	r	r--------	_	14	AuxP	_	t_97|gloss=through
+16	αὐτοῦ	αὐτός	p	p-s---mg-	Case=g|Gender=m|Number=s	15	ADV	_	t_98|gloss=him
+17	.	.	u	u--------	_	2	AuxK	_	t_99|gloss=.
+
+# sent_id = john-8
+# text = οὐκ ἦν ἐκεῖνος τὸ φῶς , ἀλλʼ ἵνα μαρτυρήσῃ περὶ τοῦ φωτός .
+# sentence_id = 8
+# translation_lang = en
+# prose_translation = He was not that light, but [he came] so that he might testify about the light.
+1	οὐκ	οὐ	d	d--------	_	5	AuxZ	_	t_100|gloss=not
+2	ἦν	εἰμί	v	v3siia---	Mood=i|Number=s|Person=3|Tense=i|Voice=a	0	PRED	_	t_101|gloss=he-was
+3	ἐκεῖνος	ἐκεῖνος	p	p-s---mn-	Case=n|Gender=m|Number=s	7	PNOM	_	t_102|gloss=that
+4	τὸ	ὁ	l	l-s---nn-	Case=n|Gender=n|Number=s	5	ATR	_	t_103|gloss=the
+5	φῶς	φάος	n	n-s---nn-	Case=n|Gender=n|Number=s	7	PNOM	_	t_104|gloss=light
+6	,	,	u	u--------	_	2	AuxX	_	t_105|gloss=,
+7	ἀλλʼ	ἀλλά	c	c--------	_	2	COORD	_	t_106|gloss=but
+8	ἵνα	ἵνα	c	c--------	_	7	AuxC	_	t_107|gloss=so-that
+9	μαρτυρήσῃ	μαρτυρέω	v	v3sasa---	Mood=s|Number=s|Person=3|Tense=a|Voice=a	8	ADV	_	t_108|gloss=he-might-testify
+10	περὶ	περί	r	r--------	_	9	AuxP	_	t_109|gloss=about
+11	τοῦ	ὁ	l	l-s---mg-	Case=g|Gender=m|Number=s	12	ATR	_	t_110|gloss=the
+12	φωτός	φώς	n	n-s---mg-	Case=g|Gender=m|Number=s	10	ADV	_	t_111|gloss=light
+13	.	.	u	u--------	_	2	AuxK	_	t_112|gloss=.
+
+# sent_id = john-9
+# text = Ἦν τὸ φῶς τὸ ἀληθινὸν ὃ φωτίζει πάντα ἄνθρωπον ἐρχόμενον εἰς τὸν κόσμον .
+# sentence_id = 9
+# translation_lang = en
+# prose_translation = This was the true light, which enlightens every man coming into the world.
+1	Ἦν	εἰμί	v	v3spsa---	Case=g|Gender=m|Number=p	0	PRED	_	t_113|gloss=was
+2	τὸ	ὁ	l	l-s---nn-	Case=n|Gender=n|Number=s	3	ATR	_	t_114|gloss=the
+3	φῶς	φάος	n	n-s---nn-	Case=n|Gender=n|Number=s	1	APOS	_	t_115|gloss=light
+4	τὸ	ὁ	l	l-s---nn-	Case=n|Gender=n|Number=s	3	ATR	_	t_116|gloss=the
+5	ἀληθινὸν	ἀληθινός	a	a-s---nn-	Case=n|Gender=n|Number=s	3	ATR	_	t_117|gloss=true
+6	ὃ	ὅς	p	p-s---nn-	Case=n|Gender=n|Number=s	3	ATR	_	t_118|gloss=which
+7	φωτίζει	φωτίζω	v	v3spia---	Mood=i|Number=s|Person=3|Tense=p|Voice=a	3	ATR	_	t_119|gloss=enlightens
+8	πάντα	πᾶς	a	a-s---ma-	Case=a|Gender=m|Number=s	9	ATR	_	t_120|gloss=every
+9	ἄνθρωπον	ἄνθρωπος	n	n-s---ma-	Case=a|Gender=m|Number=s	7	OBJ	_	t_121|gloss=man
+10	ἐρχόμενον	ἔρχομαι	v	v-sppema-	Case=a|Gender=m|Mood=p|Number=s|Tense=p|Voice=e	9	ATR	_	t_122|gloss=coming
+11	εἰς	εἰς	r	r--------	_	10	AuxP	_	t_123|gloss=into
+12	τὸν	ὁ	l	l-s---ma-	Case=a|Gender=m|Number=s	13	ATR	_	t_124|gloss=the
+13	κόσμον	κόσμος	n	n-s---ma-	Case=a|Gender=m|Number=s	11	OBJ	_	t_125|gloss=world
+14	.	.	u	u--------	_	1	AuxK	_	t_126|gloss=.
+
+# sent_id = john-10
+# text = ἐν τῷ κόσμῳ ἦν , καὶ ὁ κόσμος διʼ αὐτοῦ ἐγένετο , καὶ ὁ κόσμος αὐτὸν οὐκ ἔγνω .
+# sentence_id = 10
+# translation_lang = en
+# prose_translation = He was in the world, and the world came into being through him, and the world did not know him.
+1	ἐν	ἐν	r	r--------	_	4	AuxP	_	t_127|gloss=in
+2	τῷ	ὁ	l	l-s---md-	Case=d|Gender=m|Number=s	3	ATR	_	t_128|gloss=the
+3	κόσμῳ	κόσμος	n	n-s---md-	Case=d|Gender=m|Number=s	1	PNOM	_	t_129|gloss=world
+4	ἦν	εἰμί	v	v3siia---	Mood=i|Number=s|Person=3|Tense=i|Voice=a	13	PRED	_	t_130|gloss=he-was
+5	,	,	u	u--------	_	0	AuxX	_	t_131|gloss=,
+6	καὶ	καί	d	d--------	_	13	AuxY	_	t_132|gloss=and
+7	ὁ	ὁ	l	l-s---mn-	Case=n|Gender=m|Number=s	8	ATR	_	t_133|gloss=the
+8	κόσμος	κόσμος	n	n-s---mn-	Case=n|Gender=m|Number=s	11	SBJ	_	t_134|gloss=world
+9	διʼ	διά	r	r--------	_	11	AuxP	_	t_135|gloss=through
+10	αὐτοῦ	αὐτός	p	p-s---mg-	Case=g|Gender=m|Number=s	9	PNOM	_	t_136|gloss=him
+11	ἐγένετο	γίγνομαι	v	v3saim---	Mood=i|Number=s|Person=3|Tense=a|Voice=m	13	PRED	_	t_137|gloss=came-into-being
+12	,	,	u	u--------	_	5	AuxX	_	t_138|gloss=,
+13	καὶ	καί	c	c--------	_	5	COORD	_	t_139|gloss=and
+14	ὁ	ὁ	l	l-s---mn-	Case=n|Gender=m|Number=s	15	ATR	_	t_140|gloss=the
+15	κόσμος	κόσμος	n	n-s---mn-	Case=n|Gender=m|Number=s	18	SBJ	_	t_141|gloss=world
+16	αὐτὸν	αὐτός	p	p-s---ma-	Case=a|Gender=m|Number=s	18	OBJ	_	t_142|gloss=him
+17	οὐκ	οὐ	d	d--------	_	18	AuxZ	_	t_143|gloss=not
+18	ἔγνω	γιγνώσκω	v	v3saia---	Mood=i|Number=s|Person=3|Tense=a|Voice=a	13	PRED	_	t_144|gloss=knew
+19	.	.	u	u--------	_	5	AuxK	_	t_145|gloss=.
+
+# sent_id = john-11
+# text = Εἰς τὰ ἴδια ἦλθεν , καὶ οἱ ἴδιοι αὐτὸν οὐ παρέλαβον .
+# sentence_id = 11
+# translation_lang = en
+# prose_translation = He came to his own [home], and his own people did not receive him.
+1	Εἰς	εἰς	r	r--------	_	4	AuxP	_	t_146|gloss=into
+2	τὰ	ὁ	l	l-p---na-	Case=a|Gender=n|Number=p	3	ATR	_	t_147|gloss=the
+3	ἴδια	ἴδιος	a	a-p---na-	Case=a|Gender=n|Number=p	1	OBJ	_	t_148|gloss=own-[home]
+4	ἦλθεν	ἔρχομαι	v	v3saia---	Mood=i|Number=s|Person=3|Tense=a|Voice=a	6	PRED	_	t_149|gloss=he-came
+5	,	,	u	u--------	_	0	AuxX	_	t_150|gloss=,
+6	καὶ	καί	c	c--------	_	5	COORD	_	t_151|gloss=and
+7	οἱ	ὁ	l	l-p---mn-	Case=n|Gender=m|Number=p	8	ATR	_	t_152|gloss=the
+8	ἴδιοι	ἴδιος	a	a-p---mn-	Case=n|Gender=m|Number=p	11	SBJ	_	t_153|gloss=own-people
+9	αὐτὸν	αὐτός	p	p-s---ma-	Case=a|Gender=m|Number=s	11	OBJ	_	t_154|gloss=him
+10	οὐ	οὐ	d	d--------	_	11	AuxZ	_	t_155|gloss=not
+11	παρέλαβον	παραλαμβάνω	v	v3paia---	Mood=i|Number=p|Person=3|Tense=a|Voice=a	6	PRED	_	t_156|gloss=did-receive
+12	.	.	u	u--------	_	5	AuxK	_	t_157|gloss=.
+
+# sent_id = john-12
+# text = ὅσοι δὲ ἔλαβον αὐτόν , ἔδωκεν αὐτοῖς ἐξουσίαν τέκνα θεοῦ γενέσθαι , τοῖς πιστεύουσιν εἰς τὸ ὄνομα αὐτοῦ , οἳ οὐκ ἐξ αἱμάτων οὐ δὲ ἐκ θελήματος σαρκὸς οὐ δὲ ἐκ θελήματος ἀνδρὸς ἀλλʼ ἐκ θεοῦ ἐγεννήθησαν .
+# sentence_id = 12
+# translation_lang = en
+# prose_translation = But to as many as received him, he gave them authority to become children of God, to those who believe in his name, who were born not of blood, nor of the will of the flesh, nor of the will of man, but of God.
+1	ὅσοι	ὅσος	a	a-p---mn-	Case=n|Gender=m|Number=p	3	SBJ	_	t_158|gloss=as-many-as
+2	δὲ	δέ	d	d--------	_	6	AuxY	_	t_159|gloss=but
+3	ἔλαβον	λαμβάνω	v	v3paia---	Mood=i|Number=p|Person=3|Tense=a|Voice=a	7	ATR	_	t_160|gloss=received
+4	αὐτόν	αὐτός	p	p-s---ma-	Case=a|Gender=m|Number=s	3	OBJ	_	t_161|gloss=him
+5	,	,	u	u--------	_	6	AuxX	_	t_162|gloss=,
+6	ἔδωκεν	δίδωμι	v	v3saia---	Mood=i|Number=s|Person=3|Tense=a|Voice=a	0	PRED	_	t_163|gloss=he-gave
+7	αὐτοῖς	αὐτός	p	p-p---md-	Case=d|Gender=m|Number=p	6	OBJ	_	t_164|gloss=to-them
+8	ἐξουσίαν	ἐξουσία	n	n-s---fa-	Case=a|Gender=f|Number=s	6	OBJ	_	t_165|gloss=authority
+9	τέκνα	τέκνον	n	n-p---na-	Case=a|Gender=n|Number=p	11	PNOM	_	t_166|gloss=children
+10	θεοῦ	θεός	n	n-s---mg-	Case=g|Gender=m|Number=s	9	ATR	_	t_167|gloss=of-God
+11	γενέσθαι	γίγνομαι	v	v--anm---	Mood=n|Tense=a|Voice=m	8	ATR	_	t_168|gloss=to-become
+12	,	,	u	u--------	_	6	AuxX	_	t_169|gloss=,
+13	τοῖς	ὁ	l	l-p---md-	Case=d|Gender=m|Number=p	14	ATR	_	t_170|gloss=to-those
+14	πιστεύουσιν	πιστεύω	v	v-pppamd-	Case=d|Gender=m|Mood=p|Number=p|Tense=p|Voice=a	7	ATR	_	t_171|gloss=believing
+15	εἰς	εἰς	r	r--------	_	14	AuxP	_	t_172|gloss=in
+16	τὸ	ὁ	l	l-s---na-	Case=a|Gender=n|Number=s	17	ATR	_	t_173|gloss=the
+17	ὄνομα	ὄνομα	n	n-s---na-	Case=a|Gender=n|Number=s	15	ADV	_	t_174|gloss=name
+18	αὐτοῦ	αὐτός	p	p-s---mg-	Case=g|Gender=m|Number=s	17	ATR	_	t_175|gloss=his
+19	,	,	u	u--------	_	6	AuxX	_	t_176|gloss=,
+20	οἳ	ὅς	p	p-p---mn-	Case=n|Gender=m|Number=p	37	SBJ	_	t_177|gloss=who
+21	οὐκ	οὐ	d	d--------	_	27	AuxZ	_	t_178|gloss=not
+22	ἐξ	ἐκ	r	r--------	_	30	AuxP	_	t_179|gloss=of
+23	αἱμάτων	αἷμα	n	n-p---ng-	Case=g|Gender=n|Number=p	22	ADV	_	t_180|gloss=blood
+24	οὐ	οὐ	d	d--------	_	27	AuxZ	_	t_181|gloss=nor
+25	δὲ	δέ	d	d--------	_	30	AuxY	_	t_182|gloss=nor
+26	ἐκ	ἐκ	r	r--------	_	30	AuxP	_	t_183|gloss=of
+27	θελήματος	θέλημα	n	n-s---ng-	Case=g|Gender=n|Number=s	26	ADV	_	t_184|gloss=will
+28	σαρκὸς	σάρξ	n	n-s---fg-	Case=g|Gender=f|Number=s	26	ADV	_	t_185|gloss=of-flesh
+29	οὐ	οὐ	d	d--------	_	32	AuxZ	_	t_186|gloss=nor
+30	δὲ	δέ	c	c--------	_	34	COORD	_	t_187|gloss=nor
+31	ἐκ	ἐκ	r	r--------	_	30	AuxP	_	t_188|gloss=of
+32	θελήματος	θέλημα	n	n-s---ng-	Case=g|Gender=n|Number=s	31	ADV	_	t_189|gloss=will
+33	ἀνδρὸς	ἀνήρ	n	n-s---mg-	Case=g|Gender=m|Number=s	32	ATR	_	t_190|gloss=of-man
+34	ἀλλʼ	ἀλλά	c	c--------	_	37	COORD	_	t_191|gloss=but
+35	ἐκ	ἐκ	r	r--------	_	34	AuxP	_	t_192|gloss=of
+36	θεοῦ	θεός	n	n-s---mg-	Case=g|Gender=m|Number=s	35	ADV	_	t_193|gloss=God
+37	ἐγεννήθησαν	γεννάω	v	v3paip---	Mood=i|Number=p|Person=3|Tense=a|Voice=p	7	ATR	_	t_194|gloss=were-born
+38	.	.	u	u--------	_	6	AuxK	_	t_195|gloss=.
+
+# sent_id = john-13
+# text = Καὶ ὁ λόγος σὰρξ ἐγένετο καὶ ἐσκήνωσεν ἐν ἡμῖν , καὶ ἐθεασάμεθα τὴν δόξαν αὐτοῦ , δόξαν ὡς μονογενοῦς παρὰ πατρός , πλήρης χάριτος καὶ ἀληθείας [0] ·
+# sentence_id = 13
+# translation_lang = en
+# prose_translation = And the Word became flesh and dwelt among us, and we beheld his glory, glory as of [the] only begotten [Son] from [the] Father, full of grace and truth;
+1	Καὶ	καί	c	c--------	_	0	COORD	_	t_196|gloss=and
+2	ὁ	ὁ	l	l-s---mn-	Case=n|Gender=m|Number=s	3	ATR	_	t_197|gloss=the
+3	λόγος	λόγος	n	n-s---mn-	Case=n|Gender=m|Number=s	5	SBJ	_	t_198|gloss=Word
+4	σὰρξ	σάρξ	d	d--------	_	5	PNOM	_	t_199|gloss=flesh
+5	ἐγένετο	γίγνομαι	v	v3saim---	Mood=i|Number=s|Person=3|Tense=a|Voice=m	11	PRED	_	t_200|gloss=became
+6	καὶ	καί	c	c--------	_	11	AuxY	_	t_201|gloss=and
+7	ἐσκήνωσεν	σκηνόω	v	v3saia---	Mood=i|Number=s|Person=3|Tense=a|Voice=a	6	PRED	_	t_202|gloss=dwelt
+8	ἐν	ἐν	r	r--------	_	7	AuxP	_	t_203|gloss=among
+9	ἡμῖν	ἐγώ	p	p1p---md-	Case=d|Gender=m|Number=p|Person=1	8	ADV	_	t_204|gloss=us
+10	,	,	u	u--------	_	7	AuxX	_	t_205|gloss=,
+11	καὶ	καί	c	c--------	_	1	COORD	_	t_206|gloss=and
+12	ἐθεασάμεθα	θεάομαι	v	v1paim---	Mood=i|Number=p|Person=1|Tense=a|Voice=m	11	PRED	_	t_207|gloss=we-beheld
+13	τὴν	ὁ	l	l-s---fa-	Case=a|Gender=f|Number=s	14	ATR	_	t_208|gloss=the
+14	δόξαν	δόξα	n	n-s---fa-	Case=a|Gender=f|Number=s	16	OBJ	_	t_209|gloss=glory
+15	αὐτοῦ	αὐτός	p	p-s---mg-	Case=g|Gender=m|Number=s	14	ATR	_	t_210|gloss=of-him
+16	,	,	u	u--------	_	12	APOS	_	t_211|gloss=,
+17	δόξαν	δόξα	n	n-s---fa-	Case=a|Gender=f|Number=s	16	OBJ	_	t_212|gloss=glory
+18	ὡς	ὡς	d	d--------	_	19	AuxZ	_	t_213|gloss=as
+19	μονογενοῦς	μονογενής	a	a-s---mg-	Case=g|Gender=m|Number=s	27	PNOM	_	t_214|gloss=of-[the]-only-begotten
+20	παρὰ	παρά	r	r--------	_	27	AuxP	_	t_215|gloss=from
+21	πατρός	πατήρ	n	n-s---mg-	Case=g|Gender=m|Number=s	20	ADV	_	t_216|gloss=[the]-father
+22	,	,	u	u--------	_	27	AuxX	_	t_217|gloss=,
+23	πλήρης	πλήρης	d	d--------	Case=n|Gender=m|Number=s	27	PNOM	_	t_218|gloss=full
+24	χάριτος	χάρις	n	n-s---fg-	Case=g|Gender=f|Number=s	25	OBJ	_	t_219|gloss=of-grace
+25	καὶ	καί	c	c--------	_	23	COORD	_	t_220|gloss=and
+26	ἀληθείας	ἀλήθεια	n	n-s---fg-	Case=g|Gender=f|Number=s	25	ATR	_	t_221|gloss=of-truth
+27	[0]	[0]	-	---------	_	12	ADV	_	e_1
+28	·	·	u	u--------	_	1	AuxK	_	t_222|gloss=;
+
+# sent_id = john-14
+# text = ( Ἰωάνης μαρτυρεῖ περὶ αὐτοῦ καὶ κέκραγεν λέγων — οὗτος ἦν ὁ εἰπών — Ὁ ὀπίσω μου ἐρχόμενος ἔμπροσθέν μου γέγονεν , ὅτι πρῶτός μου ἦν ) ·
+# sentence_id = 14
+# translation_lang = en
+# prose_translation = (John testifies about him and cries out, saying — "This was he of whom I said, 'He who comes after me has come to be before me, because he was before me'" —);
+1	(	̔	u	u--------	_	6	AuxG	_	t_223|gloss=(
+2	Ἰωάνης	ἰωάνη	n	n-s---mn-	Case=n|Gender=m|Number=s	6	SBJ	_	t_224|gloss=John
+3	μαρτυρεῖ	μαρτυρέω	v	v3spia---	Mood=i|Number=s|Person=3|Tense=p|Voice=a	6	PRED	_	t_225|gloss=testifies
+4	περὶ	περί	r	r--------	_	3	AuxP	_	t_226|gloss=about
+5	αὐτοῦ	αὐτός	p	p-s---mg-	Case=g|Gender=m|Number=s	4	ADV	_	t_227|gloss=him
+6	καὶ	καί	c	c--------	_	0	COORD	_	t_228|gloss=and
+7	κέκραγεν	κράζω	v	v3sria---	Mood=i|Number=s|Person=3|Tense=r|Voice=a	6	PRED	_	t_229|gloss=cries-out
+8	λέγων	λέγω3	v	v-sppamn-	Case=n|Gender=m|Mood=p|Number=s|Tense=p|Voice=a	6	ADV	_	t_230|gloss=saying
+9	—	—	u	u--------	_	6	AuxG	_	t_231|gloss=—
+10	οὗτος	οὗτος	p	p-s---mn-	Case=n|Gender=m|Number=s	11	SBJ	_	t_232|gloss=this
+11	ἦν	εἰμί	v	v3siia---	Mood=i|Number=s|Person=3|Tense=i|Voice=a	8	ExD	_	t_233|gloss=was
+12	ὁ	ὁ	l	l-s---mn-	Case=n|Gender=m|Number=s	13	ATR	_	t_234|gloss=the-one
+13	εἰπών	εἶπον	v	v-sapamn-	Case=n|Gender=m|Mood=p|Number=s|Tense=a|Voice=a	11	PNOM	_	t_235|gloss=who-said
+14	—	—	u	u--------	_	6	AuxG	_	t_236|gloss=—
+15	Ὁ	ὁ	l	l-s---mn-	Case=n|Gender=m|Number=s	18	ATR	_	t_237|gloss=the-one
+16	ὀπίσω	ὀπίσω	r	r--------	_	18	AuxP	_	t_238|gloss=after
+17	μου	ἐγώ	p	p1s---cg-	Case=g|Gender=c|Number=s|Person=1	16	OBJ	_	t_239|gloss=me
+18	ἐρχόμενος	ἔρχομαι	v	v-sppemn-	Case=n|Gender=m|Mood=p|Number=s|Tense=p|Voice=e	21	SBJ	_	t_240|gloss=coming
+19	ἔμπροσθέν	ἔμπροσθέν	r	r--------	_	21	AuxP	_	t_241|gloss=before
+20	μου	ἐγώ	p	p1s---cg-	Case=g|Gender=c|Number=s|Person=1	19	ADV	_	t_242|gloss=me
+21	γέγονεν	γίγνομαι	v	v3sria---	Mood=i|Number=s|Person=3|Tense=r|Voice=a	8	OBJ	_	t_243|gloss=has-come-to-be
+22	,	,	u	u--------	_	6	AuxX	_	t_244|gloss=,
+23	ὅτι	ὅτι	c	c--------	_	21	AuxC	_	t_245|gloss=because
+24	πρῶτός	πρῶτος	a	a-s---mn-	Case=n|Gender=m|Number=s	26	PNOM	_	t_246|gloss=first
+25	μου	ἐγώ	p	p1s---cg-	Case=g|Gender=c|Number=s|Person=1	24	ATR	_	t_247|gloss=of-me
+26	ἦν	εἰμί	v	v3siia---	Mood=i|Number=s|Person=3|Tense=i|Voice=a	23	ADV	_	t_248|gloss=he-was
+27	)	)	u	u--------	_	6	AuxG	_	t_249|gloss=)
+28	·	·	u	u--------	_	6	AuxK	_	t_250|gloss=·
+
+# sent_id = john-15
+# text = ὅτι ἐκ τοῦ πληρώματος αὐτοῦ ἡμεῖς πάντες ἐλάβομεν , καὶ χάριν ἀντὶ χάριτος [0] ·
+# sentence_id = 15
+# translation_lang = en
+# prose_translation = For from his fullness we have all received, and grace upon grace.
+1	ὅτι	ὅτι	c	c--------	_	14	AuxC	_	t_251|gloss=because
+2	ἐκ	ἐκ	r	r--------	_	8	AuxP	_	t_252|gloss=from
+3	τοῦ	ὁ	l	l-s---ng-	Case=g|Gender=n|Number=s	4	ATR	_	t_253|gloss=the
+4	πληρώματος	πλήρωμα	n	n-s---ng-	Case=g|Gender=n|Number=s	2	ADV	_	t_254|gloss=fullness
+5	αὐτοῦ	αὐτός	p	p-s---mg-	Case=g|Gender=m|Number=s	4	ATR	_	t_255|gloss=his
+6	ἡμεῖς	ἐγώ	p	p1p---cn-	Case=n|Gender=c|Number=p|Person=1	8	SBJ	_	t_256|gloss=we
+7	πάντες	πᾶς	a	a-p---mn-	Case=n|Gender=m|Number=p	6	ATR	_	t_257|gloss=all
+8	ἐλάβομεν	λαμβάνω	v	v1paia---	Mood=i|Number=p|Person=1|Tense=a|Voice=a	1	ADV	_	t_258|gloss=received
+9	,	,	u	u--------	_	14	AuxX	_	t_259|gloss=,
+10	καὶ	καί	c	c--------	_	14	COORD	_	t_260|gloss=and
+11	χάριν	χάρις	n	n-s---fa-	Case=a|Gender=f|Number=s	10	OBJ	_	t_261|gloss=grace
+12	ἀντὶ	ἀντί	r	r--------	_	14	AuxP	_	t_262|gloss=upon
+13	χάριτος	χάρις	n	n-s---fg-	Case=g|Gender=f|Number=s	12	ADV	_	t_263|gloss=grace
+14	[0]	[0]	-	---------	_	0	PRED	_	e_2
+15	·	·	u	u--------	_	14	AuxK	_	t_264|gloss=·
+
+# sent_id = john-16
+# text = ὅτι ὁ νόμος διὰ Μωυσέως ἐδόθη , ἡ χάρις καὶ ἡ ἀλήθεια διὰ Ἰησοῦ Χριστοῦ ἐγένετο .
+# sentence_id = 16
+# translation_lang = en
+# prose_translation = For the law was given through Moses; grace and truth came through Jesus Christ.
+1	ὅτι	ὅτι	c	c--------	_	16	AuxC	_	t_265|gloss=because
+2	ὁ	ὁ	l	l-s---mn-	Case=n|Gender=m|Number=s	3	ATR	_	t_266|gloss=the
+3	νόμος	νόμος	n	n-s---mn-	Case=n|Gender=m|Number=s	6	SBJ	_	t_267|gloss=law
+4	διὰ	διά	r	r--------	_	6	AuxP	_	t_268|gloss=through
+5	Μωυσέως	μωυσῆς	n	n-s---mg-	Case=g|Gender=m|Number=s	4	ADV	_	t_269|gloss=Moses
+6	ἐδόθη	δίδωμι	v	v3saip---	Mood=i|Number=s|Person=3|Tense=a|Voice=p	1	ADV	_	t_270|gloss=was-given
+7	,	,	u	u--------	_	16	AuxX	_	t_271|gloss=,
+8	ἡ	ὁ	l	l-s---fn-	Case=n|Gender=f|Number=s	9	ATR	_	t_272|gloss=the
+9	χάρις	χάρις	n	n-s---fn-	Case=n|Gender=f|Number=s	10	SBJ	_	t_273|gloss=grace
+10	καὶ	καί	c	c--------	_	16	COORD	_	t_274|gloss=and
+11	ἡ	ὁ	l	l-s---fn-	Case=n|Gender=f|Number=s	12	ATR	_	t_275|gloss=the
+12	ἀλήθεια	ἀλήθεια	n	n-s---fn-	Case=n|Gender=f|Number=s	10	SBJ	_	t_276|gloss=truth
+13	διὰ	διά	r	r--------	_	16	AuxP	_	t_277|gloss=through
+14	Ἰησοῦ	ἰησοῦς	n	n-s---mg-	Case=g|Gender=m|Number=s	15	ATR	_	t_278|gloss=Jesus
+15	Χριστοῦ	χριστός	n	n-s---mg-	Case=g|Gender=m|Number=s	13	PNOM	_	t_279|gloss=Christ
+16	ἐγένετο	γίγνομαι	v	v3saim---	Mood=i|Number=s|Person=3|Tense=a|Voice=m	0	PRED	_	t_280|gloss=came-to-be
+17	.	.	u	u--------	_	16	AuxK	_	t_281|gloss=.
+
+# sent_id = john-17
+# text = θεὸν οὐδεὶς ἑώρακεν πώποτε ·
+# sentence_id = 17
+# translation_lang = en
+# prose_translation = No one has ever seen God.
+1	θεὸν	θεός	n	n-s---ma-	Case=a|Gender=m|Number=s	3	OBJ	_	t_282|gloss=God
+2	οὐδεὶς	οὐδείς	p	p-s---mn-	Case=n|Gender=m|Number=s	3	SBJ	_	t_283|gloss=no-one
+3	ἑώρακεν	ὁράω	v	v3sria---	Mood=i|Number=s|Person=3|Tense=r|Voice=a	0	PRED	_	t_284|gloss=has-seen
+4	πώποτε	πώποτε	d	d--------	_	3	ADV	_	t_285|gloss=ever
+5	·	·	u	u--------	_	3	AuxK	_	t_286|gloss=·
+
+# sent_id = john-18
+# text = μονογενὴς θεὸς ὁ ὢν εἰς τὸν κόλπον τοῦ πατρὸς ἐκεῖνος ἐξηγήσατο .
+# sentence_id = 18
+# translation_lang = en
+# prose_translation = The only begotten God, who is in the bosom of the Father, he has made him known.
+1	μονογενὴς	μονογενής	a	a-s---mn-	Case=n|Gender=m|Number=s	2	ATR	_	t_287|gloss=only-begotten
+2	θεὸς	θεός	n	n-s---mn-	Case=n|Gender=m|Number=s	4	PNOM	_	t_288|gloss=God
+3	ὁ	ὁ	l	l-s---mn-	Case=n|Gender=m|Number=s	2	ATR	_	t_289|gloss=the
+4	ὢν	εἰμί	v	v-sppamn-	Case=n|Gender=m|Mood=p|Number=s|Tense=p|Voice=a	11	ADV	_	t_290|gloss=being
+5	εἰς	εἰς	r	r--------	_	11	AuxP	_	t_291|gloss=in
+6	τὸν	ὁ	l	l-s---ma-	Case=a|Gender=m|Number=s	7	ATR	_	t_292|gloss=the
+7	κόλπον	κόλπος	n	n-s---ma-	Case=a|Gender=m|Number=s	5	OBJ	_	t_293|gloss=bosom
+8	τοῦ	ὁ	l	l-s---mg-	Case=g|Gender=m|Number=s	9	ATR	_	t_294|gloss=of-the
+9	πατρὸς	πατήρ	n	n-s---mg-	Case=g|Gender=m|Number=s	7	ATR	_	t_295|gloss=father
+10	ἐκεῖνος	ἐκεῖνος	p	p-s---mn-	Case=n|Gender=m|Number=s	11	SBJ	_	t_296|gloss=he
+11	ἐξηγήσατο	ἐξηγέομαι	v	v3saim---	Mood=i|Number=s|Person=3|Tense=a|Voice=m	0	PRED	_	t_297|gloss=has-made-known
+12	.	.	u	u--------	_	11	AuxK	_	t_298|gloss=.
+
+# sent_id = john-19
+# text = Καὶ αὕτη ἐστὶν ἡ μαρτυρία τοῦ Ἰωάνου ὅτε ἀπέστειλαν πρὸς αὐτὸν οἱ Ἰουδαῖοι ἐξ Ἰεροσολύμων ἱερεῖς καὶ Λευείτας ἵνα ἐρωτήσωσιν αὐτόν Σὺ τίς εἶ ;
+# sentence_id = 19
+# translation_lang = en
+# prose_translation = And this is the testimony of John, when the Jews from Jerusalem sent priests and Levites to him to ask him, "Who are you?"
+1	Καὶ	καί	d	d--------	_	3	AuxY	_	t_299|gloss=and
+2	αὕτη	οὗτος	a	a-s---fn-	Case=n|Gender=f|Number=s	3	SBJ	_	t_300|gloss=this
+3	ἐστὶν	εἰμί	v	v3spia---	Mood=i|Number=s|Person=3|Tense=p|Voice=a	0	PRED	_	t_301|gloss=is
+4	ἡ	ὁ	l	l-s---fn-	Case=n|Gender=f|Number=s	5	ATR	_	t_302|gloss=the
+5	μαρτυρία	μαρτυρία	n	n-s---fn-	Case=n|Gender=f|Number=s	3	SBJ	_	t_303|gloss=testimony
+6	τοῦ	ὁ	l	l-s---mg-	Case=g|Gender=m|Number=s	7	ATR	_	t_304|gloss=of-the
+7	Ἰωάνου	ἰωάνης	n	n-s---mg-	Case=g|Gender=m|Number=s	5	ATR	_	t_305|gloss=John
+8	ὅτε	ὅτε	c	c--------	_	3	AuxC	_	t_306|gloss=when
+9	ἀπέστειλαν	ἀποστέλλω	v	v3paia---	Mood=i|Number=p|Person=3|Tense=a|Voice=a	8	ADV	_	t_307|gloss=sent
+10	πρὸς	πρός	r	r--------	_	9	AuxP	_	t_308|gloss=to
+11	αὐτὸν	αὐτός	p	p-s---ma-	Case=a|Gender=m|Number=s	10	OBJ	_	t_309|gloss=him
+12	οἱ	ὁ	l	l-p---mn-	Case=n|Gender=m|Number=p	13	ATR	_	t_310|gloss=the
+13	Ἰουδαῖοι	ἰουδαῖος	n	n-p---mn-	Case=n|Gender=m|Number=p	9	SBJ	_	t_311|gloss=Jews
+14	ἐξ	ἐκ	r	r--------	_	9	AuxP	_	t_312|gloss=from
+15	Ἰεροσολύμων	ἰεροσόλυμα	n	n-p---ng-	Case=g|Gender=n|Number=p	14	ATR	_	t_313|gloss=Jerusalem
+16	ἱερεῖς	ἱερεύς	n	n-p---ma-	Case=a|Gender=m|Number=p	17	OBJ	_	t_314|gloss=priests
+17	καὶ	καί	c	c--------	_	9	COORD	_	t_315|gloss=and
+18	Λευείτας	λευεί	n	n-p---ma-	Case=a|Gender=m|Number=p	17	OBJ	_	t_316|gloss=Levites
+19	ἵνα	ἵνα	c	c--------	_	3	AuxC	_	t_317|gloss=so-that
+20	ἐρωτήσωσιν	ἐρωτάω	v	v3pasa---	Mood=s|Number=p|Person=3|Tense=a|Voice=a	19	ADV	_	t_318|gloss=they-might-ask
+21	αὐτόν	αὐτός	p	p-s---ma-	Case=a|Gender=m|Number=s	20	OBJ	_	t_319|gloss=him
+22	Σὺ	σύ	p	p-s---mn-	Case=n|Gender=m|Number=s	24	SBJ	_	t_320|gloss=you
+23	τίς	τις	p	a-s----n-	Case=n|Gender=m|Number=s	24	PNOM	_	t_321|gloss=who
+24	εἶ	εἰμί	v	v2spia---	Mood=i|Number=s|Person=2|Tense=p|Voice=a	20	OBJ	_	t_322|gloss=are
+25	;	;	u	u--------	_	3	AuxK	_	t_323|gloss=;
+
+# sent_id = john-20
+# text = καὶ ὡμολόγησεν καὶ οὐκ ἠρνήσατο , καὶ ὡμολόγησεν ὅτι Ἐγὼ οὐκ εἰμὶ ὁ χριστός .
+# sentence_id = 20
+# translation_lang = en
+# prose_translation = And he confessed and did not deny it, but confessed, "I am not the Christ."
+1	καὶ	καί	d	d--------	_	7	AuxY	_	t_324|gloss=and
+2	ὡμολόγησεν	ὁμολογέω	v	v3saia---	Mood=i|Number=s|Person=3|Tense=a|Voice=a	7	PRED	_	t_325|gloss=he-confessed
+3	καὶ	καί	d	d--------	_	7	AuxY	_	t_326|gloss=and
+4	οὐκ	οὐ	d	d--------	_	5	AuxZ	_	t_327|gloss=not
+5	ἠρνήσατο	ἀρνέομαι	v	v3saim---	Mood=i|Number=s|Person=3|Tense=a|Voice=m	3	PRED	_	t_328|gloss=he-denied
+6	,	,	u	u--------	_	0	AuxX	_	t_329|gloss=,
+7	καὶ	καί	c	c--------	_	6	COORD	_	t_330|gloss=but
+8	ὡμολόγησεν	ὁμολογέω	v	v3saia---	Mood=i|Number=s|Person=3|Tense=a|Voice=a	7	PRED	_	t_331|gloss=he-confessed
+9	ὅτι	ὅτι	c	c--------	_	8	AuxC	_	t_332|gloss=that
+10	Ἐγὼ	ἐγώ	p	p1s---mn-	Case=n|Gender=m|Number=s|Person=1	12	SBJ	_	t_333|gloss=I
+11	οὐκ	οὐ	d	d--------	_	12	AuxZ	_	t_334|gloss=not
+12	εἰμὶ	εἰμί	v	v1spia---	Mood=i|Number=s|Person=1|Tense=p|Voice=a	9	OBJ	_	t_335|gloss=am
+13	ὁ	ὁ	l	l-s---mn-	Case=n|Gender=m|Number=s	14	ATR	_	t_336|gloss=the
+14	χριστός	χριστός	a	a-s---mn-	Case=n|Gender=m|Number=s	12	PNOM	_	t_337|gloss=Christ
+15	.	.	u	u--------	_	6	AuxK	_	t_338|gloss=.
+
+# sent_id = john-21
+# text = καὶ ἠρώτησαν αὐτόν Τί οὖν [0] ;
+# sentence_id = 21
+# translation_lang = en
+# prose_translation = And they asked him, "What then [are you]?"
+1	καὶ	καί	d	d--------	_	2	AuxY	_	t_339|gloss=and
+2	ἠρώτησαν	ἐρωτάω	v	v3paia---	Mood=i|Number=p|Person=3|Tense=a|Voice=a	0	PRED	_	t_340|gloss=asked
+3	αὐτόν	αὐτός	p	p-s---ma-	Case=a|Gender=m|Number=s	2	OBJ	_	t_341|gloss=him
+4	Τί	τίς	n	n-s---mv-	_	2	AuxG	_	t_342|gloss=what
+5	οὖν	οὖν	d	d--------	_	2	AuxY	_	t_343|gloss=then
+6	[0]	[0]	-	---------	_	2	OBJ	_	e_3
+7	;	;	u	u--------	_	2	AuxK	_	t_344|gloss=?
+
+# sent_id = john-22
+# text = [ σὺ ] Ἠλείας εἶ ;
+# sentence_id = 22
+# translation_lang = en
+# prose_translation = Are [you] Elijah?
+1	[	[	u	u--------	_	5	AuxG	_	t_345|gloss=[
+2	σὺ	σύ	p	p2s---cn-	Case=n|Gender=c|Number=s|Person=2	5	SBJ	_	t_346|gloss=you
+3	]	]	u	u--------	_	5	AuxG	_	t_347|gloss=]
+4	Ἠλείας	ἠλεία	n	n-s---mn-	Case=n|Gender=m|Number=s	5	PNOM	_	t_348|gloss=Elijah
+5	εἶ	εἰμί	v	v2spia---	Mood=i|Number=s|Person=2|Tense=p|Voice=a	0	PRED	_	t_349|gloss=are
+6	;	;	u	u--------	_	5	AuxK	_	t_350|gloss=;
+
+# sent_id = john-23
+# text = καὶ λέγει Οὐκ εἰμί .
+# sentence_id = 23
+# translation_lang = en
+# prose_translation = And he says, "I am not [he]."
+1	καὶ	καί	d	d--------	_	2	AuxY	_	t_351|gloss=and
+2	λέγει	λέγω3	v	v3spia---	Mood=i|Number=s|Person=3|Tense=p|Voice=a	0	PRED	_	t_352|gloss=says
+3	Οὐκ	οὐ	d	d--------	_	4	AuxZ	_	t_353|gloss=not
+4	εἰμί	εἰμί	v	v1spia---	Mood=i|Number=s|Person=1|Tense=p|Voice=a	2	OBJ	_	t_354|gloss=i-am
+5	.	.	u	u--------	_	2	AuxK	_	t_355|gloss=.
+
+# sent_id = john-24
+# text = Ὁ προφήτης εἶ σύ ;
+# sentence_id = 24
+# translation_lang = en
+# prose_translation = Are you the prophet?
+1	Ὁ	ὁ	l	l-s---mn-	Case=n|Gender=m|Number=s	2	ATR	_	t_356|gloss=the
+2	προφήτης	προφήτης	n	n-s---mn-	Case=n|Gender=m|Number=s	3	PNOM	_	t_357|gloss=prophet
+3	εἶ	εἰμί	v	v2spia---	Mood=i|Number=s|Person=2|Tense=p|Voice=a	0	PRED	_	t_358|gloss=are
+4	σύ	σύ	p	p2s---cn-	Case=n|Gender=c|Number=s|Person=2	3	SBJ	_	t_359|gloss=you
+5	;	;	u	u--------	_	3	AuxK	_	t_360|gloss=;
+
+# sent_id = john-25
+# text = καὶ ἀπεκρίθη Οὔ .
+# sentence_id = 25
+# translation_lang = en
+# prose_translation = And Noah answered.
+1	καὶ	καί	d	d--------	_	2	AuxY	_	t_361|gloss=and
+2	ἀπεκρίθη	ἀποκρίνω	v	v3saip---	Mood=i|Number=s|Person=3|Tense=a|Voice=p	0	PRED	_	t_362|gloss=answered
+3	Οὔ	οὐ	n	n-s---mn-	Case=n|Gender=m|Number=s	2	SBJ	_	t_363|gloss=Noah
+4	.	.	u	u--------	_	2	AuxK	_	t_364|gloss=.
+
+# sent_id = john-26
+# text = εἶπαν οὖν αὐτῷ Τίς εἶ ;
+# sentence_id = 26
+# translation_lang = en
+# prose_translation = So they said to him, "Who are you?"
+1	εἶπαν	λέγω	v	v3paia---	Mood=i|Number=p|Person=3|Tense=a|Voice=a	0	PRED	_	t_365|gloss=said
+2	οὖν	οὖν	d	d--------	_	1	AuxY	_	t_366|gloss=so
+3	αὐτῷ	αὐτός	p	p-s---md-	Case=d|Gender=m|Number=s	1	OBJ	_	t_367|gloss=to-him
+4	Τίς	τις	n	n-s---mn-	Case=n|Gender=m|Number=s	5	PNOM	_	t_368|gloss=who
+5	εἶ	εἰμί	v	v2spia---	Mood=i|Number=s|Person=2|Tense=p|Voice=a	1	OBJ	_	t_369|gloss=are-you
+6	;	;	u	u--------	_	1	AuxK	_	t_370|gloss=?
+
+# sent_id = john-27
+# text = ἵνα ἀπόκρισιν δῶμεν τοῖς πέμψασιν ἡμᾶς ·
+# sentence_id = 27
+# translation_lang = en
+# prose_translation = so that we may give an answer to those who sent us
+1	ἵνα	ἵνα	c	c--------	_	0	AuxC	_	t_371|gloss=so-that
+2	ἀπόκρισιν	ἀπόκρισις	n	n-s---fa-	Case=a|Gender=f|Number=s	3	OBJ	_	t_372|gloss=answer
+3	δῶμεν	δίδωμι	v	v1pasa---	Mood=s|Number=p|Person=1|Tense=a|Voice=a	1	ADV	_	t_373|gloss=we-may-give
+4	τοῖς	ὁ	l	l-p---md-	Case=d|Gender=m|Number=p	5	ATR	_	t_374|gloss=to-those
+5	πέμψασιν	πέμπω	v	v-papamd-	Case=d|Gender=m|Mood=p|Number=p|Tense=a|Voice=a	3	OBJ	_	t_375|gloss=having-sent
+6	ἡμᾶς	ἐγώ	p	p1p---ca-	Case=a|Gender=c|Number=p|Person=1	5	OBJ	_	t_376|gloss=us
+7	·	·	u	u--------	_	3	AuxK	_	t_377|gloss=·
+
+# sent_id = john-28
+# text = τί λέγεις περὶ σεαυτοῦ ;
+# sentence_id = 28
+# translation_lang = en
+# prose_translation = What do you say about yourself?
+1	τί	τίς	p	p-s---na-	Case=a|Gender=n|Number=s	2	OBJ	_	t_378|gloss=what
+2	λέγεις	λέγω	v	v2spia---	Mood=i|Number=s|Person=2|Tense=p|Voice=a	0	PRED	_	t_379|gloss=do-you-say
+3	περὶ	περί	r	r--------	_	2	AuxP	_	t_380|gloss=concerning
+4	σεαυτοῦ	σεαυτοῦ	p	p-s---mg-	Case=g|Gender=m|Number=s	3	ADV	_	t_381|gloss=yourself
+5	;	;	u	u--------	_	2	AuxK	_	t_382|gloss=?
+
+# sent_id = john-29
+# text = ἔφη Ἐγὼ φωνὴ βοῶντος ἐν τῇ ἐρήμῳ Εὐθύνατε τὴν ὁδὸν Κυρίου , καθὼς εἶπεν Ἠσαίας ὁ προφήτης .
+# sentence_id = 29
+# translation_lang = en
+# prose_translation = He said, "I am the voice of one crying in the wilderness, 'Make straight the way of the Lord,' as the prophet Isaiah said."
+1	ἔφη	φημί	v	v3siia---	Mood=i|Number=s|Person=3|Tense=i|Voice=a	0	PRED	_	t_383|gloss=he-said
+2	Ἐγὼ	ἐγώ	p	p-s---mn-	Case=n|Gender=m|Number=s	1	SBJ	_	t_384|gloss=I
+3	φωνὴ	φωνή	n	n-s---fn-	Case=n|Gender=f|Number=s	1	SBJ	_	t_385|gloss=voice
+4	βοῶντος	βοάω	v	v-sppamg-	Case=g|Gender=m|Mood=p|Number=s|Tense=p|Voice=a	1	ADV	_	t_386|gloss=crying-out
+5	ἐν	ἐν	r	r--------	_	4	AuxP	_	t_387|gloss=in
+6	τῇ	ὁ	l	l-s---fd-	Case=d|Gender=f|Number=s	7	ATR	_	t_388|gloss=the
+7	ἐρήμῳ	ἐρῆμος	a	a-s---fd-	Case=d|Gender=f|Number=s	5	ADV	_	t_389|gloss=wilderness
+8	Εὐθύνατε	εὔθυνα	n	n-s---fa-	Case=a|Gender=m|Number=s	4	OBJ	_	t_390|gloss=make-straight
+9	τὴν	ὁ	l	l-s---fa-	Case=a|Gender=f|Number=s	10	ATR	_	t_391|gloss=the
+10	ὁδὸν	ὁδός	n	n-s---fa-	Case=a|Gender=f|Number=s	8	ATR	_	t_392|gloss=way
+11	Κυρίου	κύριος	n	n-s---mg-	Case=g|Gender=m|Number=s	10	ATR	_	t_393|gloss=of-the-Lord
+12	,	,	u	u--------	_	1	AuxX	_	t_394|gloss=,
+13	καθὼς	καθώς	c	c--------	_	1	AuxC	_	t_395|gloss=as
+14	εἶπεν	λέγω	v	v3saia---	Mood=i|Number=s|Person=3|Tense=a|Voice=a	13	ADV	_	t_396|gloss=said
+15	Ἠσαίας	ἠσαίας	n	n-s---mn-	Case=n|Gender=m|Number=s	14	SBJ	_	t_397|gloss=Isaiah
+16	ὁ	ὁ	l	l-s---mn-	Case=n|Gender=m|Number=s	15	ATR	_	t_398|gloss=the
+17	προφήτης	προφήτης	n	n-s---mn-	Case=n|Gender=m|Number=s	15	ATR	_	t_399|gloss=prophet
+18	.	.	u	u--------	_	1	AuxK	_	t_400|gloss=.
+
+# sent_id = john-30
+# text = Καὶ ἀπεσταλμένοι ἦσαν ἐκ τῶν Φαρισαίων .
+# sentence_id = 30
+# translation_lang = en
+# prose_translation = And they had been sent from the Pharisees.
+1	Καὶ	καί	d	d--------	_	3	AuxY	_	t_401|gloss=and
+2	ἀπεσταλμένοι	ἀποστέλλω	v	v-prpemn-	Case=n|Gender=m|Mood=p|Number=p|Tense=r|Voice=e	3	PNOM	_	t_402|gloss=having-been-sent
+3	ἦσαν	εἰμί	v	v3piia---	Mood=i|Number=p|Person=3|Tense=i|Voice=a	0	PRED	_	t_403|gloss=they-had-been
+4	ἐκ	ἐκ	r	r--------	_	2	AuxP	_	t_404|gloss=from
+5	τῶν	ὁ	l	l-p---mg-	Case=g|Gender=m|Number=p	6	ATR	_	t_405|gloss=the
+6	Φαρισαίων	φαρισαῖος	n	n-p---mg-	Case=g|Gender=m|Number=p	4	ADV	_	t_406|gloss=Pharisees
+7	.	.	u	u--------	_	3	AuxK	_	t_407|gloss=.
+
+# sent_id = john-31
+# text = καὶ ἠρώτησαν αὐτὸν καὶ εἶπαν αὐτῷ Τί οὖν βαπτίζεις εἰ σὺ οὐκ εἶ ὁ χριστὸς οὐ δὲ Ἠλείας οὐ δὲ ὁ προφήτης ;
+# sentence_id = 31
+# translation_lang = en
+# prose_translation = And they asked him and said to him, "Why then are you baptizing, if you are not the Christ, nor Elijah, nor the prophet?"
+1	καὶ	καί	d	d--------	_	4	AuxY	_	t_408|gloss=and
+2	ἠρώτησαν	ἐρωτάω	v	v3paia---	Mood=i|Number=p|Person=3|Tense=a|Voice=a	4	PRED	_	t_409|gloss=they-asked
+3	αὐτὸν	αὐτός	p	p-s---ma-	Case=a|Gender=m|Number=s	2	OBJ	_	t_410|gloss=him
+4	καὶ	καί	c	c--------	_	0	COORD	_	t_411|gloss=and
+5	εἶπαν	λέγω	v	v3paia---	Mood=i|Number=p|Person=3|Tense=a|Voice=a	4	PRED	_	t_412|gloss=said
+6	αὐτῷ	αὐτός	p	p-s---md-	Case=d|Gender=m|Number=s	9	OBJ	_	t_413|gloss=to-him
+7	Τί	τίς	u	u--------	_	4	AuxG	_	t_414|gloss=why
+8	οὖν	οὖν	d	d--------	_	9	AuxY	_	t_415|gloss=then
+9	βαπτίζεις	βαπτίζω	v	v2spia---	Mood=i|Number=s|Person=2|Tense=p|Voice=a	4	OBJ	_	t_416|gloss=are-you-baptizing
+10	εἰ	εἰ	c	c--------	_	9	AuxC	_	t_417|gloss=if
+11	σὺ	σύ	p	p2s---cn-	Case=n|Gender=c|Number=s|Person=2	20	SBJ	_	t_418|gloss=you
+12	οὐκ	οὐ	d	d--------	_	15	AuxZ	_	t_419|gloss=not
+13	εἶ	εἰμί	v	v2spia---	Mood=i|Number=s|Person=2|Tense=p|Voice=a	10	OBJ	_	t_420|gloss=are
+14	ὁ	ὁ	l	l-s---mn-	Case=n|Gender=m|Number=s	15	ATR	_	t_421|gloss=the
+15	χριστὸς	χριστός	a	a-s---mn-	Case=n|Gender=m|Number=s	20	PNOM	_	t_422|gloss=Christ
+16	οὐ	οὐ	d	d--------	_	18	AuxZ	_	t_423|gloss=not
+17	δὲ	δέ	c	c--------	_	20	AuxY	_	t_424|gloss=and
+18	Ἠλείας	ἠλεία	n	n-s---mn-	Case=n|Gender=m|Number=s	20	SBJ	_	t_425|gloss=Elijah
+19	οὐ	οὐ	d	d--------	_	22	AuxZ	_	t_426|gloss=not
+20	δὲ	δέ	c	c--------	_	13	COORD	_	t_427|gloss=nor
+21	ὁ	ὁ	l	l-s---mn-	Case=n|Gender=m|Number=s	22	ATR	_	t_428|gloss=the
+22	προφήτης	προφήτης	n	n-s---mn-	Case=n|Gender=m|Number=s	20	PNOM	_	t_429|gloss=prophet
+23	;	;	u	u--------	_	4	AuxK	_	t_430|gloss=;
+
+# sent_id = john-32
+# text = ἀπεκρίθη αὐτοῖς ὁ Ἰωάνης λέγων Ἐγὼ βαπτίζω ἐν ὕδατι ·
+# sentence_id = 32
+# translation_lang = en
+# prose_translation = John answered them, saying, "I baptize with water;
+1	ἀπεκρίθη	ἀποκρίνω	v	v3saip---	Mood=i|Number=s|Person=3|Tense=a|Voice=p	0	PRED	_	t_431|gloss=answered
+2	αὐτοῖς	αὐτός	p	p-p---md-	Case=d|Gender=m|Number=p	1	OBJ	_	t_432|gloss=them
+3	ὁ	ὁ	l	l-s---mn-	Case=n|Gender=m|Number=s	4	ATR	_	t_433|gloss=the
+4	Ἰωάνης	ἰωάνη	n	n-s---mn-	Case=n|Gender=m|Number=s	1	SBJ	_	t_434|gloss=John
+5	λέγων	λέγω3	v	v-sppamn-	Case=n|Gender=m|Mood=p|Number=s|Tense=p|Voice=a	1	ADV	_	t_435|gloss=saying
+6	Ἐγὼ	ἐγώ	p	p1s---cn-	Case=n|Gender=m|Number=s	7	SBJ	_	t_436|gloss=I
+7	βαπτίζω	βαπτίζω	v	v1spsa---	Mood=s|Number=s|Person=1|Tense=p|Voice=a	5	OBJ	_	t_437|gloss=baptize
+8	ἐν	ἐν	r	r--------	_	7	AuxP	_	t_438|gloss=with
+9	ὕδατι	ὕδωρ	n	n-s---nd-	Case=d|Gender=n|Number=s	8	ADV	_	t_439|gloss=water
+10	·	·	u	u--------	_	1	AuxK	_	t_440|gloss=;
+
+# sent_id = john-33
+# text = μέσος ὑμῶν στήκει ὃν ὑμεῖς οὐκ οἴδατε , ὀπίσω μου ἐρχόμενος , οὗ οὐκ εἰμὶ [ ἐγὼ ] ἄξιος ἵνα λύσω αὐτοῦ τὸν ἱμάντα τοῦ ὑποδήματος .
+# sentence_id = 33
+# translation_lang = en
+# prose_translation = Among you stands one whom you do not know, the one coming after me, whose sandal strap [I] am not worthy to untie.
+1	μέσος	μέσος	a	a-s---mn-	Case=n|Gender=m|Number=s	3	AtvV	_	t_441|gloss=in-the-midst
+2	ὑμῶν	σύ	p	p-p---mg-	Case=g|Gender=m|Number=p	1	ATR	_	t_442|gloss=of-you
+3	στήκει	ἵστημι	v	v3spia---	Mood=i|Number=s|Person=3|Tense=p|Voice=a	0	PRED	_	t_443|gloss=stands
+4	ὃν	ὅς	p	p-s---ma-	Case=a|Gender=m|Number=s	7	OBJ	_	t_444|gloss=whom
+5	ὑμεῖς	σύ	p	p-p---mn-	Case=n|Gender=m|Number=p	7	SBJ	_	t_445|gloss=you
+6	οὐκ	οὐ	d	d--------	_	7	AuxZ	_	t_446|gloss=not
+7	οἴδατε	οἶδα	v	v2pria---	Mood=i|Number=p|Person=2|Tense=r|Voice=a	1	ATR	_	t_447|gloss=know
+8	,	,	u	u--------	_	3	AuxX	_	t_448|gloss=,
+9	ὀπίσω	ὀπίσω	r	r--------	_	11	AuxP	_	t_449|gloss=after
+10	μου	ἐγώ	p	p1s---cg-	Case=g|Gender=c|Number=s|Person=1	9	ADV	_	t_450|gloss=me
+11	ἐρχόμενος	ἔρχομαι	v	v-sppemn-	Case=n|Gender=m|Mood=p|Number=s|Tense=p|Voice=e	3	ADV	_	t_451|gloss=coming
+12	,	,	u	u--------	_	3	AuxX	_	t_452|gloss=,
+13	οὗ	ὅς	d	d--------	_	15	ADV	_	t_453|gloss=whose
+14	οὐκ	οὐ	d	d--------	_	15	AuxZ	_	t_454|gloss=not
+15	εἰμὶ	εἰμί	v	v1spia---	Mood=i|Number=s|Person=1|Tense=p|Voice=a	3	ADV	_	t_455|gloss=am
+16	[	[	u	u--------	_	3	AuxX	_	t_456|gloss=[
+17	ἐγὼ	ἐγώ	p	p1s---mn-	Case=n|Gender=m|Number=s|Person=1	15	SBJ	_	t_457|gloss=i
+18	]	]	u	u--------	_	3	AuxX	_	t_458|gloss=]
+19	ἄξιος	ἄξιος	a	a-s---mn-	Case=n|Gender=m|Number=s	15	PNOM	_	t_459|gloss=worthy
+20	ἵνα	ἵνα	c	c--------	_	3	AuxC	_	t_460|gloss=that
+21	λύσω	λύω	v	v1sasa---	Mood=s|Number=s|Person=1|Tense=a|Voice=a	20	ADV	_	t_461|gloss=i-might-untie
+22	αὐτοῦ	αὐτός	p	p-s---mg-	Case=g|Gender=m|Number=s	24	ATR	_	t_462|gloss=his
+23	τὸν	ὁ	l	l-s---ma-	Case=a|Gender=m|Number=s	24	ATR	_	t_463|gloss=the
+24	ἱμάντα	ἱμάς	n	n-s---ma-	Case=a|Gender=m|Number=s	21	OBJ	_	t_464|gloss=strap
+25	τοῦ	ὁ	l	l-s---ng-	Case=g|Gender=n|Number=s	26	ATR	_	t_465|gloss=of-the
+26	ὑποδήματος	ὑπόδημα	n	n-s---ng-	Case=g|Gender=n|Number=s	24	ATR	_	t_466|gloss=sandal
+27	.	.	u	u--------	_	3	AuxK	_	t_467|gloss=.
+
+# sent_id = john-34
+# text = Ταῦτα ἐν Βηθανίᾳ ἐγένετο πέραν τοῦ Ἰορδάνου , ὅπου ἦν ὁ Ἰωάνης βαπτίζων .
+# sentence_id = 34
+# translation_lang = en
+# prose_translation = These things happened in Bethany beyond the Jordan, where John was baptizing.
+1	Ταῦτα	οὗτος	p	p-p---nn-	Case=n|Gender=n|Number=p	4	SBJ	_	t_468|gloss=these-things
+2	ἐν	ἐν	r	r--------	_	4	AuxP	_	t_469|gloss=in
+3	Βηθανίᾳ	βηθανία	n	n-s---fd-	Case=d|Gender=f|Number=s	2	PNOM	_	t_470|gloss=Bethany
+4	ἐγένετο	γίγνομαι	v	v3saim---	Mood=i|Number=s|Person=3|Tense=a|Voice=m	0	PRED	_	t_471|gloss=happened
+5	πέραν	πέραν	d	d--------	_	4	AuxP	_	t_472|gloss=beyond
+6	τοῦ	ὁ	l	l-s---mg-	Case=g|Gender=m|Number=s	7	ATR	_	t_473|gloss=the
+7	Ἰορδάνου	ἰορδάνης	n	n-s---mg-	Case=g|Gender=m|Number=s	5	ADV	_	t_474|gloss=Jordan
+8	,	,	u	u--------	_	4	AuxX	_	t_475|gloss=,
+9	ὅπου	ὅπου	d	d--------	_	10	PNOM	_	t_476|gloss=where
+10	ἦν	εἰμί	v	v3siia---	Mood=i|Number=s|Person=3|Tense=i|Voice=a	7	ATR	_	t_477|gloss=was
+11	ὁ	ὁ	l	l-s---mn-	Case=n|Gender=m|Number=s	12	ATR	_	t_478|gloss=the
+12	Ἰωάνης	ἰωάνη	n	n-s---mn-	Case=n|Gender=m|Number=s	10	SBJ	_	t_479|gloss=John
+13	βαπτίζων	βαπτίζω	v	v-sppamn-	Case=n|Gender=m|Mood=p|Number=s|Tense=p|Voice=a	10	PNOM	_	t_480|gloss=baptizing
+14	.	.	u	u--------	_	4	AuxK	_	t_481|gloss=.
+
+# sent_id = john-35
+# text = Τῇ ἐπαύριον βλέπει τὸν Ἰησοῦν ἐρχόμενον πρὸς αὐτόν , καὶ λέγει Ἴδε ὁ ἀμνὸς τοῦ θεοῦ ὁ αἴρων τὴν ἁμαρτίαν τοῦ κόσμου .
+# sentence_id = 35
+# translation_lang = en
+# prose_translation = The next day he sees Jesus coming toward him, and says, "Behold, the Lamb of God, who takes away the sin of the world."
+1	Τῇ	ὁ	d	d--------	_	3	ADV	_	t_482|gloss=on-the
+2	ἐπαύριον	ἐπαύριον	d	d--------	_	3	ADV	_	t_483|gloss=next-day
+3	βλέπει	βλέπω	v	v3spia---	Mood=i|Number=s|Person=3|Tense=p|Voice=a	10	PRED	_	t_484|gloss=sees
+4	τὸν	ὁ	l	l-s---ma-	Case=a|Gender=m|Number=s	5	ATR	_	t_485|gloss=-
+5	Ἰησοῦν	ἰησοῦς	n	n-s---ma-	Case=a|Gender=m|Number=s	6	SBJ	_	t_486|gloss=Jesus
+6	ἐρχόμενον	ἔρχομαι	v	v-sppema-	Case=a|Gender=m|Mood=p|Number=s|Tense=p|Voice=e	3	OBJ	_	t_487|gloss=coming
+7	πρὸς	πρός	r	r--------	_	6	AuxP	_	t_488|gloss=toward
+8	αὐτόν	αὐτός	p	p-s---ma-	Case=a|Gender=m|Number=s	7	OBJ	_	t_489|gloss=him
+9	,	,	u	u--------	_	0	AuxX	_	t_490|gloss=,
+10	καὶ	καί	c	c--------	_	9	COORD	_	t_491|gloss=and
+11	λέγει	λέγω3	v	v3spia---	Mood=i|Number=s|Person=3|Tense=p|Voice=a	10	PRED	_	t_492|gloss=says
+12	Ἴδε	εἶδον	d	d--------	_	11	ADV	_	t_493|gloss=behold
+13	ὁ	ὁ	l	l-s---mn-	Case=n|Gender=m|Number=s	14	ATR	_	t_494|gloss=the
+14	ἀμνὸς	ἀμνός	a	a-s---mn-	Case=n|Gender=m|Number=s	11	SBJ	_	t_495|gloss=lamb
+15	τοῦ	ὁ	l	l-s---mg-	Case=g|Gender=m|Number=s	16	ATR	_	t_496|gloss=-
+16	θεοῦ	θεός	n	n-s---mg-	Case=g|Gender=m|Number=s	14	ATR	_	t_497|gloss=of-God
+17	ὁ	ὁ	l	l-s---mn-	Case=n|Gender=m|Number=s	18	ATR	_	t_498|gloss=the-one
+18	αἴρων	αἴρω	v	v-sppamn-	Case=n|Gender=m|Mood=p|Number=s|Tense=p|Voice=a	11	SBJ	_	t_499|gloss=taking-away
+19	τὴν	ὁ	l	l-s---fa-	Case=a|Gender=f|Number=s	20	ATR	_	t_500|gloss=the
+20	ἁμαρτίαν	ἁμαρτία	n	n-s---fa-	Case=a|Gender=f|Number=s	18	OBJ	_	t_501|gloss=sin
+21	τοῦ	ὁ	l	l-s---mg-	Case=g|Gender=m|Number=s	22	ATR	_	t_502|gloss=-
+22	κόσμου	κόσμος	n	n-s---mg-	Case=g|Gender=m|Number=s	20	ATR	_	t_503|gloss=of-the-world
+23	.	.	u	u--------	_	9	AuxK	_	t_504|gloss=.
+
+# sent_id = john-36
+# text = οὗτός ἐστιν ὑπὲρ οὗ ἐγὼ εἶπον Ὀπίσω μου ἔρχεται ἀνὴρ ὃς ἔμπροσθέν μου γέγονεν , ὅτι πρῶτός μου ἦν ·
+# sentence_id = 36
+# translation_lang = en
+# prose_translation = This is he of whom I said, 'After me comes a man who has become before me, because he was before me.'
+1	οὗτός	οὗτος	p	p-s---mn-	Case=n|Gender=m|Number=s	2	SBJ	_	t_505|gloss=this
+2	ἐστιν	εἰμί	v	v3spia---	Mood=i|Number=s|Person=3|Tense=p|Voice=a	0	PRED	_	t_506|gloss=is
+3	ὑπὲρ	ὑπέρ	r	r--------	_	6	AuxP	_	t_507|gloss=concerning
+4	οὗ	ὅς	p	p-s---mg-	Case=g|Gender=m|Number=s	3	ADV	_	t_508|gloss=whom
+5	ἐγὼ	ἐγώ	p	p1s---cn-	Case=n|Gender=c|Number=s|Person=1	6	SBJ	_	t_509|gloss=i
+6	εἶπον	εἶπον	v	v1saia---	Mood=i|Number=s|Person=1|Tense=a|Voice=a	1	ATR	_	t_510|gloss=said
+7	Ὀπίσω	ὀπίσω	n	n-s---mn-	Case=n|Gender=m|Number=s	9	SBJ	_	t_511|gloss=after
+8	μου	ἐγώ	p	p1s---cg-	Case=g|Gender=m|Number=s	7	ATR	_	t_512|gloss=me
+9	ἔρχεται	ἔρχομαι	v	v3spie---	Mood=i|Number=s|Person=3|Tense=p|Voice=e	2	SBJ	_	t_513|gloss=comes
+10	ἀνὴρ	ἀνήρ	n	n-s---mn-	Case=n|Gender=m|Number=s	9	SBJ	_	t_514|gloss=a-man
+11	ὃς	ὅς	p	p-s---mn-	Case=n|Gender=m|Number=s	14	SBJ	_	t_515|gloss=who
+12	ἔμπροσθέν	ἔμπροσθέν	r	r--------	_	14	AuxP	_	t_516|gloss=before
+13	μου	ἐγώ	p	p1s---cg-	Case=g|Gender=c|Number=s|Person=1	12	ADV	_	t_517|gloss=me
+14	γέγονεν	γίγνομαι	v	v3sria---	Mood=i|Number=s|Person=3|Tense=r|Voice=a	10	ATR	_	t_518|gloss=has-become
+15	,	,	u	u--------	_	2	AuxX	_	t_519|gloss=,
+16	ὅτι	ὅτι	c	c--------	_	14	AuxC	_	t_520|gloss=because
+17	πρῶτός	πρῶτος	a	a-s---mn-	Case=n|Gender=m|Number=s	19	PNOM	_	t_521|gloss=first
+18	μου	ἐγώ	p	p1s---mg-	Case=g|Gender=c|Number=s|Person=1	17	ATR	_	t_522|gloss=me
+19	ἦν	εἰμί	v	v1siia---	Mood=i|Number=s|Person=1|Tense=i|Voice=a	16	ADV	_	t_523|gloss=he-was
+20	·	·	u	u--------	_	2	AuxK	_	t_524|gloss=·
+
+# sent_id = john-37
+# text = κ ἀγὼ οὐκ ᾔδειν αὐτόν , ἀλλʼ ἵνα φανερωθῇ τῷ Ἰσραὴλ διὰ τοῦτο ἦλθον ἐγὼ ἐν ὕδατι βαπτίζων .
+# sentence_id = 37
+# translation_lang = en
+# prose_translation = And I did not know him, but in order that he might be made known to Israel, for this reason I came baptizing in water.
+1	κ	καί	d	d--------	_	7	AuxY	_	t_525|gloss=and
+2	ἀγὼ	ἐγώ	p	p-s---mn-	Case=n|Gender=m|Number=s	4	SBJ	_	t_526|gloss=I
+3	οὐκ	οὐ	d	d--------	_	4	AuxZ	_	t_527|gloss=not
+4	ᾔδειν	οἶδα	v	v1slia---	Mood=i|Number=s|Person=1|Tense=l|Voice=a	7	PRED	_	t_528|gloss=had-known
+5	αὐτόν	αὐτός	p	p-s---ma-	Case=a|Gender=m|Number=s	4	OBJ	_	t_529|gloss=him
+6	,	,	u	u--------	_	0	AuxX	_	t_530|gloss=,
+7	ἀλλʼ	ἀλλά	c	c--------	_	6	COORD	_	t_531|gloss=but
+8	ἵνα	ἵνα	c	c--------	_	14	AuxC	_	t_532|gloss=in-order-that
+9	φανερωθῇ	φανερόω	v	v3sasp---	Mood=s|Number=s|Person=3|Tense=a|Voice=p	8	ADV	_	t_533|gloss=he-might-be-made-known
+10	τῷ	ὁ	l	l-s---md-	Case=d|Gender=m|Number=s	11	ATR	_	t_534|gloss=to-the
+11	Ἰσραὴλ	ἰσραήλ	n	n-s---md-	Case=n|Gender=m|Number=s	9	SBJ	_	t_535|gloss=Israel
+12	διὰ	διά	r	r--------	_	14	AuxP	_	t_536|gloss=for
+13	τοῦτο	οὗτος	p	p-s---na-	Case=a|Gender=n|Number=s	12	ADV	_	t_537|gloss=this
+14	ἦλθον	ἔρχομαι	v	v1saia---	Mood=i|Number=s|Person=1|Tense=a|Voice=a	7	PRED	_	t_538|gloss=I-came
+15	ἐγὼ	ἐγώ	p	p1s---mn-	Case=n|Gender=m|Number=s|Person=1	14	SBJ	_	t_539|gloss=I
+16	ἐν	ἐν	r	r--------	_	18	AuxP	_	t_540|gloss=in
+17	ὕδατι	ὕδωρ	n	n-s---nd-	Case=d|Gender=n|Number=s	16	ADV	_	t_541|gloss=water
+18	βαπτίζων	βαπτίζω	v	v-sppamn-	Case=n|Gender=m|Mood=p|Number=s|Tense=p|Voice=a	14	ADV	_	t_542|gloss=baptizing
+19	.	.	u	u--------	_	6	AuxK	_	t_543|gloss=.
+
+# sent_id = john-38
+# text = Καὶ ἐμαρτύρησεν Ἰωάνης λέγων ὅτι Τεθέαμαι τὸ πνεῦμα καταβαῖνον ὡς περιστερὰν ἐξ οὐρανοῦ , καὶ ἔμεινεν ἐπʼ αὐτόν ·
+# sentence_id = 38
+# translation_lang = en
+# prose_translation = And John testified, saying, "I have seen the Spirit descending as a dove out of heaven, and it remained upon him."
+1	Καὶ	καί	d	d--------	_	0	COORD	_	t_544|gloss=and
+2	ἐμαρτύρησεν	μαρτυρέω	v	v3saia---	Mood=i|Number=s|Person=3|Tense=a|Voice=a	1	PRED	_	t_545|gloss=testified
+3	Ἰωάνης	ἰωάνη	n	n-s---mn-	Case=n|Gender=m|Number=s	2	SBJ	_	t_546|gloss=John
+4	λέγων	λέγω3	v	v-sppamn-	Case=n|Gender=m|Mood=p|Number=s|Tense=p|Voice=a	2	ADV	_	t_547|gloss=saying
+5	ὅτι	ὅτι	c	c--------	_	4	AuxC	_	t_548|gloss=that
+6	Τεθέαμαι	θεάομαι	n	n-p---fn-	_	9	SBJ	_	t_549|gloss=i-have-seen
+7	τὸ	ὁ	l	l-s---na-	Case=a|Gender=n|Number=s	8	ATR	_	t_550|gloss=the
+8	πνεῦμα	πνεῦμα	n	n-s---na-	Case=a|Gender=n|Number=s	9	OBJ	_	t_551|gloss=Spirit
+9	καταβαῖνον	καταβαίνω	v	v3piia---	Mood=i|Number=p|Person=3|Tense=i|Voice=a	15	OBJ	_	t_552|gloss=descending
+10	ὡς	ὡς	d	d--------	_	11	AuxZ	_	t_553|gloss=as
+11	περιστερὰν	περιστερά	a	a-s---fa-	Case=a|Gender=f|Number=s	9	ADV	_	t_554|gloss=a-dove
+12	ἐξ	ἐκ	r	r--------	_	9	AuxP	_	t_555|gloss=out-of
+13	οὐρανοῦ	οὐρανός	n	n-s---mg-	Case=g|Gender=m|Number=s	12	ADV	_	t_556|gloss=heaven
+14	,	,	u	u--------	_	9	AuxX	_	t_557|gloss=,
+15	καὶ	καί	c	c--------	_	5	COORD	_	t_558|gloss=and
+16	ἔμεινεν	μένω	v	v3saia---	Mood=i|Number=s|Person=3|Tense=a|Voice=a	15	OBJ	_	t_559|gloss=it-remained
+17	ἐπʼ	ἐπί	r	r--------	_	16	AuxP	_	t_560|gloss=upon
+18	αὐτόν	αὐτός	p	p-s---ma-	Case=a|Gender=m|Number=s	17	ADV	_	t_561|gloss=him
+19	·	·	u	u--------	_	2	AuxK	_	t_562|gloss=·
+
+# sent_id = john-39
+# text = κ ἀγὼ οὐκ ᾔδειν αὐτόν , ἀλλʼ ὁ πέμψας με βαπτίζειν ἐν ὕδατι ἐκεῖνός μοι εἶπεν Ἐφʼ ὃν ἂν ἴδῃς τὸ πνεῦμα καταβαῖνον καὶ μένον ἐπʼ αὐτόν , οὗτός ἐστιν ὁ βαπτίζων ἐν πνεύματι ἁγίῳ ·
+# sentence_id = 39
+# translation_lang = en
+# prose_translation = And I did not know him, but he who sent me to baptize in water, that one said to me, 'Upon whomever you see the Spirit descending and remaining on him, this is he who baptizes in the Holy Spirit.'
+1	κ	καί	d	d--------	_	7	AuxY	_	t_563|gloss=and
+2	ἀγὼ	ἐγώ	p	p-s---mn-	Case=n|Gender=m|Number=s	4	SBJ	_	t_564|gloss=I
+3	οὐκ	οὐ	d	d--------	_	4	AuxZ	_	t_565|gloss=not
+4	ᾔδειν	οἶδα	v	v1slia---	Mood=i|Number=s|Person=1|Tense=l|Voice=a	7	PRED	_	t_566|gloss=had-known
+5	αὐτόν	αὐτός	p	p-s---ma-	Case=a|Gender=m|Number=s	4	OBJ	_	t_567|gloss=him
+6	,	,	u	u--------	_	0	AuxX	_	t_568|gloss=,
+7	ἀλλʼ	ἀλλά	c	c--------	_	6	COORD	_	t_569|gloss=but
+8	ὁ	ὁ	l	l-s---mn-	Case=n|Gender=m|Number=s	9	ATR	_	t_570|gloss=the-one
+9	πέμψας	πέμπω	v	v-sapamn-	Case=n|Gender=m|Mood=p|Number=s|Tense=a|Voice=a	16	SBJ	_	t_571|gloss=having-sent
+10	με	ἐγώ	p	p1s---ca-	Case=a|Gender=c|Number=s|Person=1	11	SBJ	_	t_572|gloss=me
+11	βαπτίζειν	βαπτίζω	v	v--pna---	Mood=n|Tense=p|Voice=a	9	OBJ	_	t_573|gloss=to-baptize
+12	ἐν	ἐν	r	r--------	_	11	AuxP	_	t_574|gloss=in
+13	ὕδατι	ὕδωρ	n	n-s---nd-	Case=d|Gender=n|Number=s	12	ADV	_	t_575|gloss=water
+14	ἐκεῖνός	ἐκεῖνος	p	p-s---mn-	Case=n|Gender=m|Number=s	16	SBJ	_	t_576|gloss=that-one
+15	μοι	ἐγώ	p	p1s---cd-	Case=d|Gender=c|Number=s|Person=1	16	OBJ	_	t_577|gloss=to-me
+16	εἶπεν	λέγω	v	v3saia---	Mood=i|Number=s|Person=3|Tense=a|Voice=a	7	PRED	_	t_578|gloss=said
+17	Ἐφʼ	ἐπί	r	r--------	_	20	AuxP	_	t_579|gloss=upon
+18	ὃν	ὅς	p	p-s---ma-	Case=a|Gender=m|Number=s	24	SBJ	_	t_580|gloss=whomever
+19	ἂν	ἄν	d	d--------	_	20	AuxY	_	t_581|gloss=ever
+20	ἴδῃς	εἶδον	v	v2sasa---	Mood=s|Number=s|Person=2|Tense=a|Voice=a	29	ATR	_	t_582|gloss=you-see
+21	τὸ	ὁ	l	l-s---na-	Case=a|Gender=n|Number=s	22	ATR	_	t_583|gloss=the
+22	πνεῦμα	πνεῦμα	n	n-s---na-	Case=a|Gender=n|Number=s	23	SBJ	_	t_584|gloss=Spirit
+23	καταβαῖνον	καταβαίνω	v	v-sppana-	Case=a|Gender=n|Mood=p|Number=s|Tense=p|Voice=a	24	OBJ	_	t_585|gloss=descending
+24	καὶ	καί	c	c--------	_	20	COORD	_	t_586|gloss=and
+25	μένον	μένω	v	v-sppana-	Case=a|Gender=n|Mood=p|Number=s|Tense=p|Voice=a	24	OBJ	_	t_587|gloss=remaining
+26	ἐπʼ	ἐπί	r	r--------	_	25	AuxP	_	t_588|gloss=on
+27	αὐτόν	αὐτός	p	p-s---ma-	Case=a|Gender=m|Number=s	26	OBJ	_	t_589|gloss=him
+28	,	,	u	u--------	_	6	AuxX	_	t_590|gloss=,
+29	οὗτός	οὗτος	p	p-s---mn-	Case=n|Gender=m|Number=s	30	SBJ	_	t_591|gloss=this-one
+30	ἐστιν	εἰμί	v	v3spia---	Mood=i|Number=s|Person=3|Tense=p|Voice=a	7	PRED	_	t_592|gloss=is
+31	ὁ	ὁ	l	l-s---mn-	Case=n|Gender=m|Number=s	32	ATR	_	t_593|gloss=the-one
+32	βαπτίζων	βαπτίζω	v	v-sppamn-	Case=n|Gender=m|Mood=p|Number=s|Tense=p|Voice=a	30	PNOM	_	t_594|gloss=baptizing
+33	ἐν	ἐν	r	r--------	_	32	AuxP	_	t_595|gloss=in
+34	πνεύματι	πνεῦμα	n	n-s---nd-	Case=d|Gender=n|Number=s	33	ADV	_	t_596|gloss=Spirit
+35	ἁγίῳ	ἅγιος	a	a-s---nd-	Case=d|Gender=n|Number=s	34	ATR	_	t_597|gloss=Holy
+36	·	·	u	u--------	_	6	AuxK	_	t_598|gloss=·
+
+# sent_id = john-40
+# text = κ ἀγὼ ἑώρακα , καὶ μεμαρτύρηκα ὅτι οὗτός ἐστιν ὁ υἱὸς τοῦ θεοῦ .
+# sentence_id = 40
+# translation_lang = en
+# prose_translation = And I have seen and have testified that this is the Son of God.
+1	κ	καί	d	d--------	_	5	AuxY	_	t_599|gloss=and
+2	ἀγὼ	ἐγώ	p	p1s---cn-	Case=n|Gender=c|Number=s|Person=1	3	SBJ	_	t_600|gloss=I
+3	ἑώρακα	ὁράω	v	v1sria---	Mood=i|Number=s|Person=1|Tense=r|Voice=a	5	PRED	_	t_601|gloss=have-seen
+4	,	,	u	u--------	_	0	AuxX	_	t_602|gloss=,
+5	καὶ	καί	c	c--------	_	4	COORD	_	t_603|gloss=and
+6	μεμαρτύρηκα	μαρτυρέω	v	v1sria---	Mood=i|Number=s|Person=1|Tense=r|Voice=a	5	PRED	_	t_604|gloss=have-testified
+7	ὅτι	ὅτι	c	c--------	_	6	AuxC	_	t_605|gloss=that
+8	οὗτός	οὗτος	p	p-s---mn-	Case=n|Gender=m|Number=s	9	SBJ	_	t_606|gloss=this
+9	ἐστιν	εἰμί	v	v3spia---	Mood=i|Number=s|Person=3|Tense=p|Voice=a	7	OBJ	_	t_607|gloss=is
+10	ὁ	ὁ	l	l-s---mn-	Case=n|Gender=m|Number=s	11	ATR	_	t_608|gloss=the
+11	υἱὸς	υἱός	n	n-s---mn-	Case=n|Gender=m|Number=s	9	PNOM	_	t_609|gloss=Son
+12	τοῦ	ὁ	l	l-s---mg-	Case=g|Gender=m|Number=s	13	ATR	_	t_610|gloss=the
+13	θεοῦ	θεός	n	n-s---mg-	Case=g|Gender=m|Number=s	11	ATR	_	t_611|gloss=of-God
+14	.	.	u	u--------	_	4	AuxK	_	t_612|gloss=.
+
+# sent_id = john-41
+# text = Τῇ ἐπαύριον πάλιν ἱστήκει Ἰωάνης καὶ ἐκ τῶν μαθητῶν αὐτοῦ δύο , καὶ ἐμβλέψας τῷ Ἰησοῦ περιπατοῦντι λέγει Ἴδε ὁ ἀμνὸς τοῦ θεοῦ .
+# sentence_id = 41
+# translation_lang = en
+# prose_translation = The next day again John was standing [there], and two of his disciples, and looking at Jesus as he walked, he said, "Behold, the lamb of God."
+1	Τῇ	ὁ	l	l-s---fd-	Case=d|Gender=f|Number=s	4	ADV	_	t_613|gloss=the
+2	ἐπαύριον	ἐπαύριον	d	d--------	_	4	ADV	_	t_614|gloss=next-day
+3	πάλιν	πάλιν	d	d--------	_	4	ADV	_	t_615|gloss=again
+4	ἱστήκει	ἵστημι	v	v3slia---	Mood=i|Number=s|Person=3|Tense=l|Voice=a	13	PRED	_	t_616|gloss=was-standing
+5	Ἰωάνης	ἰωάνη	n	n-s---mn-	Case=n|Gender=m|Number=s	4	SBJ	_	t_617|gloss=John
+6	καὶ	καί	d	d--------	_	11	AuxZ	_	t_618|gloss=and
+7	ἐκ	ἐκ	r	r--------	_	5	AuxP	_	t_619|gloss=from
+8	τῶν	ὁ	l	l-p---mg-	Case=g|Gender=m|Number=p	9	ATR	_	t_620|gloss=the
+9	μαθητῶν	μαθητής	n	n-p---mg-	Case=g|Gender=m|Number=p	7	ATR	_	t_621|gloss=disciples
+10	αὐτοῦ	αὐτός	p	p-s---mg-	Case=g|Gender=m|Number=s	9	ATR	_	t_622|gloss=his
+11	δύο	δύο	a	a--------	_	7	ATR	_	t_623|gloss=two
+12	,	,	u	u--------	_	0	AuxX	_	t_624|gloss=,
+13	καὶ	καί	c	c--------	_	12	COORD	_	t_625|gloss=and
+14	ἐμβλέψας	ἐμβλέπω	v	v-sapamn-	Case=n|Gender=m|Mood=p|Number=s|Tense=a|Voice=a	18	ADV	_	t_626|gloss=looking-at
+15	τῷ	ὁ	l	l-s---md-	Case=d|Gender=m|Number=s	17	ATR	_	t_627|gloss=the
+16	Ἰησοῦ	ἰησοῦς	n	n-s---mg-	Case=g|Gender=m|Number=s	17	ATR	_	t_628|gloss=Jesus
+17	περιπατοῦντι	περιπατέω	v	v-sppamd-	Case=d|Gender=m|Mood=p|Number=s|Tense=p|Voice=a	14	OBJ	_	t_629|gloss=walking
+18	λέγει	λέγω3	v	v3spia---	Mood=i|Number=s|Person=3|Tense=p|Voice=a	13	PRED	_	t_630|gloss=says
+19	Ἴδε	εἶδον	d	d--------	_	18	ADV	_	t_631|gloss=behold
+20	ὁ	ὁ	l	l-s---mn-	Case=n|Gender=m|Number=s	21	ATR	_	t_632|gloss=the
+21	ἀμνὸς	ἀμνός	a	a-s---mn-	Case=n|Gender=m|Number=s	18	SBJ	_	t_633|gloss=lamb
+22	τοῦ	ὁ	l	l-s---mg-	Case=g|Gender=m|Number=s	23	ATR	_	t_634|gloss=the
+23	θεοῦ	θεός	n	n-s---mg-	Case=g|Gender=m|Number=s	21	ATR	_	t_635|gloss=God
+24	.	.	u	u--------	_	12	AuxK	_	t_636|gloss=.
+
+# sent_id = john-42
+# text = καὶ ἤκουσαν οἱ δύο μαθηταὶ αὐτοῦ λαλοῦντος καὶ ἠκολούθησαν τῷ Ἰησοῦ .
+# sentence_id = 42
+# translation_lang = en
+# prose_translation = And the two disciples of his heard [him] speaking, and they followed Jesus.
+1	καὶ	καί	d	d--------	_	8	AuxY	_	t_637|gloss=and
+2	ἤκουσαν	ἀκούω	v	v3paia---	Mood=i|Number=p|Person=3|Tense=a|Voice=a	8	PRED	_	t_638|gloss=heard
+3	οἱ	ὁ	l	l-p---mn-	Case=n|Gender=m|Number=p	5	ATR	_	t_639|gloss=the
+4	δύο	δύο	a	a--------	_	5	ATR	_	t_640|gloss=two
+5	μαθηταὶ	μαθητής	n	n-p---mn-	Case=n|Gender=m|Number=p	8	SBJ	_	t_641|gloss=disciples
+6	αὐτοῦ	αὐτός	p	p-s---mg-	Case=g|Gender=m|Number=s	2	OBJ	_	t_642|gloss=him
+7	λαλοῦντος	λαλέω	v	v-sppamg-	Case=g|Gender=m|Mood=p|Number=s|Tense=p|Voice=a	6	ATV	_	t_643|gloss=speaking
+8	καὶ	καί	c	c--------	_	0	COORD	_	t_644|gloss=and
+9	ἠκολούθησαν	ἀκολουθέω	v	v3paia---	Mood=i|Number=p|Person=3|Tense=a|Voice=a	8	PRED	_	t_645|gloss=followed
+10	τῷ	ὁ	l	l-s---md-	Case=d|Gender=m|Number=s	9	OBJ	_	t_646|gloss=the
+11	Ἰησοῦ	ἰησοῦς	n	n-s---mg-	Case=g|Gender=m|Number=s	10	ATR	_	t_647|gloss=Jesus
+12	.	.	u	u--------	_	8	AuxK	_	t_648|gloss=.
+
+# sent_id = john-43
+# text = στραφεὶς δὲ ὁ Ἰησοῦς καὶ θεασάμενος αὐτοὺς ἀκολουθοῦντας λέγει αὐτοῖς Τί ζητεῖτε ;
+# sentence_id = 43
+# translation_lang = en
+# prose_translation = Jesus turned and saw them following, and said to them, "What are you looking for?"
+1	στραφεὶς	στρέφω	v	v-sappmn-	Case=n|Gender=m|Mood=p|Number=s|Tense=a|Voice=p	5	ADV	_	t_649|gloss=having-turned
+2	δὲ	δέ	d	d--------	_	9	AuxY	_	t_650|gloss=and
+3	ὁ	ὁ	l	l-s---mn-	Case=n|Gender=m|Number=s	9	SBJ	_	t_651|gloss=the
+4	Ἰησοῦς	ἰησοῦς	n	n-s---fg-	Case=g|Gender=f|Number=s	1	OBJ	_	t_652|gloss=Jesus
+5	καὶ	καί	c	c--------	_	9	COORD	_	t_653|gloss=and
+6	θεασάμενος	θεάω	v	v-sapemn-	Case=n|Gender=m|Mood=p|Number=s|Tense=a|Voice=e	5	ADV	_	t_654|gloss=having-seen
+7	αὐτοὺς	αὐτός	p	p-p---ma-	Case=a|Gender=m|Number=p	6	OBJ	_	t_655|gloss=them
+8	ἀκολουθοῦντας	ἀκολουθέω	v	v-pppama-	Case=a|Gender=m|Mood=p|Number=p|Tense=p|Voice=a	6	OBJ	_	t_656|gloss=following
+9	λέγει	λέγω3	v	v3spia---	Mood=i|Number=s|Person=3|Tense=p|Voice=a	0	PRED	_	t_657|gloss=says
+10	αὐτοῖς	αὐτός	p	p-p---md-	Case=d|Gender=m|Number=p	9	OBJ	_	t_658|gloss=to-them
+11	Τί	τίς	d	d--------	_	12	ADV	_	t_659|gloss=what
+12	ζητεῖτε	ζητέω	v	v2ppia---	Mood=i|Number=p|Person=2|Tense=p|Voice=a	9	OBJ	_	t_660|gloss=are-you-seeking
+13	;	;	u	u--------	_	9	AuxK	_	t_661|gloss=?
+
+# sent_id = john-44
+# text = οἱ δὲ εἶπαν αὐτῷ Ῥαββεί , ( ὃ λέγεται μεθερμηνευόμενον Διδάσκαλε , ) ποῦ μένεις ;
+# sentence_id = 44
+# translation_lang = en
+# prose_translation = And they said to him, "Rabbi (which, translated, means Teacher), where are you staying?"
+1	οἱ	ὁ	l	l-p---mn-	Case=n|Gender=m|Number=p	3	SBJ	_	t_662|gloss=the-ones
+2	δὲ	δέ	d	d--------	_	3	AuxY	_	t_663|gloss=and
+3	εἶπαν	λέγω	v	v3paia---	Mood=i|Number=p|Person=3|Tense=a|Voice=a	0	PRED	_	t_664|gloss=said
+4	αὐτῷ	αὐτός	p	p-s---md-	Case=d|Gender=m|Number=s	3	OBJ	_	t_665|gloss=to-him
+5	Ῥαββεί	ῥαββεί	d	d--------	_	3	OBJ	_	t_666|gloss=Rabbi
+6	,	,	u	u--------	_	3	AuxX	_	t_667|gloss=,
+7	(	̔	u	u--------	_	3	AuxG	_	t_668|gloss=(
+8	ὃ	ὅς	p	p-s---nn-	Case=n|Gender=n|Number=s	9	SBJ	_	t_669|gloss=which
+9	λέγεται	λέγω3	v	v3spie---	Mood=i|Number=s|Person=3|Tense=p|Voice=e	3	ATR	_	t_670|gloss=is-said
+10	μεθερμηνευόμενον	μεθερμηνεύω	v	v-sppenn-	Case=n|Gender=n|Mood=p|Number=s|Tense=p|Voice=e	9	ADV	_	t_671|gloss=translated
+11	Διδάσκαλε	διδάσκαλος	n	n-s---mv-	Case=v|Gender=m|Number=s	10	OBJ	_	t_672|gloss=Teacher
+12	,	,	u	u--------	_	3	AuxX	_	t_673|gloss=,
+13	)	)	u	u--------	_	3	AuxG	_	t_674|gloss=)
+14	ποῦ	ποῦ	d	d--------	_	15	ADV	_	t_675|gloss=where
+15	μένεις	μένω	v	v2spia---	Mood=i|Number=s|Person=2|Tense=p|Voice=a	3	OBJ	_	t_676|gloss=you-are-staying
+16	;	;	u	u--------	_	3	AuxK	_	t_677|gloss=?
+
+# sent_id = john-45
+# text = λέγει αὐτοῖς Ἔρχεσθε καὶ ὄψεσθε .
+# sentence_id = 45
+# translation_lang = en
+# prose_translation = He says to them, "Come and you will see."
+1	λέγει	λέγω3	v	v3spia---	Mood=i|Number=s|Person=3|Tense=p|Voice=a	0	PRED	_	t_678|gloss=he-says
+2	αὐτοῖς	αὐτός	p	p-p---md-	Case=d|Gender=m|Number=p	1	OBJ	_	t_679|gloss=to-them
+3	Ἔρχεσθε	ἔρχομαι	v	v2ppie---	Mood=i|Number=p|Person=2|Tense=p|Voice=e	4	OBJ	_	t_680|gloss=come
+4	καὶ	καί	c	c--------	_	1	COORD	_	t_681|gloss=and
+5	ὄψεσθε	ὁράω	v	v2pfi----	Mood=i|Number=p|Person=2|Tense=f	4	OBJ	_	t_682|gloss=you-will-see
+6	.	.	u	u--------	_	1	AuxK	_	t_683|gloss=.
+
+# sent_id = john-46
+# text = ἦλθαν οὖν καὶ εἶδαν ποῦ μένει , καὶ παρʼ αὐτῷ ἔμειναν τὴν ἡμέραν ἐκείνην ·
+# sentence_id = 46
+# translation_lang = en
+# prose_translation = So they came and saw where he was staying, and they stayed with him that day;
+1	ἦλθαν	ἔρχομαι	v	v3paia---	Mood=i|Number=p|Person=3|Tense=a|Voice=a	8	PRED	_	t_684|gloss=they-came
+2	οὖν	οὖν	d	d--------	_	8	AuxY	_	t_685|gloss=therefore
+3	καὶ	καί	c	c--------	_	8	AuxY	_	t_686|gloss=and
+4	εἶδαν	εἶδον	v	v3paia---	Mood=i|Number=p|Person=3|Tense=a|Voice=a	8	PRED	_	t_687|gloss=they-saw
+5	ποῦ	ποῦ	d	d--------	_	6	ADV	_	t_688|gloss=where
+6	μένει	μένω	v	v3spia---	Mood=i|Number=s|Person=3|Tense=p|Voice=a	4	OBJ	_	t_689|gloss=he-was-staying
+7	,	,	u	u--------	_	0	AuxX	_	t_690|gloss=,
+8	καὶ	καί	c	c--------	_	7	COORD	_	t_691|gloss=and
+9	παρʼ	παρά	r	r--------	_	11	AuxP	_	t_692|gloss=with
+10	αὐτῷ	αὐτός	p	p-s---md-	Case=d|Gender=m|Number=s	9	ADV	_	t_693|gloss=him
+11	ἔμειναν	μένω	v	v3paia---	Mood=i|Number=p|Person=3|Tense=a|Voice=a	8	PRED	_	t_694|gloss=they-stayed
+12	τὴν	ὁ	l	l-s---fa-	Case=a|Gender=f|Number=s	13	ATR	_	t_695|gloss=the
+13	ἡμέραν	ἡμέρα	n	n-s---fa-	Case=a|Gender=f|Number=s	11	ADV	_	t_696|gloss=day
+14	ἐκείνην	ἐκεῖνος	a	a-s---fa-	Case=a|Gender=f|Number=s	13	ATR	_	t_697|gloss=that
+15	·	·	u	u--------	_	7	AuxK	_	t_698|gloss=·
+
+# sent_id = john-47
+# text = ὥρα ἦν ὡς δεκάτη .
+# sentence_id = 47
+# translation_lang = en
+# prose_translation = It was about the tenth hour.
+1	ὥρα	ὥρα	n	n-s---fn-	Case=n|Gender=f|Number=s	2	SBJ	_	t_699|gloss=hour
+2	ἦν	εἰμί	v	v3siia---	Mood=i|Number=s|Person=3|Tense=i|Voice=a	0	PRED	_	t_700|gloss=it-was
+3	ὡς	ὡς	d	d--------	_	4	AuxZ	_	t_701|gloss=about
+4	δεκάτη	δέκατος	a	a-s---fn-	Case=n|Gender=f|Number=s	2	PNOM	_	t_702|gloss=tenth
+5	.	.	u	u--------	_	2	AuxK	_	t_703|gloss=.
+
+# sent_id = john-48
+# text = Ἦν Ἀνδρέας ὁ ἀδελφὸς Σίμωνος Πέτρου εἷς ἐκ τῶν δύο τῶν ἀκουσάντων παρὰ Ἰωάνου καὶ ἀκολουθησάντων αὐτῷ ·
+# sentence_id = 48
+# translation_lang = en
+# prose_translation = Andrew, Simon Peter's brother, was one of the two who heard from John and followed him.
+1	Ἦν	εἰμί	p	p-s---fa-	Case=a|Gender=f|Number=s	0	PRED	_	t_704|gloss=was
+2	Ἀνδρέας	ἀνδρέας	n	n-s---mn-	Case=n|Gender=m|Number=s	1	SBJ	_	t_705|gloss=Andrew
+3	ὁ	ὁ	l	l-s---mn-	Case=n|Gender=m|Number=s	2	ATR	_	t_706|gloss=the
+4	ἀδελφὸς	ἀδελφός	n	n-s---mn-	Case=n|Gender=m|Number=s	2	ATR	_	t_707|gloss=brother
+5	Σίμωνος	σίμων	n	n-s---mg-	Case=g|Gender=m|Number=s	4	ATR	_	t_708|gloss=of-Simon
+6	Πέτρου	πέτρος	n	n-s---mg-	Case=g|Gender=m|Number=s	5	ATR	_	t_709|gloss=Peter
+7	εἷς	εἷς	a	a-s---mn-	Case=n|Gender=m|Number=s	2	ATR	_	t_710|gloss=one
+8	ἐκ	ἐκ	r	r--------	_	2	AuxP	_	t_711|gloss=from
+9	τῶν	ὁ	l	l-p---mg-	Case=g|Gender=m|Number=p	10	ATR	_	t_712|gloss=the
+10	δύο	δύο	m	m--------	_	8	ATR	_	t_713|gloss=two
+11	τῶν	ὁ	l	l-p---mg-	Case=g|Gender=m|Number=p	10	ATR	_	t_714|gloss=the
+12	ἀκουσάντων	ἀκούω	v	v-papamg-	Case=g|Gender=m|Mood=p|Number=p|Tense=a|Voice=a	15	ATR	_	t_715|gloss=having-heard
+13	παρὰ	παρά	r	r--------	_	12	AuxP	_	t_716|gloss=from
+14	Ἰωάνου	ἰωάνης	n	n-s---mg-	Case=g|Gender=m|Number=s	13	ADV	_	t_717|gloss=John
+15	καὶ	καί	c	c--------	_	9	COORD	_	t_718|gloss=and
+16	ἀκολουθησάντων	ἀκολουθέω	v	v-papamg-	Case=g|Gender=m|Mood=p|Number=p|Tense=a|Voice=a	15	ATR	_	t_719|gloss=having-followed
+17	αὐτῷ	αὐτός	p	p-s---md-	Case=d|Gender=m|Number=s	16	OBJ	_	t_720|gloss=him
+18	·	·	u	u--------	_	1	AuxK	_	t_721|gloss=·
+
+# sent_id = john-49
+# text = εὑρίσκει οὗτος πρῶτον τὸν ἀδελφὸν τὸν ἴδιον Σίμωνα καὶ λέγει αὐτῷ Εὑρήκαμεν τὸν Μεσσίαν ( ὅ ἐστιν μεθερμηνευόμενον Χριστός ) .
+# sentence_id = 49
+# translation_lang = en
+# prose_translation = He first found his own brother Simon, and said to him, "We have found the Messiah" (which is, translated, Christ).
+1	εὑρίσκει	εὑρίσκω	v	v3spia---	Mood=i|Number=s|Person=3|Tense=p|Voice=a	9	PRED	_	t_722|gloss=finds
+2	οὗτος	οὗτος	p	p-s---mn-	Case=n|Gender=m|Number=s	9	SBJ	_	t_723|gloss=he
+3	πρῶτον	πρῶτος	a	a-s---na-	Case=a|Gender=m|Number=s	1	ADV	_	t_724|gloss=first
+4	τὸν	ὁ	l	l-s---ma-	Case=a|Gender=m|Number=s	5	ATR	_	t_725|gloss=the
+5	ἀδελφὸν	ἀδελφός	n	n-s---ma-	Case=a|Gender=m|Number=s	1	OBJ	_	t_726|gloss=brother
+6	τὸν	ὁ	l	l-s---ma-	Case=a|Gender=m|Number=s	8	ATR	_	t_727|gloss=the
+7	ἴδιον	ἴδιος	a	a-s---ma-	Case=a|Gender=m|Number=s	8	ATR	_	t_728|gloss=own
+8	Σίμωνα	σίμων	n	n-s---ma-	Case=a|Gender=m|Number=s	1	OBJ	_	t_729|gloss=Simon
+9	καὶ	καί	c	c--------	_	0	COORD	_	t_730|gloss=and
+10	λέγει	λέγω3	v	v3spia---	Mood=i|Number=s|Person=3|Tense=p|Voice=a	9	PRED	_	t_731|gloss=says
+11	αὐτῷ	αὐτός	p	p-s---md-	Case=d|Gender=m|Number=s	10	OBJ	_	t_732|gloss=to-him
+12	Εὑρήκαμεν	εὑρίσκω	v	v1pria---	Mood=i|Number=p|Person=1|Tense=r|Voice=a	10	OBJ	_	t_733|gloss=we-have-found
+13	τὸν	ὁ	l	l-s---ma-	Case=a|Gender=m|Number=s	14	ATR	_	t_734|gloss=the
+14	Μεσσίαν	μέσσιος	n	n-s---ma-	Case=a|Gender=m|Number=s	12	OBJ	_	t_735|gloss=Messiah
+15	(	̔	u	u--------	_	9	AuxG	_	t_736|gloss=(
+16	ὅ	ὅς	p	p-s---nn-	Case=n|Gender=n|Number=s	17	SBJ	_	t_737|gloss=which
+17	ἐστιν	εἰμί	v	v3spia---	Mood=i|Number=s|Person=3|Tense=p|Voice=a	10	ExD	_	t_738|gloss=is
+18	μεθερμηνευόμενον	μεθερμηνεύω	v	v-sppenn-	Case=n|Gender=n|Mood=p|Number=s|Tense=p|Voice=e	17	PNOM	_	t_739|gloss=being-translated
+19	Χριστός	χριστός	n	n-s---mn-	Case=n|Gender=m|Number=s	18	PNOM	_	t_740|gloss=Christ
+20	)	)	u	u--------	_	9	AuxG	_	t_741|gloss=)
+21	.	.	u	u--------	_	9	AuxK	_	t_742|gloss=.
+
+# sent_id = john-50
+# text = ἤγαγεν αὐτὸν πρὸς τὸν Ἰησοῦν .
+# sentence_id = 50
+# translation_lang = en
+# prose_translation = He brought him to Jesus.
+1	ἤγαγεν	ἄγω	v	v3saia---	Mood=i|Number=s|Person=3|Tense=a|Voice=a	0	PRED	_	t_743|gloss=he-brought
+2	αὐτὸν	αὐτός	p	p-s---ma-	Case=a|Gender=m|Number=s	1	OBJ	_	t_744|gloss=him
+3	πρὸς	πρός	r	r--------	_	1	AuxP	_	t_745|gloss=to
+4	τὸν	ὁ	l	l-s---ma-	Case=a|Gender=m|Number=s	5	ATR	_	t_746|gloss=the
+5	Ἰησοῦν	ἰησοῦς	n	n-s---ma-	Case=a|Gender=m|Number=s	3	OBJ	_	t_747|gloss=Jesus
+6	.	.	u	u--------	_	1	AuxK	_	t_748|gloss=.
+
+# sent_id = john-51
+# text = ἐμβλέψας αὐτῷ ὁ Ἰησοῦς εἶπεν Σὺ εἶ Σίμων ὁ υἱὸς Ἰωάνου , σὺ κληθήσῃ Κηφᾶς ( ὃ ἑρμηνεύεται Πέτρος ) .
+# sentence_id = 51
+# translation_lang = en
+# prose_translation = Looking at him, Jesus said, "You are Simon the son of John; you shall be called Cephas" (which is translated Peter).
+1	ἐμβλέψας	ἐμβλέπω	v	v-sapamn-	Case=n|Gender=m|Mood=p|Number=s|Tense=a|Voice=a	5	ADV	_	t_749|gloss=looking-at
+2	αὐτῷ	αὐτός	p	p-s---md-	Case=d|Gender=m|Number=s	1	OBJ	_	t_750|gloss=him
+3	ὁ	ὁ	l	l-s---mn-	Case=n|Gender=m|Number=s	4	ATR	_	t_751|gloss=the
+4	Ἰησοῦς	ἰησοῦς	n	n-s---mn-	Case=n|Gender=m|Number=s	5	SBJ	_	t_752|gloss=Jesus
+5	εἶπεν	λέγω	v	v3saia---	Mood=i|Number=s|Person=3|Tense=a|Voice=a	0	PRED	_	t_753|gloss=said
+6	Σὺ	σύ	p	p2s----n-	Case=n|Number=s|Person=2	7	SBJ	_	t_754|gloss=you
+7	εἶ	εἰμί	v	v2spia---	Mood=i|Number=s|Person=2|Tense=p|Voice=a	5	OBJ	_	t_755|gloss=are
+8	Σίμων	σίμων	n	n-s---mn-	Case=n|Gender=m|Number=s	7	PNOM	_	t_756|gloss=Simon
+9	ὁ	ὁ	l	l-s---mn-	Case=n|Gender=m|Number=s	10	ATR	_	t_757|gloss=the
+10	υἱὸς	υἱός	n	n-s---mn-	Case=n|Gender=m|Number=s	8	ATR	_	t_758|gloss=son
+11	Ἰωάνου	ἰωάνης	n	n-s---mg-	Case=g|Gender=m|Number=s	10	ATR	_	t_759|gloss=of-John
+12	,	,	u	u--------	_	5	AuxX	_	t_760|gloss=,
+13	σὺ	σύ	p	p2s----n-	Case=n|Number=s|Person=2	14	SBJ	_	t_761|gloss=you
+14	κληθήσῃ	καλέω	v	v2sfim---	Mood=i|Number=s|Person=2|Tense=f|Voice=p	5	OBJ	_	t_762|gloss=shall-be-called
+15	Κηφᾶς	κηφᾶς	n	n-s---mn-	Case=n|Gender=m|Number=s	14	PNOM	_	t_763|gloss=Cephas
+16	(	̔	u	u--------	_	5	AuxG	_	t_764|gloss=(
+17	ὃ	ὅς	p	p-s---na-	Case=a|Gender=n|Number=s	18	OBJ	_	t_765|gloss=which
+18	ἑρμηνεύεται	ἑρμηνεύω	v	v3spie---	Mood=i|Number=s|Person=3|Tense=p|Voice=e	14	ATR	_	t_766|gloss=is-translated
+19	Πέτρος	πέτρος	n	n-s---mn-	Case=n|Gender=m|Number=s	18	SBJ	_	t_767|gloss=Peter
+20	)	)	u	u--------	_	5	AuxG	_	t_768|gloss=)
+21	.	.	u	u--------	_	5	AuxK	_	t_769|gloss=.
+
+# sent_id = john-52
+# text = Τῇ ἐπαύριον ἠθέλησεν ἐξελθεῖν εἰς τὴν Γαλιλαίαν .
+# sentence_id = 52
+# translation_lang = en
+# prose_translation = On the next day he wanted to go out into Galilee.
+1	Τῇ	ὁ	p	p-s---fd-	Case=d|Gender=f|Number=s	3	ADV	_	t_770|gloss=on-the
+2	ἐπαύριον	ἐπαύριον	d	d--------	_	3	ADV	_	t_771|gloss=next-day
+3	ἠθέλησεν	ἐθέλω	v	v3saia---	Mood=i|Number=s|Person=3|Tense=a|Voice=a	0	PRED	_	t_772|gloss=he-wanted
+4	ἐξελθεῖν	ἐξέρχομαι	v	v--ana---	Mood=n|Tense=a|Voice=a	3	OBJ	_	t_773|gloss=to-go-out
+5	εἰς	εἰς	r	r--------	_	4	AuxP	_	t_774|gloss=into
+6	τὴν	ὁ	l	l-s---fa-	Case=a|Gender=f|Number=s	7	ATR	_	t_775|gloss=the
+7	Γαλιλαίαν	γαλιλαία	n	n-s---fa-	Case=a|Gender=f|Number=s	5	OBJ	_	t_776|gloss=Galilee
+8	.	.	u	u--------	_	3	AuxK	_	t_777|gloss=.
+
+# sent_id = john-53
+# text = καὶ εὑρίσκει Φίλιππον καὶ λέγει αὐτῷ ὁ Ἰησοῦς Ἀκολούθει μοι .
+# sentence_id = 53
+# translation_lang = en
+# prose_translation = And he found Philip, and Jesus said to him, "Follow me."
+1	καὶ	καί	d	d--------	_	4	AuxY	_	t_778|gloss=and
+2	εὑρίσκει	εὑρίσκω	v	v3spia---	Mood=i|Number=s|Person=3|Tense=p|Voice=a	4	PRED	_	t_779|gloss=finds
+3	Φίλιππον	φίλιππος	n	n-s---ma-	Case=a|Gender=m|Number=s	2	OBJ	_	t_780|gloss=Philip
+4	καὶ	καί	c	c--------	_	0	COORD	_	t_781|gloss=and
+5	λέγει	λέγω3	v	v3spia---	Mood=i|Number=s|Person=3|Tense=p|Voice=a	4	PRED	_	t_782|gloss=says
+6	αὐτῷ	αὐτός	p	p-s---md-	Case=d|Gender=m|Number=s	5	OBJ	_	t_783|gloss=to-him
+7	ὁ	ὁ	l	l-s---mn-	Case=n|Gender=m|Number=s	8	ATR	_	t_784|gloss=the
+8	Ἰησοῦς	ἰησοῦς	n	n-s---mn-	Case=n|Gender=m|Number=s	9	ATR	_	t_785|gloss=Jesus
+9	Ἀκολούθει	ἀκολουθέω	n	n-s---mn-	Case=n|Gender=m|Number=s	5	SBJ	_	t_786|gloss=follow
+10	μοι	ἐγώ	p	p1s---md-	Case=d|Gender=m|Number=s|Person=1	5	OBJ	_	t_787|gloss=me
+11	.	.	u	u--------	_	4	AuxK	_	t_788|gloss=.
+
+# sent_id = john-54
+# text = ἦν δὲ ὁ Φίλιππος ἀπὸ Βηθσαιδά , ἐκ τῆς πόλεως Ἀνδρέου καὶ Πέτρου .
+# sentence_id = 54
+# translation_lang = en
+# prose_translation = Now Philip was from Bethsaida, the city of Andrew and Peter.
+1	ἦν	εἰμί	v	v3siia---	Mood=i|Number=s|Person=3|Tense=i|Voice=a	0	PRED	_	t_789|gloss=was
+2	δὲ	δέ	d	d--------	_	1	AuxY	_	t_790|gloss=now
+3	ὁ	ὁ	l	l-s---mn-	Case=n|Gender=m|Number=s	4	ATR	_	t_791|gloss=the
+4	Φίλιππος	φίλιππος	n	n-s---mn-	Case=n|Gender=m|Number=s	1	SBJ	_	t_792|gloss=Philip
+5	ἀπὸ	ἀπό	r	r--------	_	1	AuxP	_	t_793|gloss=from
+6	Βηθσαιδά	βηθσαιδά	n	n-s---mg-	_	5	PNOM	_	t_794|gloss=Bethsaida
+7	,	,	u	u--------	_	1	AuxX	_	t_795|gloss=,
+8	ἐκ	ἐκ	r	r--------	_	1	AuxP	_	t_796|gloss=from
+9	τῆς	ὁ	l	l-s---fg-	Case=g|Gender=f|Number=s	10	ATR	_	t_797|gloss=the
+10	πόλεως	πόλις	n	n-s---fg-	Case=g|Gender=f|Number=s	8	PNOM	_	t_798|gloss=city
+11	Ἀνδρέου	ἀνδρέης	n	n-s---mg-	Case=g|Gender=m|Number=s	12	ATR	_	t_799|gloss=Andrew's
+12	καὶ	καί	c	c--------	_	10	COORD	_	t_800|gloss=and
+13	Πέτρου	πέτρος	n	n-s---mg-	Case=g|Gender=m|Number=s	12	ATR	_	t_801|gloss=Peter's
+14	.	.	u	u--------	_	1	AuxK	_	t_802|gloss=.
+
+# sent_id = john-55
+# text = εὑρίσκει Φίλιππος τὸν Ναθαναὴλ καὶ λέγει αὐτῷ Ὃν ἔγραψεν Μωυσῆς ἐν τῷ νόμῳ καὶ οἱ προφῆται εὑρήκαμεν , Ἰησοῦν υἱὸν τοῦ Ἰωσὴφ τὸν ἀπὸ Ναζαρέτ .
+# sentence_id = 55
+# translation_lang = en
+# prose_translation = Philip found Nathanael and said to him, "We have found him about whom Moses wrote in the law, and the prophets also wrote, Jesus son of Joseph, from Nazareth."
+1	εὑρίσκει	εὑρίσκω	v	v3spia---	Mood=i|Number=s|Person=3|Tense=p|Voice=a	5	PRED	_	t_803|gloss=finds
+2	Φίλιππος	φίλιππος	n	n-s---mn-	Case=n|Gender=m|Number=s	1	SBJ	_	t_804|gloss=Philip
+3	τὸν	ὁ	l	l-s---ma-	Case=a|Gender=m|Number=s	4	ATR	_	t_805|gloss=-
+4	Ναθαναὴλ	ναθαναὴλ	n	n-s---ma-	Case=n|Gender=m|Number=s	1	OBJ	_	t_806|gloss=Nathanael
+5	καὶ	καί	c	c--------	_	0	COORD	_	t_807|gloss=and
+6	λέγει	λέγω3	v	v3spia---	Mood=i|Number=s|Person=3|Tense=p|Voice=a	5	PRED	_	t_808|gloss=says
+7	αὐτῷ	αὐτός	p	p-s---md-	Case=d|Gender=m|Number=s	6	OBJ	_	t_809|gloss=to-him
+8	Ὃν	ὅς	p	p-p---mg-	Case=g|Gender=m|Number=p	9	OBJ	_	t_810|gloss=about-whom
+9	ἔγραψεν	γράφω	v	v3saia---	Mood=i|Number=s|Person=3|Tense=a|Voice=a	14	ATR	_	t_811|gloss=wrote
+10	Μωυσῆς	μωυσῆς	n	n-s---mn-	Case=n|Gender=m|Number=s	9	SBJ	_	t_812|gloss=Moses
+11	ἐν	ἐν	r	r--------	_	9	AuxP	_	t_813|gloss=in
+12	τῷ	ὁ	l	l-s---md-	Case=d|Gender=m|Number=s	13	ATR	_	t_814|gloss=the
+13	νόμῳ	νόμος	n	n-s---md-	Case=d|Gender=m|Number=s	11	ADV	_	t_815|gloss=law
+14	καὶ	καί	c	c--------	_	18	COORD	_	t_816|gloss=and
+15	οἱ	ὁ	l	l-p---mn-	Case=n|Gender=m|Number=p	16	ATR	_	t_817|gloss=the
+16	προφῆται	προφήτης	n	n-p---mn-	Case=n|Gender=m|Number=p	17	SBJ	_	t_818|gloss=prophets
+17	εὑρήκαμεν	εὑρίσκω	v	v1pria---	Mood=i|Number=p|Person=1|Tense=r|Voice=a	14	ATR	_	t_819|gloss=we-have-found
+18	,	,	u	u--------	_	6	APOS	_	t_820|gloss=,
+19	Ἰησοῦν	ἰησοῦς	n	n-s---ma-	Case=a|Gender=m|Number=s	20	ATR	_	t_821|gloss=Jesus
+20	υἱὸν	υἱός	n	n-s---ma-	Case=a|Gender=m|Number=s	18	OBJ	_	t_822|gloss=son
+21	τοῦ	ὁ	l	l-s---mg-	Case=g|Gender=m|Number=s	22	ATR	_	t_823|gloss=-
+22	Ἰωσὴφ	ἰωσήφ	n	n-s---mg-	Case=g|Gender=m|Number=s	20	ATR	_	t_824|gloss=of-Joseph
+23	τὸν	ὁ	l	l-s---ma-	Case=a|Gender=m|Number=s	20	ATR	_	t_825|gloss=the-one
+24	ἀπὸ	ἀπό	r	r--------	_	20	AuxP	_	t_826|gloss=from
+25	Ναζαρέτ	ναζαρέτ	n	n-s---mg-	Case=g|Gender=m|Number=s	24	ATR	_	t_827|gloss=Nazareth
+26	.	.	u	u--------	_	5	AuxK	_	t_828|gloss=.
+
+# sent_id = john-56
+# text = καὶ εἶπεν αὐτῷ Ναθαναήλ Ἐκ Ναζαρὲτ δύναταί τι ἀγαθὸν εἶναι ;
+# sentence_id = 56
+# translation_lang = en
+# prose_translation = And Nathanael said to him, "Can anything good be from Nazareth?"
+1	καὶ	καί	d	d--------	_	2	AuxY	_	t_829|gloss=and
+2	εἶπεν	λέγω	v	v3saia---	Mood=i|Number=s|Person=3|Tense=a|Voice=a	0	PRED	_	t_830|gloss=said
+3	αὐτῷ	αὐτός	p	p-s---md-	Case=d|Gender=m|Number=s	2	OBJ	_	t_831|gloss=to-him
+4	Ναθαναήλ	ναθαναήλ	n	n-s---mn-	Case=n|Gender=m|Number=s	2	SBJ	_	t_832|gloss=Nathanael
+5	Ἐκ	ἐκ	r	r--------	_	7	AuxP	_	t_833|gloss=out-of
+6	Ναζαρὲτ	ναζαρέτ	n	n-s---mg-	Case=g|Gender=m|Number=s	5	ADV	_	t_834|gloss=Nazareth
+7	δύναταί	δύναμαι	v	v3spie---	Mood=i|Number=s|Person=3|Tense=p|Voice=e	2	OBJ	_	t_835|gloss=can
+8	τι	τις	p	p-s---na-	Case=a|Gender=n|Number=s	10	SBJ	_	t_836|gloss=anything
+9	ἀγαθὸν	ἀγαθός	a	a-s---na-	Case=a|Gender=n|Number=s	8	ATR	_	t_837|gloss=good
+10	εἶναι	εἰμί	v	v--pna---	Mood=n|Tense=p|Voice=a	7	OBJ	_	t_838|gloss=be
+11	;	;	u	u--------	_	2	AuxK	_	t_839|gloss=?
+
+# sent_id = john-57
+# text = λέγει αὐτῷ ὁ Φίλιππος Ἔρχου καὶ ἴδε .
+# sentence_id = 57
+# translation_lang = en
+# prose_translation = Philip said to him, "Come and see."
+1	λέγει	λέγω3	v	v3spia---	Mood=i|Number=s|Person=3|Tense=p|Voice=a	6	PRED	_	t_840|gloss=says
+2	αὐτῷ	αὐτός	p	p-s---md-	Case=d|Gender=m|Number=s	1	OBJ	_	t_841|gloss=to-him
+3	ὁ	ὁ	l	l-s---mn-	Case=n|Gender=m|Number=s	4	ATR	_	t_842|gloss=-
+4	Φίλιππος	φίλιππος	n	n-s---mn-	Case=n|Gender=m|Number=s	6	SBJ	_	t_843|gloss=Philip
+5	Ἔρχου	ἔρχομαι	n	n-s---mg-	Case=g|Gender=m|Number=s	1	OBJ	_	t_844|gloss=come
+6	καὶ	καί	c	c--------	_	0	COORD	_	t_845|gloss=and
+7	ἴδε	εἶδον	v	v2sama---	Mood=m|Number=s|Person=2|Tense=a|Voice=a	6	PRED	_	t_846|gloss=see
+8	.	.	u	u--------	_	6	AuxK	_	t_847|gloss=.
+
+# sent_id = john-58
+# text = εἶδεν Ἰησοῦς τὸν Ναθαναὴλ ἐρχόμενον πρὸς αὐτὸν καὶ λέγει περὶ αὐτοῦ Ἴδε ἀληθῶς Ἰσραηλείτης ἐν ᾧ δόλος οὐκ ἔστιν .
+# sentence_id = 58
+# translation_lang = en
+# prose_translation = Jesus saw Nathanael coming toward him and said about him, "Behold, truly an Israelite in whom there is no deceit!"
+1	εἶδεν	ὁράω	v	v3saia---	Mood=i|Number=s|Person=3|Tense=a|Voice=a	8	PRED	_	t_848|gloss=saw
+2	Ἰησοῦς	ἰησοῦς	n	n-p---ma-	Case=a|Gender=m|Number=p	5	OBJ	_	t_849|gloss=Jesus
+3	τὸν	ὁ	l	l-s---ma-	Case=a|Gender=m|Number=s	4	ATR	_	t_850|gloss=the
+4	Ναθαναὴλ	ναθαναὴλ	n	n-s---ma-	Case=n|Gender=m|Number=s	5	SBJ	_	t_851|gloss=Nathanael
+5	ἐρχόμενον	ἔρχομαι	v	v-sppema-	Case=a|Gender=m|Mood=p|Number=s|Tense=p|Voice=e	1	OBJ	_	t_852|gloss=coming
+6	πρὸς	πρός	r	r--------	_	5	AuxP	_	t_853|gloss=toward
+7	αὐτὸν	αὐτός	p	p-s---ma-	Case=a|Gender=m|Number=s	6	OBJ	_	t_854|gloss=him
+8	καὶ	καί	c	c--------	_	0	COORD	_	t_855|gloss=and
+9	λέγει	λέγω3	v	v3spia---	Mood=i|Number=s|Person=3|Tense=p|Voice=a	8	PRED	_	t_856|gloss=says
+10	περὶ	περί	r	r--------	_	9	AuxP	_	t_857|gloss=about
+11	αὐτοῦ	αὐτός	p	p-s---mg-	Case=g|Gender=m|Number=s	10	ADV	_	t_858|gloss=him
+12	Ἴδε	εἶδον	d	d--------	_	9	ADV	_	t_859|gloss=behold
+13	ἀληθῶς	ἀληθής	d	d--------	_	9	ADV	_	t_860|gloss=truly
+14	Ἰσραηλείτης	ἰσραηλείτης	n	n-s---mn-	Case=n|Gender=m|Number=s	9	SBJ	_	t_861|gloss=an-Israelite
+15	ἐν	ἐν	r	r--------	_	19	AuxP	_	t_862|gloss=in
+16	ᾧ	ὅς	p	p-s---md-	Case=d|Gender=m|Number=s	15	ADV	_	t_863|gloss=whom
+17	δόλος	δόλος	n	n-s---mn-	Case=n|Gender=m|Number=s	19	SBJ	_	t_864|gloss=deceit
+18	οὐκ	οὐ	d	d--------	_	19	AuxZ	_	t_865|gloss=not
+19	ἔστιν	εἰμί	v	v3spia---	Mood=i|Number=s|Person=3|Tense=p|Voice=a	11	ATR	_	t_866|gloss=there-is
+20	.	.	u	u--------	_	8	AuxK	_	t_867|gloss=.
+
+# sent_id = john-59
+# text = λέγει αὐτῷ Ναθαναήλ Πόθεν με γινώσκεις ;
+# sentence_id = 59
+# translation_lang = en
+# prose_translation = Nathanael said to him, "How do you know me?"
+1	λέγει	λέγω3	v	v3spia---	Mood=i|Number=s|Person=3|Tense=p|Voice=a	0	PRED	_	t_868|gloss=says
+2	αὐτῷ	αὐτός	a	a-s---md-	Case=d|Gender=m|Number=s	1	OBJ	_	t_869|gloss=to-him
+3	Ναθαναήλ	ναθαναήλ	n	n-s---mn-	Case=n|Gender=m|Number=s	1	SBJ	_	t_870|gloss=Nathanael
+4	Πόθεν	πόθεν	d	d--------	_	6	ADV	_	t_871|gloss=how
+5	με	ἐγώ	p	p1s---ca-	Case=a|Gender=m|Number=s	6	OBJ	_	t_872|gloss=me
+6	γινώσκεις	γιγνώσκω	v	v2spia---	Mood=i|Number=s|Person=2|Tense=p|Voice=a	1	OBJ	_	t_873|gloss=do-you-know
+7	;	;	u	u--------	_	1	AuxK	_	t_874|gloss=?
+
+# sent_id = john-60
+# text = ἀπεκρίθη Ἰησοῦς καὶ εἶπεν αὐτῷ Πρὸ τοῦ σε Φίλιππον φωνῆσαι ὄντα ὑπὸ τὴν συκῆν εἶδόν σε .
+# sentence_id = 60
+# translation_lang = en
+# prose_translation = Jesus answered and said to him, "Before Philip called you, when you were under the fig tree, I saw you."
+1	ἀπεκρίθη	ἀποκρίνω	v	v3saip---	Mood=i|Number=s|Person=3|Tense=a|Voice=p	3	PRED	_	t_875|gloss=answered
+2	Ἰησοῦς	ἰησοῦς	n	n-s---mn-	Case=n|Gender=m|Number=s	1	SBJ	_	t_876|gloss=Jesus
+3	καὶ	καί	c	c--------	_	0	COORD	_	t_877|gloss=and
+4	εἶπεν	λέγω	v	v3saia---	Mood=i|Number=s|Person=3|Tense=a|Voice=a	3	PRED	_	t_878|gloss=said
+5	αὐτῷ	αὐτός	p	p-s---md-	Case=d|Gender=m|Number=s	4	OBJ	_	t_879|gloss=to-him
+6	Πρὸ	πρό	r	r--------	_	4	AuxP	_	t_880|gloss=before
+7	τοῦ	ὁ	l	l-s---ng-	Case=g|Gender=n|Number=s	10	ATR	_	t_881|gloss=the
+8	σε	σύ	p	p-s---ma-	Case=a|Gender=m|Number=s	10	SBJ	_	t_882|gloss=you
+9	Φίλιππον	φίλιππος	n	n-s---ma-	Case=a|Gender=m|Number=s	11	PNOM	_	t_883|gloss=Philip
+10	φωνῆσαι	φωνέω	v	v--ana---	Mood=n|Tense=a|Voice=a	6	ADV	_	t_884|gloss=calling
+11	ὄντα	εἰμί	v	v-sppama-	Case=a|Gender=m|Mood=p|Number=s|Tense=p|Voice=a	15	OBJ	_	t_885|gloss=being
+12	ὑπὸ	ὑπό	r	r--------	_	11	AuxP	_	t_886|gloss=under
+13	τὴν	ὁ	l	l-s---fa-	Case=a|Gender=f|Number=s	14	ATR	_	t_887|gloss=the
+14	συκῆν	συκῆ	n	n-s---fa-	Case=a|Gender=f|Number=s	12	ADV	_	t_888|gloss=fig-tree
+15	εἶδόν	εἶδον	v	v1saia---	Mood=i|Number=s|Person=1|Tense=a|Voice=a	10	OBJ	_	t_889|gloss=I-saw
+16	σε	σύ	p	p-s---ma-	Case=a|Gender=m|Number=s	11	SBJ	_	t_890|gloss=you
+17	.	.	u	u--------	_	3	AuxK	_	t_891|gloss=.
+
+# sent_id = john-61
+# text = ἀπεκρίθη αὐτῷ Ναθαναήλ Ῥαββεί , σὺ εἶ ὁ υἱὸς τοῦ θεοῦ , σὺ βασιλεὺς εἶ τοῦ Ἰσραήλ .
+# sentence_id = 61
+# translation_lang = en
+# prose_translation = Nathanael answered him, "Rabbi, you are the Son of God, you are the King of Israel!"
+1	ἀπεκρίθη	ἀποκρίνω	v	v3saip---	Mood=i|Number=s|Person=3|Tense=a|Voice=p	0	PRED	_	t_892|gloss=answered
+2	αὐτῷ	αὐτός	p	p-s---md-	Case=d|Gender=m|Number=s	1	OBJ	_	t_893|gloss=him
+3	Ναθαναήλ	ναθαναήλ	n	n-s---mn-	Case=n|Gender=m|Number=s	1	SBJ	_	t_894|gloss=Nathanael
+4	Ῥαββεί	ῥαββεί	d	d--------	_	3	ATR	_	t_895|gloss=rabbi
+5	,	,	u	u--------	_	1	AuxX	_	t_896|gloss=,
+6	σὺ	σύ	p	p-s---mn-	Case=n|Gender=m|Number=s	7	SBJ	_	t_897|gloss=you
+7	εἶ	εἰμί	v	v2spia---	Mood=i|Number=s|Person=2|Tense=p|Voice=a	12	PRED	_	t_898|gloss=are
+8	ὁ	ὁ	l	l-s---mn-	Case=n|Gender=m|Number=s	9	ATR	_	t_899|gloss=the
+9	υἱὸς	υἱός	n	n-s---mn-	Case=n|Gender=m|Number=s	7	PNOM	_	t_900|gloss=Son
+10	τοῦ	ὁ	l	l-s---mg-	Case=g|Gender=m|Number=s	11	ATR	_	t_901|gloss=of-the
+11	θεοῦ	θεός	n	n-s---mg-	Case=g|Gender=m|Number=s	9	ATR	_	t_902|gloss=God
+12	,	,	u	u--------	_	1	COORD	_	t_903|gloss=,
+13	σὺ	σύ	p	p2s----n-	Case=n|Number=s|Person=2	15	SBJ	_	t_904|gloss=you
+14	βασιλεὺς	βασιλεύς	n	n-s---mn-	Case=n|Gender=m|Number=s	15	PNOM	_	t_905|gloss=King
+15	εἶ	εἰμί	v	v2spia---	Mood=i|Number=s|Person=2|Tense=p|Voice=a	12	OBJ	_	t_906|gloss=are
+16	τοῦ	ὁ	l	l-s---mg-	Case=g|Gender=m|Number=s	17	ATR	_	t_907|gloss=of-the
+17	Ἰσραήλ	ἰσραήλ	n	n-s---mg-	Case=g|Gender=m|Number=s	14	ATR	_	t_908|gloss=Israel
+18	.	.	u	u--------	_	1	AuxK	_	t_909|gloss=.
+
+# sent_id = john-62
+# text = ἀπεκρίθη Ἰησοῦς καὶ εἶπεν αὐτῷ Ὅτι εἶπόν σοι ὅτι εἶδόν σε ὑποκάτω τῆς συκῆς πιστεύεις ;
+# sentence_id = 62
+# translation_lang = en
+# prose_translation = Jesus answered and said to him, "Because I said to you that I saw you under the fig tree, do you believe?"
+1	ἀπεκρίθη	ἀποκρίνω	v	v3saip---	Mood=i|Number=s|Person=3|Tense=a|Voice=p	3	PRED	_	t_910|gloss=answered
+2	Ἰησοῦς	ἰησοῦς	n	n-s---mn-	Case=g|Gender=f|Number=s	1	OBJ	_	t_911|gloss=Jesus
+3	καὶ	καί	c	c--------	_	0	COORD	_	t_912|gloss=and
+4	εἶπεν	λέγω	v	v3saia---	Mood=i|Number=s|Person=3|Tense=a|Voice=a	3	PRED	_	t_913|gloss=said
+5	αὐτῷ	αὐτός	p	p-s---md-	Case=d|Gender=m|Number=s	4	OBJ	_	t_914|gloss=to-him
+6	Ὅτι	ὅτι	c	c--------	_	4	AuxC	_	t_915|gloss=because
+7	εἶπόν	εἶπον	v	v3paia---	Mood=i|Number=p|Person=3|Tense=a|Voice=a	6	OBJ	_	t_916|gloss=i-said
+8	σοι	σύ	p	p2s---cd-	Case=d|Gender=c|Number=s|Person=2	7	OBJ	_	t_917|gloss=to-you
+9	ὅτι	ὅτι	c	c--------	_	7	AuxC	_	t_918|gloss=that
+10	εἶδόν	εἶδον	v	v1saia---	Mood=i|Number=s|Person=1|Tense=a|Voice=a	9	OBJ	_	t_919|gloss=i-saw
+11	σε	σύ	p	p-s---ma-	Case=a|Gender=m|Number=s	15	OBJ	_	t_920|gloss=you
+12	ὑποκάτω	ὑποκάτω	r	r--------	_	15	AuxP	_	t_921|gloss=under
+13	τῆς	ὁ	l	l-s---fg-	Case=g|Gender=f|Number=s	14	ATR	_	t_922|gloss=the
+14	συκῆς	συκῆ	n	n-s---fg-	Case=g|Gender=f|Number=s	12	ADV	_	t_923|gloss=fig-tree
+15	πιστεύεις	πιστεύω	v	v2spia---	Mood=i|Number=s|Person=2|Tense=p|Voice=a	10	OBJ	_	t_924|gloss=do-you-believe
+16	;	;	u	u--------	_	3	AuxK	_	t_925|gloss=;
+
+# sent_id = john-63
+# text = μείζω τούτων ὄψῃ .
+# sentence_id = 63
+# translation_lang = en
+# prose_translation = You will see greater things than these.
+1	μείζω	μέγας	a	a-p---nac	Case=a|Degree=c|Gender=n|Number=p	3	OBJ	_	t_926|gloss=greater-things
+2	τούτων	οὗτος	p	p-p---fg-	Case=g|Gender=n|Number=p	1	ADV	_	t_927|gloss=than-these
+3	ὄψῃ	ὁράω	v	v2sfim---	Mood=i|Number=s|Person=2|Tense=f|Voice=m	0	PRED	_	t_928|gloss=you-will-see
+4	.	.	u	u--------	_	3	AuxK	_	t_929|gloss=.
+
+# sent_id = john-64
+# text = καὶ λέγει αὐτῷ Ἀμὴν ἀμὴν λέγω ὑμῖν , ὄψεσθε τὸν οὐρανὸν ἀνεῳγότα καὶ τοὺς ἀγγέλους τοῦ θεοῦ ἀναβαίνοντας καὶ καταβαίνοντας ἐπὶ τὸν υἱὸν τοῦ ἀνθρώπου .
+# sentence_id = 64
+# translation_lang = en
+# prose_translation = And he said to him, "Truly, truly, I say to you, you will see heaven opened and the angels of God ascending and descending upon the Son of Man."
+1	καὶ	καί	d	d--------	_	8	AuxY	_	t_930|gloss=and
+2	λέγει	λέγω3	v	v3spia---	Mood=i|Number=s|Person=3|Tense=p|Voice=a	8	PRED	_	t_931|gloss=he-says
+3	αὐτῷ	αὐτός	p	p-s---md-	Case=d|Gender=m|Number=s	2	OBJ	_	t_932|gloss=to-him
+4	Ἀμὴν	ἡμός	a	a-s---fa-	Case=a|Gender=f|Number=s	6	OBJ	_	t_933|gloss=truly
+5	ἀμὴν	ἡμός	a	a-s---fa-	Case=a|Gender=f|Number=s	4	ATR	_	t_934|gloss=truly
+6	λέγω	λέγω3	v	v1spia---	Mood=i|Number=s|Person=1|Tense=p|Voice=a	8	PRED	_	t_935|gloss=I-say
+7	ὑμῖν	σύ	p	p2p---cd-	Case=d|Gender=c|Number=p|Person=2	6	OBJ	_	t_936|gloss=to-you
+8	,	,	u	u--------	_	0	COORD	_	t_937|gloss=,
+9	ὄψεσθε	ὁράω	v	v2pfim---	Mood=i|Number=p|Person=2|Tense=f|Voice=m	8	PRED	_	t_938|gloss=you-will-see
+10	τὸν	ὁ	l	l-s---ma-	Case=a|Gender=m|Number=s	11	ATR	_	t_939|gloss=the
+11	οὐρανὸν	οὐρανός	n	n-s---ma-	Case=a|Gender=m|Number=s	13	OBJ	_	t_940|gloss=heaven
+12	ἀνεῳγότα	ἀνοίγνυμι	v	v-srpama-	Case=a|Gender=m|Mood=p|Number=s|Tense=r|Voice=a	13	ADV	_	t_941|gloss=opened
+13	καὶ	καί	c	c--------	_	9	COORD	_	t_942|gloss=and
+14	τοὺς	ὁ	l	l-p---ma-	Case=a|Gender=m|Number=p	15	ATR	_	t_943|gloss=the
+15	ἀγγέλους	ἄγγελος	n	n-p---ma-	Case=a|Gender=m|Number=p	13	OBJ	_	t_944|gloss=angels
+16	τοῦ	ὁ	l	l-s---mg-	Case=g|Gender=m|Number=s	17	ATR	_	t_945|gloss=the
+17	θεοῦ	θεός	n	n-s---mg-	Case=g|Gender=m|Number=s	15	ATR	_	t_946|gloss=of-God
+18	ἀναβαίνοντας	ἀναβαίνω	v	v-pppama-	Case=a|Gender=m|Mood=p|Number=p|Tense=p|Voice=a	19	ADV	_	t_947|gloss=ascending
+19	καὶ	καί	c	c--------	_	9	COORD	_	t_948|gloss=and
+20	καταβαίνοντας	καταβαίνω	v	v-pppama-	Case=a|Gender=m|Mood=p|Number=p|Tense=p|Voice=a	19	ADV	_	t_949|gloss=descending
+21	ἐπὶ	ἐπί	r	r--------	_	20	AuxP	_	t_950|gloss=upon
+22	τὸν	ὁ	l	l-s---ma-	Case=a|Gender=m|Number=s	23	ATR	_	t_951|gloss=the
+23	υἱὸν	υἱός	n	n-s---ma-	Case=a|Gender=m|Number=s	21	OBJ	_	t_952|gloss=son
+24	τοῦ	ὁ	l	l-s---mg-	Case=g|Gender=m|Number=s	25	ATR	_	t_953|gloss=the
+25	ἀνθρώπου	ἄνθρωπος	n	n-s---mg-	Case=g|Gender=m|Number=s	23	ATR	_	t_954|gloss=of-man
+26	.	.	u	u--------	_	8	AuxK	_	t_955|gloss=.
+
