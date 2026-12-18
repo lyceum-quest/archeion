@@ -76,6 +76,13 @@ kaifile = Std.kaifile([
 
 	Task("check-passages-tool", [Use("dev"), Run(["roc", "check", "scripts/passages.roc"])]),
 
+	# kai run treebank -- extract|annotate|assemble|repair|check|oga|score|export ... (scripts/treebank/main.roc; see
+	# data/treebanks/README.md): a dependency treebank of a Perseus TEI edition that OGA lacks, annotated from scratch in
+	# OGA's AGDT format by `claude -p` on this machine's Claude Code login (annotate and repair make the model calls).
+	Task("treebank", [Use("dev"), Run(["roc", "scripts/treebank/main.roc", "--"])]),
+
+	Task("check-treebank-tool", [Use("dev"), Run(["roc", "check", "scripts/treebank/main.roc"])]),
+
 	# kai run cite -- <oga-input.conllu> <model>
 	# Prints the citation preload derives from data/oga/urn_cts.xml; fails if it would be incomplete.
 	Task("cite", [Use("dev"), Run(["roc", "scripts/cite.roc"])]),
