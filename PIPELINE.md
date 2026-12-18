@@ -51,6 +51,26 @@ the work's first generation; each `apo/<first token>/output.conllu` names the mo
 apo version of the sentences from that token on. A later session needs no earlier workspace: start its text at the
 token after the work's last.
 
+### Treebanks OGA lacks
+
+Where OGA has no treebank of an edition (the Westcott-Hort Gospel of Mark), Archeion annotates one itself with
+`kai run treebank` (`scripts/treebank/`), in OGA's format, from a Perseus TEI file vendored in `data/perseus/`:
+
+```sh
+kai run treebank -- extract data/perseus/<cts-id>.xml <dir>/skeleton.conllu <dir>/refs.tsv   # OGA tokenization, t_N ids
+kai run treebank -- annotate <dir>/skeleton.conllu <dir>/refs.tsv <run> [--part K/N]          # model calls; resumes
+kai run treebank -- assemble <run> <run>/assembled.conllu                                     # tags, AuxC fix, checks
+kai run treebank -- repair <run> <run>/assembled.conllu                                       # one call per flagged sentence
+kai run treebank -- assemble <run> <run>/final.conllu
+kai run treebank -- oga <run>/final.conllu data/treebanks/<cts-id>.conllu
+kai run treebank -- export <run> data/treebanks/runs/<cts-id>                                 # costs.tsv, replies.jsonl
+```
+
+The refs go to `data/treebanks/refs/<cts-id>.tsv`, the edition's bibliographic entry to `data/treebanks/urn_cts.xml`,
+and the edition into `Citation.own_treebanks` (`scripts/Citation.roc`), which `Passages.roc` and the citations then
+follow. From there the work is started with `apo-work` like any other, with `data/treebanks/<cts-id>.conllu` as its
+input. The method, checks and scores are in [`data/treebanks/README.md`](data/treebanks/README.md).
+
 ## Lyceum Study preload
 
 The preload is every generated work as Lyceum Study loads it: `corpora.json` (version 1), `corpora/<work>.conllu`,

@@ -86,7 +86,7 @@ compare_bytes = |a, b|
 	}
 
 write_preload! = |output_dir, specs| {
-	table = Path.utf8(Citation.table_path).read_utf8!()?
+	table = Str.concat(Path.utf8(Citation.table_path).read_utf8!()?, Path.utf8(Citation.own_table_path).read_utf8!()?)
 	assets = prepare_assets!(specs, table)?
 
 	if output_dir.exists!()? {
@@ -138,7 +138,7 @@ prepare_assets! = |specs, table|
 					cited = cite!(spec.path, table)?
 					text = cited.citation.text
 					source = {
-						name: "${Citation.annotation_name} ${Citation.annotation_version}",
+						name: "${cited.citation.annotations.name} ${cited.citation.annotations.version}",
 						url: text.reader_url,
 						commit: "${text.repository}@${text.snapshot}",
 						license: text.license,

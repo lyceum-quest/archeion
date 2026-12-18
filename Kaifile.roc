@@ -84,7 +84,8 @@ kaifile = Std.kaifile([
 	Task("check-treebank-tool", [Use("dev"), Run(["roc", "check", "scripts/treebank/main.roc"])]),
 
 	# kai run cite -- <oga-input.conllu> <model>
-	# Prints the citation preload derives from data/oga/urn_cts.xml; fails if it would be incomplete.
+	# Prints the citation preload derives from data/oga/urn_cts.xml (data/treebanks/urn_cts.xml for Archeion's own
+	# treebanks); fails if it would be incomplete.
 	Task("cite", [Use("dev"), Run(["roc", "scripts/cite.roc"])]),
 
 	Task("check-cite-tool", [Use("dev"), Run(["roc", "check", "scripts/cite.roc"])]),

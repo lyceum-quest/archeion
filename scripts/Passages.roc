@@ -3,6 +3,8 @@
 # is under 12 tokens (lines of poetry: each sentence becomes a passage, labelled with its citation range) or over
 # 150 tokens (Stephanus pages, long chapters: each unit is split at its sentences, labelled unit §n). In
 # dialogues the sentences are grouped into speaker turns first (see `block_tokens`).
+import Citation
+
 Passages :: [].{
 
 	Passage : { ref : Str, label : Str, tokens : List(Str) }
@@ -11,8 +13,9 @@ Passages :: [].{
 	small_unit = 12
 	large_unit = 150
 
+	# OGA's citations, or those Archeion's own treebanks carry (data/treebanks/refs/, in the same format).
 	refs_path : Str -> Str
-	refs_path = |cts_id| "data/oga/refs/${cts_id}.tsv"
+	refs_path = |cts_id| if Citation.own_treebank(cts_id) "data/treebanks/refs/${cts_id}.tsv" else "data/oga/refs/${cts_id}.tsv"
 
 	# `t_N<TAB>1_5` rows -> (token id -> citation), plus the work's mean tokens per citation.
 	citations : Str -> { refs : Dict(Str, Str), mean : U64 }

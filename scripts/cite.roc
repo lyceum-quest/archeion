@@ -11,7 +11,7 @@ main! : List(OsStr) => Try({}, _)
 main! = |args|
 	match List.map(List.drop_first(args, 1), OsStr.display) {
 		[input, model] => {
-			table = Path.utf8(Citation.table_path).read_utf8!()?
+			table = Str.concat(Path.utf8(Citation.table_path).read_utf8!()?, Path.utf8(Citation.own_table_path).read_utf8!()?)
 			match Citation.build(table, input, model, "(not generated yet)") {
 				Ok(citation) => Stdout.line!(Citation.to_json(citation))
 				Err(problem) => {

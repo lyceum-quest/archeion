@@ -1,13 +1,27 @@
-# Builds a work's citation from its OGA input path and OGA's bibliographic table (data/oga/urn_cts.xml).
+# Builds a work's citation from its OGA input path and OGA's bibliographic table (data/oga/urn_cts.xml), or, for an
+# edition OGA lacks whose treebank Archeion annotates itself (data/treebanks/), from that folder's table in OGA's format.
 # Every field comes from the table or from the fixed rules below; nothing is typed per work.
 Citation :: [].{
 
 	Text : { urn : Str, author : Str, title : Str, labels : List(Str), edition : Str, repository : Str, repository_url : Str, snapshot : Str, license : Str, reader_url : Str, source_url : Str }
+	Annotations : { name : Str, version : Str, creator : Str, layers : Str, doi : Str, url : Str, license : Str }
 	Generated : { model : Str, prompts : Str }
-	Work : { text : Text, generated : Generated }
+	Work : { text : Text, annotations : Annotations, generated : Generated }
 
 	table_path : Str
 	table_path = "data/oga/urn_cts.xml"
+
+	# Bibliographic entries, in OGA's format, of the editions in `own_treebanks`. Callers read both tables.
+	own_table_path : Str
+	own_table_path = "data/treebanks/urn_cts.xml"
+
+	# Editions OGA has no treebank of, annotated by Archeion (scripts/treebank/, data/treebanks/README.md): the CTS id,
+	# the canonical-greekLit commit its text was taken at, the annotation's date (its version) and model.
+	own_treebanks : List({ id : Str, commit : Str, version : Str, model : Str })
+	own_treebanks = [{ id: "tlg0031.tlg002.perseus-grc2", commit: "2c4cd8a912023aa9eff69a3e7dc12d5e6453d04b", version: "2026-12-18", model: "claude-sonnet-5" }]
+
+	own_treebank : Str -> Bool
+	own_treebank = |id| List.any(own_treebanks, |t| t.id == id)
 
 	annotation_name = "Opera Graeca Adnotata"
 	annotation_version = "v0.2.0"
@@ -16,6 +30,21 @@ Citation :: [].{
 	annotation_doi = "10.5281/zenodo.14206061"
 	generated_layers = "prose and literal translations and contextual glosses"
 	license = "CC BY-SA 4.0"
+
+	annotations_for : Str -> Annotations
+	annotations_for = |id|
+		match List.find_first(own_treebanks, |t| t.id == id) {
+			Ok(own) => {
+				name: "Archeion treebank",
+				version: own.version,
+				creator: "Lyceum (Archeion), annotated by ${own.model} in the AGDT conventions of Opera Graeca Adnotata",
+				layers: annotation_layers,
+				doi: "",
+				url: "https://github.com/lyceum-quest/archeion/tree/master/data/treebanks",
+				license,
+			}
+			Err(_) => { name: annotation_name, version: annotation_version, creator: annotation_creator, layers: annotation_layers, doi: annotation_doi, url: "https://doi.org/${annotation_doi}", license }
+		}
 
 	# `tlg0031.tlg003.perseus-grc2.tok01_sentence-seg01_annotated_lemma.conllu` -> `tlg0031.tlg003.perseus-grc2`
 	cts_id : Str -> Try(Str, [NoCtsId(Str), ..])
@@ -34,7 +63,14 @@ Citation :: [].{
 
 	# The original repositories as OGA v0.2.0 bundles them (original_Greek_files/README.md), pinned to its snapshot tags.
 	repository_for : Str -> Try({ repository : Str, snapshot : Str }, [NoSourceRepository(Str), ..])
+	# Archeion's own treebanks name the canonical-greekLit commit their text was taken at instead.
 	repository_for = |id|
+		match List.find_first(own_treebanks, |t| t.id == id) {
+			Ok(own) => Ok({ repository: "PerseusDL/canonical-greekLit", snapshot: own.commit })
+			Err(_) => oga_repository_for(id)
+		}
+
+	oga_repository_for = |id|
 		if Str.contains(id, ".perseus-grc") {
 			Ok({ repository: "PerseusDL/canonical-greekLit", snapshot: "0.0.11376425141" })
 		} else if Str.contains(id, ".1st1K-grc") {
@@ -60,7 +96,7 @@ Citation :: [].{
 			labels,
 			edition: required(id, "printed_edition", field(entry, "printed_edition"))?,
 			repository: source.repository,
-			repository_url: "https://github.com/${source.repository}/releases/tag/${source.snapshot}",
+			repository_url: if own_treebank(id) "https://github.com/${source.repository}/tree/${source.snapshot}" else "https://github.com/${source.repository}/releases/tag/${source.snapshot}",
 			snapshot: source.snapshot,
 			license,
 			reader_url: "https://scaife.perseus.org/reader/urn:cts:greekLit:${id}/",
@@ -68,7 +104,7 @@ Citation :: [].{
 		}
 		_ = required(id, "model", model)?
 		_ = required(id, "prompts", prompts)?
-		Ok({ text, generated: { model, prompts } })
+		Ok({ text, annotations: annotations_for(id), generated: { model, prompts } })
 	}
 
 	entry_for = |table, id|
@@ -99,7 +135,8 @@ Citation :: [].{
 		text = citation.text
 		labels = Str.join_with(List.map(text.labels, json_string), ",")
 		text_json = "{\"urn\":${json_string(text.urn)},\"author\":${json_string(text.author)},\"title\":${json_string(text.title)},\"titleLabels\":[${labels}],\"edition\":${json_string(text.edition)},\"repository\":${json_string(text.repository)},\"repositoryUrl\":${json_string(text.repository_url)},\"snapshot\":${json_string(text.snapshot)},\"license\":${json_string(text.license)},\"readerUrl\":${json_string(text.reader_url)},\"sourceUrl\":${json_string(text.source_url)}}"
-		annotations_json = "{\"name\":${json_string(annotation_name)},\"version\":${json_string(annotation_version)},\"creator\":${json_string(annotation_creator)},\"layers\":${json_string(annotation_layers)},\"doi\":${json_string(annotation_doi)},\"url\":${json_string("https://doi.org/${annotation_doi}")},\"license\":${json_string(license)}}"
+		a = citation.annotations
+		annotations_json = "{\"name\":${json_string(a.name)},\"version\":${json_string(a.version)},\"creator\":${json_string(a.creator)},\"layers\":${json_string(a.layers)},\"doi\":${json_string(a.doi)},\"url\":${json_string(a.url)},\"license\":${json_string(a.license)}}"
 		generated_json = "{\"name\":\"Aristos\",\"layers\":${json_string(generated_layers)},\"model\":${json_string(citation.generated.model)},\"prompts\":${json_string(citation.generated.prompts)},\"license\":${json_string(license)}}"
 		"{\"text\":${text_json},\"annotations\":${annotations_json},\"generated\":${generated_json}}"
 	}
