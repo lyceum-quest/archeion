@@ -1,0 +1,1604 @@
+# text = ΚΑΙ ἐγένετο λόγος Κυρίου πρὸς Ἰωνᾶν τὸν τοῦ Ἀμαθεὶ λέγων , ʼἈνάστηθι καὶ πορεύθητι εἰς Νινευὴ τὴν πόλιν τὴν μεγάλην καὶ κήρυξον ἐν αὐτῇ , ὅτι ἀνέβη ἡ κραυγὴ τῆς κακίας αὐτῆς πρὸς μέ .
+# sentence_id = 1
+# translation_lang = en
+# prose_translation = And the word of the Lord came to Jonah son of Amittai, saying, "Arise and go to Nineveh, the great city, and preach in it, for the cry of its wickedness has come up to me."
+1	ΚΑΙ	καί	d	d--------	_	2	AuxY	_	t_1|gloss=and
+2	ἐγένετο	γίγνομαι	v	v3saim---	Mood=i|Number=s|Person=3|Tense=a|Voice=m	0	PRED	_	t_2|gloss=came-to-be
+3	λόγος	λόγος	n	n-s---mn-	Case=n|Gender=m|Number=s	2	SBJ	_	t_3|gloss=word
+4	Κυρίου	κύριος	n	n-s---mg-	Case=g|Gender=m|Number=s	3	ATR	_	t_4|gloss=of-the-Lord
+5	πρὸς	πρός	r	r--------	_	2	AuxP	_	t_5|gloss=to
+6	Ἰωνᾶν	νωέας	n	n-s---ma-	Case=a|Gender=m|Number=s	5	ADV	_	t_6|gloss=Jonah
+7	τὸν	ὁ	l	l-s---ma-	Case=a|Gender=m|Number=s	6	ATR	_	t_7|gloss=the
+8	τοῦ	ὁ	l	l-s---mg-	Case=g|Gender=m|Number=s	9	ATR	_	t_8|gloss=the
+9	Ἀμαθεὶ	ἀμαθεί	n	n-s---md-	Case=d|Gender=m|Number=s	6	ATR	_	t_9|gloss=son-of-Amittai
+10	λέγων	λέγω3	v	v-sppamn-	Case=n|Gender=m|Mood=p|Number=s|Tense=p|Voice=a	2	ADV	_	t_10|gloss=saying
+11	,	,	u	u--------	_	2	AuxX	_	t_11|gloss=,
+12	ʼἈνάστηθι	ἀνίστημι	v	v2samp---	Mood=m|Number=s|Person=2|Tense=a|Voice=p	21	OBJ	_	t_12|gloss=arise
+13	καὶ	καί	c	c--------	_	21	AuxY	_	t_13|gloss=and
+14	πορεύθητι	πορεύω	v	v2samp---	Mood=m|Number=s|Person=2|Tense=a|Voice=p	21	OBJ	_	t_14|gloss=go
+15	εἰς	εἰς	r	r--------	_	14	AuxP	_	t_15|gloss=to
+16	Νινευὴ	νινευή	n	n-s---fa-	Case=a|Gender=f|Number=s	15	OBJ	_	t_16|gloss=Nineveh
+17	τὴν	ὁ	l	l-s---fa-	Case=a|Gender=f|Number=s	18	ATR	_	t_17|gloss=the
+18	πόλιν	πόλις	n	n-s---fa-	Case=a|Gender=f|Number=s	16	ATR	_	t_18|gloss=city
+19	τὴν	ὁ	l	l-s---fa-	Case=a|Gender=f|Number=s	18	ATR	_	t_19|gloss=the
+20	μεγάλην	μέγας	a	a-s---fa-	Case=a|Gender=f|Number=s	18	ATR	_	t_20|gloss=great
+21	καὶ	καί	c	c--------	_	10	COORD	_	t_21|gloss=and
+22	κήρυξον	κηρύσσω	v	v2sama---	Mood=m|Number=s|Person=2|Tense=a|Voice=a	21	OBJ	_	t_22|gloss=preach
+23	ἐν	ἐν	r	r--------	_	22	AuxP	_	t_23|gloss=in
+24	αὐτῇ	αὐτός	p	p-s---fd-	Case=d|Gender=f|Number=s	23	ADV	_	t_24|gloss=it
+25	,	,	u	u--------	_	2	AuxX	_	t_25|gloss=,
+26	ὅτι	ὅτι	c	c--------	_	10	AuxC	_	t_26|gloss=because
+27	ἀνέβη	ἀναβαίνω	v	v3saia---	Mood=i|Number=s|Person=3|Tense=a|Voice=a	26	OBJ	_	t_27|gloss=has-come-up
+28	ἡ	ὁ	l	l-s---fn-	Case=n|Gender=f|Number=s	29	ATR	_	t_28|gloss=the
+29	κραυγὴ	κραυγή	n	n-s---fn-	Case=n|Gender=f|Number=s	27	SBJ	_	t_29|gloss=cry
+30	τῆς	ὁ	l	l-s---fg-	Case=g|Gender=f|Number=s	31	ATR	_	t_30|gloss=of-the
+31	κακίας	κακία	n	n-s---fg-	Case=g|Gender=f|Number=s	29	ATR	_	t_31|gloss=wickedness
+32	αὐτῆς	αὐτός	p	p-s---fg-	Case=g|Gender=f|Number=s	31	ATR	_	t_32|gloss=of-it
+33	πρὸς	πρός	r	r--------	_	27	AuxP	_	t_33|gloss=to
+34	μέ	ἐγώ	p	p1s---ma-	Case=a|Gender=m|Number=s|Person=1	33	OBJ	_	t_34|gloss=me
+35	.	.	u	u--------	_	2	AuxK	_	t_35|gloss=.
+
+
+# text = καὶ ἀνέστη Ἰωνᾶς τοῦ φυγεῖν εἰς Θαρσεὶς ἐκ προσώπου Κυρίου , καὶ κατέβη εἰς Ἰόππην ·
+# sentence_id = 2
+# translation_lang = en
+# prose_translation = And Jonah rose up to flee to Tarshish from the presence of the Lord, and he went down to Joppa;
+1	καὶ	καί	d	d--------	_	12	AuxY	_	t_36|gloss=and
+2	ἀνέστη	ἀνίστημι	v	v3saia---	Mood=i|Number=s|Person=3|Tense=a|Voice=a	12	PRED	_	t_37|gloss=rose-up
+3	Ἰωνᾶς	ἰωνᾶς	n	n-s---mn-	Case=n|Gender=m|Number=s	2	SBJ	_	t_38|gloss=Jonah
+4	τοῦ	ὁ	l	l-s---ng-	Case=g|Gender=n|Number=s	5	ATR	_	t_39|gloss=the
+5	φυγεῖν	φεύγω	v	v--ana---	Mood=n|Tense=a|Voice=a	2	OBJ	_	t_40|gloss=to-flee
+6	εἰς	εἰς	r	r--------	_	5	AuxP	_	t_41|gloss=to
+7	Θαρσεὶς	θαρσέω	n	n-p---fa-	Case=a|Gender=f|Number=p	6	OBJ	_	t_42|gloss=Tarshish
+8	ἐκ	ἐκ	r	r--------	_	2	AuxP	_	t_43|gloss=from
+9	προσώπου	πρόσωπον	n	n-s---ng-	Case=g|Gender=n|Number=s	8	ADV	_	t_44|gloss=presence
+10	Κυρίου	κύριος	n	n-s---ng-	Case=g|Gender=m|Number=s	9	ATR	_	t_45|gloss=of-the-Lord
+11	,	,	u	u--------	_	0	AuxX	_	t_46|gloss=,
+12	καὶ	καί	c	c--------	_	11	COORD	_	t_47|gloss=and
+13	κατέβη	καταβαίνω	v	v3saia---	Mood=i|Number=s|Person=3|Tense=a|Voice=a	12	PRED	_	t_48|gloss=went-down
+14	εἰς	εἰς	r	r--------	_	13	AuxP	_	t_49|gloss=to
+15	Ἰόππην	ἰόππη	n	n-s---fa-	Case=a|Gender=f|Number=s	14	OBJ	_	t_50|gloss=Joppa
+16	·	·	u	u--------	_	11	AuxK	_	t_51|gloss=;
+
+
+# text = καὶ εὗρεν πλοῖον βαδίζον εἰς Θαρσείς , καὶ ἔδωκεν τὸ ναῦλον αὐτοῦ καὶ ἐνέβη εἰς αὐτὸ τοῦ πλεῦσαι μετʼ αὐτῶν εἰς Θαρσεὶς ἐκ προσώπου Κυρίου .
+# sentence_id = 3
+# translation_lang = en
+# prose_translation = And he found a ship going to Tarshish, and he paid its fare, and he went aboard it to sail with them to Tarshish, away from the presence of the Lord.
+1	καὶ	καί	d	d--------	_	13	AuxY	_	t_52|gloss=and
+2	εὗρεν	εὑρίσκω	v	v3saia---	Mood=i|Number=s|Person=3|Tense=a|Voice=a	13	PRED	_	t_53|gloss=found
+3	πλοῖον	πλοῖον	n	n-s---na-	Case=a|Gender=n|Number=s	2	OBJ	_	t_54|gloss=ship
+4	βαδίζον	βαδίζω	v	v-sppana-	Case=a|Gender=n|Mood=p|Number=s|Tense=p|Voice=a	3	ATR	_	t_55|gloss=going
+5	εἰς	εἰς	r	r--------	_	4	AuxP	_	t_56|gloss=to
+6	Θαρσείς	θαρσέω	n	n-p---ma-	Case=a|Gender=m|Number=p	5	OBJ	_	t_57|gloss=Tarshish
+7	,	,	u	u--------	_	0	AuxX	_	t_58|gloss=,
+8	καὶ	καί	d	d--------	_	13	AuxY	_	t_59|gloss=and
+9	ἔδωκεν	δίδωμι	v	v3saia---	Mood=i|Number=s|Person=3|Tense=a|Voice=a	13	PRED	_	t_60|gloss=paid
+10	τὸ	ὁ	l	l-s---na-	Case=a|Gender=n|Number=s	11	ATR	_	t_61|gloss=the
+11	ναῦλον	ναῦλος	n	n-s---na-	Case=a|Gender=n|Number=s	9	OBJ	_	t_62|gloss=fare
+12	αὐτοῦ	αὐτός	p	p-s---mg-	Case=g|Gender=m|Number=s	11	ATR	_	t_63|gloss=its
+13	καὶ	καί	c	c--------	_	7	COORD	_	t_64|gloss=and
+14	ἐνέβη	ἐμβαίνω	v	v3saia---	Mood=i|Number=s|Person=3|Tense=a|Voice=a	13	PRED	_	t_65|gloss=went-aboard
+15	εἰς	εἰς	r	r--------	_	14	AuxP	_	t_66|gloss=into
+16	αὐτὸ	αὐτός	p	p-s---na-	Case=a|Gender=n|Number=s	15	OBJ	_	t_67|gloss=it
+17	τοῦ	ὁ	l	l-s---ng-	Case=g|Gender=n|Number=s	18	ATR	_	t_68|gloss=of-the
+18	πλεῦσαι	πλέω	v	v--ana---	Mood=n|Tense=a|Voice=a	16	ATR	_	t_69|gloss=sailing
+19	μετʼ	μετά	r	r--------	_	18	AuxP	_	t_70|gloss=with
+20	αὐτῶν	αὐτός	p	p-p---mg-	Case=g|Gender=m|Number=p	19	ADV	_	t_71|gloss=them
+21	εἰς	εἰς	r	r--------	_	18	AuxP	_	t_72|gloss=to
+22	Θαρσεὶς	θαρσέω	n	n-p---fa-	Case=a|Number=s	21	OBJ	_	t_73|gloss=Tarshish
+23	ἐκ	ἐκ	r	r--------	_	18	AuxP	_	t_74|gloss=from
+24	προσώπου	πρόσωπον	n	n-s---ng-	Case=g|Gender=n|Number=s	23	ADV	_	t_75|gloss=presence
+25	Κυρίου	κύριος	n	n-s---ng-	Case=g|Gender=m|Number=s	24	ATR	_	t_76|gloss=of-the-Lord
+26	.	.	u	u--------	_	7	AuxK	_	t_77|gloss=.
+
+
+# text = Καὶ Κύριος ἐξήγειρεν πνεῦμα ἐπὶ τὴν θάλασσαν , καὶ ἐγένετο κλύδων μέγας ἐν τῇ θαλάσσῃ , καὶ τὸ πλοῖον ἐκινδύνευεν συντριβῆναι .
+# sentence_id = 4
+# translation_lang = en
+# prose_translation = And the Lord raised up a wind upon the sea, and a great storm arose in the sea, and the ship was in danger of being broken up.
+1	Καὶ	καί	c	c--------	_	0	COORD	_	t_78|gloss=and
+2	Κύριος	κύριος	n	n-s---mn-	Case=n|Gender=m|Number=s	3	SBJ	_	t_79|gloss=Lord
+3	ἐξήγειρεν	ἐπεγείρω	v	v3saia---	Mood=i|Number=s|Person=3|Tense=a|Voice=a	17	PRED	_	t_80|gloss=raised-up
+4	πνεῦμα	πνεῦμα	n	n-s---na-	Case=a|Gender=n|Number=s	3	OBJ	_	t_81|gloss=wind
+5	ἐπὶ	ἐπί	r	r--------	_	3	AuxP	_	t_82|gloss=upon
+6	τὴν	ὁ	l	l-s---fa-	Case=a|Gender=f|Number=s	7	ATR	_	t_83|gloss=the
+7	θάλασσαν	θάλασσα	n	n-s---fa-	Case=a|Gender=f|Number=s	5	OBJ	_	t_84|gloss=sea
+8	,	,	u	u--------	_	3	AuxX	_	t_85|gloss=,
+9	καὶ	καί	c	c--------	_	17	AuxY	_	t_86|gloss=and
+10	ἐγένετο	γίγνομαι	v	v3saim---	Mood=i|Number=s|Person=3|Tense=a|Voice=m	17	PRED	_	t_87|gloss=arose
+11	κλύδων	κλύδων	n	n-s---mn-	Case=n|Gender=m|Number=s	10	SBJ	_	t_88|gloss=storm
+12	μέγας	μέγας	a	a-s---mn-	Case=n|Gender=m|Number=s	11	ATR	_	t_89|gloss=great
+13	ἐν	ἐν	r	r--------	_	10	AuxP	_	t_90|gloss=in
+14	τῇ	ὁ	l	l-s---fd-	Case=d|Gender=f|Number=s	15	ATR	_	t_91|gloss=the
+15	θαλάσσῃ	θάλασσα	n	n-s---fd-	Case=d|Gender=f|Number=s	13	ADV	_	t_92|gloss=sea
+16	,	,	u	u--------	_	11	AuxX	_	t_93|gloss=,
+17	καὶ	καί	c	c--------	_	1	COORD	_	t_94|gloss=and
+18	τὸ	ὁ	l	l-s---nn-	Case=n|Gender=n|Number=s	19	ATR	_	t_95|gloss=the
+19	πλοῖον	πλοῖον	n	n-s---nn-	Case=n|Gender=n|Number=s	20	SBJ	_	t_96|gloss=ship
+20	ἐκινδύνευεν	κινδυνεύω	v	v3siia---	Mood=i|Number=s|Person=3|Tense=i|Voice=a	17	PRED	_	t_97|gloss=was-in-danger
+21	συντριβῆναι	συντρίβω	v	v--anp---	Mood=n|Tense=a|Voice=p	20	OBJ	_	t_98|gloss=to-be-broken-up
+22	.	.	u	u--------	_	1	AuxK	_	t_99|gloss=.
+
+
+# text = καὶ ἐφοβήθησαν οἱ ναυτικοὶ καὶ ἀνεβόησαν ἕκαστος πρὸς τὸν θεὸν αὐτοῦ , καὶ ἐκβολὴν ἐποιήσαντο τῶν σκευῶν τῶν ἐν τῷ πλοίῳ εἰς τὴν θάλασσαν , τοῦ κουφισθῆναι ἀπʼ αὐτῶν ·
+# sentence_id = 5
+# translation_lang = en
+# prose_translation = And the sailors were afraid, and they cried out, each to his own god, and they threw the ship's tackle into the sea, to lighten it of them.
+1	καὶ	καί	d	d--------	_	13	AuxY	_	t_100|gloss=and
+2	ἐφοβήθησαν	φοβέω	v	v3paip---	Mood=i|Number=p|Person=3|Tense=a|Voice=p	13	PRED	_	t_101|gloss=were-afraid
+3	οἱ	ὁ	l	l-p---mn-	Case=n|Gender=m|Number=p	4	ATR	_	t_102|gloss=the
+4	ναυτικοὶ	ναυτικός	a	a-p---mn-	Case=n|Gender=m|Number=p	2	SBJ	_	t_103|gloss=sailors
+5	καὶ	καί	d	d--------	_	13	AuxY	_	t_104|gloss=and
+6	ἀνεβόησαν	ἀναβοάω	v	v3paia---	Mood=i|Number=p|Person=3|Tense=a|Voice=a	13	PRED	_	t_105|gloss=cried-out
+7	ἕκαστος	ἕκαστος	a	a-s---mn-	Case=n|Gender=m|Number=s	6	AtvV	_	t_106|gloss=each
+8	πρὸς	πρός	r	r--------	_	6	AuxP	_	t_107|gloss=to
+9	τὸν	ὁ	l	l-s---ma-	Case=a|Gender=m|Number=s	10	ATR	_	t_108|gloss=the
+10	θεὸν	θεός	n	n-s---ma-	Case=a|Gender=m|Number=s	8	OBJ	_	t_109|gloss=god
+11	αὐτοῦ	αὐτός	p	p-s---mg-	Case=g|Gender=m|Number=s	10	ATR	_	t_110|gloss=his
+12	,	,	u	u--------	_	0	AuxX	_	t_111|gloss=,
+13	καὶ	καί	c	c--------	_	12	COORD	_	t_112|gloss=and
+14	ἐκβολὴν	ἐκβολή	n	n-s---fa-	Case=a|Gender=f|Number=s	15	OBJ	_	t_113|gloss=throwing-overboard
+15	ἐποιήσαντο	ποιέω	v	v3paim---	Mood=i|Number=p|Person=3|Tense=a|Voice=m	13	PRED	_	t_114|gloss=made
+16	τῶν	ὁ	l	l-p---ng-	Case=g|Gender=n|Number=p	17	ATR	_	t_115|gloss=the
+17	σκευῶν	σκεῦος	n	n-p---ng-	Case=g|Gender=n|Number=p	14	ATR	_	t_116|gloss=gear
+18	τῶν	ὁ	l	l-p---ng-	Case=g|Gender=n|Number=p	17	ATR	_	t_117|gloss=the
+19	ἐν	ἐν	r	r--------	_	17	AuxP	_	t_118|gloss=in
+20	τῷ	ὁ	l	l-s---nd-	Case=d|Gender=n|Number=s	21	ATR	_	t_119|gloss=the
+21	πλοίῳ	πλοῖον	n	n-s---nd-	Case=d|Gender=n|Number=s	19	ATR	_	t_120|gloss=ship
+22	εἰς	εἰς	r	r--------	_	15	AuxP	_	t_121|gloss=into
+23	τὴν	ὁ	l	l-s---fa-	Case=a|Gender=f|Number=s	24	ATR	_	t_122|gloss=the
+24	θάλασσαν	θάλασσα	n	n-s---fa-	Case=a|Gender=f|Number=s	22	ADV	_	t_123|gloss=sea
+25	,	,	u	u--------	_	12	AuxX	_	t_124|gloss=,
+26	τοῦ	ὁ	l	l-s---ng-	Case=g|Gender=n|Number=s	27	ATR	_	t_125|gloss=the
+27	κουφισθῆναι	κουφίζω	v	v--anp---	Mood=n|Tense=a|Voice=p	17	ATR	_	t_126|gloss=to-be-lightened
+28	ἀπʼ	ἀπό	r	r--------	_	27	AuxP	_	t_127|gloss=from
+29	αὐτῶν	αὐτός	p	p-p---mg-	Case=g|Gender=m|Number=p	28	OBJ	_	t_128|gloss=them
+30	·	·	u	u--------	_	12	AuxK	_	t_129|gloss=·
+
+
+# text = Ἰωνᾶς δὲ κατέβη εἰς τὴν κοίλην τοῦ πλοίου , καὶ ἐκάθευδεν καὶ ἔρεγχεν .
+# sentence_id = 6
+# translation_lang = en
+# prose_translation = But Jonah had gone down into the hold of the ship, and he was sleeping and snoring.
+1	Ἰωνᾶς	ἰωνᾶς	n	n-s---mn-	Case=n|Gender=m|Number=s	3	SBJ	_	t_130|gloss=Jonah
+2	δὲ	δέ	d	d--------	_	10	AuxY	_	t_131|gloss=but
+3	κατέβη	καταβαίνω	v	v3saia---	Mood=i|Number=s|Person=3|Tense=a|Voice=a	10	PRED	_	t_132|gloss=had-gone-down
+4	εἰς	εἰς	r	r--------	_	3	AuxP	_	t_133|gloss=into
+5	τὴν	ὁ	l	l-s---fa-	Case=a|Gender=f|Number=s	6	ATR	_	t_134|gloss=the
+6	κοίλην	κοῖλος	a	a-s---fa-	Case=a|Gender=f|Number=s	4	OBJ	_	t_135|gloss=hold
+7	τοῦ	ὁ	l	l-s---ng-	Case=g|Gender=n|Number=s	8	ATR	_	t_136|gloss=the
+8	πλοίου	πλοῖον	n	n-s---ng-	Case=g|Gender=n|Number=s	6	ATR	_	t_137|gloss=ship
+9	,	,	u	u--------	_	0	AuxX	_	t_138|gloss=,
+10	καὶ	καί	d	d--------	_	9	COORD	_	t_139|gloss=and
+11	ἐκάθευδεν	καθεύδω	v	v3siia---	Mood=i|Number=s|Person=3|Tense=i|Voice=a	12	PRED	_	t_140|gloss=he-was-sleeping
+12	καὶ	καί	c	c--------	_	10	COORD	_	t_141|gloss=and
+13	ἔρεγχεν	ῥέζω	v	v3siia---	Mood=i|Number=s|Person=3|Tense=i|Voice=a	12	PRED	_	t_142|gloss=was-snoring
+14	.	.	u	u--------	_	9	AuxK	_	t_143|gloss=.
+
+
+# text = καὶ προσῆλθεν πρὸς αὐτὸν ὁ πρωρεὺς καὶ εἶπεν αὐτῷ Τί σὺ ῥέγχεις ;
+# sentence_id = 7
+# translation_lang = en
+# prose_translation = And the captain approached him and said to him, "Why are you snoring?"
+1	καὶ	καί	d	d--------	_	7	AuxY	_	t_144|gloss=and
+2	προσῆλθεν	προσέρχομαι	v	v3saia---	Mood=i|Number=s|Person=3|Tense=a|Voice=a	7	PRED	_	t_145|gloss=approached
+3	πρὸς	πρός	r	r--------	_	2	AuxP	_	t_146|gloss=to
+4	αὐτὸν	αὐτός	p	p-s---ma-	Case=a|Gender=m|Number=s	3	OBJ	_	t_147|gloss=him
+5	ὁ	ὁ	l	l-s---mn-	Case=n|Gender=m|Number=s	6	ATR	_	t_148|gloss=the
+6	πρωρεὺς	πρωρεύς	n	n-s---mn-	Case=n|Gender=m|Number=s	2	SBJ	_	t_149|gloss=captain
+7	καὶ	καί	c	c--------	_	0	COORD	_	t_150|gloss=and
+8	εἶπεν	λέγω	v	v3saia---	Mood=i|Number=s|Person=3|Tense=a|Voice=a	7	PRED	_	t_151|gloss=said
+9	αὐτῷ	αὐτός	p	p-s---md-	Case=d|Gender=m|Number=s	8	OBJ	_	t_152|gloss=to-him
+10	Τί	τίς	u	u--------	_	7	AuxX	_	t_153|gloss=why
+11	σὺ	σύ	p	p2s---cn-	Case=n|Gender=c|Number=s|Person=2	12	SBJ	_	t_154|gloss=you
+12	ῥέγχεις	ῥέγχω	v	v2spia---	Mood=i|Number=s|Person=2|Tense=p|Voice=a	8	OBJ	_	t_155|gloss=are-snoring
+13	;	;	u	u--------	_	7	AuxK	_	t_156|gloss=?
+
+
+# text = ἀνάστα καὶ ἐπικαλοῦ τὸν θεόν σου , ὅπως διασώσῃ ὁ θεὸς ἡμᾶς καὶ μὴ ἀπολώμεθα .
+# sentence_id = 8
+# translation_lang = en
+# prose_translation = "Rise up and call upon your God, so that God may save us and we may not perish."
+1	ἀνάστα	ἀνίστημι	v	v2spma---	Mood=m|Number=s|Person=2|Tense=p|Voice=a	2	PRED	_	t_157|gloss=rise-up
+2	καὶ	καί	c	c--------	_	0	COORD	_	t_158|gloss=and
+3	ἐπικαλοῦ	ἐπικαλέω	v	v2spme---	Mood=m|Number=s|Person=2|Tense=p|Voice=e	2	PRED	_	t_159|gloss=call-upon
+4	τὸν	ὁ	l	l-s---ma-	Case=a|Gender=m|Number=s	5	ATR	_	t_160|gloss=the
+5	θεόν	θεός	n	n-s---ma-	Case=a|Gender=m|Number=s	3	OBJ	_	t_161|gloss=God
+6	σου	σύ	p	p2s---cg-	Case=g|Gender=c|Number=s|Person=2	5	ATR	_	t_162|gloss=your
+7	,	,	u	u--------	_	2	AuxX	_	t_163|gloss=,
+8	ὅπως	ὅπως	c	c--------	_	3	AuxC	_	t_164|gloss=so-that
+9	διασώσῃ	διασῴζω	v	v3sasa---	Mood=s|Number=s|Person=3|Tense=a|Voice=a	13	ADV	_	t_165|gloss=may-save
+10	ὁ	ὁ	l	l-s---mn-	Case=n|Gender=m|Number=s	11	ATR	_	t_166|gloss=the
+11	θεὸς	θεός	n	n-s---mn-	Case=n|Gender=m|Number=s	9	SBJ	_	t_167|gloss=God
+12	ἡμᾶς	ἐγώ	p	p1p---ca-	Case=a|Gender=c|Number=p|Person=1	9	OBJ	_	t_168|gloss=us
+13	καὶ	καί	c	c--------	_	8	COORD	_	t_169|gloss=and
+14	μὴ	μή	d	d--------	_	15	AuxZ	_	t_170|gloss=not
+15	ἀπολώμεθα	ἀπόλλυμι	v	v1pase---	Mood=s|Number=p|Person=1|Tense=a|Voice=e	13	ADV	_	t_171|gloss=we-may-perish
+16	.	.	u	u--------	_	2	AuxK	_	t_172|gloss=.
+
+
+# text = καὶ εἶπευ ἕκαστος πρὸς τὸν πλησίον αὐτοῦ Δεῦτε βάλωμεν κλήρους καὶ ἐπιγνῶμεν τίνος ἕνεκεν ἡ κακία αὕτη ἐστὶν ἐν ἡμῖν .
+# sentence_id = 9
+# translation_lang = en
+# prose_translation = And they said each one to his neighbor, "Come, let us cast lots and let us find out on whose account this evil is upon us."
+1	καὶ	καί	d	d--------	_	2	AuxY	_	t_173|gloss=and
+2	εἶπευ	εἶπον	v	v2spme---	Mood=m|Number=s|Person=2|Tense=p|Voice=e	11	PRED	_	t_174|gloss=said
+3	ἕκαστος	ἕκαστος	a	a-s---mn-	Case=n|Gender=m|Number=s	2	AtvV	_	t_175|gloss=each
+4	πρὸς	πρός	r	r--------	_	2	AuxP	_	t_176|gloss=to
+5	τὸν	ὁ	l	l-s---ma-	Case=a|Gender=m|Number=s	6	ATR	_	t_177|gloss=the
+6	πλησίον	πλησίος	d	d--------	Case=a|Gender=m|Number=s	4	OBJ	_	t_178|gloss=neighbor
+7	αὐτοῦ	αὐτός	p	p-s---mg-	Case=g|Gender=m|Number=s	6	ATR	_	t_179|gloss=his
+8	Δεῦτε	δεῦτε	d	d--------	_	11	AuxY	_	t_180|gloss=come
+9	βάλωμεν	βάλλω	v	v1pasa---	Mood=s|Number=p|Person=1|Tense=a|Voice=a	11	PRED	_	t_181|gloss=let-us-cast
+10	κλήρους	κλῆρος	n	n-p---ma-	Case=a|Gender=m|Number=p	9	OBJ	_	t_182|gloss=lots
+11	καὶ	καί	c	c--------	_	0	COORD	_	t_183|gloss=and
+12	ἐπιγνῶμεν	ἐπιγιγνώσκω	v	v1pasa---	Mood=s|Number=p|Person=1|Tense=a|Voice=a	11	PRED	_	t_184|gloss=let-us-find-out
+13	τίνος	τις	p	p-s---ng-	Case=g|Gender=n|Number=s	14	ADV	_	t_185|gloss=whose
+14	ἕνεκεν	ἕνεκα	r	r--------	_	18	AuxP	_	t_186|gloss=on-account-of
+15	ἡ	ὁ	l	l-s---fn-	Case=n|Gender=f|Number=s	16	ATR	_	t_187|gloss=the
+16	κακία	κακία	n	n-s---fn-	Case=n|Gender=f|Number=s	18	SBJ	_	t_188|gloss=evil
+17	αὕτη	οὗτος	p	p-s---fn-	Case=n|Gender=f|Number=s	16	ATR	_	t_189|gloss=this
+18	ἐστὶν	εἰμί	v	v3spia---	Mood=i|Number=s|Person=3|Tense=p|Voice=a	12	OBJ	_	t_190|gloss=is
+19	ἐν	ἐν	r	r--------	_	18	AuxP	_	t_191|gloss=upon
+20	ἡμῖν	ἐγώ	p	p1p---cd-	Case=d|Gender=c|Number=p|Person=1	19	PNOM	_	t_192|gloss=us
+21	.	.	u	u--------	_	11	AuxK	_	t_193|gloss=.
+
+
+# text = καὶ ἔβαλον κλήρους .
+# sentence_id = 10
+# translation_lang = en
+# prose_translation = And they cast lots.
+1	καὶ	καί	d	d--------	_	2	AuxY	_	t_194|gloss=and
+2	ἔβαλον	βάλλω	v	v3paia---	Mood=i|Number=p|Person=3|Tense=a|Voice=a	0	PRED	_	t_195|gloss=cast
+3	κλήρους	κλῆρος	n	n-p---ma-	Case=a|Gender=m|Number=p	2	OBJ	_	t_196|gloss=lots
+4	.	.	u	u--------	_	2	AuxK	_	t_197|gloss=.
+
+
+# text = καὶ ἔπεσεν ὁ κλῆρος ἐπὶ Ἰωνᾶν .
+# sentence_id = 11
+# translation_lang = en
+# prose_translation = And the lot fell upon Jonah.
+1	καὶ	καί	d	d--------	_	2	AuxY	_	t_198|gloss=and
+2	ἔπεσεν	πίπτω	v	v3saia---	Mood=i|Number=s|Person=3|Tense=a|Voice=a	0	PRED	_	t_199|gloss=fell
+3	ὁ	ὁ	l	l-s---mn-	Case=n|Gender=m|Number=s	4	ATR	_	t_200|gloss=the
+4	κλῆρος	κλῆρος	n	n-s---mn-	Case=n|Gender=m|Number=s	2	SBJ	_	t_201|gloss=lot
+5	ἐπὶ	ἐπί	r	r--------	_	2	AuxP	_	t_202|gloss=upon
+6	Ἰωνᾶν	νωέας	n	n-s---fa-	Case=a|Gender=f|Number=s	5	OBJ	_	t_203|gloss=Jonah
+7	.	.	u	u--------	_	2	AuxK	_	t_204|gloss=.
+
+
+# text = καὶ εἶπον πρὸς αὐτόν Ἀπάγγειλον ἡμῖν τίς σου ἡ ἐργασία ἐστίν , καὶ πόθεν ἔρχῃ .
+# sentence_id = 12
+# translation_lang = en
+# prose_translation = And they said to him, "Tell us, what is your occupation, and where do you come from?"
+1	καὶ	καί	d	d--------	_	2	AuxY	_	t_205|gloss=and
+2	εἶπον	εἶπον	v	v3paia---	Mood=i|Number=s|Person=1|Tense=a|Voice=a	0	PRED	_	t_206|gloss=they-said
+3	πρὸς	πρός	r	r--------	_	2	AuxP	_	t_207|gloss=to
+4	αὐτόν	αὐτός	a	a-s---ma-	Case=a|Gender=m|Number=s	5	ATR	_	t_208|gloss=him
+5	Ἀπάγγειλον	ἀπαγγέλλω	n	n-s---ma-	Case=a|Gender=m|Number=s	2	OBJ	_	t_209|gloss=tell
+6	ἡμῖν	ἐγώ	p	p-p---md-	Case=d|Gender=m|Number=p	2	OBJ	_	t_210|gloss=us
+7	τίς	τις	p	p-s---fn-	Case=n|Gender=f|Number=s	11	PNOM	_	t_211|gloss=what
+8	σου	σύ	p	p-s---mg-	Case=g|Gender=m|Number=s	10	ATR	_	t_212|gloss=your
+9	ἡ	ὁ	l	l-s---fn-	Case=n|Gender=f|Number=s	10	ATR	_	t_213|gloss=the
+10	ἐργασία	ἐργασία	n	n-s---fn-	Case=n|Gender=f|Number=s	11	SBJ	_	t_214|gloss=occupation
+11	ἐστίν	εἰμί	v	v3spia---	Mood=i|Number=s|Person=3|Tense=p|Voice=a	13	OBJ	_	t_215|gloss=is
+12	,	,	u	u--------	_	2	AuxX	_	t_216|gloss=,
+13	καὶ	καί	c	c--------	_	2	COORD	_	t_217|gloss=and
+14	πόθεν	πόθεν	d	d--------	_	15	ADV	_	t_218|gloss=from-where
+15	ἔρχῃ	ἔρχομαι	v	v2spie---	Mood=i|Number=s|Person=2|Tense=p|Voice=e	13	OBJ	_	t_219|gloss=do-you-come
+16	.	.	u	u--------	_	2	AuxK	_	t_220|gloss=.
+
+
+# text = καὶ ἐκ ποίας χώρας καὶ ἐκ ποίου λαοῦ εἶ σύ ;
+# sentence_id = 13
+# translation_lang = en
+# prose_translation = And from what country, and from what people are you?
+1	καὶ	καί	d	d--------	_	9	AuxY	_	t_221|gloss=and
+2	ἐκ	ἐκ	r	r--------	_	5	AuxP	_	t_222|gloss=from
+3	ποίας	ποῖος	a	a-s---fg-	Case=g|Gender=f|Number=s	4	ATR	_	t_223|gloss=what-kind-of
+4	χώρας	χώρα	n	n-s---fg-	Case=g|Gender=f|Number=s	2	PNOM	_	t_224|gloss=country
+5	καὶ	καί	c	c--------	_	9	COORD	_	t_225|gloss=and
+6	ἐκ	ἐκ	r	r--------	_	5	AuxP	_	t_226|gloss=from
+7	ποίου	ποῖος	a	a-s---mg-	Case=g|Gender=m|Number=s	8	ATR	_	t_227|gloss=what-kind-of
+8	λαοῦ	λαός	n	n-s---mg-	Case=g|Gender=m|Number=s	6	PNOM	_	t_228|gloss=people
+9	εἶ	εἰμί	v	v2spia---	Mood=i|Number=s|Person=2|Tense=p|Voice=a	0	PRED	_	t_229|gloss=are
+10	σύ	σύ	p	p-s---fn-	Case=n|Gender=m|Number=s	9	SBJ	_	t_230|gloss=you
+11	;	;	u	u--------	_	9	AuxK	_	t_231|gloss=;
+
+
+# text = καὶ εἶπεν πρὸς αὐτούς Δοῦλος Κυρίου ἐγὼ εἰμι , καὶ τὸν κύριον θεὸν τοῦ οὐρανοῦ ἐγῶ σέβομαι , ὃς ἐποίησεν τὴν θάλασσαν καὶ τὴν ξηράν .
+# sentence_id = 14
+# translation_lang = en
+# prose_translation = And he said to them, "I am a servant of the Lord, and I worship the Lord God of heaven, who made the sea and the dry land."
+1	καὶ	καί	d	d--------	_	10	AuxY	_	t_232|gloss=and
+2	εἶπεν	λέγω	v	v3saia---	Mood=i|Number=s|Person=3|Tense=a|Voice=a	10	AuxY	_	t_233|gloss=said
+3	πρὸς	πρός	r	r--------	_	2	AuxP	_	t_234|gloss=to
+4	αὐτούς	αὐτός	p	p-p---ma-	Case=a|Gender=m|Number=p	3	OBJ	_	t_235|gloss=them
+5	Δοῦλος	δοῦλος	n	n-s---mn-	Case=n|Gender=m|Number=s	8	SBJ	_	t_236|gloss=servant
+6	Κυρίου	κύριος	n	n-s---mg-	Case=g|Gender=m|Number=s	8	PNOM	_	t_237|gloss=of-the-Lord
+7	ἐγὼ	ἐγώ	p	p1s---mn-	Case=n|Gender=m|Number=s|Person=1	8	SBJ	_	t_238|gloss=I
+8	εἰμι	εἰμί	v	v1spia---	Mood=i|Number=s|Person=1|Tense=p|Voice=a	10	OBJ	_	t_239|gloss=am
+9	,	,	u	u--------	_	0	AuxX	_	t_240|gloss=,
+10	καὶ	καί	c	c--------	_	9	COORD	_	t_241|gloss=and
+11	τὸν	ὁ	l	l-s---ma-	Case=a|Gender=m|Number=s	13	ATR	_	t_242|gloss=the
+12	κύριον	κύριος	n	n-s---ma-	Case=a|Gender=m|Number=s	13	ATR	_	t_243|gloss=Lord
+13	θεὸν	θεός	n	n-s---ma-	Case=a|Gender=m|Number=s	17	OBJ	_	t_244|gloss=God
+14	τοῦ	ὁ	l	l-s---mg-	Case=g|Gender=m|Number=s	15	ATR	_	t_245|gloss=the
+15	οὐρανοῦ	οὐρανός	n	n-s---mg-	Case=g|Gender=m|Number=s	13	ATR	_	t_246|gloss=of-heaven
+16	ἐγῶ	ἐγώ	p	p1s---mn-	Case=n|Gender=c|Number=s|Person=1	17	SBJ	_	t_247|gloss=I
+17	σέβομαι	σέβομαι	v	v1spie---	Mood=i|Number=s|Person=1|Tense=p|Voice=e	10	OBJ	_	t_248|gloss=worship
+18	,	,	u	u--------	_	9	AuxX	_	t_249|gloss=,
+19	ὃς	ὅς	p	p-s---mn-	Case=n|Gender=m|Number=s	20	SBJ	_	t_250|gloss=who
+20	ἐποίησεν	ποιέω	v	v3saia---	Mood=i|Number=s|Person=3|Tense=a|Voice=a	13	ATR	_	t_251|gloss=made
+21	τὴν	ὁ	l	l-s---fa-	Case=a|Gender=f|Number=s	22	ATR	_	t_252|gloss=the
+22	θάλασσαν	θάλασσα	n	n-s---fa-	Case=a|Gender=f|Number=s	23	OBJ	_	t_253|gloss=sea
+23	καὶ	καί	c	c--------	_	20	COORD	_	t_254|gloss=and
+24	τὴν	ὁ	l	l-s---fa-	Case=a|Gender=f|Number=s	25	ATR	_	t_255|gloss=the
+25	ξηράν	ξηρός	n	n-s---fa-	Case=a|Gender=f|Number=s	23	OBJ	_	t_256|gloss=dry-land
+26	.	.	u	u--------	_	9	AuxK	_	t_257|gloss=.
+
+
+# text = καὶ ἐφοβήθησαν οἱ ἄνδρες φόβον μέγαν καὶ εἶπαν πρὸς αὐτόν Τί τοῦτο ἐποίησας ;
+# sentence_id = 15
+# translation_lang = en
+# prose_translation = And the men feared with great fear, and they said to him, 'Why have you done this?'
+1	καὶ	καί	d	d--------	_	7	AuxY	_	t_258|gloss=and
+2	ἐφοβήθησαν	φοβέω	v	v3paip---	Mood=i|Number=p|Person=3|Tense=a|Voice=p	7	PRED	_	t_259|gloss=feared
+3	οἱ	ὁ	l	l-p---mn-	Case=n|Gender=m|Number=p	4	ATR	_	t_260|gloss=the
+4	ἄνδρες	ἀνήρ	n	n-p---mn-	Case=n|Gender=m|Number=p	2	SBJ	_	t_261|gloss=men
+5	φόβον	φόβος	n	n-s---ma-	Case=a|Gender=m|Number=s	2	OBJ	_	t_262|gloss=fear
+6	μέγαν	μέγας	a	a-s---ma-	Case=a|Gender=m|Number=s	5	ATR	_	t_263|gloss=great
+7	καὶ	καί	c	c--------	_	0	COORD	_	t_264|gloss=and
+8	εἶπαν	λέγω	v	v3paia---	Mood=i|Number=p|Person=3|Tense=a|Voice=a	7	PRED	_	t_265|gloss=said
+9	πρὸς	πρός	r	r--------	_	8	AuxP	_	t_266|gloss=to
+10	αὐτόν	αὐτός	p	p-s---ma-	Case=a|Gender=m|Number=s	9	OBJ	_	t_267|gloss=him
+11	Τί	τίς	p	p-s---na-	_	13	ADV	_	t_268|gloss=why
+12	τοῦτο	οὗτος	p	p-s---na-	Case=a|Gender=n|Number=s	13	OBJ	_	t_269|gloss=this
+13	ἐποίησας	ποιέω	v	v2saia---	Mood=i|Number=s|Person=2|Tense=a|Voice=a	8	OBJ	_	t_270|gloss=have-you-done
+14	;	;	u	u--------	_	7	AuxK	_	t_271|gloss=;
+
+
+# text = διότι ἔγνωσαν οἱ ἄνδρες ὅτι ἐκ προσώπου Κυρίου ἦν φεύγων , ὅτι ἀπήγγειλεν αὐτοῖς .
+# sentence_id = 16
+# translation_lang = en
+# prose_translation = For the men knew that he was fleeing from the presence of the Lord, because he had told them.
+1	διότι	διότι	d	d--------	_	2	AuxY	_	t_272|gloss=because
+2	ἔγνωσαν	γιγνώσκω	v	v3paia---	Mood=i|Number=p|Person=3|Tense=a|Voice=a	0	PRED	_	t_273|gloss=knew
+3	οἱ	ὁ	l	l-p---mn-	Case=n|Gender=m|Number=p	4	ATR	_	t_274|gloss=the
+4	ἄνδρες	ἀνήρ	n	n-p---mn-	Case=n|Gender=m|Number=p	2	SBJ	_	t_275|gloss=men
+5	ὅτι	ὅτι	c	c--------	_	2	AuxC	_	t_276|gloss=that
+6	ἐκ	ἐκ	r	r--------	_	10	AuxP	_	t_277|gloss=from
+7	προσώπου	πρόσωπον	n	n-s---ng-	Case=g|Gender=n|Number=s	6	ADV	_	t_278|gloss=presence
+8	Κυρίου	κύριος	n	n-s---mg-	Case=g|Gender=m|Number=s	7	ATR	_	t_279|gloss=of-the-Lord
+9	ἦν	εἰμί	v	v3siia---	Mood=i|Number=s|Person=3|Tense=i|Voice=a	5	OBJ	_	t_280|gloss=was
+10	φεύγων	φεύγω	v	v-sppamn-	Case=n|Gender=m|Mood=p|Number=s|Tense=p|Voice=a	9	PNOM	_	t_281|gloss=fleeing
+11	,	,	u	u--------	_	2	AuxX	_	t_282|gloss=,
+12	ὅτι	ὅτι	c	c--------	_	2	AuxC	_	t_283|gloss=because
+13	ἀπήγγειλεν	ἀπαγγέλλω	v	v3saia---	Mood=i|Number=s|Person=3|Tense=a|Voice=a	12	OBJ	_	t_284|gloss=he-had-told
+14	αὐτοῖς	αὐτός	p	p-p---md-	Case=d|Gender=m|Number=p	13	OBJ	_	t_285|gloss=them
+15	.	.	u	u--------	_	2	AuxK	_	t_286|gloss=.
+
+
+# text = καὶ εἶπαν πρὸς αὐτόν Τί σοι ποιήσομεν , καὶ κοπάσει ἡ θάλασσα ἀφʼ ἡμῶν ;
+# sentence_id = 17
+# translation_lang = en
+# prose_translation = And they said to him, "What shall we do to you, so that the sea may quiet down from upon us?"
+1	καὶ	καί	d	d--------	_	2	AuxY	_	t_287|gloss=and
+2	εἶπαν	λέγω	v	v3paia---	Mood=i|Number=p|Person=3|Tense=a|Voice=a	0	PRED	_	t_288|gloss=said
+3	πρὸς	πρός	r	r--------	_	2	AuxP	_	t_289|gloss=to
+4	αὐτόν	αὐτός	p	p-s---ma-	Case=a|Gender=m|Number=s	3	OBJ	_	t_290|gloss=him
+5	Τί	τίς	p	p-p---na-	Case=a|Gender=n|Number=s	7	OBJ	_	t_291|gloss=what
+6	σοι	σύ	p	p-s---md-	Case=d|Gender=m|Number=s	7	OBJ	_	t_292|gloss=to-you
+7	ποιήσομεν	ποιέω	v	v1pfia---	Mood=i|Number=p|Person=1|Tense=f|Voice=a	9	OBJ	_	t_293|gloss=shall-we-do
+8	,	,	u	u--------	_	2	AuxX	_	t_294|gloss=,
+9	καὶ	καί	c	c--------	_	2	COORD	_	t_295|gloss=so-that
+10	κοπάσει	κοπάζω	v	v3sfia---	Mood=i|Number=s|Person=3|Tense=f|Voice=a	9	PRED	_	t_296|gloss=may-quiet-down
+11	ἡ	ὁ	l	l-s---fn-	Case=n|Gender=f|Number=s	12	ATR	_	t_297|gloss=the
+12	θάλασσα	θάλασσα	n	n-s---fn-	Case=n|Gender=f|Number=s	10	SBJ	_	t_298|gloss=sea
+13	ἀφʼ	ἀπό	r	r--------	_	10	AuxP	_	t_299|gloss=from
+14	ἡμῶν	ἐγώ	p	p1p---cg-	Case=g|Gender=c|Number=p|Person=1	13	ADV	_	t_300|gloss=us
+15	;	;	u	u--------	_	2	AuxK	_	t_301|gloss=?
+
+
+# text = ὅτι ἡ θάλασσα ἐπορεύετο καὶ ἐξήγειρεν μᾶλλον κλύδωνα [0] .
+# sentence_id = 18
+# translation_lang = en
+# prose_translation = for the sea was growing [more and more] stormy, and it was stirring up a greater surge.
+1	ὅτι	ὅτι	c	c--------	_	9	AuxC	_	t_302|gloss=for
+2	ἡ	ὁ	l	l-s---fn-	Case=n|Gender=f|Number=s	3	ATR	_	t_303|gloss=the
+3	θάλασσα	θάλασσα	n	n-s---fn-	Case=n|Gender=f|Number=s	5	SBJ	_	t_304|gloss=sea
+4	ἐπορεύετο	πορεύω	v	v3siie---	Mood=i|Number=s|Person=3|Tense=i|Voice=e	5	ADV	_	t_305|gloss=was-growing-stormy
+5	καὶ	καί	c	c--------	_	1	COORD	_	t_306|gloss=and
+6	ἐξήγειρεν	ἐπεγείρω	v	v3siia---	Mood=i|Number=s|Person=3|Tense=i|Voice=a	5	ADV	_	t_307|gloss=was-stirring-up
+7	μᾶλλον	μᾶλλον	d	d--------	_	6	ADV	_	t_308|gloss=more
+8	κλύδωνα	κλύδων	n	n-s---ma-	Case=a|Gender=m|Number=s	6	OBJ	_	t_309|gloss=surge
+9	[0]	[0]	-	---------	_	0	PRED	_	e_1
+10	.	.	u	u--------	_	9	AuxK	_	t_310|gloss=.
+
+
+# text = καὶ εἶπεν Ἰωνᾶς πρὸς αὐτούς Ἄρατέ με καὶ ἐμβάλετέ με εἰς τὴν θάλασσαν , καὶ κοπάσει ἡ θάλασσα ἀφʼ ὑμῶν ·
+# sentence_id = 19
+# translation_lang = en
+# prose_translation = And Jonah said to them, "Take me up and throw me into the sea, and the sea will grow calm for you;"
+1	καὶ	καί	d	d--------	_	15	AuxY	_	t_311|gloss=and
+2	εἶπεν	λέγω	v	v3saia---	Mood=i|Number=s|Person=3|Tense=a|Voice=a	15	PRED	_	t_312|gloss=said
+3	Ἰωνᾶς	ἰωνᾶς	n	n-s---mn-	Case=n|Gender=m|Number=s	2	SBJ	_	t_313|gloss=Jonah
+4	πρὸς	πρός	r	r--------	_	2	AuxP	_	t_314|gloss=to
+5	αὐτούς	αὐτός	p	p-p---ma-	Case=a|Gender=m|Number=p	4	OBJ	_	t_315|gloss=them
+6	Ἄρατέ	αἴρω	n	n-s---mv-	Case=v|Gender=m|Number=s	2	ExD	_	t_316|gloss=take-up
+7	με	ἐγώ	p	p1s---ca-	Case=a|Gender=c|Number=s|Person=1	2	OBJ	_	t_317|gloss=me
+8	καὶ	καί	c	c--------	_	15	AuxY	_	t_318|gloss=and
+9	ἐμβάλετέ	ἐμβάλλω	v	v2pama---	Mood=m|Number=p|Person=2|Tense=a|Voice=a	15	PRED	_	t_319|gloss=throw
+10	με	ἐγώ	p	p1s---ca-	Case=a|Gender=c|Number=s|Person=1	9	OBJ	_	t_320|gloss=me
+11	εἰς	εἰς	r	r--------	_	9	AuxP	_	t_321|gloss=into
+12	τὴν	ὁ	l	l-s---fa-	Case=a|Gender=f|Number=s	13	ATR	_	t_322|gloss=the
+13	θάλασσαν	θάλασσα	n	n-s---fa-	Case=a|Gender=f|Number=s	11	OBJ	_	t_323|gloss=sea
+14	,	,	u	u--------	_	0	AuxX	_	t_324|gloss=,
+15	καὶ	καί	c	c--------	_	14	COORD	_	t_325|gloss=and
+16	κοπάσει	κοπάζω	v	v3sfia---	Mood=i|Number=s|Person=3|Tense=f|Voice=a	15	PRED	_	t_326|gloss=will-grow-calm
+17	ἡ	ὁ	l	l-s---fn-	Case=n|Gender=f|Number=s	18	ATR	_	t_327|gloss=the
+18	θάλασσα	θάλασσα	n	n-s---fn-	Case=n|Gender=f|Number=s	16	SBJ	_	t_328|gloss=sea
+19	ἀφʼ	ἀπό	r	r--------	_	16	AuxP	_	t_329|gloss=from
+20	ὑμῶν	σύ	p	p2p----g-	Case=g|Number=p|Person=2	19	OBJ	_	t_330|gloss=you
+21	·	·	u	u--------	_	14	AuxK	_	t_331|gloss=;
+
+
+# text = διότι ἔγνωκα ἐγὼ ὅτι δι᾿ ἐμὲ ὁ κλύδων ὁ μέγας οὗτος ἐφʼ ὑμᾶς ἐστίν .
+# sentence_id = 20
+# translation_lang = en
+# prose_translation = For I know that this great storm is upon you because of me.
+1	διότι	διότι	d	d--------	_	2	AuxY	_	t_332|gloss=for
+2	ἔγνωκα	γιγνώσκω	v	v1sria---	Mood=i|Number=s|Person=1|Tense=r|Voice=a	0	PRED	_	t_333|gloss=i-have-known
+3	ἐγὼ	ἐγώ	p	p-s---mn-	Case=n|Gender=m|Number=s	2	SBJ	_	t_334|gloss=i
+4	ὅτι	ὅτι	c	c--------	_	2	AuxC	_	t_335|gloss=that
+5	δι᾿	διά	r	r--------	_	8	AuxP	_	t_336|gloss=because-of
+6	ἐμὲ	ἐγώ	p	p-s---ma-	Case=a|Gender=m|Number=s	5	ADV	_	t_337|gloss=me
+7	ὁ	ὁ	l	l-s---mn-	Case=n|Gender=m|Number=s	8	ATR	_	t_338|gloss=the
+8	κλύδων	κλύδων	v	v-sppamn-	Case=n|Gender=m|Mood=p|Number=s|Tense=p|Voice=a	14	SBJ	_	t_339|gloss=storm
+9	ὁ	ὁ	l	l-s---mn-	Case=n|Gender=m|Number=s	8	ATR	_	t_340|gloss=the
+10	μέγας	μέγας	a	a-s---mn-	Case=n|Gender=m|Number=s	8	ATR	_	t_341|gloss=great
+11	οὗτος	οὗτος	p	p-s---mn-	Case=n|Gender=m|Number=s	14	SBJ	_	t_342|gloss=this
+12	ἐφʼ	ἐπί	r	r--------	_	14	AuxP	_	t_343|gloss=upon
+13	ὑμᾶς	σύ	p	p-p---ma-	Case=a|Gender=m|Number=p	12	PNOM	_	t_344|gloss=you
+14	ἐστίν	εἰμί	v	v3spia---	Mood=i|Number=s|Person=3|Tense=p|Voice=a	4	OBJ	_	t_345|gloss=is
+15	.	.	u	u--------	_	2	AuxK	_	t_346|gloss=.
+
+
+# text = καὶ παρεβιάζοντο οἱ ἄνδρες τοῦ ἐπιστρέψαι πρὸς τὴν γῆν , καὶ οὐκ ἡδύναντο , ὅτι ἡ θάλασσα ἐπορεύετο καὶ ἐξηγείρετο μᾶλλον ἐπʼ αὐτούς .
+# sentence_id = 21
+# translation_lang = en
+# prose_translation = And the men rowed hard to return to the land, but they were not able, because the sea kept growing rougher and rougher against them.
+1	καὶ	καί	d	d--------	_	11	AuxY	_	t_347|gloss=and
+2	παρεβιάζοντο	παραβιάζομαι	v	v3piie---	Mood=i|Number=p|Person=3|Tense=i|Voice=e	11	PRED	_	t_348|gloss=rowed-hard
+3	οἱ	ὁ	l	l-p---mn-	Case=n|Gender=m|Number=p	4	ATR	_	t_349|gloss=the
+4	ἄνδρες	ἀνήρ	n	n-p---mn-	Case=n|Gender=m|Number=p	11	SBJ	_	t_350|gloss=men
+5	τοῦ	ὁ	l	l-s---ng-	Case=g|Gender=n|Number=s	6	ATR	_	t_351|gloss=the
+6	ἐπιστρέψαι	ἐπιστρέφω	v	v--ana---	Mood=n|Tense=a|Voice=a	2	OBJ	_	t_352|gloss=to-return
+7	πρὸς	πρός	r	r--------	_	6	AuxP	_	t_353|gloss=to
+8	τὴν	ὁ	l	l-s---fa-	Case=a|Gender=f|Number=s	9	ATR	_	t_354|gloss=the
+9	γῆν	γῆ	n	n-s---fa-	Case=a|Gender=f|Number=s	7	OBJ	_	t_355|gloss=land
+10	,	,	u	u--------	_	0	AuxX	_	t_356|gloss=,
+11	καὶ	καί	c	c--------	_	10	COORD	_	t_357|gloss=but
+12	οὐκ	οὐ	d	d--------	_	13	AuxZ	_	t_358|gloss=not
+13	ἡδύναντο	δύναμαι	v	v3piie---	Mood=i|Number=p|Person=3|Tense=i|Voice=e	11	PRED	_	t_359|gloss=were-able
+14	,	,	u	u--------	_	10	AuxX	_	t_360|gloss=,
+15	ὅτι	ὅτι	c	c--------	_	13	AuxC	_	t_361|gloss=because
+16	ἡ	ὁ	l	l-s---fn-	Case=n|Gender=f|Number=s	17	ATR	_	t_362|gloss=the
+17	θάλασσα	θάλασσα	n	n-s---fn-	Case=n|Gender=f|Number=s	19	SBJ	_	t_363|gloss=sea
+18	ἐπορεύετο	πορεύω	v	v3siie---	Mood=i|Number=s|Person=3|Tense=i|Voice=e	19	ADV	_	t_364|gloss=kept-going
+19	καὶ	καί	c	c--------	_	15	COORD	_	t_365|gloss=and
+20	ἐξηγείρετο	ἐξαγριόω	v	v3siie---	Mood=i|Number=s|Person=3|Tense=i|Voice=e	19	ADV	_	t_366|gloss=grew-rough
+21	μᾶλλον	μᾶλλον	d	d--------	_	20	ADV	_	t_367|gloss=more
+22	ἐπʼ	ἐπί	r	r--------	_	20	AuxP	_	t_368|gloss=against
+23	αὐτούς	αὐτός	p	p-p---ma-	Case=a|Gender=m|Number=p	22	ADV	_	t_369|gloss=them
+24	.	.	u	u--------	_	10	AuxK	_	t_370|gloss=.
+
+
+# text = καὶ ἀνεβόησαν πρὸς Κύριον καὶ εἶπαν Μηδαμῶς , Κύριε ·
+# sentence_id = 22
+# translation_lang = en
+# prose_translation = And they cried out to the Lord and said, "Not so, Lord!"
+1	καὶ	καί	d	d--------	_	5	AuxY	_	t_371|gloss=and
+2	ἀνεβόησαν	ἀναβοάω	v	v3paia---	Mood=i|Number=p|Person=3|Tense=a|Voice=a	5	PRED	_	t_372|gloss=cried-out
+3	πρὸς	πρός	r	r--------	_	2	AuxP	_	t_373|gloss=to
+4	Κύριον	κύριος	n	n-s---ma-	Case=a|Gender=m|Number=s	3	OBJ	_	t_374|gloss=Lord
+5	καὶ	καί	c	c--------	_	0	COORD	_	t_375|gloss=and
+6	εἶπαν	λέγω	v	v3paia---	Mood=i|Number=p|Person=3|Tense=a|Voice=a	5	PRED	_	t_376|gloss=said
+7	Μηδαμῶς	μηδαμῶς	d	d--------	_	6	ADV	_	t_377|gloss=not-so
+8	,	,	u	u--------	_	5	AuxX	_	t_378|gloss=,
+9	Κύριε	κύριος	n	n-s---mv-	Case=v|Gender=m|Number=s	6	ExD	_	t_379|gloss=Lord
+10	·	·	u	u--------	_	5	AuxK	_	t_380|gloss=·
+
+
+# text = μὴ ἀπολώμεθα ἕνεκεν τῆς ψυχῆς τοῦ ἀνθρώπου τούτου , καὶ μὴ δῷς ἐφʼ ἡμᾶς αἷμα δίκαιον , διότι σύ , Κύριε , ὃν τρόπον ἐβούλου πεποίηκας .
+# sentence_id = 23
+# translation_lang = en
+# prose_translation = Let us not perish for the sake of this man's life, and do not lay upon us innocent blood, for you, Lord, have done just as you wished.
+1	μὴ	μή	d	d--------	_	2	AuxZ	_	t_381|gloss=not
+2	ἀπολώμεθα	ἀπόλλυμι	v	v1pasm---	Mood=s|Number=p|Person=1|Tense=a|Voice=m	10	PRED	_	t_382|gloss=let-us-perish
+3	ἕνεκεν	ἕνεκα	r	r--------	_	2	AuxP	_	t_383|gloss=for-the-sake-of
+4	τῆς	ὁ	l	l-s---fg-	Case=g|Gender=f|Number=s	5	ATR	_	t_384|gloss=the
+5	ψυχῆς	ψυχή	n	n-s---fg-	Case=g|Gender=f|Number=s	3	ADV	_	t_385|gloss=life
+6	τοῦ	ὁ	l	l-s---mg-	Case=g|Gender=m|Number=s	7	ATR	_	t_386|gloss=the
+7	ἀνθρώπου	ἄνθρωπος	n	n-s---mg-	Case=g|Gender=m|Number=s	5	ATR	_	t_387|gloss=man
+8	τούτου	οὗτος	a	a-s---mg-	Case=g|Gender=m|Number=s	7	ATR	_	t_388|gloss=this
+9	,	,	u	u--------	_	0	AuxX	_	t_389|gloss=,
+10	καὶ	καί	c	c--------	_	9	COORD	_	t_390|gloss=and
+11	μὴ	μή	d	d--------	_	12	AuxZ	_	t_391|gloss=not
+12	δῷς	δίδωμι	v	v2sasa---	Mood=s|Number=s|Person=2|Tense=a|Voice=a	10	PRED	_	t_392|gloss=lay
+13	ἐφʼ	ἐπί	r	r--------	_	12	AuxP	_	t_393|gloss=upon
+14	ἡμᾶς	ἐγώ	p	p-p---ma-	Case=a|Gender=m|Number=p	13	ADV	_	t_394|gloss=us
+15	αἷμα	αἷμα	n	n-s---na-	Case=a|Gender=n|Number=s	12	OBJ	_	t_395|gloss=blood
+16	δίκαιον	δίκαιος	a	a-s---na-	Case=a|Gender=n|Number=s	15	ATR	_	t_396|gloss=innocent
+17	,	,	u	u--------	_	9	AuxX	_	t_397|gloss=,
+18	διότι	διότι	c	c--------	_	12	AuxC	_	t_398|gloss=for
+19	σύ	σύ	p	p2s----n-	Case=n|Number=s|Person=2	26	SBJ	_	t_399|gloss=you
+20	,	,	u	u--------	_	9	AuxX	_	t_400|gloss=,
+21	Κύριε	κύριος	n	n-s---mv-	Case=v|Gender=m|Number=s	12	ExD	_	t_401|gloss=Lord
+22	,	,	u	u--------	_	9	AuxX	_	t_402|gloss=,
+23	ὃν	ὅς	a	a-s---ma-	Case=a|Gender=m|Number=s	24	ATR	_	t_403|gloss=which
+24	τρόπον	τρόπος	n	n-s---ma-	Case=a|Gender=m|Number=s	26	ADV	_	t_404|gloss=manner
+25	ἐβούλου	βούλομαι	v	v2siie---	Mood=i|Number=s|Person=2|Tense=i|Voice=e	26	OBJ	_	t_405|gloss=you-wished
+26	πεποίηκας	ποιέω	v	v2sria---	Mood=i|Number=s|Person=2|Tense=r|Voice=a	18	OBJ	_	t_406|gloss=have-done
+27	.	.	u	u--------	_	9	AuxK	_	t_407|gloss=.
+
+
+# text = καὶ ἔλαβον τὸν Ἰωνᾶν καὶ ἐξέβαλον αὐτὸν εἰς τὴν θάλασσαν , καὶ ἔστη ἡ θάλασσα ἐκ τοῦ σάλου αὐτῆς .
+# sentence_id = 24
+# translation_lang = en
+# prose_translation = So they took Jonah and threw him into the sea, and the sea stood still from its raging.
+1	καὶ	καί	d	d--------	_	12	AuxY	_	t_408|gloss=and
+2	ἔλαβον	λαμβάνω	v	v3paia---	Mood=i|Number=p|Person=3|Tense=a|Voice=a	12	PRED	_	t_409|gloss=took
+3	τὸν	ὁ	l	l-s---ma-	Case=a|Gender=m|Number=s	4	ATR	_	t_410|gloss=the
+4	Ἰωνᾶν	νωέας	n	n-s---ma-	Case=a|Gender=m|Number=s	2	OBJ	_	t_411|gloss=Jonah
+5	καὶ	καί	c	c--------	_	12	AuxY	_	t_412|gloss=and
+6	ἐξέβαλον	ἐκβάλλω	v	v3paia---	Mood=i|Number=p|Person=3|Tense=a|Voice=a	12	PRED	_	t_413|gloss=threw
+7	αὐτὸν	αὐτός	p	p-s---ma-	Case=a|Gender=m|Number=s	6	OBJ	_	t_414|gloss=him
+8	εἰς	εἰς	r	r--------	_	6	AuxP	_	t_415|gloss=into
+9	τὴν	ὁ	l	l-s---fa-	Case=a|Gender=f|Number=s	10	ATR	_	t_416|gloss=the
+10	θάλασσαν	θάλασσα	n	n-s---fa-	Case=a|Gender=f|Number=s	8	OBJ	_	t_417|gloss=sea
+11	,	,	u	u--------	_	0	AuxX	_	t_418|gloss=,
+12	καὶ	καί	c	c--------	_	11	COORD	_	t_419|gloss=and
+13	ἔστη	ἵστημι	v	v3saia---	Mood=i|Number=s|Person=3|Tense=a|Voice=a	12	PRED	_	t_420|gloss=stood-still
+14	ἡ	ὁ	l	l-s---fn-	Case=n|Gender=f|Number=s	15	ATR	_	t_421|gloss=the
+15	θάλασσα	θάλασσα	n	n-s---fn-	Case=n|Gender=f|Number=s	13	SBJ	_	t_422|gloss=sea
+16	ἐκ	ἐκ	r	r--------	_	13	AuxP	_	t_423|gloss=from
+17	τοῦ	ὁ	l	l-s---mg-	Case=g|Gender=m|Number=s	18	ATR	_	t_424|gloss=the
+18	σάλου	σάλος	n	n-s---mg-	Case=g|Gender=m|Number=s	16	ADV	_	t_425|gloss=raging
+19	αὐτῆς	αὐτός	p	p-s---fg-	Case=g|Gender=f|Number=s	18	ATR	_	t_426|gloss=its
+20	.	.	u	u--------	_	11	AuxK	_	t_427|gloss=.
+
+
+# text = καὶ ἐφοβήθησαν οἱ ἄνδρες φόβῳ μεγάλῳ τὸν κύριον , καὶ ἔθυσαν θυσίας τῷ κυρίῳ καὶ εὔξαντο εὐχάς .
+# sentence_id = 25
+# translation_lang = en
+# prose_translation = And the men feared the Lord with great fear, and offered sacrifices to the Lord, and made vows.
+1	καὶ	καί	d	d--------	_	15	AuxY	_	t_428|gloss=and
+2	ἐφοβήθησαν	φοβέω	v	v3paip---	Mood=i|Number=p|Person=3|Tense=a|Voice=p	15	PRED	_	t_429|gloss=feared
+3	οἱ	ὁ	l	l-p---mn-	Case=n|Gender=m|Number=p	4	ATR	_	t_430|gloss=the
+4	ἄνδρες	ἀνήρ	n	n-p---mn-	Case=n|Gender=m|Number=p	2	SBJ	_	t_431|gloss=men
+5	φόβῳ	φόβος	n	n-s---md-	Case=d|Gender=m|Number=s	2	ADV	_	t_432|gloss=with-fear
+6	μεγάλῳ	μέγας	a	a-s---md-	Case=d|Gender=m|Number=s	5	ATR	_	t_433|gloss=great
+7	τὸν	ὁ	l	l-s---ma-	Case=a|Gender=m|Number=s	8	ATR	_	t_434|gloss=the
+8	κύριον	κύριος	n	n-s---ma-	Case=a|Gender=m|Number=s	2	OBJ	_	t_435|gloss=Lord
+9	,	,	u	u--------	_	0	AuxX	_	t_436|gloss=,
+10	καὶ	καί	d	d--------	_	15	AuxY	_	t_437|gloss=and
+11	ἔθυσαν	θύω1	v	v3paia---	Mood=i|Number=p|Person=3|Tense=a|Voice=a	15	PRED	_	t_438|gloss=offered
+12	θυσίας	θυσία	n	n-p---fa-	Case=a|Gender=f|Number=p	11	OBJ	_	t_439|gloss=sacrifices
+13	τῷ	ὁ	l	l-s---md-	Case=d|Gender=m|Number=s	14	ATR	_	t_440|gloss=the
+14	κυρίῳ	κύριος	n	n-s---md-	Case=d|Gender=m|Number=s	11	OBJ	_	t_441|gloss=to-Lord
+15	καὶ	καί	c	c--------	_	9	COORD	_	t_442|gloss=and
+16	εὔξαντο	εὔχομαι	v	v3paim---	Mood=i|Number=p|Person=3|Tense=a|Voice=m	15	PRED	_	t_443|gloss=made-vows
+17	εὐχάς	εὐχή	n	n-p---fa-	Case=a|Gender=f|Number=p	16	OBJ	_	t_444|gloss=vows
+18	.	.	u	u--------	_	9	AuxK	_	t_445|gloss=.
+
+
+# text = Καὶ προσέταξεν Κύριος κήτει μεγάλῳ καταπιεῖν τὸν καὶ ἦν Ἰωνᾶς ἐν τῇ κοιλίᾳ τοῦ κήτους τρεῖς ἡμέρας καὶ τρεῖς νύκτας .
+# sentence_id = 26
+# translation_lang = en
+# prose_translation = And the Lord commanded a great sea creature to swallow Jonah, and Jonah was in the belly of the sea creature three days and three nights.
+1	Καὶ	καί	d	d--------	_	2	AuxY	_	t_446|gloss=and
+2	προσέταξεν	προστάσσω	v	v3saia---	Mood=i|Number=s|Person=3|Tense=a|Voice=a	0	PRED	_	t_447|gloss=commanded
+3	Κύριος	κύριος	n	n-s---mn-	Case=n|Gender=m|Number=s	2	SBJ	_	t_448|gloss=Lord
+4	κήτει	κῆτος	n	n-s---nd-	Case=d|Gender=n|Number=s	2	OBJ	_	t_449|gloss=sea-creature
+5	μεγάλῳ	μέγας	a	a-s---md-	Case=d|Gender=m|Number=s	4	ATR	_	t_450|gloss=great
+6	καταπιεῖν	καταπίνω	v	v--ana---	Mood=n|Tense=a|Voice=a	2	OBJ	_	t_451|gloss=to-swallow
+7	τὸν	ὁ	l	l-s---ma-	Case=a|Gender=m|Number=s	6	OBJ	_	t_452|gloss=the
+8	καὶ	καί	c	c--------	_	4	COORD	_	t_453|gloss=and
+9	ἦν	εἰμί	v	v3siia---	Mood=i|Number=s|Person=3|Tense=i|Voice=a	8	ATR	_	t_454|gloss=was
+10	Ἰωνᾶς	ἰωνᾶς	n	n-s---mn-	Case=n|Gender=m|Number=s	9	SBJ	_	t_455|gloss=Jonah
+11	ἐν	ἐν	r	r--------	_	9	AuxP	_	t_456|gloss=in
+12	τῇ	ὁ	l	l-s---fd-	Case=d|Gender=f|Number=s	13	ATR	_	t_457|gloss=the
+13	κοιλίᾳ	κοιλία	n	n-s---fd-	Case=d|Gender=f|Number=s	11	PNOM	_	t_458|gloss=belly
+14	τοῦ	ὁ	l	l-s---mg-	Case=g|Gender=m|Number=s	15	ATR	_	t_459|gloss=the
+15	κήτους	κήτους	n	n-s---ng-	Case=g|Gender=m|Number=s	13	ATR	_	t_460|gloss=sea-creature
+16	τρεῖς	τρεῖς	a	a--------	_	17	ATR	_	t_461|gloss=three
+17	ἡμέρας	ἡμέρα	n	n-p---fa-	Case=a|Gender=f|Number=p	18	ADV	_	t_462|gloss=days
+18	καὶ	καί	c	c--------	_	9	COORD	_	t_463|gloss=and
+19	τρεῖς	τρεῖς	a	a-p---fa-	Case=a|Gender=f|Number=p	20	ATR	_	t_464|gloss=three
+20	νύκτας	νύξ	n	n-p---fa-	Case=a|Gender=f|Number=p	18	ADV	_	t_465|gloss=nights
+21	.	.	u	u--------	_	2	AuxK	_	t_466|gloss=.
+
+
+# text = καὶ προσηύξατο Ἰωνᾶς πρὸς Κύριον τὸν θεὸν αὐτοῦ ἐκ τῆς κοιλίας τοῦ κήτους , καὶ εἶπεν Ἐβόησα ἐν θλίψει μου πρὸς Κύριον τὸν θεόν μου , καὶ εἰσήκουσέν μου .
+# sentence_id = 27
+# translation_lang = en
+# prose_translation = And Jonah prayed to the Lord his God from the belly of the sea creature, and he said, "I cried out to the Lord my God in my affliction, and he heard me."
+1	καὶ	καί	d	d--------	_	14	AuxY	_	t_467|gloss=and
+2	προσηύξατο	προσεύχομαι	v	v3saim---	Mood=i|Number=s|Person=3|Tense=a|Voice=m	15	PRED	_	t_468|gloss=prayed
+3	Ἰωνᾶς	ἰωνᾶς	n	n-s---mn-	Case=n|Gender=m|Number=s	2	SBJ	_	t_469|gloss=Jonah
+4	πρὸς	πρός	r	r--------	_	2	AuxP	_	t_470|gloss=to
+5	Κύριον	κύριος	n	n-s---ma-	Case=a|Gender=m|Number=s	4	OBJ	_	t_471|gloss=Lord
+6	τὸν	ὁ	l	l-s---ma-	Case=a|Gender=m|Number=s	7	ATR	_	t_472|gloss=the
+7	θεὸν	θεός	n	n-s---ma-	Case=a|Gender=m|Number=s	5	APOS	_	t_473|gloss=God
+8	αὐτοῦ	αὐτός	p	p-s---mg-	Case=g|Gender=m|Number=s	7	ATR	_	t_474|gloss=his
+9	ἐκ	ἐκ	r	r--------	_	2	AuxP	_	t_475|gloss=from
+10	τῆς	ὁ	l	l-s---fg-	Case=g|Gender=f|Number=s	11	ATR	_	t_476|gloss=the
+11	κοιλίας	κοιλία	n	n-s---fg-	Case=g|Gender=f|Number=s	9	ADV	_	t_477|gloss=belly
+12	τοῦ	ὁ	l	l-s---ng-	Case=g|Gender=n|Number=s	13	ATR	_	t_478|gloss=the
+13	κήτους	κήτους	n	n-s---ng-	Case=g|Gender=n|Number=s	11	ATR	_	t_479|gloss=sea-creature
+14	,	,	u	u--------	_	0	AuxX	_	t_480|gloss=,
+15	καὶ	καί	c	c--------	_	14	COORD	_	t_481|gloss=and
+16	εἶπεν	λέγω	v	v3saia---	Mood=i|Number=s|Person=3|Tense=a|Voice=a	27	PRED	_	t_482|gloss=said
+17	Ἐβόησα	βοάω	v	v1saia---	Mood=i|Number=s|Person=1|Tense=a|Voice=a	16	OBJ	_	t_483|gloss=I-cried-out
+18	ἐν	ἐν	r	r--------	_	17	AuxP	_	t_484|gloss=in
+19	θλίψει	θλίψις	n	n-s---fd-	Case=d|Gender=f|Number=s	18	ADV	_	t_485|gloss=affliction
+20	μου	ἐγώ	p	p1s---cg-	Case=g|Gender=c|Number=s|Person=1	19	ATR	_	t_486|gloss=my
+21	πρὸς	πρός	r	r--------	_	17	AuxP	_	t_487|gloss=to
+22	Κύριον	κύριος	n	n-s---ma-	Case=a|Gender=m|Number=s	21	OBJ	_	t_488|gloss=Lord
+23	τὸν	ὁ	l	l-s---ma-	Case=a|Gender=m|Number=s	24	ATR	_	t_489|gloss=the
+24	θεόν	θεός	n	n-s---ma-	Case=a|Gender=m|Number=s	22	APOS	_	t_490|gloss=God
+25	μου	ἐγώ	p	p1s---cg-	Case=g|Gender=c|Number=s|Person=1	24	ATR	_	t_491|gloss=my
+26	,	,	u	u--------	_	14	AuxX	_	t_492|gloss=,
+27	καὶ	καί	c	c--------	_	14	COORD	_	t_493|gloss=and
+28	εἰσήκουσέν	εἰσακούω	v	v3saia---	Mood=i|Number=s|Person=3|Tense=a|Voice=a	27	PRED	_	t_494|gloss=he-heard
+29	μου	ἐγώ	p	p1s---mg-	Case=g|Gender=m|Number=s|Person=1	28	OBJ	_	t_495|gloss=me
+30	.	.	u	u--------	_	14	AuxK	_	t_496|gloss=.
+
+
+# text = ἐκ κοιλίας ᾅδου κραυγῆς μου ἤκουσας φωνῆς μου ·
+# sentence_id = 28
+# translation_lang = en
+# prose_translation = Out of the belly of hell you heard the cry of my voice.
+1	ἐκ	ἐκ	r	r--------	_	6	AuxP	_	t_497|gloss=out-of
+2	κοιλίας	κοιλία	n	n-s---fg-	Case=g|Gender=f|Number=s	1	ADV	_	t_498|gloss=belly
+3	ᾅδου	ᾅδης	n	n-s---mg-	Case=g|Gender=m|Number=s	2	ATR	_	t_499|gloss=of-hell
+4	κραυγῆς	κραυγή	n	n-s---fg-	Case=g|Gender=f|Number=s	6	OBJ	_	t_500|gloss=cry
+5	μου	ἐγώ	p	p1s---cg-	Case=g|Gender=c|Number=s|Person=1	7	ATR	_	t_501|gloss=my
+6	ἤκουσας	ἀκούω	v	v2saia---	Mood=i|Number=s|Person=2|Tense=a|Voice=a	0	PRED	_	t_502|gloss=you-heard
+7	φωνῆς	φωνή	n	n-s---fg-	Case=g|Gender=f|Number=s	6	OBJ	_	t_503|gloss=voice
+8	μου	ἐγώ	p	p1s---cg-	Case=g|Gender=c|Number=s|Person=1	7	ATR	_	t_504|gloss=my
+9	·	·	u	u--------	_	6	AuxK	_	t_505|gloss=.
+
+
+# text = ⁴ἀπέρριψάς με εἰς βάθη καρδίας θαλάσσης , καὶ ποταμοί με ἐκύκλωσαν , πάντες οἱ μετεωρισμοί σου καὶ τὰ κύματά σου ἐπʼ ἐμὲ διῆλθον .
+# sentence_id = 29
+# translation_lang = en
+# prose_translation = You cast me into the depths of the heart of the sea, and rivers encircled me; all your surgings and your waves passed over me.
+1	⁴ἀπέρριψάς	ἀπορρίπτω	v	v2saia---	Mood=i|Number=s|Person=2|Tense=a|Voice=a	12	PRED	_	t_506|gloss=you-cast
+2	με	ἐγώ	p	p1s---ca-	Case=a|Gender=c|Number=s|Person=1	1	OBJ	_	t_507|gloss=me
+3	εἰς	εἰς	r	r--------	_	1	AuxP	_	t_508|gloss=into
+4	βάθη	βάθος	n	n-p---na-	Case=a|Gender=n|Number=p	3	OBJ	_	t_509|gloss=depths
+5	καρδίας	καρδία	n	n-s---fg-	Case=g|Gender=f|Number=s	4	ATR	_	t_510|gloss=of-heart
+6	θαλάσσης	θάλασσα	n	n-s---fg-	Case=g|Gender=f|Number=s	5	ATR	_	t_511|gloss=of-sea
+7	,	,	u	u--------	_	0	AuxX	_	t_512|gloss=,
+8	καὶ	καί	c	c--------	_	12	AuxY	_	t_513|gloss=and
+9	ποταμοί	ποταμός	n	n-p---mn-	Case=n|Gender=m|Number=p	11	SBJ	_	t_514|gloss=rivers
+10	με	ἐγώ	p	p1s---ca-	Case=a|Gender=c|Number=s|Person=1	11	OBJ	_	t_515|gloss=me
+11	ἐκύκλωσαν	κυκλόω	v	v3paia---	Mood=i|Number=p|Person=3|Tense=a|Voice=a	12	PRED	_	t_516|gloss=encircled
+12	,	,	u	u--------	_	7	COORD	_	t_517|gloss=,
+13	πάντες	πᾶς	a	a-p---mn-	Case=n|Gender=m|Number=p	15	ATR	_	t_518|gloss=all
+14	οἱ	ὁ	l	l-p---mn-	Case=n|Gender=m|Number=p	15	ATR	_	t_519|gloss=the
+15	μετεωρισμοί	μετεωρισμός	n	n-p---mn-	Case=n|Gender=m|Number=p	17	SBJ	_	t_520|gloss=surgings
+16	σου	σύ	p	p-s---mg-	Case=g|Gender=m|Number=s	15	ATR	_	t_521|gloss=your
+17	καὶ	καί	c	c--------	_	23	COORD	_	t_522|gloss=and
+18	τὰ	ὁ	l	l-p---nn-	Case=n|Gender=n|Number=p	19	ATR	_	t_523|gloss=the
+19	κύματά	κῦμα	n	n-p---nn-	Case=n|Gender=n|Number=p	17	SBJ	_	t_524|gloss=waves
+20	σου	σύ	p	p2s---cg-	Case=g|Gender=c|Number=s|Person=2	19	ATR	_	t_525|gloss=your
+21	ἐπʼ	ἐπί	r	r--------	_	23	AuxP	_	t_526|gloss=upon
+22	ἐμὲ	ἐγώ	p	p1s---ca-	Case=a|Gender=c|Number=s|Person=1	21	OBJ	_	t_527|gloss=me
+23	διῆλθον	διέρχομαι	v	v3paia---	Mood=i|Number=p|Person=3|Tense=a|Voice=a	12	PRED	_	t_528|gloss=passed-through
+24	.	.	u	u--------	_	7	AuxK	_	t_529|gloss=.
+
+
+# text = ⁵καὶ ἐγώ εἶπα Ἀπῶσμαι ἐξ ὀφθαλμῶν σου ·
+# sentence_id = 30
+# translation_lang = en
+# prose_translation = And I said, 'I have been cast out from before your eyes;'
+1	⁵καὶ	5	d	d--------	_	0	COORD	_	t_530|gloss=and
+2	ἐγώ	ἐγώ	p	p1s---cn-	Case=n|Gender=c|Number=s|Person=1	3	SBJ	_	t_531|gloss=i
+3	εἶπα	λέγω	v	v1saia---	Mood=i|Number=s|Person=1|Tense=a|Voice=a	1	PRED	_	t_532|gloss=said
+4	Ἀπῶσμαι	ἀπωθέω	n	n-s---md-	Case=d|Gender=m|Number=s	3	OBJ	_	t_533|gloss=i-have-been-cast-out
+5	ἐξ	ἐκ	r	r--------	_	3	AuxP	_	t_534|gloss=from
+6	ὀφθαλμῶν	ὀφθαλμός	n	n-p---mg-	Case=g|Gender=m|Number=p	5	ADV	_	t_535|gloss=eyes
+7	σου	σύ	p	p2s---cg-	Case=g|Gender=c|Number=s|Person=2	6	ATR	_	t_536|gloss=your
+8	·	·	u	u--------	_	1	AuxK	_	t_537|gloss=;
+
+
+# text = ἆρα προσθήσω τοῦ ἐπιβλέψαι πρὸς τὸν λαὸν τὸν ἅγιόν σου ;
+# sentence_id = 31
+# translation_lang = en
+# prose_translation = Shall I ever again look favorably upon your holy people?
+1	ἆρα	ἆρα	d	d--------	_	2	AuxY	_	t_538|gloss=indeed
+2	προσθήσω	προστίθημι	v	v1sasa---	Mood=s|Number=s|Person=1|Tense=a|Voice=a	0	PRED	_	t_539|gloss=shall-i-again
+3	τοῦ	ὁ	l	l-s---ng-	Case=g|Gender=n|Number=s	4	ATR	_	t_540|gloss=of
+4	ἐπιβλέψαι	ἐπιβλέπω	v	v--ana---	Mood=n|Tense=a|Voice=a	2	OBJ	_	t_541|gloss=looking-favorably
+5	πρὸς	πρός	r	r--------	_	4	AuxP	_	t_542|gloss=upon
+6	τὸν	ὁ	l	l-s---ma-	Case=a|Gender=m|Number=s	7	ATR	_	t_543|gloss=the
+7	λαὸν	λαός	n	n-s---ma-	Case=a|Gender=m|Number=s	5	OBJ	_	t_544|gloss=people
+8	τὸν	ὁ	l	l-s---ma-	Case=a|Gender=m|Number=s	7	ATR	_	t_545|gloss=the
+9	ἅγιόν	ἅγιος	a	a-s---ma-	Case=a|Gender=m|Number=s	7	ATR	_	t_546|gloss=holy
+10	σου	σύ	p	p2s---cg-	Case=g|Gender=c|Number=s|Person=2	7	ATR	_	t_547|gloss=your
+11	;	;	u	u--------	_	2	AuxK	_	t_548|gloss=;
+
+
+# text = ⁶περιεχύθη ὕδωρ μοι ἕως ψυχῆς [0] .
+# sentence_id = 32
+# translation_lang = en
+# prose_translation = Water was poured around me, even to my soul.
+1	⁶περιεχύθη	περιχέω	n	n-s---fn-	Mood=i|Number=s|Person=3|Tense=a|Voice=p	6	PNOM	_	t_549|gloss=was-poured-around
+2	ὕδωρ	ὕδωρ	n	n-s---nn-	Case=n|Gender=n|Number=s	6	SBJ	_	t_550|gloss=water
+3	μοι	ἐγώ	p	p1s---cd-	Case=d|Gender=c|Number=s|Person=1	6	ADV	_	t_551|gloss=around-me
+4	ἕως	ἕως	r	r--------	_	6	AuxP	_	t_552|gloss=even-to
+5	ψυχῆς	ψυχή	n	n-s---fg-	Case=g|Gender=f|Number=s	4	ADV	_	t_553|gloss=soul
+6	[0]	[0]	-	---------	_	0	PRED	_	e_2
+7	.	.	u	u--------	_	6	AuxK	_	t_554|gloss=.
+
+
+# text = ἄβυσσος ἐκύκλωσέν με ἐσχάτη , ἔδυ ἡ κεφαλή μου εἰς σχισμὰς ὀρέων , ⁷κατέβην εἰς γῆν ἧς οἱ μοχλοὶ αὐτῆς κάτοχοι αἰώνιοι [0] ·
+# sentence_id = 33
+# translation_lang = en
+# prose_translation = The abyss encircled me, the last [of waters], my head sank into the clefts of the mountains; I went down into a land whose bars were everlasting barriers [holding me] forever;
+1	ἄβυσσος	ἄβυσσος	a	a-s---fn-	Case=n|Gender=f|Number=s	2	SBJ	_	t_555|gloss=the-abyss
+2	ἐκύκλωσέν	κυκλόω	v	v3saia---	Mood=i|Number=s|Person=3|Tense=a|Voice=a	5	PRED	_	t_556|gloss=encircled
+3	με	ἐγώ	p	p1s---ca-	Case=a|Gender=c|Number=s|Person=1	2	OBJ	_	t_557|gloss=me
+4	ἐσχάτη	ἔσχατος	a	a-s---fn-	Case=n|Gender=f|Number=s	2	SBJ	_	t_558|gloss=the-last-[of-waters]
+5	,	,	u	u--------	_	0	COORD	_	t_559|gloss=,
+6	ἔδυ	δύω	v	v3saia---	Mood=i|Number=s|Person=3|Tense=a|Voice=a	5	PRED	_	t_560|gloss=sank
+7	ἡ	ὁ	l	l-s---fn-	Case=n|Gender=f|Number=s	8	ATR	_	t_561|gloss=the
+8	κεφαλή	κεφαλή	n	n-s---fn-	Case=n|Gender=f|Number=s	6	SBJ	_	t_562|gloss=head
+9	μου	ἐγώ	p	p1s---cg-	Case=g|Gender=c|Number=s|Person=1	8	ATR	_	t_563|gloss=my
+10	εἰς	εἰς	r	r--------	_	6	AuxP	_	t_564|gloss=into
+11	σχισμὰς	σχισμή	n	n-p---fa-	Case=a|Gender=f|Number=p	10	OBJ	_	t_565|gloss=clefts
+12	ὀρέων	ὄρος	n	n-p---ng-	Case=g|Gender=n|Number=p	11	ATR	_	t_566|gloss=of-mountains
+13	,	,	u	u--------	_	6	AuxX	_	t_567|gloss=,
+14	⁷κατέβην	καταβαίνω	a	a-s---fa-	Case=a|Gender=f|Number=s	16	ATR	_	t_568|gloss=having-gone-down
+15	εἰς	εἰς	r	r--------	_	6	AuxP	_	t_569|gloss=into
+16	γῆν	γῆ	n	n-s---fa-	Case=a|Gender=f|Number=s	15	OBJ	_	t_570|gloss=a-land
+17	ἧς	ὅς	p	p-s---fg-	Case=g|Gender=f|Number=s	23	OBJ	_	t_571|gloss=whose
+18	οἱ	ὁ	l	l-p---mn-	Case=n|Gender=m|Number=p	19	ATR	_	t_572|gloss=the
+19	μοχλοὶ	μοχλός	n	n-p---mn-	Case=n|Gender=m|Number=p	23	SBJ	_	t_573|gloss=bars
+20	αὐτῆς	αὐτός	p	p-s---fg-	Case=g|Gender=f|Number=s	19	ATR	_	t_574|gloss=its
+21	κάτοχοι	κάτοχος	n	n-p---mn-	Case=n|Gender=m|Number=p	23	SBJ	_	t_575|gloss=holders
+22	αἰώνιοι	αἰώνιος	a	a-p---mn-	Case=n|Gender=m|Number=p	19	ATR	_	t_576|gloss=everlasting
+23	[0]	[0]	-	---------	_	16	ATR	_	e_3
+24	·	·	u	u--------	_	5	AuxK	_	t_577|gloss=·
+
+
+# text = καὶ ἀναβήτω φθορὰ ζωῆς μου , Κύριε ὁ θεός μου , 8ἐν τῷ ἐκλιπεῖν ἀπʼ ἐμοῦ τὴν ψυχήν μου τοῦ κυρίου ἐμνήσθην , καὶ ἔλθοι πρὸς σὲ ἡ εὐχή μου εἰς ναὸν ἅγιόν σου .
+# sentence_id = 34
+# translation_lang = en
+# prose_translation = Let corruption of my life rise up, O Lord my God; when my soul was fainting within me, I remembered the Lord, and may my prayer come to you, into your holy temple.
+1	καὶ	καί	d	d--------	_	2	AuxY	_	t_578|gloss=and
+2	ἀναβήτω	ἀναβαίνω	v	v3sama---	Mood=m|Number=s|Person=3|Tense=a|Voice=a	24	PRED	_	t_579|gloss=let-rise-up
+3	φθορὰ	φθορά	n	n-s---fn-	Case=n|Gender=f|Number=s	2	SBJ	_	t_580|gloss=corruption
+4	ζωῆς	ζωή	n	n-s---fg-	Case=g|Gender=f|Number=s	3	ATR	_	t_581|gloss=of-life
+5	μου	ἐγώ	p	p1s---cg-	Case=g|Gender=c|Number=s|Person=1	4	ATR	_	t_582|gloss=my
+6	,	,	u	u--------	_	0	AuxX	_	t_583|gloss=,
+7	Κύριε	κύριος	n	n-s---mv-	Case=v|Gender=m|Number=s	2	ExD	_	t_584|gloss=O-Lord
+8	ὁ	ὁ	l	l-s---mn-	Case=n|Gender=m|Number=s	9	ATR	_	t_585|gloss=the
+9	θεός	θεός	n	n-s---mn-	Case=n|Gender=m|Number=s	7	APOS	_	t_586|gloss=God
+10	μου	ἐγώ	p	p1s---cg-	Case=g|Gender=c|Number=s|Person=1	9	ATR	_	t_587|gloss=my
+11	,	,	u	u--------	_	6	AuxX	_	t_588|gloss=,
+12	8ἐν	8ἐν	r	r--------	_	22	ExD	_	t_589|gloss=when
+13	τῷ	ὁ	l	l-s---nd-	Case=d|Gender=n|Number=s	14	ATR	_	t_590|gloss=the
+14	ἐκλιπεῖν	ἐκλείπω	v	v--ana---	Mood=n|Tense=a|Voice=a	12	ADV	_	t_591|gloss=fainting
+15	ἀπʼ	ἀπό	r	r--------	_	14	AuxP	_	t_592|gloss=from
+16	ἐμοῦ	ἐγώ	p	p1s---cg-	Case=g|Gender=c|Number=s|Person=1	15	OBJ	_	t_593|gloss=me
+17	τὴν	ὁ	l	l-s---fa-	Case=a|Gender=f|Number=s	18	ATR	_	t_594|gloss=the
+18	ψυχήν	ψυχή	n	n-s---fa-	Case=a|Gender=f|Number=s	14	OBJ	_	t_595|gloss=soul
+19	μου	ἐγώ	p	p1s---cg-	Case=g|Gender=c|Number=s|Person=1	18	ATR	_	t_596|gloss=my
+20	τοῦ	ὁ	l	l-s---mg-	Case=g|Gender=m|Number=s	21	ATR	_	t_597|gloss=of-the
+21	κυρίου	κύριος	n	n-s---mg-	Case=g|Gender=m|Number=s	18	ATR	_	t_598|gloss=Lord
+22	ἐμνήσθην	μιμνήσκω	v	v1saip---	Mood=i|Number=s|Person=1|Tense=a|Voice=p	24	PRED	_	t_599|gloss=I-remembered
+23	,	,	u	u--------	_	6	AuxX	_	t_600|gloss=,
+24	καὶ	καί	c	c--------	_	6	COORD	_	t_601|gloss=and
+25	ἔλθοι	ἔρχομαι	v	v3saoa---	Mood=o|Number=s|Person=3|Tense=a|Voice=a	24	PRED	_	t_602|gloss=may-it-come
+26	πρὸς	πρός	r	r--------	_	25	AuxP	_	t_603|gloss=to
+27	σὲ	σύ	p	p-s---ma-	Case=a|Gender=c|Number=s|Person=2	26	OBJ	_	t_604|gloss=you
+28	ἡ	ὁ	l	l-s---fn-	Case=n|Gender=f|Number=s	29	ATR	_	t_605|gloss=the
+29	εὐχή	εὐχή	n	n-s---fn-	Case=n|Gender=f|Number=s	25	SBJ	_	t_606|gloss=prayer
+30	μου	ἐγώ	p	p1s---cg-	Case=g|Gender=c|Number=s|Person=1	29	ATR	_	t_607|gloss=my
+31	εἰς	εἰς	r	r--------	_	25	AuxP	_	t_608|gloss=into
+32	ναὸν	ναός	n	n-s---ma-	Case=a|Gender=m|Number=s	31	OBJ	_	t_609|gloss=temple
+33	ἅγιόν	ἅγιος	a	a-s---ma-	Case=a|Gender=m|Number=s	32	ATR	_	t_610|gloss=holy
+34	σου	σύ	p	p2s---cg-	Case=g|Gender=c|Number=s|Person=2	32	ATR	_	t_611|gloss=your
+35	.	.	u	u--------	_	6	AuxK	_	t_612|gloss=.
+
+
+# text = ⁹φυλασσόμενοι μάταια καὶ ψευδῆ ἔλεος αὐτῶν ἐγκατέλιπον .
+# sentence_id = 35
+# translation_lang = en
+# prose_translation = Those who keep watch over vain and false things have forsaken their own mercy.
+1	⁹φυλασσόμενοι	φυλάσσω	v	v-pppemn-	Case=n|Gender=m|Mood=p|Number=p|Tense=p|Voice=e	7	ADV	_	t_613|gloss=keeping-watch-over
+2	μάταια	μάταιος	a	a-p---na-	Case=a|Gender=n|Number=p	3	OBJ	_	t_614|gloss=vain-things
+3	καὶ	καί	c	c--------	_	1	COORD	_	t_615|gloss=and
+4	ψευδῆ	ψευδής	a	a-p---na-	Case=a|Gender=n|Number=p	3	OBJ	_	t_616|gloss=false-things
+5	ἔλεος	ἔλεος	n	n-s---ng-	Case=g|Gender=n|Number=s	3	OBJ	_	t_617|gloss=mercy
+6	αὐτῶν	αὐτός	a	a-p---mg-	Case=g|Gender=m|Number=p	5	ATR	_	t_618|gloss=their-own
+7	ἐγκατέλιπον	ἐγκαταλείπω	v	v3paia---	Mood=i|Number=p|Person=3|Tense=a|Voice=a	0	PRED	_	t_619|gloss=have-forsaken
+8	.	.	u	u--------	_	7	AuxK	_	t_620|gloss=.
+
+
+# text = ¹⁰ἐγὼ δὲ μετὰ φωνῆς αἰνέσεως καὶ ἐξομολογήσεως θύσω σοι , ὅσα ηὐξάμην ἀποδώσω σοι σωτηρίου τῷ κυρίῳ .
+# sentence_id = 36
+# translation_lang = en
+# prose_translation = But I will sacrifice to you with a voice of praise and thanksgiving; whatever I vowed I will pay to you, [for] of salvation [belongs] to the Lord.
+1	¹⁰ἐγὼ	ἐγώ	p	p1s---mn-	Case=n|Gender=m|Number=s|Person=1	8	SBJ	_	t_621|gloss=i
+2	δὲ	δέ	d	d--------	_	8	AuxY	_	t_622|gloss=but
+3	μετὰ	μετά	r	r--------	_	8	AuxP	_	t_623|gloss=with
+4	φωνῆς	φωνή	n	n-s---fg-	Case=g|Gender=f|Number=s	3	ADV	_	t_624|gloss=voice
+5	αἰνέσεως	αἴνεσις	n	n-s---fg-	Case=g|Gender=f|Number=s	6	ADV	_	t_625|gloss=of-praise
+6	καὶ	καί	c	c--------	_	3	COORD	_	t_626|gloss=and
+7	ἐξομολογήσεως	ἐξομολόγησις	n	n-s---fg-	Case=g|Gender=f|Number=s	6	ADV	_	t_627|gloss=of-thanksgiving
+8	θύσω	θύω1	v	v1sfia---	Mood=i|Number=s|Person=1|Tense=f|Voice=a	0	PRED	_	t_628|gloss=will-sacrifice
+9	σοι	σύ	p	p-s---md-	Case=d|Gender=m|Number=s	8	OBJ	_	t_629|gloss=to-you
+10	,	,	u	u--------	_	8	AuxX	_	t_630|gloss=,
+11	ὅσα	ὅσος	a	a-p---na-	Case=a|Gender=n|Number=p	12	OBJ	_	t_631|gloss=whatever
+12	ηὐξάμην	εὔχομαι	v	v1saim---	Mood=i|Number=s|Person=1|Tense=a|Voice=m	13	OBJ	_	t_632|gloss=i-vowed
+13	ἀποδώσω	ἀποδίδωμι	v	v1sfia---	Mood=i|Number=s|Person=1|Tense=f|Voice=a	8	OBJ	_	t_633|gloss=i-will-pay
+14	σοι	σύ	p	p-s---md-	Case=d|Gender=m|Number=s	13	OBJ	_	t_634|gloss=to-you
+15	σωτηρίου	σωτήριος	a	a-s---mg-	Case=g|Gender=m|Number=s	17	ATR	_	t_635|gloss=of-salvation
+16	τῷ	ὁ	l	l-s---md-	Case=d|Gender=m|Number=s	17	ATR	_	t_636|gloss=to-the
+17	κυρίῳ	κύριος	n	n-s---md-	Case=d|Gender=m|Number=s	14	ATR	_	t_637|gloss=Lord
+18	.	.	u	u--------	_	8	AuxK	_	t_638|gloss=.
+
+
+# text = ¹¹Καὶ προσετάγη τῷ κήτει , καὶ ἐξέβαλεν τὸν Ἰωνᾶν ἐπὶ τὴν ξηράν .
+# sentence_id = 37
+# translation_lang = en
+# prose_translation = ¹¹And it was commanded the sea creature, and it cast Jonah out onto the dry land.
+1	¹¹Καὶ	11	c	c--------	_	0	COORD	_	t_639|gloss=and
+2	προσετάγη	προστάσσω	v	v3saip---	Mood=i|Number=s|Person=3|Tense=a|Voice=p	6	PRED	_	t_640|gloss=it-was-commanded
+3	τῷ	ὁ	l	l-s---nd-	Case=d|Gender=n|Number=s	4	ATR	_	t_641|gloss=the
+4	κήτει	κῆτος	n	n-s---nd-	Case=d|Gender=n|Number=s	2	OBJ	_	t_642|gloss=sea-creature
+5	,	,	u	u--------	_	1	AuxX	_	t_643|gloss=,
+6	καὶ	καί	c	c--------	_	1	COORD	_	t_644|gloss=and
+7	ἐξέβαλεν	ἐκβάλλω	v	v3saia---	Mood=i|Number=s|Person=3|Tense=a|Voice=a	6	PRED	_	t_645|gloss=it-cast-out
+8	τὸν	ὁ	l	l-s---ma-	Case=a|Gender=m|Number=s	9	ATR	_	t_646|gloss=the
+9	Ἰωνᾶν	νωέας	n	n-s---ma-	Case=a|Gender=m|Number=s	7	OBJ	_	t_647|gloss=Jonah
+10	ἐπὶ	ἐπί	r	r--------	_	7	AuxP	_	t_648|gloss=onto
+11	τὴν	ὁ	l	l-s---fa-	Case=a|Gender=f|Number=s	12	ATR	_	t_649|gloss=the
+12	ξηράν	ξηρός	n	n-s---fa-	Case=a|Gender=f|Number=s	10	OBJ	_	t_650|gloss=dry-land
+13	.	.	u	u--------	_	1	AuxK	_	t_651|gloss=.
+
+
+# text = Καὶ ἐγένετο λόγος Κυρίου πρὸς Ἰωνᾶν ἐκ δευτέρου λέγων Ἀνάστηθι πορεύθητι εἰς Νινευὴ τὴν πόλιν τὴν μεγάλην , καὶ κήρυξον ἐν αὐτῇ κατὰ τὸ κήρυγμα τὸ ἔμπροσθεν ὃ ἐγὼ ἐλάλησα πρὸς σέ .
+# sentence_id = 38
+# translation_lang = en
+# prose_translation = And the word of the Lord came to Jonah a second time, saying, "Arise, go to Nineveh, the great city, and preach in it according to the preaching that I spoke to you before."
+1	Καὶ	καί	d	d--------	_	2	AuxY	_	t_652|gloss=and
+2	ἐγένετο	γίγνομαι	v	v3saim---	Mood=i|Number=s|Person=3|Tense=a|Voice=m	0	PRED	_	t_653|gloss=came
+3	λόγος	λόγος	n	n-s---mn-	Case=n|Gender=m|Number=s	2	SBJ	_	t_654|gloss=word
+4	Κυρίου	κύριος	n	n-s---mg-	Case=g|Gender=m|Number=s	3	ATR	_	t_655|gloss=of-the-Lord
+5	πρὸς	πρός	r	r--------	_	2	AuxP	_	t_656|gloss=to
+6	Ἰωνᾶν	νωέας	n	n-s---ma-	Case=a|Gender=m|Number=s	5	ADV	_	t_657|gloss=Jonah
+7	ἐκ	ἐκ	r	r--------	_	2	AuxP	_	t_658|gloss=from
+8	δευτέρου	δεύτερος	d	d--------	_	7	ADV	_	t_659|gloss=second-time
+9	λέγων	λέγω3	v	v-sppamn-	Case=n|Gender=m|Mood=p|Number=s|Tense=p|Voice=a	2	ADV	_	t_660|gloss=saying
+10	Ἀνάστηθι	ἀνίστημι	n	n-s---md-	Case=d|Gender=f|Number=s	11	OBJ	_	t_661|gloss=arise
+11	πορεύθητι	πορεύω	v	v2samp---	Mood=m|Number=s|Person=2|Tense=a|Voice=p	19	OBJ	_	t_662|gloss=go
+12	εἰς	εἰς	r	r--------	_	11	AuxP	_	t_663|gloss=to
+13	Νινευὴ	νινευή	n	n-s---fa-	Case=a|Gender=f|Number=s	12	OBJ	_	t_664|gloss=Nineveh
+14	τὴν	ὁ	l	l-s---fa-	Case=a|Gender=f|Number=s	15	ATR	_	t_665|gloss=the
+15	πόλιν	πόλις	n	n-s---fa-	Case=a|Gender=f|Number=s	13	ATR	_	t_666|gloss=city
+16	τὴν	ὁ	l	l-s---fa-	Case=a|Gender=f|Number=s	15	ATR	_	t_667|gloss=the
+17	μεγάλην	μέγας	a	a-s---fa-	Case=a|Gender=f|Number=s	15	ATR	_	t_668|gloss=great
+18	,	,	u	u--------	_	2	AuxX	_	t_669|gloss=,
+19	καὶ	καί	c	c--------	_	9	COORD	_	t_670|gloss=and
+20	κήρυξον	κηρύσσω	v	v3paia---	Mood=i|Number=p|Person=3|Tense=i|Voice=a	19	OBJ	_	t_671|gloss=preach
+21	ἐν	ἐν	r	r--------	_	20	AuxP	_	t_672|gloss=in
+22	αὐτῇ	αὐτός	p	p-s---fd-	Case=d|Gender=f|Number=s	21	ADV	_	t_673|gloss=it
+23	κατὰ	κατά	r	r--------	_	20	AuxP	_	t_674|gloss=according-to
+24	τὸ	ὁ	l	l-s---na-	Case=a|Gender=n|Number=s	25	ATR	_	t_675|gloss=the
+25	κήρυγμα	κήρυγμα	n	n-s---na-	Case=a|Gender=n|Number=s	23	ADV	_	t_676|gloss=preaching
+26	τὸ	ὁ	l	l-s---na-	Case=a|Gender=n|Number=s	25	ATR	_	t_677|gloss=the
+27	ἔμπροσθεν	ἔμπροσθεν	d	d--------	_	25	ATR	_	t_678|gloss=former
+28	ὃ	ὅς	p	p-s---na-	Case=a|Gender=n|Number=s	30	OBJ	_	t_679|gloss=which
+29	ἐγὼ	ἐγώ	p	p1s---mn-	Case=n|Gender=m|Number=s|Person=1	30	SBJ	_	t_680|gloss=I
+30	ἐλάλησα	λαλέω	v	v1saia---	Mood=i|Number=s|Person=1|Tense=a|Voice=a	25	ATR	_	t_681|gloss=spoke
+31	πρὸς	πρός	r	r--------	_	30	AuxP	_	t_682|gloss=to
+32	σέ	σύ	p	p-s---ma-	Case=a|Gender=m|Number=s	31	OBJ	_	t_683|gloss=you
+33	.	.	u	u--------	_	2	AuxK	_	t_684|gloss=.
+
+
+# text = καὶ ἀνέστη Ἰωνᾶς καὶ ἐπορεύθη εἰς Νινευή , καθὰ ἐλάλησεν Κύριος ·
+# sentence_id = 39
+# translation_lang = en
+# prose_translation = And Jonah rose up and went to Nineveh, just as the Lord had spoken.
+1	καὶ	καί	d	d--------	_	4	AuxY	_	t_685|gloss=and
+2	ἀνέστη	ἀνίστημι	v	v3saia---	Mood=i|Number=s|Person=3|Tense=a|Voice=a	4	PRED	_	t_686|gloss=rose-up
+3	Ἰωνᾶς	ἰωνᾶς	n	n-s---mn-	Case=n|Gender=m|Number=s	2	SBJ	_	t_687|gloss=Jonah
+4	καὶ	καί	c	c--------	_	0	COORD	_	t_688|gloss=and
+5	ἐπορεύθη	πορεύω	v	v3saip---	Mood=i|Number=s|Person=3|Tense=a|Voice=p	4	PRED	_	t_689|gloss=went
+6	εἰς	εἰς	r	r--------	_	5	AuxP	_	t_690|gloss=to
+7	Νινευή	νινευή	n	n-s---fa-	Case=a|Gender=f|Number=s	6	OBJ	_	t_691|gloss=Nineveh
+8	,	,	u	u--------	_	4	AuxX	_	t_692|gloss=,
+9	καθὰ	καθά	c	c--------	_	5	AuxC	_	t_693|gloss=just-as
+10	ἐλάλησεν	λαλέω	v	v3saia---	Mood=i|Number=s|Person=3|Tense=a|Voice=a	9	ADV	_	t_694|gloss=had-spoken
+11	Κύριος	κύριος	n	n-s---mn-	Case=n|Gender=m|Number=s	10	SBJ	_	t_695|gloss=the-Lord
+12	·	·	u	u--------	_	4	AuxK	_	t_696|gloss=·
+
+
+# text = ἡ δὲ Νινευὴ ἦν πόλις μεγάλη τῷ θεῷ , ὡσεὶ πορείας ὁδοῦ ἡμερῶν τριῶν .
+# sentence_id = 40
+# translation_lang = en
+# prose_translation = Now Nineveh was an exceedingly great city before God, a journey of three days' distance.
+1	ἡ	ὁ	l	l-s---fn-	Case=n|Gender=f|Number=s	3	ATR	_	t_697|gloss=the
+2	δὲ	δέ	d	d--------	_	4	AuxY	_	t_698|gloss=now
+3	Νινευὴ	νινευή	n	n-s---fn-	Case=n|Gender=f|Number=s	4	SBJ	_	t_699|gloss=Nineveh
+4	ἦν	εἰμί	v	v3siia---	Mood=i|Number=s|Person=3|Tense=i|Voice=a	0	PRED	_	t_700|gloss=was
+5	πόλις	πόλις	n	n-s---fn-	Case=n|Gender=f|Number=s	4	PNOM	_	t_701|gloss=city
+6	μεγάλη	μέγας	a	a-s---fn-	Case=n|Gender=f|Number=s	5	ATR	_	t_702|gloss=great
+7	τῷ	ὁ	l	l-s---md-	Case=d|Gender=m|Number=s	8	ATR	_	t_703|gloss=the
+8	θεῷ	θεός	n	n-s---md-	Case=d|Gender=m|Number=s	6	ADV	_	t_704|gloss=before-God
+9	,	,	u	u--------	_	4	AuxX	_	t_705|gloss=,
+10	ὡσεὶ	ὡσεί	d	d--------	_	11	AuxZ	_	t_706|gloss=about
+11	πορείας	πορεία	n	n-s---fg-	Case=g|Gender=f|Number=s	4	ADV	_	t_707|gloss=a-journey
+12	ὁδοῦ	ὁδός	n	n-s---fg-	Case=g|Gender=f|Number=s	11	ATR	_	t_708|gloss=of-distance
+13	ἡμερῶν	ἡμέρα	n	n-p---fg-	Case=g|Gender=f|Number=p	12	ATR	_	t_709|gloss=of-days
+14	τριῶν	τρεῖς	a	a-p---fg-	Case=g|Gender=f|Number=p	13	ATR	_	t_710|gloss=three
+15	.	.	u	u--------	_	4	AuxK	_	t_711|gloss=.
+
+
+# text = καὶ ἤρξατο Ἰωνᾶς τοῦ εἰσελθεῖν εἰς τὴν πόλιν ὡσεὶ πορείαν ἡμέρας μιᾶς , καὶ ἐκήρυξεν καὶ εἶπεν Ἔτι τρεῖς ἡμέραι καὶ Νινευὴ καταστραφήσεται .
+# sentence_id = 41
+# translation_lang = en
+# prose_translation = And Jonah began to enter the city about a day's journey, and he preached and said, "Yet three days, and Nineveh shall be overthrown."
+1	καὶ	καί	d	d--------	_	14	AuxY	_	t_712|gloss=and
+2	ἤρξατο	ἄρχω	v	v3saim---	Mood=i|Number=s|Person=3|Tense=a|Voice=m	14	PRED	_	t_713|gloss=began
+3	Ἰωνᾶς	ἰωνᾶς	n	n-s---mn-	Case=n|Gender=m|Number=s	2	SBJ	_	t_714|gloss=Jonah
+4	τοῦ	ὁ	l	l-s---ng-	Case=g|Gender=n|Number=s	5	ATR	_	t_715|gloss=the
+5	εἰσελθεῖν	εἰσέρχομαι	v	v--ana---	Mood=n|Tense=a|Voice=a	2	OBJ	_	t_716|gloss=to-enter
+6	εἰς	εἰς	r	r--------	_	5	AuxP	_	t_717|gloss=into
+7	τὴν	ὁ	l	l-s---fa-	Case=a|Gender=f|Number=s	8	ATR	_	t_718|gloss=the
+8	πόλιν	πόλις	n	n-s---fa-	Case=a|Gender=f|Number=s	6	OBJ	_	t_719|gloss=city
+9	ὡσεὶ	ὡσεί	d	d--------	_	12	AuxZ	_	t_720|gloss=about
+10	πορείαν	πορεία	n	n-s---fa-	Case=a|Gender=f|Number=s	5	ADV	_	t_721|gloss=a-journey
+11	ἡμέρας	ἡμέρα	n	n-s---fg-	Case=g|Gender=f|Number=s	10	ATR	_	t_722|gloss=of-a-day
+12	μιᾶς	εἷς	a	a-s---fg-	Case=g|Gender=f|Number=s	11	ATR	_	t_723|gloss=one
+13	,	,	u	u--------	_	0	AuxX	_	t_724|gloss=,
+14	καὶ	καί	c	c--------	_	13	COORD	_	t_725|gloss=and
+15	ἐκήρυξεν	κηρύσσω	v	v3saia---	Mood=i|Number=s|Person=3|Tense=a|Voice=a	16	PRED	_	t_726|gloss=he-preached
+16	καὶ	καί	c	c--------	_	14	COORD	_	t_727|gloss=and
+17	εἶπεν	λέγω	v	v3saia---	Mood=i|Number=s|Person=3|Tense=a|Voice=a	16	PRED	_	t_728|gloss=said
+18	Ἔτι	ἔτι	n	n-s---mn-	Case=n|Gender=m|Number=s	17	SBJ	_	t_729|gloss=yet
+19	τρεῖς	τρεῖς	a	a--------	_	20	ATR	_	t_730|gloss=three
+20	ἡμέραι	ἡμέρα	n	n-p---fn-	Case=n|Gender=f|Number=p	17	ADV	_	t_731|gloss=days
+21	καὶ	καί	c	c--------	_	17	COORD	_	t_732|gloss=and
+22	Νινευὴ	νινευή	n	n-s---fn-	Case=n|Gender=f|Number=s	23	SBJ	_	t_733|gloss=Nineveh
+23	καταστραφήσεται	καταστράπτω	v	v3sfip---	Mood=i|Number=s|Person=3|Tense=f|Voice=p	21	OBJ	_	t_734|gloss=shall-be-overthrown
+24	.	.	u	u--------	_	13	AuxK	_	t_735|gloss=.
+
+
+# text = καὶ ἐνεπίστευσαν οἱ ἄνδρες Νινευὴ τῷ θεῷ , καὶ ἐκήρυξαν νηστίαν , καὶ ἐνεδύσαντο σάκκους ἀπὸ μεγάλου αὐτῶν ἕως μικροῦ αὐτῶν .
+# sentence_id = 42
+# translation_lang = en
+# prose_translation = And the men of Nineveh believed God, and they proclaimed a fast, and put on sackcloth, from the greatest of them to the least of them.
+1	καὶ	καί	d	d--------	_	13	AuxY	_	t_736|gloss=and
+2	ἐνεπίστευσαν	ἐμπιστεύω	v	v3paia---	Mood=i|Number=p|Person=3|Tense=a|Voice=a	13	PRED	_	t_737|gloss=believed
+3	οἱ	ὁ	l	l-p---mn-	Case=n|Gender=m|Number=p	4	ATR	_	t_738|gloss=the
+4	ἄνδρες	ἀνήρ	n	n-p---mn-	Case=n|Gender=m|Number=p	13	SBJ	_	t_739|gloss=men
+5	Νινευὴ	νινευή	n	n-s---mg-	Case=g|Gender=m|Number=s	2	OBJ	_	t_740|gloss=of-nineveh
+6	τῷ	ὁ	l	l-s---md-	Case=d|Gender=m|Number=s	7	ATR	_	t_741|gloss=the
+7	θεῷ	θεός	n	n-s---md-	Case=d|Gender=m|Number=s	2	OBJ	_	t_742|gloss=God
+8	,	,	u	u--------	_	0	AuxX	_	t_743|gloss=,
+9	καὶ	καί	d	d--------	_	13	AuxY	_	t_744|gloss=and
+10	ἐκήρυξαν	κηρύσσω	v	v3paia---	Mood=i|Number=p|Person=3|Tense=a|Voice=a	13	PRED	_	t_745|gloss=proclaimed
+11	νηστίαν	νηστία	n	n-s---fa-	Case=a|Gender=f|Number=s	10	OBJ	_	t_746|gloss=a-fast
+12	,	,	u	u--------	_	8	AuxX	_	t_747|gloss=,
+13	καὶ	καί	c	c--------	_	8	COORD	_	t_748|gloss=and
+14	ἐνεδύσαντο	ἐνδύω	v	v3paim---	Mood=i|Number=p|Person=3|Tense=a|Voice=m	13	PRED	_	t_749|gloss=put-on
+15	σάκκους	σάκκος	n	n-p---ma-	Case=a|Gender=m|Number=p	14	OBJ	_	t_750|gloss=sackcloth
+16	ἀπὸ	ἀπό	r	r--------	_	14	AuxP	_	t_751|gloss=from
+17	μεγάλου	μέγας	a	a-s---ng-	Case=g|Gender=n|Number=s	16	ADV	_	t_752|gloss=greatest
+18	αὐτῶν	αὐτός	p	p-p---mg-	Case=g|Gender=m|Number=p	17	ATR	_	t_753|gloss=of-them
+19	ἕως	ἕως	r	r--------	_	14	AuxP	_	t_754|gloss=to
+20	μικροῦ	μικρός	a	a-s---mg-	Case=g|Gender=m|Number=s	19	ADV	_	t_755|gloss=least
+21	αὐτῶν	αὐτός	p	p-p---mg-	Case=g|Gender=m|Number=p	20	ATR	_	t_756|gloss=of-them
+22	.	.	u	u--------	_	8	AuxK	_	t_757|gloss=.
+
+
+# text = καὶ ἤγγισεν ὁ λόγος πρὸς τὸν βασιλέα τῆς Νινευή ·
+# sentence_id = 43
+# translation_lang = en
+# prose_translation = And the word came near to the king of Nineveh;
+1	καὶ	καί	d	d--------	_	2	AuxY	_	t_758|gloss=and
+2	ἤγγισεν	ἐγγίζω	v	v3saia---	Mood=i|Number=s|Person=3|Tense=a|Voice=a	0	PRED	_	t_759|gloss=drew-near
+3	ὁ	ὁ	l	l-s---mn-	Case=n|Gender=m|Number=s	4	ATR	_	t_760|gloss=the
+4	λόγος	λόγος	n	n-s---mn-	Case=n|Gender=m|Number=s	2	SBJ	_	t_761|gloss=word
+5	πρὸς	πρός	r	r--------	_	2	AuxP	_	t_762|gloss=to
+6	τὸν	ὁ	l	l-s---ma-	Case=a|Gender=m|Number=s	7	ATR	_	t_763|gloss=the
+7	βασιλέα	βασιλεύς	n	n-s---ma-	Case=a|Gender=m|Number=s	5	OBJ	_	t_764|gloss=king
+8	τῆς	ὁ	l	l-s---fg-	Case=g|Gender=f|Number=s	9	ATR	_	t_765|gloss=of-the
+9	Νινευή	νινευή	n	n-s---fg-	Case=g|Gender=f|Number=s	7	ATR	_	t_766|gloss=Nineveh
+10	·	·	u	u--------	_	2	AuxK	_	t_767|gloss=;
+
+
+# text = καὶ ἐξανέστη ἀπὸ τοῦ θρόνου αὐτοῦ , καὶ περιείλατο τὴν στολὴν αὐτοῦ ἀφʼ ἑαυτοῦ καὶ περιεβάλετο σάκκον , καὶ ἐκάθισεν ἐπὶ σποδοῦ .
+# sentence_id = 44
+# translation_lang = en
+# prose_translation = And he rose up from his throne, and took off his robe from himself, and put on sackcloth, and sat on ashes.
+1	καὶ	καί	d	d--------	_	19	AuxY	_	t_768|gloss=and
+2	ἐξανέστη	ἐξανίστημι	v	v3saia---	Mood=i|Number=s|Person=3|Tense=a|Voice=a	19	PRED	_	t_769|gloss=rose-up
+3	ἀπὸ	ἀπό	r	r--------	_	2	AuxP	_	t_770|gloss=from
+4	τοῦ	ὁ	l	l-s---mg-	Case=g|Gender=m|Number=s	5	ATR	_	t_771|gloss=the
+5	θρόνου	θρόνος	n	n-s---mg-	Case=g|Gender=m|Number=s	3	OBJ	_	t_772|gloss=throne
+6	αὐτοῦ	αὐτός	p	p-s---mg-	Case=g|Gender=m|Number=s	5	ATR	_	t_773|gloss=his
+7	,	,	u	u--------	_	0	AuxX	_	t_774|gloss=,
+8	καὶ	καί	c	c--------	_	19	AuxY	_	t_775|gloss=and
+9	περιείλατο	περιείλω	v	v3saim---	Mood=i|Number=s|Person=3|Tense=a|Voice=m	19	PRED	_	t_776|gloss=took-off
+10	τὴν	ὁ	l	l-s---fa-	Case=a|Gender=f|Number=s	11	ATR	_	t_777|gloss=the
+11	στολὴν	στολή	n	n-s---fa-	Case=a|Gender=f|Number=s	9	OBJ	_	t_778|gloss=robe
+12	αὐτοῦ	αὐτός	p	p-s---mg-	Case=g|Gender=m|Number=s	11	ATR	_	t_779|gloss=his
+13	ἀφʼ	ἀπό	r	r--------	_	9	AuxP	_	t_780|gloss=from
+14	ἑαυτοῦ	ἑαυτοῦ	p	p-s---mg-	Case=g|Gender=m|Number=s	13	ADV	_	t_781|gloss=himself
+15	καὶ	καί	c	c--------	_	19	AuxY	_	t_782|gloss=and
+16	περιεβάλετο	περιβάλλω	v	v3saim---	Mood=i|Number=s|Person=3|Tense=a|Voice=m	19	PRED	_	t_783|gloss=put-on
+17	σάκκον	σάκκος	n	n-s---ma-	Case=a|Gender=m|Number=s	16	OBJ	_	t_784|gloss=sackcloth
+18	,	,	u	u--------	_	7	AuxX	_	t_785|gloss=,
+19	καὶ	καί	c	c--------	_	7	COORD	_	t_786|gloss=and
+20	ἐκάθισεν	καθίζω	v	v3saia---	Mood=i|Number=s|Person=3|Tense=a|Voice=a	19	PRED	_	t_787|gloss=sat
+21	ἐπὶ	ἐπί	r	r--------	_	20	AuxP	_	t_788|gloss=on
+22	σποδοῦ	σποδός	n	n-s---mg-	Case=g|Gender=m|Number=s	21	OBJ	_	t_789|gloss=ashes
+23	.	.	u	u--------	_	7	AuxK	_	t_790|gloss=.
+
+
+# text = καὶ ἐκηρύχθη καὶ ἐρρέθη ἐν τῇ Νινευὴ παρὰ τοῦ βασιλέως καὶ παρὰ τῶν μεγιστάνων αὐτοῦ λέγων Οἱ ἄνθρωποι καὶ τὰ κτήνη καὶ οἱ βόες καὶ τὰ πρόβατα μὴ γευσάσθωσαν μηδὲν μη δὲ νεμέσθωσαν μη δὲ ὕδωρ πιέτωσαν .
+# sentence_id = 45
+# translation_lang = en
+# prose_translation = And it was proclaimed and said in Nineveh by the king and by his great men, saying: Let not the men and the cattle and the oxen and the sheep taste anything, nor let them graze, nor let them drink water.
+1	καὶ	καί	d	d--------	_	3	AuxY	_	t_791|gloss=and
+2	ἐκηρύχθη	κηρύσσω	v	v3saip---	Mood=i|Number=s|Person=3|Tense=a|Voice=p	3	PRED	_	t_792|gloss=it-was-proclaimed
+3	καὶ	καί	c	c--------	_	0	COORD	_	t_793|gloss=and
+4	ἐρρέθη	ἐρῶ	v	v3saip---	Mood=i|Number=s|Person=3|Tense=a|Voice=p	3	PRED	_	t_794|gloss=it-was-said
+5	ἐν	ἐν	r	r--------	_	3	AuxP	_	t_795|gloss=in
+6	τῇ	ὁ	l	l-s---fd-	Case=d|Gender=f|Number=s	7	ATR	_	t_796|gloss=the
+7	Νινευὴ	νινευή	n	n-s---fd-	Case=d|Gender=f|Number=s	5	ADV	_	t_797|gloss=Nineveh
+8	παρὰ	παρά	r	r--------	_	11	AuxP	_	t_798|gloss=by
+9	τοῦ	ὁ	l	l-s---mg-	Case=g|Gender=m|Number=s	10	ATR	_	t_799|gloss=the
+10	βασιλέως	βασιλεύς	n	n-s---mg-	Case=g|Gender=m|Number=s	8	ADV	_	t_800|gloss=king
+11	καὶ	καί	c	c--------	_	3	COORD	_	t_801|gloss=and
+12	παρὰ	παρά	r	r--------	_	11	AuxP	_	t_802|gloss=by
+13	τῶν	ὁ	l	l-p---mg-	Case=g|Gender=m|Number=p	14	ATR	_	t_803|gloss=the
+14	μεγιστάνων	δυνάστης	a	a-p---mgs	Case=g|Degree=s|Gender=m|Number=p	12	ADV	_	t_804|gloss=great-men
+15	αὐτοῦ	αὐτός	p	p-s---mg-	Case=g|Gender=m|Number=s	14	ATR	_	t_805|gloss=his
+16	λέγων	λέγω3	v	v-sppamn-	Case=n|Gender=m|Mood=p|Number=s|Tense=p|Voice=a	3	ADV	_	t_806|gloss=saying
+17	Οἱ	ὁ	l	l-p---mn-	Case=n|Gender=m|Number=p	18	ATR	_	t_807|gloss=the
+18	ἄνθρωποι	ἄνθρωπος	n	n-p---mn-	Case=n|Gender=m|Number=p	25	SBJ	_	t_808|gloss=men
+19	καὶ	καί	d	d--------	_	25	AuxY	_	t_809|gloss=and
+20	τὰ	ὁ	l	l-p---nn-	Case=n|Gender=n|Number=p	21	ATR	_	t_810|gloss=the
+21	κτήνη	κτῆνος	n	n-p---nn-	Case=n|Gender=n|Number=p	25	SBJ	_	t_811|gloss=cattle
+22	καὶ	καί	d	d--------	_	25	AuxY	_	t_812|gloss=and
+23	οἱ	ὁ	l	l-p---mn-	Case=n|Gender=m|Number=p	24	ATR	_	t_813|gloss=the
+24	βόες	βοῦς	n	n-p---mn-	Case=n|Gender=m|Number=p	25	SBJ	_	t_814|gloss=oxen
+25	καὶ	καί	c	c--------	_	29	COORD	_	t_815|gloss=and
+26	τὰ	ὁ	l	l-p---nn-	Case=n|Gender=n|Number=p	27	ATR	_	t_816|gloss=the
+27	πρόβατα	πρόβατον	n	n-p---nn-	Case=n|Gender=n|Number=p	25	SBJ	_	t_817|gloss=sheep
+28	μὴ	μή	d	d--------	_	29	AuxZ	_	t_818|gloss=not
+29	γευσάσθωσαν	γεύω	v	v3ppme---	Mood=m|Number=p|Person=3|Tense=p|Voice=e	35	OBJ	_	t_819|gloss=let-them-taste
+30	μηδὲν	μηδείς	p	p-s---na-	Case=a|Gender=n|Number=s	29	OBJ	_	t_820|gloss=anything
+31	μη	μη	d	d--------	_	33	AuxZ	_	t_821|gloss=not
+32	δὲ	δέ	d	d--------	_	35	AuxY	_	t_822|gloss=and
+33	νεμέσθωσαν	νέμω	v	v3ppme---	Mood=m|Number=p|Person=3|Tense=p|Voice=e	35	OBJ	_	t_823|gloss=let-them-graze
+34	μη	μη	d	d--------	_	37	AuxZ	_	t_824|gloss=not
+35	δὲ	δέ	c	c--------	_	16	COORD	_	t_825|gloss=and
+36	ὕδωρ	ὕδωρ	n	n-s---na-	Case=a|Gender=n|Number=s	37	OBJ	_	t_826|gloss=water
+37	πιέτωσαν	πίνω	v	v3ppma---	Mood=m|Number=p|Person=3|Tense=p|Voice=a	35	OBJ	_	t_827|gloss=let-them-drink
+38	.	.	u	u--------	_	3	AuxK	_	t_828|gloss=.
+
+
+# text = καὶ περιεβάλοντο σάκκους οἱ ἄνθρωποι καὶ τὰ κτήνη , καὶ ἀνεβόησαν πρὸς τὸν θεὸν ἐκτενῶς ·
+# sentence_id = 46
+# translation_lang = en
+# prose_translation = And the men and the animals put on sackcloth, and they cried out to God earnestly.
+1	καὶ	καί	d	d--------	_	10	AuxY	_	t_829|gloss=and
+2	περιεβάλοντο	περιβάλλω	v	v3paim---	Mood=i|Number=p|Person=3|Tense=a|Voice=m	10	PRED	_	t_830|gloss=put-on
+3	σάκκους	σάκκος	n	n-p---ma-	Case=a|Gender=m|Number=p	6	OBJ	_	t_831|gloss=sackcloth
+4	οἱ	ὁ	l	l-p---mn-	Case=n|Gender=m|Number=p	5	ATR	_	t_832|gloss=the
+5	ἄνθρωποι	ἄνθρωπος	n	n-p---mn-	Case=n|Gender=m|Number=p	2	SBJ	_	t_833|gloss=men
+6	καὶ	καί	c	c--------	_	2	COORD	_	t_834|gloss=and
+7	τὰ	ὁ	l	l-p---na-	Case=n|Gender=n|Number=p	8	ATR	_	t_835|gloss=the
+8	κτήνη	κτῆνος	n	n-p---nn-	Case=n|Gender=n|Number=p	6	SBJ	_	t_836|gloss=animals
+9	,	,	u	u--------	_	0	AuxX	_	t_837|gloss=,
+10	καὶ	καί	c	c--------	_	9	COORD	_	t_838|gloss=and
+11	ἀνεβόησαν	ἀναβοάω	v	v3paia---	Mood=i|Number=p|Person=3|Tense=a|Voice=a	10	PRED	_	t_839|gloss=cried-out
+12	πρὸς	πρός	r	r--------	_	11	AuxP	_	t_840|gloss=to
+13	τὸν	ὁ	l	l-s---ma-	Case=a|Gender=m|Number=s	14	ATR	_	t_841|gloss=the
+14	θεὸν	θεός	n	n-s---ma-	Case=a|Gender=m|Number=s	12	OBJ	_	t_842|gloss=God
+15	ἐκτενῶς	ἐκτενής	d	d--------	_	11	ADV	_	t_843|gloss=earnestly
+16	·	·	u	u--------	_	9	AuxK	_	t_844|gloss=·
+
+
+# text = καὶ ἀπέστρεψαν ἕκαστος ἀπὸ τῆς ὁδοῦ αὐτοῦ τῆς πονηρᾶς καὶ ἀπὸ τῆς ἀδικίας τῆς ἐν χερσὶν αὐτῶν , λέγοντες Τίς οἶδεν εἰ μετανοήσει ὁ θεὸς καὶ ἀποστρέψει ἐξ ὀργῆς θυμοῦ αὐτοῦ , καὶ οὐ μὴ ἀπολώμεθα ;
+# sentence_id = 47
+# translation_lang = en
+# prose_translation = And they turned, each one, from his evil way and from the injustice that was in their hands, saying, "Who knows whether God will relent and turn from his fierce anger, and we will not perish?"
+1	καὶ	καί	d	d--------	_	2	AuxY	_	t_845|gloss=and
+2	ἀπέστρεψαν	ἀποστρέφω	v	v3paia---	Mood=i|Number=p|Person=3|Tense=a|Voice=a	0	PRED	_	t_846|gloss=turned-away
+3	ἕκαστος	ἕκαστος	a	a-s---mn-	Case=n|Gender=m|Number=s	2	SBJ	_	t_847|gloss=each-one
+4	ἀπὸ	ἀπό	r	r--------	_	10	AuxP	_	t_848|gloss=from
+5	τῆς	ὁ	l	l-s---fg-	Case=g|Gender=f|Number=s	6	ATR	_	t_849|gloss=the
+6	ὁδοῦ	ὁδός	n	n-s---fg-	Case=g|Gender=f|Number=s	4	ADV	_	t_850|gloss=way
+7	αὐτοῦ	αὐτός	p	p-s---mg-	Case=g|Gender=m|Number=s	6	ATR	_	t_851|gloss=his
+8	τῆς	ὁ	l	l-s---fg-	Case=g|Gender=f|Number=s	6	ATR	_	t_852|gloss=the
+9	πονηρᾶς	πονηρός	a	a-s---fg-	Case=g|Gender=f|Number=s	6	ATR	_	t_853|gloss=evil
+10	καὶ	καί	c	c--------	_	2	COORD	_	t_854|gloss=and
+11	ἀπὸ	ἀπό	r	r--------	_	10	AuxP	_	t_855|gloss=from
+12	τῆς	ὁ	l	l-s---fg-	Case=g|Gender=f|Number=s	13	ATR	_	t_856|gloss=the
+13	ἀδικίας	ἀδικία	n	n-s---fg-	Case=g|Gender=f|Number=s	11	ADV	_	t_857|gloss=injustice
+14	τῆς	ὁ	l	l-s---fg-	Case=g|Gender=f|Number=s	13	ATR	_	t_858|gloss=the
+15	ἐν	ἐν	r	r--------	_	13	AuxP	_	t_859|gloss=in
+16	χερσὶν	χείρ	n	n-p---fd-	Case=d|Gender=f|Number=p	15	ATR	_	t_860|gloss=hands
+17	αὐτῶν	αὐτός	p	p-p---mg-	Case=g|Gender=m|Number=p	16	ATR	_	t_861|gloss=their
+18	,	,	u	u--------	_	2	AuxX	_	t_862|gloss=,
+19	λέγοντες	λέγω3	v	v-pppamn-	Case=n|Gender=m|Mood=p|Number=p|Tense=p|Voice=a	2	ADV	_	t_863|gloss=saying
+20	Τίς	τις	c	c--------	_	19	AuxC	_	t_864|gloss=who
+21	οἶδεν	οἶδα	v	v3sria---	Mood=i|Number=s|Person=3|Tense=r|Voice=a	33	OBJ	_	t_865|gloss=knows
+22	εἰ	εἰ	c	c--------	_	19	AuxC	_	t_866|gloss=whether
+23	μετανοήσει	μετανοέω	v	v3sfia---	Mood=i|Number=s|Person=3|Tense=f|Voice=a	26	OBJ	_	t_867|gloss=will-relent
+24	ὁ	ὁ	l	l-s---mn-	Case=n|Gender=m|Number=s	25	ATR	_	t_868|gloss=the
+25	θεὸς	θεός	n	n-s---mn-	Case=n|Gender=m|Number=s	23	SBJ	_	t_869|gloss=God
+26	καὶ	καί	c	c--------	_	33	COORD	_	t_870|gloss=and
+27	ἀποστρέψει	ἀποστρέφω	v	v3sfia---	Mood=i|Number=s|Person=3|Tense=f|Voice=a	26	OBJ	_	t_871|gloss=will-turn-away
+28	ἐξ	ἐκ	r	r--------	_	27	AuxP	_	t_872|gloss=from
+29	ὀργῆς	ὀργή	n	n-s---fg-	Case=g|Gender=f|Number=s	28	ADV	_	t_873|gloss=anger
+30	θυμοῦ	θυμός	n	n-s---mg-	Case=g|Gender=m|Number=s	29	ATR	_	t_874|gloss=fierce
+31	αὐτοῦ	αὐτός	p	p-s---mg-	Case=g|Gender=m|Number=s	30	ATR	_	t_875|gloss=his
+32	,	,	u	u--------	_	2	AuxX	_	t_876|gloss=,
+33	καὶ	καί	c	c--------	_	19	COORD	_	t_877|gloss=and
+34	οὐ	οὐ	d	d--------	_	36	AuxZ	_	t_878|gloss=not
+35	μὴ	μή	d	d--------	_	36	AuxZ	_	t_879|gloss=not
+36	ἀπολώμεθα	ἀπόλλυμι	v	v1pase---	Mood=s|Number=p|Person=1|Tense=a|Voice=e	33	OBJ	_	t_880|gloss=we-may-perish
+37	;	;	u	u--------	_	2	AuxK	_	t_881|gloss=?
+
+
+# text = καὶ εἶδεν ὁ θεὸς τὰ ἔργα αὐτῶν , ὅτι ἀπέστρεψαν ἀπὸ τῶν ὁδῶν αὐτῶν τῶν πονηρῶν ·
+# sentence_id = 48
+# translation_lang = en
+# prose_translation = And God saw their works, that they turned from their evil ways;
+1	καὶ	καί	d	d--------	_	2	AuxY	_	t_882|gloss=and
+2	εἶδεν	ὁράω	v	v3saia---	Mood=i|Number=s|Person=3|Tense=a|Voice=a	0	PRED	_	t_883|gloss=saw
+3	ὁ	ὁ	l	l-s---mn-	Case=n|Gender=m|Number=s	4	ATR	_	t_884|gloss=the
+4	θεὸς	θεός	n	n-s---mn-	Case=n|Gender=m|Number=s	2	SBJ	_	t_885|gloss=God
+5	τὰ	ὁ	l	l-p---na-	Case=a|Gender=n|Number=p	6	ATR	_	t_886|gloss=the
+6	ἔργα	ἔργον	n	n-p---na-	Case=a|Gender=n|Number=p	8	OBJ	_	t_887|gloss=works
+7	αὐτῶν	αὐτός	p	p-p---mg-	Case=g|Gender=m|Number=p	6	ATR	_	t_888|gloss=their
+8	,	,	u	u--------	_	2	APOS	_	t_889|gloss=,
+9	ὅτι	ὅτι	c	c--------	_	8	AuxC	_	t_890|gloss=that
+10	ἀπέστρεψαν	ἀποστρέφω	v	v3paia---	Mood=i|Number=p|Person=3|Tense=a|Voice=a	9	OBJ	_	t_891|gloss=turned-back
+11	ἀπὸ	ἀπό	r	r--------	_	10	AuxP	_	t_892|gloss=from
+12	τῶν	ὁ	l	l-p---fg-	Case=g|Gender=f|Number=p	13	ATR	_	t_893|gloss=the
+13	ὁδῶν	ὁδός	n	n-p---fg-	Case=g|Gender=f|Number=p	11	ADV	_	t_894|gloss=ways
+14	αὐτῶν	αὐτός	p	p-p---mg-	Case=g|Gender=f|Number=p	13	ATR	_	t_895|gloss=their
+15	τῶν	ὁ	l	l-p---fg-	Case=g|Gender=f|Number=p	13	ATR	_	t_896|gloss=the
+16	πονηρῶν	πονηρός	a	a-p---fg-	Case=g|Gender=f|Number=p	13	ATR	_	t_897|gloss=evil
+17	·	·	u	u--------	_	2	AuxK	_	t_898|gloss=·
+
+
+# text = καὶ μετενόησεν ὁ θεὸς ἐπὶ τῇ κακίᾳ ᾗ ἐλάλησεν τοῦ ποιῆσαι αὐτοῖς , καὶ οὐκ ἐποίησεν .
+# sentence_id = 49
+# translation_lang = en
+# prose_translation = And God relented concerning the evil which he had said he would do to them, and he did not do it.
+1	καὶ	καί	d	d--------	_	14	AuxY	_	t_899|gloss=and
+2	μετενόησεν	μετανοέω	v	v3saia---	Mood=i|Number=s|Person=3|Tense=a|Voice=a	14	PRED	_	t_900|gloss=relented
+3	ὁ	ὁ	l	l-s---mn-	Case=n|Gender=m|Number=s	4	ATR	_	t_901|gloss=-
+4	θεὸς	θεός	n	n-s---mn-	Case=n|Gender=m|Number=s	2	SBJ	_	t_902|gloss=God
+5	ἐπὶ	ἐπί	r	r--------	_	2	AuxP	_	t_903|gloss=concerning
+6	τῇ	ὁ	l	l-s---fd-	Case=d|Gender=f|Number=s	7	ATR	_	t_904|gloss=the
+7	κακίᾳ	κακία	n	n-s---fd-	Case=d|Gender=f|Number=s	5	ADV	_	t_905|gloss=evil
+8	ᾗ	ὅς	p	p-p---na-	Case=a|Gender=n|Number=p	9	OBJ	_	t_906|gloss=which
+9	ἐλάλησεν	λαλέω	v	v3saia---	Mood=i|Number=s|Person=3|Tense=a|Voice=a	2	OBJ	_	t_907|gloss=he-had-said
+10	τοῦ	ὁ	l	l-s---ng-	Case=g|Gender=n|Number=s	11	ATR	_	t_908|gloss=-
+11	ποιῆσαι	ποιέω	v	v--ana---	Mood=n|Tense=a|Voice=a	9	OBJ	_	t_909|gloss=to-do
+12	αὐτοῖς	αὐτός	p	p-p---md-	Case=d|Gender=m|Number=p	11	OBJ	_	t_910|gloss=to-them
+13	,	,	u	u--------	_	0	AuxX	_	t_911|gloss=,
+14	καὶ	καί	c	c--------	_	13	COORD	_	t_912|gloss=and
+15	οὐκ	οὐ	d	d--------	_	16	AuxZ	_	t_913|gloss=not
+16	ἐποίησεν	ποιέω	v	v3saia---	Mood=i|Number=s|Person=3|Tense=a|Voice=a	14	PRED	_	t_914|gloss=he-did
+17	.	.	u	u--------	_	13	AuxK	_	t_915|gloss=.
+
+
+# text = Καὶ ἐλυπήθη Ἰωνᾶς λύπην μεγάλην , καὶ συνεχύθη ·
+# sentence_id = 50
+# translation_lang = en
+# prose_translation = And Jonah was grieved with great grief, and he was confounded.
+1	Καὶ	καί	c	c--------	_	0	COORD	_	t_916|gloss=and
+2	ἐλυπήθη	λυπέω	v	v3saip---	Mood=i|Number=s|Person=3|Tense=a|Voice=p	7	PRED	_	t_917|gloss=was-grieved
+3	Ἰωνᾶς	ἰωνᾶς	n	n-s---fg-	Case=g|Gender=m|Number=p	4	ATR	_	t_918|gloss=Jonah
+4	λύπην	λύπη	n	n-s---fa-	Case=a|Gender=f|Number=s	2	OBJ	_	t_919|gloss=with-grief
+5	μεγάλην	μέγας	a	a-s---fa-	Case=a|Gender=f|Number=s	4	ATR	_	t_920|gloss=great
+6	,	,	u	u--------	_	2	AuxX	_	t_921|gloss=,
+7	καὶ	καί	c	c--------	_	1	COORD	_	t_922|gloss=and
+8	συνεχύθη	συγχέω	v	v3saip---	Mood=i|Number=s|Person=3|Tense=a|Voice=p	7	PRED	_	t_923|gloss=was-confounded
+9	·	·	u	u--------	_	1	AuxK	_	t_924|gloss=·
+
+
+# text = καὶ προσεύξατο πρὸς Κύριον καὶ εἶπεν Ὦ Κύριε , οὐχ οὗτοι οἱ λόγοι μου , ἔτι ὄντος μου ἐν τῇ γῇ μου διὰ τοῦτο προέφθασα τοῦ φυγεῖν εἰς Θαρσείς , διότι ἔγνων ὅτι σὺ ἐλεήμων καὶ οἰκτίρμων , μακρόθυμος καὶ πολυέλεος καὶ μετανοῶν ἐπὶ ταῖς κακίαις [0] .
+# sentence_id = 51
+# translation_lang = en
+# prose_translation = And he prayed to the Lord and said, "O Lord, are not these [the very] words I spoke while I was still in my own country? Therefore I fled beforehand to Tarshish, because I knew that you are merciful and compassionate, patient and abundant in mercy, and one who relents from evildoing."
+1	καὶ	καί	d	d--------	_	5	AuxY	_	t_925|gloss=and
+2	προσεύξατο	προσεύχομαι	v	v3saim---	Mood=i|Number=s|Person=3|Tense=a|Voice=m	5	PRED	_	t_926|gloss=he-prayed
+3	πρὸς	πρός	r	r--------	_	2	AuxP	_	t_927|gloss=to
+4	Κύριον	κύριος	n	n-s---ma-	Case=a|Gender=m|Number=s	3	OBJ	_	t_928|gloss=Lord
+5	καὶ	καί	c	c--------	_	0	COORD	_	t_929|gloss=and
+6	εἶπεν	λέγω	v	v3saia---	Mood=i|Number=s|Person=3|Tense=a|Voice=a	5	PRED	_	t_930|gloss=he-said
+7	Ὦ	ὦ	i	i--------	_	8	AuxZ	_	t_931|gloss=O
+8	Κύριε	κύριος	n	n-s---mv-	Case=v|Gender=m|Number=s	25	ExD	_	t_932|gloss=Lord
+9	,	,	u	u--------	_	5	AuxX	_	t_933|gloss=,
+10	οὐχ	οὐ	d	d--------	_	11	AuxZ	_	t_934|gloss=not
+11	οὗτοι	οὗτος	p	p-p---mn-	Case=n|Gender=m|Number=p	47	PNOM	_	t_935|gloss=these
+12	οἱ	ὁ	l	l-p---mn-	Case=n|Gender=m|Number=p	13	ATR	_	t_936|gloss=the
+13	λόγοι	λόγος	n	n-p---mn-	Case=n|Gender=m|Number=p	47	PNOM	_	t_937|gloss=words
+14	μου	ἐγώ	p	p1s---cg-	Case=g|Gender=c|Number=s|Person=1	13	ATR	_	t_938|gloss=my
+15	,	,	u	u--------	_	5	AuxX	_	t_939|gloss=,
+16	ἔτι	ἔτι	d	d--------	_	17	ADV	_	t_940|gloss=still
+17	ὄντος	εἰμί	v	v-sppamg-	Case=g|Gender=m|Mood=p|Number=s|Tense=p|Voice=a	25	ADV	_	t_941|gloss=being
+18	μου	ἐγώ	p	p1s---mg-	Case=g|Gender=m|Number=s|Person=1	17	SBJ	_	t_942|gloss=of-me
+19	ἐν	ἐν	r	r--------	_	17	AuxP	_	t_943|gloss=in
+20	τῇ	ὁ	l	l-s---fd-	Case=d|Gender=f|Number=s	21	ATR	_	t_944|gloss=the
+21	γῇ	γῆ	n	n-s---fd-	Case=d|Gender=f|Number=s	19	PNOM	_	t_945|gloss=land
+22	μου	ἐγώ	p	p1s---mg-	Case=g|Gender=m|Number=s|Person=1	17	SBJ	_	t_946|gloss=of-me
+23	διὰ	διά	r	r--------	_	25	AuxP	_	t_947|gloss=because-of
+24	τοῦτο	οὗτος	p	p-s---na-	Case=a|Gender=n|Number=s	23	ADV	_	t_948|gloss=this
+25	προέφθασα	προφθάνω	v	v1saia---	Mood=i|Number=s|Person=1|Tense=a|Voice=a	5	PRED	_	t_949|gloss=i-fled-beforehand
+26	τοῦ	ὁ	l	l-s---ng-	Case=g|Gender=n|Number=s	27	ATR	_	t_950|gloss=to
+27	φυγεῖν	φεύγω	v	v--ana---	Mood=n|Tense=a|Voice=a	25	OBJ	_	t_951|gloss=flee
+28	εἰς	εἰς	r	r--------	_	27	AuxP	_	t_952|gloss=into
+29	Θαρσείς	θαρσέω	n	n-s---fg-	Case=g|Gender=f|Number=s	28	OBJ	_	t_953|gloss=Tarshish
+30	,	,	u	u--------	_	5	AuxX	_	t_954|gloss=,
+31	διότι	διότι	c	c--------	_	25	AuxC	_	t_955|gloss=because
+32	ἔγνων	γιγνώσκω	v	v1saia---	Mood=i|Number=s|Person=1|Tense=a|Voice=a	31	ADV	_	t_956|gloss=i-knew
+33	ὅτι	ὅτι	c	c--------	_	32	AuxC	_	t_957|gloss=that
+34	σὺ	σύ	p	p-s---mn-	Case=n|Gender=m|Number=s	47	SBJ	_	t_958|gloss=you
+35	ἐλεήμων	ἐλεήμων	a	a-s---mn-	Case=n|Gender=m|Number=s	42	PNOM	_	t_959|gloss=merciful
+36	καὶ	καί	d	d--------	_	42	AuxY	_	t_960|gloss=and
+37	οἰκτίρμων	οἰκτίρμων	a	a-s---mn-	Case=n|Gender=m|Number=s	42	PNOM	_	t_961|gloss=compassionate
+38	,	,	u	u--------	_	5	AuxX	_	t_962|gloss=,
+39	μακρόθυμος	μακρόθυμος	a	a-s---mn-	Case=n|Gender=m|Number=s	42	PNOM	_	t_963|gloss=patient
+40	καὶ	καί	d	d--------	_	42	AuxY	_	t_964|gloss=and
+41	πολυέλεος	πολυέλεος	a	a-s---mn-	Case=n|Gender=m|Number=s	42	PNOM	_	t_965|gloss=abundant-in-mercy
+42	καὶ	καί	c	c--------	_	47	COORD	_	t_966|gloss=and
+43	μετανοῶν	μετανοέω	v	v-sppamn-	Case=n|Gender=m|Mood=p|Number=s|Tense=p|Voice=a	42	PNOM	_	t_967|gloss=relenting
+44	ἐπὶ	ἐπί	r	r--------	_	43	AuxP	_	t_968|gloss=from
+45	ταῖς	ὁ	l	l-p---fd-	Case=d|Gender=f|Number=p	46	ATR	_	t_969|gloss=the
+46	κακίαις	κακία	n	n-p---fd-	Case=d|Gender=f|Number=p	44	ADV	_	t_970|gloss=evildoings
+47	[0]	[0]	-	---------	_	31	ADV	_	e_4
+48	.	.	u	u--------	_	5	AuxK	_	t_971|gloss=.
+
+
+# text = καὶ νῦν , δέσποτα Κύριε , λάβε τὴν ψυχήν μου ἀπʼ ἐμοῦ , ὅτι καλὸν τὸ ἀποθανεῖν με ἢ ζῇν με [0] .
+# sentence_id = 52
+# translation_lang = en
+# prose_translation = And now, Lord Master, take my soul from me, for it is better for me to die than to live.
+1	καὶ	καί	d	d--------	_	7	AuxY	_	t_972|gloss=and
+2	νῦν	νῦν	d	d--------	_	7	ADV	_	t_973|gloss=now
+3	,	,	u	u--------	_	7	AuxX	_	t_974|gloss=,
+4	δέσποτα	δεσπότης	n	n-s---mv-	Case=v|Gender=m|Number=s	5	ATR	_	t_975|gloss=master
+5	Κύριε	κύριος	n	n-s---mv-	Case=v|Gender=m|Number=s	7	ExD	_	t_976|gloss=Lord
+6	,	,	u	u--------	_	7	AuxX	_	t_977|gloss=,
+7	λάβε	λαμβάνω	v	v2sama---	Mood=m|Number=s|Person=2|Tense=a|Voice=a	0	PRED	_	t_978|gloss=take
+8	τὴν	ὁ	l	l-s---fa-	Case=a|Gender=f|Number=s	9	ATR	_	t_979|gloss=the
+9	ψυχήν	ψυχή	n	n-s---fa-	Case=a|Gender=f|Number=s	7	OBJ	_	t_980|gloss=soul
+10	μου	ἐγώ	p	p1s---cg-	Case=g|Gender=c|Number=s|Person=1	9	ATR	_	t_981|gloss=my
+11	ἀπʼ	ἀπό	r	r--------	_	7	AuxP	_	t_982|gloss=from
+12	ἐμοῦ	ἐγώ	p	p1s---cg-	Case=g|Gender=m|Number=s	11	ADV	_	t_983|gloss=me
+13	,	,	u	u--------	_	7	AuxX	_	t_984|gloss=,
+14	ὅτι	ὅτι	c	c--------	_	7	AuxC	_	t_985|gloss=because
+15	καλὸν	καλός	a	a-s---nn-	Case=n|Gender=n|Number=s	22	PNOM	_	t_986|gloss=good
+16	τὸ	ὁ	l	l-s---nn-	Case=n|Gender=n|Number=s	17	ATR	_	t_987|gloss=the
+17	ἀποθανεῖν	ἀποθνήσκω	v	v--ana---	Mood=n|Tense=a|Voice=a	22	SBJ	_	t_988|gloss=to-die
+18	με	ἐγώ	p	p-s---ma-	Case=a|Gender=m|Number=s	17	SBJ	_	t_989|gloss=me
+19	ἢ	ἤ1	c	c--------	_	15	AuxC	_	t_990|gloss=than
+20	ζῇν	ζάω	v	v--pna---	Mood=n|Tense=p|Voice=a	19	SBJ	_	t_991|gloss=to-live
+21	με	ἐγώ	p	p-s---ma-	Case=a|Gender=m|Number=s	20	SBJ	_	t_992|gloss=me
+22	[0]	[0]	-	---------	_	14	ADV	_	e_5
+23	.	.	u	u--------	_	7	AuxK	_	t_993|gloss=.
+
+
+# text = καὶ εἶπεν Κύριος πρὸς Ἰωνᾶν Εἰ σφόδρα λελύπησαι σύ ;
+# sentence_id = 53
+# translation_lang = en
+# prose_translation = And the Lord said to Jonah, "Are you very grieved?"
+1	καὶ	καί	d	d--------	_	2	AuxY	_	t_994|gloss=and
+2	εἶπεν	λέγω	v	v3saia---	Mood=i|Number=s|Person=3|Tense=a|Voice=a	0	PRED	_	t_995|gloss=said
+3	Κύριος	κύριος	n	n-s---mn-	Case=n|Gender=m|Number=s	2	SBJ	_	t_996|gloss=the-Lord
+4	πρὸς	πρός	r	r--------	_	2	AuxP	_	t_997|gloss=to
+5	Ἰωνᾶν	νωέας	n	n-s---ma-	Case=a|Gender=m|Number=s	4	OBJ	_	t_998|gloss=Jonah
+6	Εἰ	εἰ	c	c--------	_	2	ExD	_	t_999|gloss=if
+7	σφόδρα	σφόδρα	d	d--------	_	8	ADV	_	t_1000|gloss=exceedingly
+8	λελύπησαι	λελύπημαι	v	v2srie---	Mood=i|Number=s|Person=2|Tense=r|Voice=e	6	OBJ	_	t_1001|gloss=you-have-been-grieved
+9	σύ	σύ	p	a-d---fac	Case=n|Number=s|Person=2	8	SBJ	_	t_1002|gloss=you
+10	;	;	u	u--------	_	2	AuxK	_	t_1003|gloss=;
+
+
+# text = καὶ ἐξῆλθεν Ἰωνᾶς ἐκ τῆς πόλεως , καὶ ἐκάθισεν ἀπέναντι τῆς πόλεως ·
+# sentence_id = 54
+# translation_lang = en
+# prose_translation = And Jonah went out of the city, and sat down opposite the city;
+1	καὶ	καί	d	d--------	_	8	AuxY	_	t_1004|gloss=and
+2	ἐξῆλθεν	ἐξέρχομαι	v	v3saia---	Mood=i|Number=s|Person=3|Tense=a|Voice=a	8	PRED	_	t_1005|gloss=went-out
+3	Ἰωνᾶς	ἰωνᾶς	n	n-s---mn-	Case=n|Gender=m|Number=s	2	SBJ	_	t_1006|gloss=Jonah
+4	ἐκ	ἐκ	r	r--------	_	2	AuxP	_	t_1007|gloss=from
+5	τῆς	ὁ	l	l-s---fg-	Case=g|Gender=f|Number=s	6	ATR	_	t_1008|gloss=the
+6	πόλεως	πόλις	n	n-s---fg-	Case=g|Gender=f|Number=s	4	OBJ	_	t_1009|gloss=city
+7	,	,	u	u--------	_	0	AuxX	_	t_1010|gloss=,
+8	καὶ	καί	c	c--------	_	7	COORD	_	t_1011|gloss=and
+9	ἐκάθισεν	καθίζω	v	v3saia---	Mood=i|Number=s|Person=3|Tense=a|Voice=a	8	PRED	_	t_1012|gloss=sat-down
+10	ἀπέναντι	ἀπέναντι	r	r--------	_	9	AuxP	_	t_1013|gloss=opposite
+11	τῆς	ὁ	l	l-s---fg-	Case=g|Gender=f|Number=s	12	ATR	_	t_1014|gloss=the
+12	πόλεως	πόλις	n	n-s---fg-	Case=g|Gender=f|Number=s	10	ADV	_	t_1015|gloss=city
+13	·	·	u	u--------	_	7	AuxK	_	t_1016|gloss=;
+
+
+# text = καὶ ἐποίησεν ἑαυτῷ ἐκεῖ σκηνὴν καὶ ἐκάθητο ὑποκάτω αὐτῆς ἐν σκιῷ , ἕως οὗ ἀπίδῃ τί ἔσται τῇ πόλει .
+# sentence_id = 55
+# translation_lang = en
+# prose_translation = And he made himself a booth there and sat under it in the shade, until he should see what would become of the city.
+1	καὶ	καί	d	d--------	_	6	AuxY	_	t_1017|gloss=and
+2	ἐποίησεν	ποιέω	v	v3saia---	Mood=i|Number=s|Person=3|Tense=a|Voice=a	6	PRED	_	t_1018|gloss=made
+3	ἑαυτῷ	ἑαυτοῦ	p	p-s---md-	Case=d|Gender=m|Number=s	2	ADV	_	t_1019|gloss=for-himself
+4	ἐκεῖ	ἐκεῖ	d	d--------	_	2	ADV	_	t_1020|gloss=there
+5	σκηνὴν	σκηνή	n	n-s---fa-	Case=a|Gender=f|Number=s	2	OBJ	_	t_1021|gloss=booth
+6	καὶ	καί	c	c--------	_	0	COORD	_	t_1022|gloss=and
+7	ἐκάθητο	κάθημαι	v	v3siie---	Mood=i|Number=s|Person=3|Tense=i|Voice=e	6	PRED	_	t_1023|gloss=sat
+8	ὑποκάτω	ὑποκάτω	r	r--------	_	7	AuxP	_	t_1024|gloss=under
+9	αὐτῆς	αὐτός	p	p-s---fg-	Case=g|Gender=f|Number=s	8	ADV	_	t_1025|gloss=it
+10	ἐν	ἐν	r	r--------	_	7	AuxP	_	t_1026|gloss=in
+11	σκιῷ	σκιά	n	n-s---md-	Case=d|Gender=m|Number=s	10	ADV	_	t_1027|gloss=shade
+12	,	,	u	u--------	_	6	AuxX	_	t_1028|gloss=,
+13	ἕως	ἕως	r	r--------	_	7	AuxC	_	t_1029|gloss=until
+14	οὗ	ὅς	d	d--------	_	13	ADV	_	t_1030|gloss=when
+15	ἀπίδῃ	ἄπειμι	n	n-s---fd-	Case=d|Gender=f|Number=s	17	ADV	_	t_1031|gloss=he-should-see
+16	τί	τίς	p	p-s---nn-	Case=n|Gender=n|Number=s	17	SBJ	_	t_1032|gloss=what
+17	ἔσται	εἰμί	v	v3sfim---	Mood=i|Number=s|Person=3|Tense=f|Voice=m	13	ADV	_	t_1033|gloss=would-be
+18	τῇ	ὁ	l	l-s---fd-	Case=d|Gender=f|Number=s	19	ATR	_	t_1034|gloss=the
+19	πόλει	πόλις	n	n-s---fd-	Case=d|Gender=f|Number=s	17	PNOM	_	t_1035|gloss=city
+20	.	.	u	u--------	_	6	AuxK	_	t_1036|gloss=.
+
+
+# text = καὶ προσέταξεν Κύριος ὁ θεὸς κολοκύνθῃ , καὶ ἀνέβη ὑπὲρ κεφαλῆς τοῦ Ἰωνᾶ τοῦ εἶναι σκιὰν ὑπεράνω τῆς κεφαλῆς αὐτοῦ , τοῦ σκιάζειν αὐτῷ ἀπὸ τῶν κακῶν αὐτοῦ ·
+# sentence_id = 56
+# translation_lang = en
+# prose_translation = And the Lord God commanded a gourd, and it came up over Jonah's head, to be a shade over his head, to shade him from his troubles;
+1	καὶ	καί	d	d--------	_	8	AuxY	_	t_1037|gloss=and
+2	προσέταξεν	προστάσσω	v	v3saia---	Mood=i|Number=s|Person=3|Tense=a|Voice=a	8	PRED	_	t_1038|gloss=commanded
+3	Κύριος	κύριος	n	n-s---mn-	Case=n|Gender=m|Number=s	2	SBJ	_	t_1039|gloss=Lord
+4	ὁ	ὁ	l	l-s---mn-	Case=n|Gender=m|Number=s	3	ATR	_	t_1040|gloss=the
+5	θεὸς	θεός	n	n-s---mn-	Case=n|Gender=m|Number=s	3	APOS	_	t_1041|gloss=God
+6	κολοκύνθῃ	κολοκύνθη	n	n-s---fd-	Case=d|Gender=f|Number=s	2	OBJ	_	t_1042|gloss=a-gourd
+7	,	,	u	u--------	_	0	AuxX	_	t_1043|gloss=,
+8	καὶ	καί	c	c--------	_	7	COORD	_	t_1044|gloss=and
+9	ἀνέβη	ἀναβαίνω	v	v3saia---	Mood=i|Number=s|Person=3|Tense=a|Voice=a	8	PRED	_	t_1045|gloss=it-came-up
+10	ὑπὲρ	ὑπέρ	r	r--------	_	9	AuxP	_	t_1046|gloss=over
+11	κεφαλῆς	κεφαλή	n	n-s---fg-	Case=g|Gender=f|Number=s	10	ADV	_	t_1047|gloss=head
+12	τοῦ	ὁ	l	l-s---mg-	Case=g|Gender=m|Number=s	13	ATR	_	t_1048|gloss=the
+13	Ἰωνᾶ	ἰωνᾶς	n	n-s---mg-	Case=g|Gender=m|Number=s	11	ATR	_	t_1049|gloss=Jonah's
+14	τοῦ	ὁ	l	l-s---ng-	Case=g|Gender=n|Number=s	15	ATR	_	t_1050|gloss=the
+15	εἶναι	εἰμί	v	v--pna---	Mood=n|Tense=p|Voice=a	11	ATR	_	t_1051|gloss=to-be
+16	σκιὰν	σκιά	n	n-s---fa-	Case=a|Gender=f|Number=s	15	PNOM	_	t_1052|gloss=a-shade
+17	ὑπεράνω	ὑπεράνω	d	d--------	_	16	AuxP	_	t_1053|gloss=above
+18	τῆς	ὁ	l	l-s---fg-	Case=g|Gender=f|Number=s	19	ATR	_	t_1054|gloss=the
+19	κεφαλῆς	κεφαλή	n	n-s---fg-	Case=g|Gender=f|Number=s	17	ADV	_	t_1055|gloss=head
+20	αὐτοῦ	αὐτός	p	p-s---mg-	Case=g|Gender=m|Number=s	19	ATR	_	t_1056|gloss=his
+21	,	,	u	u--------	_	7	AuxX	_	t_1057|gloss=,
+22	τοῦ	ὁ	l	l-s---ng-	Case=g|Gender=n|Number=s	23	ATR	_	t_1058|gloss=the
+23	σκιάζειν	σκιάζω	v	v--pna---	Mood=n|Tense=p|Voice=a	15	PNOM	_	t_1059|gloss=to-shade
+24	αὐτῷ	αὐτός	p	p-s---md-	Case=d|Gender=m|Number=s	23	OBJ	_	t_1060|gloss=him
+25	ἀπὸ	ἀπό	r	r--------	_	23	AuxP	_	t_1061|gloss=from
+26	τῶν	ὁ	l	l-p---ng-	Case=g|Gender=n|Number=p	27	ATR	_	t_1062|gloss=the
+27	κακῶν	κακός	a	a-p---ng-	Case=g|Gender=n|Number=p	25	ADV	_	t_1063|gloss=troubles
+28	αὐτοῦ	αὐτός	p	p-s---mg-	Case=g|Gender=m|Number=s	27	ATR	_	t_1064|gloss=his
+29	·	·	u	u--------	_	7	AuxK	_	t_1065|gloss=·
+
+
+# text = καὶ ἐχάρη Ἰωνᾶς ἐπὶ τῇ κολοκύνθῃ χαρὰν μεγάλην .
+# sentence_id = 57
+# translation_lang = en
+# prose_translation = And Jonah rejoiced over the gourd with great joy.
+1	καὶ	καί	d	d--------	_	2	AuxY	_	t_1066|gloss=and
+2	ἐχάρη	χαίρω	v	v3saip---	Mood=i|Number=s|Person=3|Tense=a|Voice=p	0	PRED	_	t_1067|gloss=rejoiced
+3	Ἰωνᾶς	ἰωνᾶς	n	n-s---mn-	Case=n|Gender=m|Number=s	2	SBJ	_	t_1068|gloss=Jonah
+4	ἐπὶ	ἐπί	r	r--------	_	2	AuxP	_	t_1069|gloss=over
+5	τῇ	ὁ	l	l-s---fd-	Case=d|Gender=f|Number=s	6	ATR	_	t_1070|gloss=the
+6	κολοκύνθῃ	κολοκύνθη	n	n-s---fd-	Case=d|Gender=f|Number=s	4	ADV	_	t_1071|gloss=gourd
+7	χαρὰν	χαρά	n	n-s---fa-	Case=a|Gender=f|Number=s	2	OBJ	_	t_1072|gloss=joy
+8	μεγάλην	μέγας	a	a-s---fa-	Case=a|Gender=f|Number=s	7	ATR	_	t_1073|gloss=great
+9	.	.	u	u--------	_	2	AuxK	_	t_1074|gloss=.
+
+
+# text = καὶ προσέταξεν ὁ θεὸς σκώληκι ἑωθινῇ τῇ ἐπαύριον , καὶ ἐπάταξεν τὴν κολοκύνθαν , καὶ ἀπεξηράνθη .
+# sentence_id = 58
+# translation_lang = en
+# prose_translation = And God commanded a worm at the morning dawn of the next day, and it struck the gourd, and it withered away.
+1	καὶ	καί	d	d--------	_	15	AuxY	_	t_1075|gloss=and
+2	προσέταξεν	προστάσσω	v	v3saia---	Mood=i|Number=s|Person=3|Tense=a|Voice=a	15	PRED	_	t_1076|gloss=commanded
+3	ὁ	ὁ	l	l-s---mn-	Case=n|Gender=m|Number=s	4	ATR	_	t_1077|gloss=the
+4	θεὸς	θεός	n	n-s---mn-	Case=n|Gender=m|Number=s	2	SBJ	_	t_1078|gloss=God
+5	σκώληκι	σκώληξ	n	n-s---fd-	Case=d|Gender=f|Number=s	2	OBJ	_	t_1079|gloss=worm
+6	ἑωθινῇ	ἑωθινός	a	a-s---fd-	Case=d|Gender=f|Number=s	5	ATR	_	t_1080|gloss=morning
+7	τῇ	ὁ	l	l-s---fd-	Case=d|Gender=f|Number=s	8	ATR	_	t_1081|gloss=the
+8	ἐπαύριον	ἐπαύριον	d	d--------	_	5	ATR	_	t_1082|gloss=next-day
+9	,	,	u	u--------	_	0	AuxX	_	t_1083|gloss=,
+10	καὶ	καί	c	c--------	_	15	AuxY	_	t_1084|gloss=and
+11	ἐπάταξεν	πατάσσω	v	v3saia---	Mood=i|Number=s|Person=3|Tense=a|Voice=a	15	PRED	_	t_1085|gloss=struck
+12	τὴν	ὁ	l	l-s---fa-	Case=a|Gender=f|Number=s	13	ATR	_	t_1086|gloss=the
+13	κολοκύνθαν	κολοκύνθη	n	n-s---fa-	Case=a|Gender=f|Number=s	11	OBJ	_	t_1087|gloss=gourd
+14	,	,	u	u--------	_	9	AuxX	_	t_1088|gloss=,
+15	καὶ	καί	c	c--------	_	9	COORD	_	t_1089|gloss=and
+16	ἀπεξηράνθη	ἀποξηραίνω	v	v3saip---	Mood=i|Number=s|Person=3|Tense=a|Voice=p	15	PRED	_	t_1090|gloss=withered-away
+17	.	.	u	u--------	_	9	AuxK	_	t_1091|gloss=.
+
+
+# text = καὶ ἐγένετο ἅμα τῷ ἀνατεῖλαι τὸν ἥλιον καὶ προσέταξεν ὁ θεὸς πνεύματι καύσωνος συνκαίοντι , καὶ ἐπάταξεν ὁ ἥλιος ἐπὶ τὴν κεφαλὴν Ἰωνᾶ ·
+# sentence_id = 59
+# translation_lang = en
+# prose_translation = And it happened, as the sun rose, that God commanded a scorching wind, parching [everything], and the sun beat down on Jonah's head.
+1	καὶ	καί	d	d--------	_	16	AuxY	_	t_1092|gloss=and
+2	ἐγένετο	γίγνομαι	v	v3saim---	Mood=i|Number=s|Person=3|Tense=a|Voice=m	16	PRED	_	t_1093|gloss=it-happened
+3	ἅμα	ἅμα	r	r--------	_	2	AuxP	_	t_1094|gloss=at-the-same-time
+4	τῷ	ὁ	l	l-s---nd-	Case=d|Gender=n|Number=s	5	ATR	_	t_1095|gloss=the
+5	ἀνατεῖλαι	ἀνατέλλω	v	v--ana---	Mood=n|Tense=a|Voice=a	3	ADV	_	t_1096|gloss=rising
+6	τὸν	ὁ	l	l-s---ma-	Case=a|Gender=m|Number=s	7	ATR	_	t_1097|gloss=the
+7	ἥλιον	ἥλιος	n	n-s---ma-	Case=a|Gender=m|Number=s	5	SBJ	_	t_1098|gloss=sun
+8	καὶ	καί	c	c--------	_	16	AuxY	_	t_1099|gloss=and
+9	προσέταξεν	προστάσσω	v	v3saia---	Mood=i|Number=s|Person=3|Tense=a|Voice=a	16	PRED	_	t_1100|gloss=commanded
+10	ὁ	ὁ	l	l-s---mn-	Case=n|Gender=m|Number=s	11	ATR	_	t_1101|gloss=the
+11	θεὸς	θεός	n	n-s---mn-	Case=n|Gender=m|Number=s	9	SBJ	_	t_1102|gloss=God
+12	πνεύματι	πνεῦμα	n	n-s---nd-	Case=d|Gender=n|Number=s	9	OBJ	_	t_1103|gloss=a-wind
+13	καύσωνος	καύσων	a	a-s---ng-	Case=g|Gender=n|Number=s	12	ATR	_	t_1104|gloss=scorching
+14	συνκαίοντι	συγκαίω	v	v-sppand-	Case=d|Gender=n|Mood=p|Number=s|Tense=p|Voice=a	12	ATR	_	t_1105|gloss=parching
+15	,	,	u	u--------	_	0	AuxX	_	t_1106|gloss=,
+16	καὶ	καί	c	c--------	_	15	COORD	_	t_1107|gloss=and
+17	ἐπάταξεν	πατάσσω	v	v3saia---	Mood=i|Number=s|Person=3|Tense=a|Voice=a	16	PRED	_	t_1108|gloss=beat-down
+18	ὁ	ὁ	l	l-s---mn-	Case=n|Gender=m|Number=s	19	ATR	_	t_1109|gloss=the
+19	ἥλιος	ἥλιος	n	n-s---mn-	Case=n|Gender=m|Number=s	17	SBJ	_	t_1110|gloss=sun
+20	ἐπὶ	ἐπί	r	r--------	_	17	AuxP	_	t_1111|gloss=upon
+21	τὴν	ὁ	l	l-s---fa-	Case=a|Gender=f|Number=s	22	ATR	_	t_1112|gloss=the
+22	κεφαλὴν	κεφαλή	n	n-s---fa-	Case=a|Gender=f|Number=s	20	ADV	_	t_1113|gloss=head
+23	Ἰωνᾶ	ἰωνᾶς	n	n-s---fv-	Case=n|Gender=f|Number=s	22	ATR	_	t_1114|gloss=of-Jonah
+24	·	·	u	u--------	_	15	AuxK	_	t_1115|gloss=·
+
+
+# text = καὶ ὠλιγοψύχησεν καὶ ἀπελέγετο τὴν ψυχὴν αὐτοῦ , καὶ εἶπεν Καλόν μοι ἀποθανεῖν με ἢ ζῇν [0] .
+# sentence_id = 60
+# translation_lang = en
+# prose_translation = And he grew faint in spirit and despaired of his life, and said, "It is better for me to die than to live."
+1	καὶ	καί	d	d--------	_	9	AuxY	_	t_1116|gloss=and
+2	ὠλιγοψύχησεν	ὀλιγοψυχέω	v	v3saia---	Mood=i|Number=s|Person=3|Tense=a|Voice=a	9	PRED	_	t_1117|gloss=he-grew-faint-in-spirit
+3	καὶ	καί	d	d--------	_	9	AuxY	_	t_1118|gloss=and
+4	ἀπελέγετο	ἀποφαίνω	v	v3saim---	Mood=i|Number=s|Person=3|Tense=a|Voice=m	9	PRED	_	t_1119|gloss=he-despaired-of
+5	τὴν	ὁ	l	l-s---fa-	Case=a|Gender=f|Number=s	6	ATR	_	t_1120|gloss=the
+6	ψυχὴν	ψυχή	n	n-s---fa-	Case=a|Gender=f|Number=s	4	OBJ	_	t_1121|gloss=life
+7	αὐτοῦ	αὐτός	p	p-s---mg-	Case=g|Gender=m|Number=s	6	ATR	_	t_1122|gloss=his
+8	,	,	u	u--------	_	0	AuxX	_	t_1123|gloss=,
+9	καὶ	καί	c	c--------	_	8	COORD	_	t_1124|gloss=and
+10	εἶπεν	λέγω	v	v3saia---	Mood=i|Number=s|Person=3|Tense=a|Voice=a	9	PRED	_	t_1125|gloss=he-said
+11	Καλόν	καλός	a	a-s---nn-	Case=n|Gender=n|Number=s	17	PNOM	_	t_1126|gloss=good
+12	μοι	ἐγώ	p	p1s---cd-	Case=d|Gender=c|Number=s|Person=1	17	ADV	_	t_1127|gloss=for-me
+13	ἀποθανεῖν	ἀποθνήσκω	v	v--ana---	Mood=n|Tense=a|Voice=a	17	SBJ	_	t_1128|gloss=to-die
+14	με	ἐγώ	p	p-s---ma-	Case=a|Gender=m|Number=s	13	SBJ	_	t_1129|gloss=I
+15	ἢ	ἤ1	c	c--------	_	11	AuxC	_	t_1130|gloss=than
+16	ζῇν	ζάω	v	v--pna---	Mood=n|Tense=p|Voice=a	15	ADV	_	t_1131|gloss=to-live
+17	[0]	[0]	-	---------	_	9	PRED	_	e_6
+18	.	.	u	u--------	_	8	AuxK	_	t_1132|gloss=.
+
+
+# text = καὶ εἶπεν ὁ θεὸς πρὸς Ἰωνᾶν Εἰ σφόδρα λελύπησαι σὺ ἐπὶ τῇ κολοκύνθῃ ;
+# sentence_id = 61
+# translation_lang = en
+# prose_translation = And God said to Jonah, "Are you so very grieved over the gourd?"
+1	καὶ	καί	d	d--------	_	2	AuxY	_	t_1133|gloss=and
+2	εἶπεν	λέγω	v	v3saia---	Mood=i|Number=s|Person=3|Tense=a|Voice=a	0	PRED	_	t_1134|gloss=said
+3	ὁ	ὁ	l	l-s---mn-	Case=n|Gender=m|Number=s	4	ATR	_	t_1135|gloss=the
+4	θεὸς	θεός	n	n-s---mn-	Case=n|Gender=m|Number=s	2	SBJ	_	t_1136|gloss=God
+5	πρὸς	πρός	r	r--------	_	2	AuxP	_	t_1137|gloss=to
+6	Ἰωνᾶν	νωέας	n	n-s---ma-	Case=a|Gender=m|Number=s	5	OBJ	_	t_1138|gloss=Jonah
+7	Εἰ	εἰ	n	n-s---mv-	_	2	ExD	_	t_1139|gloss=are
+8	σφόδρα	σφόδρα	d	d--------	_	9	ADV	_	t_1140|gloss=exceedingly
+9	λελύπησαι	λελύπημαι	v	v2srie---	Mood=i|Number=s|Person=2|Tense=r|Voice=e	7	OBJ	_	t_1141|gloss=you-have-been-grieved
+10	σὺ	σύ	p	p2s----n-	Case=n|Number=s|Person=2	9	SBJ	_	t_1142|gloss=you
+11	ἐπὶ	ἐπί	r	r--------	_	9	AuxP	_	t_1143|gloss=over
+12	τῇ	ὁ	l	l-s---fd-	Case=d|Gender=f|Number=s	13	ATR	_	t_1144|gloss=the
+13	κολοκύνθῃ	κολοκύνθη	n	n-s---fd-	Case=d|Gender=f|Number=s	11	ADV	_	t_1145|gloss=gourd
+14	;	;	u	u--------	_	2	AuxK	_	t_1146|gloss=;
+
+
+# text = καὶ εἶπεν Σφόδρα λελύπημαι ἐγὼ ἕως θανάτου .
+# sentence_id = 62
+# translation_lang = en
+# prose_translation = And he said, "I am exceedingly grieved, even to death."
+1	καὶ	καί	d	d--------	_	2	AuxY	_	t_1147|gloss=and
+2	εἶπεν	λέγω	v	v3saia---	Mood=i|Number=s|Person=3|Tense=a|Voice=a	0	PRED	_	t_1148|gloss=he-said
+3	Σφόδρα	σφόδρα	n	n-s---ma-	Case=n|Gender=m|Number=s	2	SBJ	_	t_1149|gloss=exceedingly
+4	λελύπημαι	λελύπημαι	v	v1srie---	Mood=i|Number=s|Person=1|Tense=r|Voice=e	2	OBJ	_	t_1150|gloss=i-am-grieved
+5	ἐγὼ	ἐγώ	p	p-s---mn-	Case=n|Gender=m|Number=s	4	SBJ	_	t_1151|gloss=i
+6	ἕως	ἕως	r	r--------	_	4	AuxP	_	t_1152|gloss=to
+7	θανάτου	θάνατος	n	n-s---mg-	Case=g|Gender=m|Number=s	6	ADV	_	t_1153|gloss=death
+8	.	.	u	u--------	_	2	AuxK	_	t_1154|gloss=.
+
+
+# text = καὶ εἶπεν Κύριος Σὺ ἐφείσω ὑπὲρ τῆς κολοκύνθης , ὑπὲρ ἧς οὐκ ἐκακοπάθησας ἐπʼ αὐτήν , καὶ οὐκ ἐξέθρεψας αὐτήν , ἣ ἐγενήθη ὑπὸ νύκτα καὶ ὑπὸ νύκτα ἀπώλετο .
+# sentence_id = 63
+# translation_lang = en
+# prose_translation = And the Lord said, "You pitied the gourd, for which you did not labor and which you did not raise, which came into being in a night and perished in a night."
+1	καὶ	καί	d	d--------	_	2	AuxY	_	t_1155|gloss=and
+2	εἶπεν	λέγω	v	v3saia---	Mood=i|Number=s|Person=3|Tense=a|Voice=a	0	PRED	_	t_1156|gloss=said
+3	Κύριος	κύριος	n	n-s---mn-	Case=n|Gender=m|Number=s	5	SBJ	_	t_1157|gloss=Lord
+4	Σὺ	σύ	p	p-s---mn-	Case=n|Gender=m|Number=s	5	SBJ	_	t_1158|gloss=you
+5	ἐφείσω	φείδομαι	v	v2saim---	Mood=i|Number=s|Person=2|Tense=a|Voice=m	17	OBJ	_	t_1159|gloss=pitied
+6	ὑπὲρ	ὑπέρ	r	r--------	_	5	AuxP	_	t_1160|gloss=for
+7	τῆς	ὁ	l	l-s---fg-	Case=g|Gender=f|Number=s	8	ATR	_	t_1161|gloss=the
+8	κολοκύνθης	κολοκύνθη	n	n-s---fg-	Case=g|Gender=f|Number=s	6	ADV	_	t_1162|gloss=gourd
+9	,	,	u	u--------	_	2	AuxX	_	t_1163|gloss=,
+10	ὑπὲρ	ὑπέρ	r	r--------	_	13	AuxP	_	t_1164|gloss=for
+11	ἧς	ὅς	p	p-s---fg-	Case=g|Gender=f|Number=s	10	ADV	_	t_1165|gloss=which
+12	οὐκ	οὐ	d	d--------	_	13	AuxZ	_	t_1166|gloss=not
+13	ἐκακοπάθησας	κακοπαθέω	v	v2saia---	Mood=i|Number=s|Person=2|Tense=a|Voice=a	8	ATR	_	t_1167|gloss=you-labored
+14	ἐπʼ	ἐπί	r	r--------	_	13	AuxP	_	t_1168|gloss=over
+15	αὐτήν	αὐτός	p	p-s---fa-	Case=a|Gender=f|Number=s	14	OBJ	_	t_1169|gloss=it
+16	,	,	u	u--------	_	2	AuxX	_	t_1170|gloss=,
+17	καὶ	καί	c	c--------	_	2	COORD	_	t_1171|gloss=and
+18	οὐκ	οὐ	d	d--------	_	19	AuxZ	_	t_1172|gloss=not
+19	ἐξέθρεψας	ἐκτρέφω	v	v2saia---	Mood=i|Number=s|Person=2|Tense=a|Voice=a	17	OBJ	_	t_1173|gloss=you-raised
+20	αὐτήν	αὐτός	p	p-s---fa-	Case=a|Gender=f|Number=s	19	OBJ	_	t_1174|gloss=it
+21	,	,	u	u--------	_	2	AuxX	_	t_1175|gloss=,
+22	ἣ	ὅς	p	p-s---fn-	Case=n|Gender=f|Number=s	23	SBJ	_	t_1176|gloss=which
+23	ἐγενήθη	γίγνομαι	v	v3saip---	Mood=i|Number=s|Person=3|Tense=a|Voice=p	26	ATR	_	t_1177|gloss=came-into-being
+24	ὑπὸ	ὑπό	r	r--------	_	26	AuxP	_	t_1178|gloss=in
+25	νύκτα	νύξ	n	n-s---fa-	Case=a|Gender=f|Number=s	24	ADV	_	t_1179|gloss=a-night
+26	καὶ	καί	c	c--------	_	20	COORD	_	t_1180|gloss=and
+27	ὑπὸ	ὑπό	r	r--------	_	29	AuxP	_	t_1181|gloss=in
+28	νύκτα	νύξ	n	n-s---fa-	Case=a|Gender=f|Number=s	27	ADV	_	t_1182|gloss=a-night
+29	ἀπώλετο	ἀπόλλυμι	v	v3saim---	Mood=i|Number=s|Person=3|Tense=a|Voice=m	26	ATR	_	t_1183|gloss=perished
+30	.	.	u	u--------	_	2	AuxK	_	t_1184|gloss=.
+
+
+# text = ἐγὼ δὲ οὐ φείσομαι ὑπὲρ Νινευὴ τῆς πόλεως τῆς μεγάλης , ἐν ᾗ κατοικοῦσιν πλείους δώδεκα μυριάδες ἀνθρώπων , οἵτινες οὐκ ἔγνωσαν δεξιὰν αὐτῶν ἢ ἀριστερὰν αὐτῶν , καὶ κτήνη πολλά ;
+# sentence_id = 64
+# translation_lang = en
+# prose_translation = And should I not spare Nineveh, the great city, in which dwell more than twelve myriads of people who do not know their right hand from their left, and also many cattle?
+1	ἐγὼ	ἐγώ	p	p1s---mn-	Case=n|Gender=m|Number=s|Person=1	4	SBJ	_	t_1185|gloss=I
+2	δὲ	δέ	d	d--------	_	4	AuxY	_	t_1186|gloss=but
+3	οὐ	οὐ	d	d--------	_	4	AuxZ	_	t_1187|gloss=not
+4	φείσομαι	φείδομαι	v	v1sfim---	Mood=i|Number=s|Person=1|Tense=f|Voice=m	0	PRED	_	t_1188|gloss=should-spare
+5	ὑπὲρ	ὑπέρ	r	r--------	_	4	AuxP	_	t_1189|gloss=for
+6	Νινευὴ	νινευή	n	n--------	Case=g|Gender=f|Number=s	5	ADV	_	t_1190|gloss=Nineveh
+7	τῆς	ὁ	l	l-s---fg-	Case=g|Gender=f|Number=s	8	ATR	_	t_1191|gloss=the
+8	πόλεως	πόλις	n	n-s---fg-	Case=g|Gender=f|Number=s	6	ATR	_	t_1192|gloss=city
+9	τῆς	ὁ	l	l-s---fg-	Case=g|Gender=f|Number=s	8	ATR	_	t_1193|gloss=the
+10	μεγάλης	μέγας	a	a-s---fg-	Case=g|Gender=f|Number=s	8	ATR	_	t_1194|gloss=great
+11	,	,	u	u--------	_	4	AuxX	_	t_1195|gloss=,
+12	ἐν	ἐν	r	r--------	_	14	AuxP	_	t_1196|gloss=in
+13	ᾗ	ὅς	p	p-s---fd-	Case=d|Gender=f|Number=s	12	ADV	_	t_1197|gloss=which
+14	κατοικοῦσιν	κατοικέω	v	v3ppia---	Mood=i|Number=p|Person=3|Tense=p|Voice=a	6	ATR	_	t_1198|gloss=dwell
+15	πλείους	πλείων	a	a-p---fnc	Case=n|Degree=c|Gender=f|Number=p	17	ATR	_	t_1199|gloss=more-than
+16	δώδεκα	δώδεκα	a	a--------	_	17	ATR	_	t_1200|gloss=twelve
+17	μυριάδες	μυριάς	n	n-p---fn-	Case=n|Gender=f|Number=p	14	SBJ	_	t_1201|gloss=myriads
+18	ἀνθρώπων	ἄνθρωπος	n	n-p---mg-	Case=g|Gender=m|Number=p	17	ATR	_	t_1202|gloss=of-people
+19	,	,	u	u--------	_	4	AuxX	_	t_1203|gloss=,
+20	οἵτινες	ὅστις	p	p-p---mn-	Case=n|Gender=m|Number=p	22	SBJ	_	t_1204|gloss=who
+21	οὐκ	οὐ	d	d--------	_	22	AuxZ	_	t_1205|gloss=not
+22	ἔγνωσαν	γιγνώσκω	v	v3paia---	Mood=i|Number=p|Person=3|Tense=a|Voice=a	6	ATR	_	t_1206|gloss=know
+23	δεξιὰν	δεξιός	a	a-s---fa-	Case=a|Gender=f|Number=s	25	OBJ	_	t_1207|gloss=right-hand
+24	αὐτῶν	αὐτός	p	p-p---mg-	Case=g|Gender=m|Number=p	23	ATR	_	t_1208|gloss=their
+25	ἢ	ἤ1	c	c--------	_	22	COORD	_	t_1209|gloss=or
+26	ἀριστερὰν	ἀριστερός	a	a-s---fa-	Case=a|Gender=f|Number=s	25	OBJ	_	t_1210|gloss=left-hand
+27	αὐτῶν	αὐτός	p	p-p---mg-	Case=g|Gender=f|Number=p	26	ATR	_	t_1211|gloss=their
+28	,	,	u	u--------	_	4	AuxX	_	t_1212|gloss=,
+29	καὶ	καί	c	c--------	_	22	COORD	_	t_1213|gloss=and
+30	κτήνη	κτῆνος	n	n-p---na-	Case=a|Gender=n|Number=p	29	OBJ	_	t_1214|gloss=cattle
+31	πολλά	πολύς	a	a-p---na-	Case=a|Gender=n|Number=p	30	ATR	_	t_1215|gloss=many
+32	;	;	u	u--------	_	4	AuxK	_	t_1216|gloss=;
