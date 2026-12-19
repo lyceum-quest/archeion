@@ -1,0 +1,17 @@
+# Corrections for Republic 1 (kai run fix-tokens; the lone τ and κ of lost crases are joined by the tool itself).
+token	form	lemma	upos	xpos	feats	head	deprel	gloss	note
+t_382	=	χαρμαντίδης	=	=	=	=	=	=	the name Charmantides (lemma was χαρμαντις)
+t_565	=	κέφαλος	=	=	=	=	=	=	Κέφαλε, vocative of Cephalus (lemma was φαίνω)
+t_984	=	κέφαλος	=	=	=	=	=	=	Κέφαλε, vocative of Cephalus (lemma was φαίνω)
+t_1133	=	κέφαλος	=	=	=	=	=	=	Κέφαλε, vocative of Cephalus (lemma was φαίνω)
+t_1632	=	κέφαλος	=	=	=	=	=	=	Κέφαλε, vocative of Cephalus (lemma was φαίνω)
+t_1933	=	ἀποδοτέος	=	=	=	=	=	=	verbal adjective in -τέος: its own lemma, not ἀποδίδωμι
+t_2047	=	ἀποδοτέος	=	=	=	=	=	=	verbal adjective in -τέος: its own lemma, not ἀποδίδωμι
+t_3860	=	=	=	=	Case=n|Gender=n|Mood=p|Number=s|Tense=p|Voice=a	=	=	=	τὸ λυσιτελοῦν, a participle (the tag said so; the features lacked Mood)
+t_5217	=	=	v	v2spme---	Mood=m|Number=s|Person=2|Tense=p|Voice=e	=	=	=	οἴου, present imperative of οἴομαι, "suppose then" (was an adjective)
+t_5833	=	=	n	n-s---ma-	Case=a|Gender=m|Number=s	=	=	=	ἄρχοντα, the ruler, a noun (lemma ἄρχων)
+t_6791	=	=	=	=	Case=g|Gender=m|Mood=p|Number=s|Tense=p|Voice=a	=	=	=	τοῦ ἄρχοντος, a participle (the tag said so; the features lacked Mood)
+t_8535	=	=	v	v2spie---	Mood=i|Number=s|Person=2|Tense=p|Voice=e	=	=	=	αἱρῇ, present indicative middle 2nd singular, "which do you choose" (was a dative noun)
+t_9497	=	=	a	a-s---mg-	Case=g|Gender=m|Number=s	=	=	=	ἰατρικοῦ, the adjective ἰατρικός (was tagged a verb)
+t_10780	=	=	=	=	Mood=o|Number=s|Person=2|Tense=a|Voice=a	=	=	=	ἀκούσαις, aorist optative 2nd singular (the features said a dative participle)
+lemma:μη	=	μή	=	=	=	=	=	=	the negative's lemma, accented as everywhere else
