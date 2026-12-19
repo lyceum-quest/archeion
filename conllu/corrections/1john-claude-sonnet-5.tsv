@@ -1,0 +1,15 @@
+# Corrections for 1 John (kai run fix-tokens). Westcott-Hort prints the letter's opening words in unaccented capitals
+# (Ο ΗΝ ΑΠʼ ΑΡΧΗΣ), which OGA tagged as nouns; two quoted first-person verbs were tagged as nouns too.
+token	form	lemma	upos	xpos	feats	head	deprel	gloss	note
+t_60	=	=	=	=	=	0	PRED	=	the main verb (1:3, ἀπαγγέλλομεν): the root, which the capital Ο had been
+t_1	Ὃ	ὅς	p	p-s---na-	Case=a|Gender=n|Number=s	t_60	OBJ	=	capitals: Ὃ, the neuter relative, what is declared (was the article ο, the root)
+t_2	ἦν	εἰμί	v	v3siia---	Mood=i|Number=s|Person=3|Tense=i|Voice=a	t_1	ATR	=	capitals: ἦν, imperfect indicative 3rd singular (was a nominative noun)
+t_3	ἀπʼ	ἀπό	r	r--------	_	t_2	AuxP	=	capitals: ἀπʼ, the preposition (was a vocative noun)
+t_4	ἀρχῆς	ἀρχή	n	n-s---fg-	Case=g|Gender=f|Number=s	t_3	ADV	beginning	capitals: ἀρχῆς, genitive after ἀπό (lemma was αρχησ)
+t_7	=	=	=	=	=	t_60	OBJ	=	ὃ ἀκηκόαμεν: a second thing declared, not dependent on ἀπʼ
+t_71	=	=	=	=	=	t_60	=	=	the full stop hangs on the root
+t_296	=	=	v	v1sria---	Mood=i|Number=s|Person=1|Tense=r|Voice=a	t_295	OBJ	=	Ἔγνωκα: perfect indicative 1st singular, what ὅτι reports (was a noun)
+t_297	=	=	=	=	=	t_296	OBJ	=	αὐτόν, the object of Ἔγνωκα
+t_1914	=	=	v	v1spia---	Mood=i|Number=s|Person=1|Tense=p|Voice=a	t_1913	OBJ	=	Ἀγαπῶ: present indicative 1st singular, what ὅτι reports (was a noun)
+t_1916	=	=	=	=	=	t_1914	OBJ	=	τὸν θεόν, the object of Ἀγαπῶ
+lemma:μη	=	μή	=	=	=	=	=	=	the negative's lemma, accented as everywhere else

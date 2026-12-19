@@ -1,14 +1,14 @@
-# text = Ο ΗΝ ΑΠʼ ΑΡΧΗΣ , ὃ ἀκηκόαμεν , ὃ ἑωράκαμεν τοῖς ὀφθαλμοῖς ἡμῶν , ὃ ἐθεασάμεθα καὶ αἱ χεῖρες ἡμῶν ἐψηλάφησαν , περὶ τοῦ λόγου τῆς ζωῆς , — καὶ ἡ ζωὴ ἐφανερώθη , καὶ ἑωράκαμεν καὶ μαρτυροῦμεν καὶ ἀπαγγέλλομεν ὑμῖν τὴν ζωὴν τὴν αἰώνιον ἥτις ἦν πρὸς τὸν πατέρα καὶ ἐφανερώθη ἡμῖν , — ὃ ἑωράκαμεν καὶ ἀκηκόαμεν ἀπαγγέλλομεν καὶ ὑμῖν , ἵνα καὶ ὑμεῖς κοινωνίαν ἔχητε μεθʼ ἡμῶν ·
+# text = Ὃ ἦν ἀπʼ ἀρχῆς , ὃ ἀκηκόαμεν , ὃ ἑωράκαμεν τοῖς ὀφθαλμοῖς ἡμῶν , ὃ ἐθεασάμεθα καὶ αἱ χεῖρες ἡμῶν ἐψηλάφησαν , περὶ τοῦ λόγου τῆς ζωῆς , — καὶ ἡ ζωὴ ἐφανερώθη , καὶ ἑωράκαμεν καὶ μαρτυροῦμεν καὶ ἀπαγγέλλομεν ὑμῖν τὴν ζωὴν τὴν αἰώνιον ἥτις ἦν πρὸς τὸν πατέρα καὶ ἐφανερώθη ἡμῖν , — ὃ ἑωράκαμεν καὶ ἀκηκόαμεν ἀπαγγέλλομεν καὶ ὑμῖν , ἵνα καὶ ὑμεῖς κοινωνίαν ἔχητε μεθʼ ἡμῶν ·
 # sentence_id = 1
 # translation_lang = en
 # prose_translation = That which was from the beginning, which we have heard, which we have seen with our eyes, which we have looked upon, and our hands have touched, concerning the word of life—and the life was made manifest, and we have seen and testify and declare to you the life eternal, which was with the Father and was made manifest to us—that which we have seen and heard we declare also to you, so that you also may have fellowship with us;
-1	Ο	ο	l	l-s---mn-	Case=n|Gender=m|Number=s	0	ExD	_	t_1|gloss=that-which
-2	ΗΝ	εἰμί	n	n-s---mn-	Case=n|Gender=m|Number=s	3	APOS	_	t_2|gloss=was
-3	ΑΠʼ	ἀπό	n	n-s---mv-	Case=v|Gender=m|Number=s	60	ExD	_	t_3|gloss=from
-4	ΑΡΧΗΣ	αρχησ	n	n-s---mn-	Case=n|Gender=m|Number=s	2	APOS	_	t_4|gloss=the-beginning
+1	Ὃ	ὅς	p	p-s---na-	Case=a|Gender=n|Number=s	60	OBJ	_	t_1|gloss=that-which
+2	ἦν	εἰμί	v	v3siia---	Mood=i|Number=s|Person=3|Tense=i|Voice=a	1	ATR	_	t_2|gloss=was
+3	ἀπʼ	ἀπό	r	r--------	_	2	AuxP	_	t_3|gloss=from
+4	ἀρχῆς	ἀρχή	n	n-s---fg-	Case=g|Gender=f|Number=s	3	ADV	_	t_4|gloss=beginning
 5	,	,	u	u--------	_	1	AuxX	_	t_5|gloss=,
 6	ὃ	ὅς	p	p-s---na-	Case=a|Gender=n|Number=s	7	OBJ	_	t_6|gloss=which
-7	ἀκηκόαμεν	ἀκούω	v	v1pria---	Mood=i|Number=p|Person=1|Tense=r|Voice=a	3	ATR	_	t_7|gloss=we-have-heard
+7	ἀκηκόαμεν	ἀκούω	v	v1pria---	Mood=i|Number=p|Person=1|Tense=r|Voice=a	60	OBJ	_	t_7|gloss=we-have-heard
 8	,	,	u	u--------	_	1	AuxX	_	t_8|gloss=,
 9	ὃ	ὅς	p	p-s---na-	Case=a|Gender=n|Number=s	10	OBJ	_	t_9|gloss=which
 10	ἑωράκαμεν	ὁράω	v	v1pria---	Mood=i|Number=p|Person=1|Tense=r|Voice=a	17	ATR	_	t_10|gloss=we-have-seen
@@ -61,7 +61,7 @@
 57	ἑωράκαμεν	ὁράω	v	v1pria---	Mood=i|Number=p|Person=1|Tense=r|Voice=a	58	OBJ	_	t_57|gloss=we-have-seen
 58	καὶ	καί	c	c--------	_	43	COORD	_	t_58|gloss=and
 59	ἀκηκόαμεν	ἀκούω	v	v1pria---	Mood=i|Number=p|Person=1|Tense=r|Voice=a	58	ATR	_	t_59|gloss=we-have-heard
-60	ἀπαγγέλλομεν	ἀπαγγέλλω	v	v1ppia---	Mood=i|Number=p|Person=1|Tense=p|Voice=a	1	PRED	_	t_60|gloss=we-declare
+60	ἀπαγγέλλομεν	ἀπαγγέλλω	v	v1ppia---	Mood=i|Number=p|Person=1|Tense=p|Voice=a	0	PRED	_	t_60|gloss=we-declare
 61	καὶ	καί	d	d--------	_	62	AuxZ	_	t_61|gloss=also
 62	ὑμῖν	σύ	p	p-p---md-	Case=d|Gender=m|Number=p	60	OBJ	_	t_62|gloss=to-you
 63	,	,	u	u--------	_	1	AuxX	_	t_63|gloss=,
@@ -72,7 +72,7 @@
 68	ἔχητε	ἔχω	v	v2ppsa---	Mood=s|Number=p|Person=2|Tense=p|Voice=a	64	ADV	_	t_68|gloss=may-have
 69	μεθʼ	μετά	r	r--------	_	68	AuxP	_	t_69|gloss=with
 70	ἡμῶν	ἐγώ	p	p1p---mg-	Case=g|Gender=m|Number=p|Person=1	69	ADV	_	t_70|gloss=us
-71	·	·	u	u--------	_	1	AuxK	_	t_71|gloss=·
+71	·	·	u	u--------	_	60	AuxK	_	t_71|gloss=·
 
 
 # text = καὶ ἡ κοινωνία δὲ ἡ ἡμετέρα μετὰ τοῦ πατρὸς καὶ μετὰ τοῦ υἱοῦ αὐτοῦ Ἰησοῦ Χριστοῦ [0] ·
@@ -370,8 +370,8 @@
 1	ὁ	ὁ	l	l-s---mn-	Case=n|Gender=m|Number=s	2	ATR	_	t_293|gloss=the-one
 2	λέγων	λέγω3	v	v-sppamn-	Case=n|Gender=m|Mood=p|Number=s|Tense=p|Voice=a	21	SBJ	_	t_294|gloss=saying
 3	ὅτι	ὅτι	c	c--------	_	2	AuxC	_	t_295|gloss=that
-4	Ἔγνωκα	γιγνώσκω	n	n-s---fn-	Case=a|Gender=m|Number=s	6	SBJ	_	t_296|gloss=i-have-known
-5	αὐτόν	αὐτός	p	p-s---ma-	Case=a|Gender=m|Number=s	4	ATR	_	t_297|gloss=him
+4	Ἔγνωκα	γιγνώσκω	v	v1sria---	Mood=i|Number=s|Person=1|Tense=r|Voice=a	3	OBJ	_	t_296|gloss=i-have-known
+5	αὐτόν	αὐτός	p	p-s---ma-	Case=a|Gender=m|Number=s	4	OBJ	_	t_297|gloss=him
 6	καὶ	καί	c	c--------	_	11	AuxZ	_	t_298|gloss=and
 7	τὰς	ὁ	l	l-p---fa-	Case=a|Gender=f|Number=p	8	ATR	_	t_299|gloss=the
 8	ἐντολὰς	ἐντολή	n	n-p---fa-	Case=a|Gender=f|Number=p	11	OBJ	_	t_300|gloss=commandments
@@ -725,7 +725,7 @@
 2	ἀγαπᾶτε	ἀγαπάω	v	v2ppia---	Mood=i|Number=p|Person=2|Tense=p|Voice=a	0	PRED	_	t_552|gloss=love
 3	τὸν	ὁ	l	l-s---ma-	Case=a|Gender=m|Number=s	4	ATR	_	t_553|gloss=the
 4	κόσμον	κόσμος	n	n-s---ma-	Case=a|Gender=m|Number=s	6	OBJ	_	t_554|gloss=world
-5	μη	μη	d	d--------	_	7	AuxZ	_	t_555|gloss=nor
+5	μη	μή	d	d--------	_	7	AuxZ	_	t_555|gloss=nor
 6	δὲ	δέ	c	c--------	_	2	COORD	_	t_556|gloss=and
 7	τὰ	ὁ	l	l-p---na-	Case=a|Gender=n|Number=p	6	OBJ	_	t_557|gloss=the-things
 8	ἐν	ἐν	r	r--------	_	7	AuxP	_	t_558|gloss=in
@@ -1790,7 +1790,7 @@
 3	μὴ	μή	c	c--------	_	4	AuxZ	_	t_1313|gloss=not
 4	ἀγαπῶμεν	ἀγαπάω	v	v1ppsa---	Mood=s|Number=p|Person=1|Tense=p|Voice=a	0	PRED	_	t_1314|gloss=let-us-love
 5	λόγῳ	λόγος	n	n-s---md-	Case=d|Gender=m|Number=s	7	ADV	_	t_1315|gloss=in-word
-6	μη	μη	g	g--------	_	9	AuxZ	_	t_1316|gloss=nor
+6	μη	μή	g	g--------	_	9	AuxZ	_	t_1316|gloss=nor
 7	δὲ	δέ	g	g--------	_	10	COORD	_	t_1317|gloss=but
 8	τῇ	ὁ	l	l-s---fd-	Case=d|Gender=f|Number=s	9	ATR	_	t_1318|gloss=the
 9	γλώσσῃ	γλῶσσα	n	n-s---fd-	Case=d|Gender=f|Number=s	7	ADV	_	t_1319|gloss=in-tongue
@@ -2575,9 +2575,9 @@
 2	τις	τις	p	p-s---mn-	Case=n|Gender=m|Number=s	3	SBJ	_	t_1911|gloss=someone
 3	εἴπῃ	εἶπον	v	v3sasa---	Mood=s|Number=s|Person=3|Tense=a|Voice=a	1	ADV	_	t_1912|gloss=says
 4	ὅτι	ὅτι	c	c--------	_	3	AuxC	_	t_1913|gloss=that
-5	Ἀγαπῶ	ἀγαπάω	n	n-s---ma-	Case=a|Gender=m|Number=s	3	OBJ	_	t_1914|gloss=i-love
+5	Ἀγαπῶ	ἀγαπάω	v	v1spia---	Mood=i|Number=s|Person=1|Tense=p|Voice=a	4	OBJ	_	t_1914|gloss=i-love
 6	τὸν	ὁ	l	l-s---ma-	Case=a|Gender=m|Number=s	5	ATR	_	t_1915|gloss=the
-7	θεόν	θεός	n	n-s---ma-	Case=a|Gender=m|Number=s	5	APOS	_	t_1916|gloss=God
+7	θεόν	θεός	n	n-s---ma-	Case=a|Gender=m|Number=s	5	OBJ	_	t_1916|gloss=God
 8	,	,	u	u--------	_	16	AuxX	_	t_1917|gloss=,
 9	καὶ	καί	c	c--------	_	4	COORD	_	t_1918|gloss=and
 10	τὸν	ὁ	l	l-s---ma-	Case=a|Gender=m|Number=s	11	ATR	_	t_1919|gloss=the
