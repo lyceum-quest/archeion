@@ -1,0 +1,696 @@
+{
+ "work": "medea",
+ "source": "pleiades",
+ "decided_by": "claude-sonnet-5",
+ "note": "Candidates are pinax-import's; each decision names the place (or null), the Greek the text uses, and why. Edit a decision to correct it; a rerun with the same candidates keeps it.",
+ "items": [
+  {
+   "item": "p1",
+   "name": "πήλιον",
+   "forms": [
+    "Πήλιον",
+    "Πηλίου"
+   ],
+   "passages": "1",
+   "examples": [
+    "1: Εἴθ ’ ὤφελʼ Ἀργοῦς μὴ διαπτάσθαι σκάφος Κόλχων ἐς αἶαν κυανέας Συμπληγάδας , μηδ ’ ἐν νάπαισι Πηλίου πεσεῖν ποτε τμηθεῖσα πεύκη , μη δʼ ἐρετμῶσαι χέρας ἀνδρῶν ἀρίστων , οἳ τὸ πάγχρυσον δέρας Πελίᾳ μετῆλθον . | Would that the hull of the Argo had never winged its way to the land of the Colchians through the dark Symplegades, and that the pine tree had never fallen cut in the glens of Pelion, nor armed with oars the hands of those best of men who went in quest of the all-golden fleece for Pelias."
+   ],
+   "candidates": [
+    {
+     "place": "pleiades:541021",
+     "title": "Pelion (mountain)",
+     "type": "mountain",
+     "at": "39.40821, 23.06652",
+     "description": "A mountain mentioned in ancient sources."
+    },
+    {
+     "place": "pleiades:481955",
+     "title": "Pelion",
+     "type": "settlement",
+     "at": "40.64129, 20.95987",
+     "description": "An ancient place, cited: BAtlas 49 C3 Pelion"
+    }
+   ]
+  },
+  {
+   "item": "p2",
+   "name": "μήδεια",
+   "forms": [
+    "Μήδεια"
+   ],
+   "passages": "8",
+   "examples": [
+    "6: οὐ γὰρ ἂν δέσποινʼ ἐμὴ Μήδεια πύργους γῆς ἔπλευσʼ Ἰωλκίας ἔρωτι θυμὸν ἐκπλαγεῖσ ’ Ἰάσονος · | For my mistress Medea would not have sailed to the towers of the land of Iolcus, her heart struck with love for Jason.",
+    "52: πῶς σοῦ μόνη Μήδεια λείπεσθαι θέλει ; | Why does Medea wish to be left alone, apart from you?",
+    "267~2: ἐνδίκως γὰρ ἐκτείσῃ πόσιν , Μήδεια . | For you will justly pay the penalty [to] your husband, Medea."
+   ],
+   "candidates": [
+    {
+     "place": "pleiades:746778",
+     "title": "Marah",
+     "type": "station",
+     "at": "29.41945, 32.81502",
+     "description": "An ancient place, cited: BAtlas 76 B3 Marah"
+    }
+   ]
+  },
+  {
+   "item": "p3",
+   "name": "κολχίς",
+   "forms": [
+    "Κολχίς",
+    "Κολχίδος"
+   ],
+   "passages": "1",
+   "examples": [
+    "131: ἔκλυον φωνάν , ἔκλυον δὲ βοὰν τᾶς δυστάνου Κολχίδος , οὐδέ πω ἤπιος · | I heard a voice, I heard the cry of the wretched woman of Colchis, and [she is] not yet calmed;"
+   ],
+   "candidates": [
+    {
+     "place": "pleiades:863770",
+     "title": "Colchis/Lazike (region)",
+     "type": "region",
+     "at": "42.20175, 42.45406",
+     "description": "Colchis/Lazike was an ancient region located to the east of the Black Sea."
+    },
+    {
+     "place": "pleiades:874432",
+     "title": "Colchis",
+     "type": "settlement",
+     "at": "38.52585, 39.22881",
+     "description": "An ancient place, cited: BAtlas 89 B2 Colchis"
+    }
+   ]
+  },
+  {
+   "item": "p4",
+   "name": "ζεύς",
+   "forms": [
+    "Ζεὺς",
+    "Ζεῦ"
+   ],
+   "passages": "9",
+   "examples": [
+    "144~2: ὦ Ζεῦ καὶ Γᾶ καὶ Φῶς · | O Zeus, and Earth, and Light!",
+    "148~2: ὦ Ζεῦ καὶ γᾶ καὶ φῶς · | O Zeus, and earth, and light!",
+    "168: κλύεθ ’ οἷα λέγει κ ἀπιβοᾶται Θέμιν εὐκταίαν Ζῆνά θ ’ , ὃς ὅρκων θνητοῖς ταμίας νενόμισται ; | Do you hear what she says, and how she calls on Themis, who hears our prayers, and Zeus, who is held to be the steward of oaths for mortals?"
+   ],
+   "candidates": [
+    {
+     "place": "pleiades:599541",
+     "title": "Athena, Zeus?, T.",
+     "type": "sanctuary",
+     "at": "36.432, 25.418",
+     "description": "An ancient place, cited: BAtlas 61 A5 Athena, Zeus?, T."
+    },
+    {
+     "place": "pleiades:570763",
+     "title": "Zeus, T.",
+     "type": "temple-2",
+     "at": "37.62103, 24.35907",
+     "description": "The temple of Zeus Ikmaios on Keos."
+    }
+   ]
+  },
+  {
+   "item": "p5",
+   "name": "ἄρτεμις",
+   "forms": [
+    "Ἄρτεμις",
+    "Ἄρτεμι"
+   ],
+   "passages": "1",
+   "examples": [
+    "160: ὦ μεγάλα Θέμι καὶ πότνιʼ Ἄρτεμι λεύσσεθ ’ ἃ πάσχω , μεγάλοις ὅρκοις ἐνδησαμένα τὸν κατάρατον πόσιν ; | O mighty Themis and lady Artemis, do you see what I am suffering, though I bound my accursed husband with great oaths?"
+   ],
+   "candidates": [
+    {
+     "place": "pleiades:707486",
+     "title": "Achna",
+     "type": "sanctuary",
+     "at": "35.05708, 33.79148",
+     "description": "Achna is a modern village on Cyprus where evidence exists for an ancient sanctuary dedicated to a goddess perhaps associated with Artemis."
+    },
+    {
+     "place": "pleiades:579878",
+     "title": "Artemis Tauropolos temple",
+     "type": "sanctuary",
+     "at": "37.97975, 24.00891",
+     "description": "Near Artemida/Loutsa in modern Attiki, the archaeological remains of a temple in the Doric order were first identified in 1956. Excavators identified the sanctuary as belonging to Artemis Tauropolos. The compilers of the Barrington Atlas, in keeping with the discussion offered in PECS by C.W.J. Eliot, associate the temple site with the deme of Halai Araphenides."
+    },
+    {
+     "place": "pleiades:511163",
+     "title": "Artemis",
+     "type": "station",
+     "at": "40.28635, 30.5933",
+     "description": "An ancient place, cited: BAtlas 52 H4 Artemis"
+    }
+   ]
+  },
+  {
+   "item": "p6",
+   "name": "ἑκάτη",
+   "forms": [
+    "Ἑκάτη",
+    "Ἑκάτην"
+   ],
+   "passages": "1",
+   "examples": [
+    "395: οὐ γὰρ μὰ τὴν δέσποιναν ἣν ἐγὼ σέβω μάλιστα πάντων καὶ ξυνεργὸν εἱλόμην , Ἑκάτην , μυχοῖς ναίουσαν ἑστίας ἐμῆς , χαίρων τις αὐτῶν τ οὐμὸν ἀλγυνεῖ κέαρ . | For, I swear by my mistress, whom I revere most of all and chose as my partner in this work, Hecate, who dwells in the inner chambers of my hearth, none of them shall rejoice in paining my heart."
+   ],
+   "candidates": [
+    {
+     "place": "pleiades:521027",
+     "title": "Hecate, T.",
+     "type": "temple-2",
+     "at": "41.10831, 29.05249",
+     "description": "An ancient place, cited: BAtlas 53 B2 Hecate, T."
+    }
+   ]
+  },
+  {
+   "item": "p7",
+   "name": "ἕλλην",
+   "forms": [
+    "Ἕλληνες",
+    "Ἑλλήνων",
+    "Ἕλληνος",
+    "Ἕλλην"
+   ],
+   "passages": "4",
+   "examples": [
+    "476: ἔσῳσά σ ’ , ὡς ἴσασιν Ἑλλήνων ὅσοι τ αὐτὸν συνεισέβησαν Ἀργῷον σκάφος , πεμφθέντα ταύρων πυρπνόων ἐπιστάτην ζεύγλῃσι καὶ σπεροῦντα θανάσιμον γύην · | I saved you, as all the Greeks know who boarded the Argo's ship with you, [sent] to be the one who mastered the fire-breathing bulls with yokes and to sow the deadly furrow.",
+    "539: πάντες δέ σʼ ᾔσθοντ ’ οὖσαν Ἕλληνες σοφὴν καὶ δόξαν ἔσχες · | All the Greeks perceived that you were wise, and you had a [good] reputation.",
+    "800: ἡμάρτανον τόθʼ ἡνίκ ’ ἐξελίμπανον δόμους πατρῴους , ἀνδρὸς Ἕλληνος λόγοις πεισθεῖσ ’ , ὃς ἡμῖν σὺν θεῷ τείσει δίκην . | I was wrong at that time, when I was leaving my father's house, persuaded by the words of a Greek man, who will pay me the penalty, with god's help."
+   ],
+   "candidates": [
+    {
+     "place": "pleiades:589801",
+     "title": "Hellen (river)",
+     "type": "river",
+     "at": "35.024, 25.69852",
+     "description": "An ancient river of southeast Crete, possibly to be identified with a modern stream that empties into the Libyan Sea just east of the modern village of Gra Lygia in the Ierapetra municipal region."
+    }
+   ]
+  },
+  {
+   "item": "p8",
+   "name": "ἀργῷος",
+   "forms": [
+    "Ἀργῷος",
+    "Ἀργῷον"
+   ],
+   "passages": "1",
+   "examples": [
+    "476: ἔσῳσά σ ’ , ὡς ἴσασιν Ἑλλήνων ὅσοι τ αὐτὸν συνεισέβησαν Ἀργῷον σκάφος , πεμφθέντα ταύρων πυρπνόων ἐπιστάτην ζεύγλῃσι καὶ σπεροῦντα θανάσιμον γύην · | I saved you, as all the Greeks know who boarded the Argo's ship with you, [sent] to be the one who mastered the fire-breathing bulls with yokes and to sow the deadly furrow."
+   ],
+   "candidates": [
+    {
+     "place": "pleiades:570106",
+     "title": "Argos",
+     "type": "settlement",
+     "at": "37.63087, 22.72043",
+     "description": "Argos was a city of ancient Greece that reached its cultural highpoint under Pheidon in the seventh century BC."
+    },
+    {
+     "place": "pleiades:589708",
+     "title": "Argos?",
+     "type": "unknown",
+     "at": "34.75, 26.75",
+     "description": "An ancient place, cited: BAtlas 60 G3 Argos?"
+    },
+    {
+     "place": "pleiades:599516",
+     "title": "Argos",
+     "type": "settlement",
+     "at": "36.5794, 27.13944",
+     "description": "An ancient place, cited: BAtlas 61 E4 Argos"
+    },
+    {
+     "place": "pleiades:491527",
+     "title": "Argos",
+     "type": "settlement",
+     "at": "41.58135, 21.88507",
+     "description": "An ancient place, cited: BAtlas 50 A1 Argos"
+    }
+   ]
+  },
+  {
+   "item": "p9",
+   "name": "ἰωλκός",
+   "forms": [
+    "Ἰωλκός",
+    "Ἰωλκὸν"
+   ],
+   "passages": "1",
+   "examples": [
+    "483: αὐτὴ δὲ πατέρα καὶ δόμους προδοῦσʼ ἐμοὺς τὴν Πηλιῶτιν εἰς Ἰωλκὸν ἱκόμην σὺν σοί , πρόθυμος μᾶλλον ἢ σοφωτέρα · | And I myself came with you to Iolcus by the Pelian mountain, betraying my father and my home, [being] more eager [to do so] than wise."
+   ],
+   "candidates": [
+    {
+     "place": "pleiades:540837",
+     "title": "Iolkos",
+     "type": "settlement",
+     "at": "39.3663, 22.96886",
+     "description": "Iolkos was an ancient city located in Magnesia, Thessaly, Greece."
+    }
+   ]
+  },
+  {
+   "item": "p10",
+   "name": "πανδίων",
+   "forms": [
+    "Πανδίων",
+    "Πανδίονος"
+   ],
+   "passages": "2",
+   "examples": [
+    "665: ὦ χαῖρε καὶ σύ , παῖ σοφοῦ Πανδίονος , Αἰγεῦ . | Greetings to you too, child of wise Pandion, Aegeus.",
+    "1384: αὐτὴ δὲ γαῖαν εἶμι τὴν Ἐρεχθέως , Αἰγεῖ συνοικήσουσα τῷ Πανδίονος . | I myself will go to the land of Erechtheus, to live with Aegeus, son of Pandion."
+   ],
+   "candidates": [
+    {
+     "place": "pleiades:50201",
+     "title": "Pandion",
+     "type": "label",
+     "at": "9.65385, 78.19358",
+     "description": "An ancient place, cited: BAtlas 5 D5 Pandion"
+    }
+   ]
+  },
+  {
+   "item": "p11",
+   "name": "γαῖα",
+   "forms": [
+    "Γαῖα",
+    "Γαῖαν"
+   ],
+   "passages": "1",
+   "examples": [
+    "752: ὄμνυμι Γαῖαν Ἡλίου θʼ ἁγνὸν σέβας θεούς τε πάντας ἐμμενεῖν ἅ σου κλύω . | I swear by Earth, and by the holy radiance of the Sun, and by all the gods, that I will abide by what I hear from you."
+   ],
+   "candidates": [
+    {
+     "place": "pleiades:697725",
+     "title": "Petra",
+     "type": "settlement",
+     "at": "30.34503, 35.38268",
+     "description": "Capital city of the Nabataeans located on the slope of Mount Hor."
+    },
+    {
+     "place": "pleiades:363992",
+     "title": "Maia (island)",
+     "type": "island",
+     "at": "30.79119, 19.90256",
+     "description": "An ancient island along the coast of Syrtica, identified by modern scholars with the Legarah reef (Gharah island / Al-Hebri)."
+    }
+   ]
+  },
+  {
+   "item": "p12",
+   "name": "μαῖα",
+   "forms": [
+    "Μαῖα",
+    "Μαίας"
+   ],
+   "passages": "1",
+   "examples": [
+    "759: ἀλλά σʼ ὁ Μαίας πομπαῖος ἄναξ πελάσειε δόμοις , ὧν τʼ ἐπίνοιαν σπεύδεις κατέχων πράξειας , ἐπεὶ γενναῖος ἀνήρ , Αἰγεῦ , παρʼ ἐμοὶ δεδόκησαι . | But may the lord who escorts the sons of Maia bring you near to your home, and may you accomplish that purpose which you are so eagerly pursuing, since you have proved yourself a noble man, Aegeus, [in what] you have been judged [to grant] by me."
+   ],
+   "candidates": [
+    {
+     "place": "pleiades:89239",
+     "title": "Maia",
+     "type": "fort-2",
+     "at": "54.9529, -3.21514",
+     "description": "The Roman fort of Maia located at Bowness-on-Solway, was part of the Roman defenses supporting Hadrian's Wall along the Cumbrian coast."
+    },
+    {
+     "place": "pleiades:363992",
+     "title": "Maia (island)",
+     "type": "island",
+     "at": "30.79119, 19.90256",
+     "description": "An ancient island along the coast of Syrtica, identified by modern scholars with the Legarah reef (Gharah island / Al-Hebri)."
+    }
+   ]
+  },
+  {
+   "item": "p13",
+   "name": "παλλάς",
+   "forms": [
+    "Παλλάς",
+    "Παλλάδος"
+   ],
+   "passages": "1",
+   "examples": [
+    "770: ἐκ τοῦδʼ ἀναψόμεσθα πρυμνήτην κάλων , μολόντες ἄστυ καὶ πόλισμα Παλλάδος . | From this shore we will fasten the stern-cable, after coming to the city and citadel of Pallas."
+   ],
+   "candidates": [
+    {
+     "place": "pleiades:786081",
+     "title": "Pallas",
+     "type": "settlement",
+     "at": "25.95849, 32.7287",
+     "description": "An ancient place, cited: BAtlas 80 B1 Pallas"
+    }
+   ]
+  },
+  {
+   "item": "p14",
+   "name": "κηφισός",
+   "forms": [
+    "Κηφισός",
+    "Κηφισοῦ"
+   ],
+   "passages": "1",
+   "examples": [
+    "835: τοῦ καλλινάου τʼ ἐπὶ Κηφισοῦ ῥοαῖς τὰν Κύπριν κλῄζουσιν ἀφυσσαμέναν χώραν καταπνεῦσαι μετρίας ἀνέμων ἡδυπνόους αὔρας · | and they say that she who draws the breezes from the streams of fair-flowing Cephisus breathed over the land temperate, sweet-blowing airs of winds — [even] Cypris."
+   ],
+   "candidates": [
+    {
+     "place": "pleiades:579973",
+     "title": "Kephisos (river)",
+     "type": "river",
+     "at": "38.11216, 23.52907",
+     "description": "The Eleusinian Kephisos (modern Sarandaporos)."
+    },
+    {
+     "place": "pleiades:540700",
+     "title": "Cephisus (river)",
+     "type": "river",
+     "at": "38.51121, 22.89421",
+     "description": "An ancient place, cited: BAtlas 55 D3 Cephisus fl."
+    },
+    {
+     "place": "pleiades:540860",
+     "title": "Kephissos (river)",
+     "type": "river",
+     "at": "38.85, 24.56",
+     "description": "An ancient place, cited: BAtlas 55 H3 Kephissos fl."
+    },
+    {
+     "place": "pleiades:579974",
+     "title": "Kephisos (river)",
+     "type": "river",
+     "at": "38.04446, 23.74242",
+     "description": "An ancient place, cited: BAtlas 59 B3 Kephisos fl."
+    }
+   ]
+  },
+  {
+   "item": "p15",
+   "name": "σοφία",
+   "forms": [
+    "Σοφία",
+    "Σοφίᾳ"
+   ],
+   "passages": "1",
+   "examples": [
+    "840: αἰεὶ δʼ ἐπιβαλλομέναν χαίταισιν εὐώδη ῥοδέων πλόκον ἀνθέων τᾷ Σοφίᾳ παρέδρους πέμπειν Ἔρωτας , παντοίας ἀρετᾶς ξυνεργούς . | [It is fitting] always, casting upon [their] hair a fragrant garland of rose blossoms, [for Love] to send the Erotes to sit beside Wisdom as helpers in every kind of excellence."
+   ],
+   "candidates": [
+    {
+     "place": "pleiades:207439",
+     "title": "Serdica",
+     "type": "settlement",
+     "at": "42.72282, 23.34289",
+     "description": "An ancient place, cited: BAtlas 21 F7 Serdica"
+    }
+   ]
+  },
+  {
+   "item": "p16",
+   "name": "σκύλλα",
+   "forms": [
+    "Σκύλλα",
+    "Σκύλλης",
+    "Σκύλλαν"
+   ],
+   "passages": "2",
+   "examples": [
+    "1339: οὐκ ἔστιν ἥτις τοῦτʼ ἂν Ἑλληνὶς γυνὴ ἔτλη ποθ ’ , ὧν γε πρόσθεν ἠξίουν ἐγὼ γῆμαι σέ , κῆδος ἐχθρὸν ὀλέθριόν τʼ ἐμοί , λέαιναν , οὐ γυναῖκα , τῆς Τυρσηνίδος Σκύλλης ἔχουσαν ἀγριωτέραν φύσιν . | There is no Greek woman who would ever have endured this — [even] of those whom I formerly deemed worthy to marry you before them — to make this match that is hateful and ruinous for me, a lioness, not a woman, having a nature more savage than that of the Tyrrhenian Scylla.",
+    "1358: πρὸς ταῦτα καὶ λέαιναν , εἰ βούλῃ , κάλει καὶ Σκύλλαν ἣ Τυρσηνὸν ᾤκησεν πέδον · | In response to this, call me a lioness too, if you wish, and Scylla, who dwelt in the Tyrrhenian land."
+   ],
+   "candidates": [
+    {
+     "place": "pleiades:452436",
+     "title": "Scylla",
+     "type": "fort",
+     "at": "38.2537, 15.71519",
+     "description": "An ancient place, cited: BAtlas 46 C5 Scylla"
+    },
+    {
+     "place": "pleiades:511413",
+     "title": "Scylla",
+     "type": "settlement",
+     "at": "41.48537, 28.29962",
+     "description": "An ancient place, cited: BAtlas 52 C2 Scylla"
+    }
+   ]
+  },
+  {
+   "item": "p17",
+   "name": "ἥρα",
+   "forms": [
+    "Ἥρα",
+    "Ἥρας"
+   ],
+   "passages": "1",
+   "examples": [
+    "1378: οὐ δῆτ ’ , ἐπεί σφας τῇδʼ ἐγὼ θάψω χερί , φέρουσ ’ ἐς Ἥρας τέμενος Ἀκραίας θεοῦ , ὡς μή τις αὐτοὺς πολεμίων καθυβρίσῃ , τύμβους ἀνασπῶν · | No indeed, since I myself will bury them with this hand, carrying [them] to Hera's precinct of the goddess of the height, so that no one of [their] enemies may insult them by tearing up [their] tombs;"
+   ],
+   "candidates": [
+    {
+     "place": "pleiades:442610",
+     "title": "Temple of Hera at Foce del Sele",
+     "type": "sanctuary",
+     "at": "40.48838, 14.97002",
+     "description": "A sanctuary at the mouth of the Sele river in Italy with an octastyle temple dedicated to the Argive Hera."
+    },
+    {
+     "place": "pleiades:707515",
+     "title": "Hera, T.",
+     "type": "sanctuary",
+     "at": "34.89892, 32.61602",
+     "description": "An ancient place, cited: BAtlas 72 B3 Hera, T."
+    },
+    {
+     "place": "pleiades:442611",
+     "title": "Hera temple",
+     "type": "sanctuary",
+     "at": "40.41607, 16.81677",
+     "description": "The so-called 'Tavole Palatine' is the site of the ruins of a sixth century B.C. Doric temple sacred to Hera and associated with the city of Metapontum."
+    },
+    {
+     "place": "pleiades:452332",
+     "title": "Temple of Hera Lacinia",
+     "type": "sanctuary",
+     "at": "39.02769, 17.20494",
+     "description": "An ancient place, cited: BAtlas 46 F3 Hera, T."
+    }
+   ]
+  },
+  {
+   "item": "p18",
+   "name": "ὄλυμπος",
+   "forms": [
+    "Ὄλυμπος",
+    "Ὀλύμπῳ"
+   ],
+   "passages": "1",
+   "examples": [
+    "1415: πολλῶν ταμίας Ζεὺς ἐν Ὀλύμπῳ , πολλὰ δʼ ἀέλπτως κραίνουσι θεοί · | Zeus [is] the steward of many things on Olympus, and the gods bring many things to pass unexpectedly."
+   ],
+   "candidates": [
+    {
+     "place": "pleiades:491677",
+     "title": "Olympos (mountain in Greece)",
+     "type": "mountain",
+     "at": "40.08555, 22.35861",
+     "description": "Olympus is the highest mountain in Greece, located in the Olympus Range. In Greek mythology, it is the home of the Olympian gods. The mountain was inscribed as a UNESCO World Heritage site in 2026 under the heading \"The wider area of Mount Olympus\"."
+    },
+    {
+     "place": "pleiades:550786",
+     "title": "Nif/Olympos? (mountain)",
+     "type": "mountain",
+     "at": "38.38786, 27.3565",
+     "description": "A mountain in modern Turkey's İzmir province that was probably known as \"Olympos\" in antiquity."
+    },
+    {
+     "place": "pleiades:707593",
+     "title": "Olympos?",
+     "type": "settlement",
+     "at": "35.68528, 34.5785",
+     "description": "An ancient place, cited: BAtlas 72 F1 Olympos?"
+    },
+    {
+     "place": "pleiades:511343",
+     "title": "Olympus (mountain)",
+     "type": "mountain",
+     "at": "40.06859, 29.21933",
+     "description": "Ulu Dağ."
+    },
+    {
+     "place": "pleiades:550784",
+     "title": "Olympos",
+     "type": "settlement",
+     "at": "38.84354, 27.22671",
+     "description": "An ancient place, cited: BAtlas 56 E4 Olympos"
+    },
+    {
+     "place": "pleiades:550785",
+     "title": "Olympos (mountain)",
+     "type": "mountain",
+     "at": "39.07242, 26.35341",
+     "description": "Ag. Elias, on Lesbos."
+    }
+   ]
+  }
+ ],
+ "decisions": [
+  {
+   "item": "p1",
+   "place": "pleiades:541021",
+   "lemma": null,
+   "greek": "Πήλιον",
+   "confidence": "certain",
+   "note": "Refers to Mount Pelion in Thessaly, where the pine for the Argo was cut, matching the mountain entry."
+  },
+  {
+   "item": "p2",
+   "place": null,
+   "lemma": null,
+   "greek": "Μήδεια",
+   "confidence": "certain",
+   "note": "Medea is a person (the protagonist), not a place."
+  },
+  {
+   "item": "p3",
+   "place": null,
+   "lemma": null,
+   "greek": "Κολχίς",
+   "confidence": "certain",
+   "note": "Used substantively as an epithet for Medea ('the Colchian woman'), referring to a person, not the region."
+  },
+  {
+   "item": "p4",
+   "place": null,
+   "lemma": null,
+   "greek": "Ζεύς",
+   "confidence": "certain",
+   "note": "Zeus is a god invoked in oath/speech, not a place."
+  },
+  {
+   "item": "p5",
+   "place": null,
+   "lemma": null,
+   "greek": "Ἄρτεμις",
+   "confidence": "certain",
+   "note": "Artemis is a goddess invoked here, not a place."
+  },
+  {
+   "item": "p6",
+   "place": null,
+   "lemma": null,
+   "greek": "Ἑκάτη",
+   "confidence": "certain",
+   "note": "Hecate is a goddess invoked here, not a place."
+  },
+  {
+   "item": "p7",
+   "place": null,
+   "lemma": null,
+   "greek": "Ἕλληνες",
+   "confidence": "certain",
+   "note": "Refers to the Greek people, not a place; the candidate river is unrelated."
+  },
+  {
+   "item": "p8",
+   "place": null,
+   "lemma": null,
+   "greek": "Ἀργῷος",
+   "confidence": "certain",
+   "note": "Adjective describing the Argo's ship, not a place name."
+  },
+  {
+   "item": "p9",
+   "place": "pleiades:540837",
+   "lemma": null,
+   "greek": "Ἰωλκός",
+   "confidence": "certain",
+   "note": "Iolcus in Thessaly, where Medea and Jason settled, matches the sole candidate."
+  },
+  {
+   "item": "p10",
+   "place": null,
+   "lemma": null,
+   "greek": "Πανδίων",
+   "confidence": "certain",
+   "note": "Pandion is a mythical king, a person, not a place; candidate (in India) is unrelated anyway."
+  },
+  {
+   "item": "p11",
+   "place": null,
+   "lemma": null,
+   "greek": "Γαῖα",
+   "confidence": "certain",
+   "note": "Invoked as the personified goddess Earth in an oath, not a specific geographic place."
+  },
+  {
+   "item": "p12",
+   "place": null,
+   "lemma": null,
+   "greek": "Μαῖα",
+   "confidence": "certain",
+   "note": "Maia is the mythological mother of Hermes ('the lord who escorts the sons of Maia'), a person, not a place."
+  },
+  {
+   "item": "p13",
+   "place": null,
+   "lemma": null,
+   "greek": "Παλλάς",
+   "confidence": "certain",
+   "note": "Refers to the goddess Pallas (Athena), used to denote Athens, but no candidate matches Athens."
+  },
+  {
+   "item": "p14",
+   "place": "pleiades:579974",
+   "lemma": null,
+   "greek": "Κηφισός",
+   "confidence": "probable",
+   "note": "The river Cephisus associated with the Athenian plain, matching the Attic Kephisos near Athens."
+  },
+  {
+   "item": "p15",
+   "place": null,
+   "lemma": null,
+   "greek": "Σοφία",
+   "confidence": "certain",
+   "note": "Personified Wisdom, not a place; candidate Serdica is unrelated."
+  },
+  {
+   "item": "p16",
+   "place": "pleiades:452436",
+   "lemma": null,
+   "greek": "Σκύλλα",
+   "confidence": "possible",
+   "note": "The monster Scylla is located in the Tyrrhenian strait, matching the Italian site rather than the Bosphorus one."
+  },
+  {
+   "item": "p17",
+   "place": null,
+   "lemma": null,
+   "greek": "Ἥρα",
+   "confidence": "certain",
+   "note": "Refers to Hera Akraia's sanctuary at Corinth, which is not among the listed candidate temples."
+  },
+  {
+   "item": "p18",
+   "place": "pleiades:491677",
+   "lemma": null,
+   "greek": "Ὄλυμπος",
+   "confidence": "probable",
+   "note": "The traditional home of the gods, identified with the famous Mount Olympus in Thessaly/Macedonia."
+  }
+ ]
+}

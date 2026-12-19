@@ -1,0 +1,99 @@
+{
+  "archeion": "medea",
+  "places": {
+    "source": "pleiades"
+  },
+  "wikidata": "Q286381",
+  "greek": "Μήδεια",
+  "description": "Euripides' tragedy of Medea in Corinth: abandoned by Jason for the king's daughter and ordered into exile, she secures refuge in Athens from Aegeus, kills the princess and her father with poisoned gifts, kills her own sons, and escapes in the chariot of the Sun.",
+  "composed": {
+    "from": -431,
+    "to": -431,
+    "label": "first performed 431 BCE",
+    "confidence": "certain",
+    "source": "wikipedia-en",
+    "url": "https://en.wikipedia.org/wiki/Medea_(play)",
+    "note": "First performed at the City Dionysia in 431 BCE with Philoctetes, Dictys and the satyr play Theristai; Euphorion won, Sophocles came second and Euripides third. The date comes from the ancient hypothesis to the play. Wikidata has no inception date."
+  },
+  "authors": [
+    {
+      "wikidata": "Q48305",
+      "confidence": "certain",
+      "note": "Euripides wrote it and produced it at the City Dionysia."
+    }
+  ],
+  "composed_at": {
+    "place": "pleiades:579885",
+    "confidence": "probable",
+    "note": "Euripides lived and worked in Athens, where the play was first staged in the theatre of Dionysus.",
+    "source": "wikipedia-en",
+    "url": "https://en.wikipedia.org/wiki/Euripides"
+  },
+  "timeline": [
+    {
+      "wikidata": "Q80398",
+      "kind": "person",
+      "note": "Leader of Athens when the play was staged, in the spring the war with Sparta broke out; the ode in praise of Athens (824-845) belongs to his city."
+    },
+    {
+      "wikidata": "Q33745",
+      "kind": "event",
+      "note": "The war began in 431 BCE, the year of the first performance; the play's Corinth was Sparta's ally and Athens' enemy."
+    },
+    {
+      "wikidata": "Q758173",
+      "kind": "event",
+      "note": "The plague struck Athens the year after the play was staged."
+    },
+    {
+      "wikidata": "Q868",
+      "kind": "person",
+      "note": "In the Poetics Aristotle faults the play's ending by a device of the gods (the dragon chariot) and its unprepared Aegeus scene."
+    },
+    {
+      "wikidata": "Q2054",
+      "kind": "person",
+      "note": "Seneca's Latin Medea, which follows Euripides' plot, carried the story to the Renaissance stage."
+    }
+  ],
+  "art": [
+    {
+      "museum": "cma",
+      "object": "1991.1",
+      "caption": "A Lucanian calyx-krater of about 400 BCE, within a generation of the play: Medea escapes in a serpent-drawn chariot ringed with the Sun's rays, while Jason, the nurse and the tutor find the children dead on the altar below (1293-1419)."
+    },
+    {
+      "museum": "met",
+      "object": "787844",
+      "caption": "Boyvin's engraving of Medea's sons bringing the poisoned robe and crown to Jason's new bride, the gifts that kill her and her father (946-975, 1136-1221)."
+    },
+    {
+      "museum": "met",
+      "object": "12651",
+      "caption": "William Wetmore Story's marble Medea, dagger in hand, brooding on the murder of her children, the struggle of her great speech 'I know what evils I am about to do' (1021-1080)."
+    }
+  ],
+  "manuscripts": [
+    {
+      "id": "ms:bml:plut-32.2",
+      "label": "Codex Laurentianus 32.2",
+      "holder": "Biblioteca Medicea Laurenziana, Florence",
+      "shelfmark": "Plut. 32.2",
+      "date": {
+        "from": 1300,
+        "to": 1325,
+        "label": "early 14th century"
+      },
+      "material": "paper",
+      "note": "Editors' L, corrected by Demetrius Triclinius; it carries nearly all of Euripides' surviving plays, Medea among them."
+    }
+  ],
+  "review": [
+    "No generated units exist yet for medea, so the captions cite line numbers of the play in words only and there are no 'shows' refs.",
+    "Manuscripts: no Commons image of a medieval Medea manuscript found. Commons has 'Medea-fragment-4th-5th-CE.gif' (public domain, a vellum codex fragment found by Petrie at Arsinoe), but it is 198×170 px and I could not read which lines it shows, so it is left out. The older select-play witnesses (Marc. gr. 471 'M', Paris gr. 2712 'A', Vat. gr. 909 'V') have no free image I could find.",
+    "Laurentianus 32.2: date, the material (paper) and Triclinius' corrections are from memory; check before import. No Wikidata item found.",
+    "composed_at uses Athens with the source on Euripides; Wikidata has no place of composition.",
+    "Aristotle's criticisms (Poetics 1454b1 on the machine, 1461b20 on Aegeus) are from memory.",
+    "Art: aic:82685 ('Medea Killing Her Children', formerly attributed to Blake) and met:787845 / met:396017 (Boyvin, the killing of the children) are alternatives, but the killing happens offstage; the Policoro krater (cma:1991.1) is the strongest piece."
+  ]
+}
