@@ -14,7 +14,9 @@ import Greek
 #    the ID of the head token in the same sentence (t_N or e_N), or 0. `form` DELETE removes the token (its
 #    dependents go to its head, and it leaves its passage in units.jsonl). `note` says why, for the reviewer.
 #    A sentence whose forms change gets its `# text` again.
-# 2. A dialogue's speaker labels, sentences of one word in capitals (`ΣΩ .`, which OGA keeps from the edition), are
+# 2. Glosses read as English: the pronoun I is a capital ("i-say" was "i say" in the reader), and the address particle
+#    ὦ glossed o or O is "O (in address)" (a lone lowercase "o" read as a letter; a recording of Lyceum, 2026-12-19).
+# 3. A dialogue's speaker labels, sentences of one word in capitals (`ΣΩ .`, which OGA keeps from the edition), are
 #    folded into the sentences they introduce as `# speaker = ΣΩ` and `# speaker_name = Socrates` (the label's
 #    gloss), and leave their passages; the sentences are numbered again.
 Row : List(Str)
@@ -169,6 +171,7 @@ fix_block = |block, fixes| {
 			}
 		}
 	}
+	$rows = List.map($rows, english_gloss)
 	merged = crasis($rows, List.map($deleted, |(n, _, _)| n))
 	all_deleted = List.concat($deleted, merged.deleted)
 	rows = if List.is_empty(all_deleted) merged.rows else delete_rows(merged.rows, all_deleted)
@@ -307,6 +310,25 @@ drop_tokens = |units, removed| if List.is_empty(removed) units else {
 		}
 	}
 	Str.join_with($lines, "\n")
+}
+
+english_gloss : Row -> Row
+english_gloss = |row| {
+	misc = col(row, 9)
+	var $old = ""
+	var $has = Bool.False
+	for part in Str.split_on(misc, "|") {
+		if Str.starts_with(part, "gloss=") {
+			$old = Str.drop_prefix(part, "gloss=")
+			$has = Bool.True
+		}
+	}
+	if !$has {
+		row
+	} else {
+		new = if col(row, 2) == "ὦ" and ($old == "o" or $old == "O") "O-(in-address)" else Str.join_with(List.map(Str.split_on($old, "-"), |w| if w == "i" "I" else w), "-")
+		if new == $old row else put(row, 9, set_gloss(misc, new))
+	}
 }
 
 put : Row, U64, Str -> Row

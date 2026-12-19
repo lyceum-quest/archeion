@@ -449,8 +449,8 @@
 # translation_lang = en
 # prose_translation = For I know that this great storm is upon you because of me.
 1	διότι	διότι	d	d--------	_	2	AuxY	_	t_332|gloss=for
-2	ἔγνωκα	γιγνώσκω	v	v1sria---	Mood=i|Number=s|Person=1|Tense=r|Voice=a	0	PRED	_	t_333|gloss=i-have-known
-3	ἐγὼ	ἐγώ	p	p-s---mn-	Case=n|Gender=m|Number=s	2	SBJ	_	t_334|gloss=i
+2	ἔγνωκα	γιγνώσκω	v	v1sria---	Mood=i|Number=s|Person=1|Tense=r|Voice=a	0	PRED	_	t_333|gloss=I-have-known
+3	ἐγὼ	ἐγώ	p	p-s---mn-	Case=n|Gender=m|Number=s	2	SBJ	_	t_334|gloss=I
 4	ὅτι	ὅτι	c	c--------	_	2	AuxC	_	t_335|gloss=that
 5	δι᾿	διά	r	r--------	_	8	AuxP	_	t_336|gloss=because-of
 6	ἐμὲ	ἐγώ	p	p-s---ma-	Case=a|Gender=m|Number=s	5	ADV	_	t_337|gloss=me
@@ -707,9 +707,9 @@
 # translation_lang = en
 # prose_translation = And I said, 'I have been cast out from before your eyes;'
 1	καὶ	καί	c	c--------	_	0	COORD	_	t_530|gloss=and
-2	ἐγώ	ἐγώ	p	p1s---cn-	Case=n|Gender=c|Number=s|Person=1	3	SBJ	_	t_531|gloss=i
+2	ἐγώ	ἐγώ	p	p1s---cn-	Case=n|Gender=c|Number=s|Person=1	3	SBJ	_	t_531|gloss=I
 3	εἶπα	λέγω	v	v1saia---	Mood=i|Number=s|Person=1|Tense=a|Voice=a	1	PRED	_	t_532|gloss=said
-4	Ἀπῶσμαι	ἀπωθέω	n	n-s---md-	Case=d|Gender=m|Number=s	3	OBJ	_	t_533|gloss=i-have-been-cast-out
+4	Ἀπῶσμαι	ἀπωθέω	n	n-s---md-	Case=d|Gender=m|Number=s	3	OBJ	_	t_533|gloss=I-have-been-cast-out
 5	ἐξ	ἐκ	r	r--------	_	3	AuxP	_	t_534|gloss=from
 6	ὀφθαλμῶν	ὀφθαλμός	n	n-p---mg-	Case=g|Gender=m|Number=p	5	ADV	_	t_535|gloss=eyes
 7	σου	σύ	p	p2s---cg-	Case=g|Gender=c|Number=s|Person=2	6	ATR	_	t_536|gloss=your
@@ -721,7 +721,7 @@
 # translation_lang = en
 # prose_translation = Shall I ever again look favorably upon your holy people?
 1	ἆρα	ἆρα	d	d--------	_	2	AuxY	_	t_538|gloss=indeed
-2	προσθήσω	προστίθημι	v	v1sasa---	Mood=s|Number=s|Person=1|Tense=a|Voice=a	0	PRED	_	t_539|gloss=shall-i-again
+2	προσθήσω	προστίθημι	v	v1sasa---	Mood=s|Number=s|Person=1|Tense=a|Voice=a	0	PRED	_	t_539|gloss=shall-I-again
 3	τοῦ	ὁ	l	l-s---ng-	Case=g|Gender=n|Number=s	4	ATR	_	t_540|gloss=of
 4	ἐπιβλέψαι	ἐπιβλέπω	v	v--ana---	Mood=n|Tense=a|Voice=a	2	OBJ	_	t_541|gloss=looking-favorably
 5	πρὸς	πρός	r	r--------	_	4	AuxP	_	t_542|gloss=upon
@@ -834,7 +834,7 @@
 # sentence_id = 36
 # translation_lang = en
 # prose_translation = But I will sacrifice to you with a voice of praise and thanksgiving; whatever I vowed I will pay to you, [for] of salvation [belongs] to the Lord.
-1	ἐγὼ	ἐγώ	p	p1s---mn-	Case=n|Gender=m|Number=s|Person=1	8	SBJ	_	t_621|gloss=i
+1	ἐγὼ	ἐγώ	p	p1s---mn-	Case=n|Gender=m|Number=s|Person=1	8	SBJ	_	t_621|gloss=I
 2	δὲ	δέ	d	d--------	_	8	AuxY	_	t_622|gloss=but
 3	μετὰ	μετά	r	r--------	_	8	AuxP	_	t_623|gloss=with
 4	φωνῆς	φωνή	n	n-s---fg-	Case=g|Gender=f|Number=s	3	ADV	_	t_624|gloss=voice
@@ -845,8 +845,8 @@
 9	σοι	σύ	p	p-s---md-	Case=d|Gender=m|Number=s	8	OBJ	_	t_629|gloss=to-you
 10	,	,	u	u--------	_	8	AuxX	_	t_630|gloss=,
 11	ὅσα	ὅσος	a	a-p---na-	Case=a|Gender=n|Number=p	12	OBJ	_	t_631|gloss=whatever
-12	ηὐξάμην	εὔχομαι	v	v1saim---	Mood=i|Number=s|Person=1|Tense=a|Voice=m	13	OBJ	_	t_632|gloss=i-vowed
-13	ἀποδώσω	ἀποδίδωμι	v	v1sfia---	Mood=i|Number=s|Person=1|Tense=f|Voice=a	8	OBJ	_	t_633|gloss=i-will-pay
+12	ηὐξάμην	εὔχομαι	v	v1saim---	Mood=i|Number=s|Person=1|Tense=a|Voice=m	13	OBJ	_	t_632|gloss=I-vowed
+13	ἀποδώσω	ἀποδίδωμι	v	v1sfia---	Mood=i|Number=s|Person=1|Tense=f|Voice=a	8	OBJ	_	t_633|gloss=I-will-pay
 14	σοι	σύ	p	p-s---md-	Case=d|Gender=m|Number=s	13	OBJ	_	t_634|gloss=to-you
 15	σωτηρίου	σωτήριος	a	a-s---mg-	Case=g|Gender=m|Number=s	17	ATR	_	t_635|gloss=of-salvation
 16	τῷ	ὁ	l	l-s---md-	Case=d|Gender=m|Number=s	17	ATR	_	t_636|gloss=to-the
@@ -1234,7 +1234,7 @@
 4	Κύριον	κύριος	n	n-s---ma-	Case=a|Gender=m|Number=s	3	OBJ	_	t_928|gloss=Lord
 5	καὶ	καί	c	c--------	_	0	COORD	_	t_929|gloss=and
 6	εἶπεν	λέγω	v	v3saia---	Mood=i|Number=s|Person=3|Tense=a|Voice=a	5	PRED	_	t_930|gloss=he-said
-7	Ὦ	ὦ	i	i--------	_	8	AuxZ	_	t_931|gloss=O
+7	Ὦ	ὦ	i	i--------	_	8	AuxZ	_	t_931|gloss=O-(in-address)
 8	Κύριε	κύριος	n	n-s---mv-	Case=v|Gender=m|Number=s	25	ExD	_	t_932|gloss=Lord
 9	,	,	u	u--------	_	5	AuxX	_	t_933|gloss=,
 10	οὐχ	οὐ	d	d--------	_	11	AuxZ	_	t_934|gloss=not
@@ -1252,14 +1252,14 @@
 22	μου	ἐγώ	p	p1s---mg-	Case=g|Gender=m|Number=s|Person=1	17	SBJ	_	t_946|gloss=of-me
 23	διὰ	διά	r	r--------	_	25	AuxP	_	t_947|gloss=because-of
 24	τοῦτο	οὗτος	p	p-s---na-	Case=a|Gender=n|Number=s	23	ADV	_	t_948|gloss=this
-25	προέφθασα	προφθάνω	v	v1saia---	Mood=i|Number=s|Person=1|Tense=a|Voice=a	5	PRED	_	t_949|gloss=i-fled-beforehand
+25	προέφθασα	προφθάνω	v	v1saia---	Mood=i|Number=s|Person=1|Tense=a|Voice=a	5	PRED	_	t_949|gloss=I-fled-beforehand
 26	τοῦ	ὁ	l	l-s---ng-	Case=g|Gender=n|Number=s	27	ATR	_	t_950|gloss=to
 27	φυγεῖν	φεύγω	v	v--ana---	Mood=n|Tense=a|Voice=a	25	OBJ	_	t_951|gloss=flee
 28	εἰς	εἰς	r	r--------	_	27	AuxP	_	t_952|gloss=into
 29	Θαρσείς	θαρσέω	n	n-s---fg-	Case=g|Gender=f|Number=s	28	OBJ	_	t_953|gloss=Tarshish
 30	,	,	u	u--------	_	5	AuxX	_	t_954|gloss=,
 31	διότι	διότι	c	c--------	_	25	AuxC	_	t_955|gloss=because
-32	ἔγνων	γιγνώσκω	v	v1saia---	Mood=i|Number=s|Person=1|Tense=a|Voice=a	31	ADV	_	t_956|gloss=i-knew
+32	ἔγνων	γιγνώσκω	v	v1saia---	Mood=i|Number=s|Person=1|Tense=a|Voice=a	31	ADV	_	t_956|gloss=I-knew
 33	ὅτι	ὅτι	c	c--------	_	32	AuxC	_	t_957|gloss=that
 34	σὺ	σύ	p	p-s---mn-	Case=n|Gender=m|Number=s	47	SBJ	_	t_958|gloss=you
 35	ἐλεήμων	ἐλεήμων	a	a-s---mn-	Case=n|Gender=m|Number=s	42	PNOM	_	t_959|gloss=merciful
@@ -1522,8 +1522,8 @@
 1	καὶ	καί	d	d--------	_	2	AuxY	_	t_1147|gloss=and
 2	εἶπεν	λέγω	v	v3saia---	Mood=i|Number=s|Person=3|Tense=a|Voice=a	0	PRED	_	t_1148|gloss=he-said
 3	Σφόδρα	σφόδρα	n	n-s---ma-	Case=n|Gender=m|Number=s	2	SBJ	_	t_1149|gloss=exceedingly
-4	λελύπημαι	λελύπημαι	v	v1srie---	Mood=i|Number=s|Person=1|Tense=r|Voice=e	2	OBJ	_	t_1150|gloss=i-am-grieved
-5	ἐγὼ	ἐγώ	p	p-s---mn-	Case=n|Gender=m|Number=s	4	SBJ	_	t_1151|gloss=i
+4	λελύπημαι	λελύπημαι	v	v1srie---	Mood=i|Number=s|Person=1|Tense=r|Voice=e	2	OBJ	_	t_1150|gloss=I-am-grieved
+5	ἐγὼ	ἐγώ	p	p-s---mn-	Case=n|Gender=m|Number=s	4	SBJ	_	t_1151|gloss=I
 6	ἕως	ἕως	r	r--------	_	4	AuxP	_	t_1152|gloss=to
 7	θανάτου	θάνατος	n	n-s---mg-	Case=g|Gender=m|Number=s	6	ADV	_	t_1153|gloss=death
 8	.	.	u	u--------	_	2	AuxK	_	t_1154|gloss=.

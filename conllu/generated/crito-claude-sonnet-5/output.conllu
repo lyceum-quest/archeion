@@ -10,7 +10,7 @@
 2	τηνικάδε	τηνικάδε	d	d--------	_	3	ADV	_	t_4|gloss=at-this-hour
 3	ἀφῖξαι	ἀφικνέομαι	v	v2srie---	Mood=i|Number=s|Person=2|Tense=r|Voice=e	0	PRED	_	t_5|gloss=have-you-arrived
 4	,	,	u	u--------	_	3	AuxX	_	t_6|gloss=,
-5	ὦ	ὦ	i	i--------	_	6	AuxZ	_	t_7|gloss=O
+5	ὦ	ὦ	i	i--------	_	6	AuxZ	_	t_7|gloss=O-(in-address)
 6	Κρίτων	κρίτων	n	n-s---mv-	Case=v|Gender=m|Number=s	3	ExD	_	t_8|gloss=Crito
 7	;	;	u	u--------	_	3	AuxK	_	t_9|gloss=;
 
@@ -72,7 +72,7 @@
 # translation_lang = en
 # prose_translation = I'm amazed that the prison guard was willing to listen to you.
 # literal_translation = I marvel how the guard of the prison was willing to give heed to you.
-1	θαυμάζω	θαυμάζω	v	v1spia---	Mood=i|Number=s|Person=1|Tense=p|Voice=a	0	PRED	_	t_34|gloss=i-marvel
+1	θαυμάζω	θαυμάζω	v	v1spia---	Mood=i|Number=s|Person=1|Tense=p|Voice=a	0	PRED	_	t_34|gloss=I-marvel
 2	ὅπως	ὅπως	c	c--------	_	1	AuxC	_	t_35|gloss=how
 3	ἠθέλησέ	ἐθέλω	v	v3saia---	Mood=i|Number=s|Person=3|Tense=a|Voice=a	2	OBJ	_	t_36|gloss=was-willing
 4	σοι	σύ	p	p-s---md-	Case=d|Gender=m|Number=s	9	OBJ	_	t_37|gloss=to-you
@@ -95,7 +95,7 @@
 3	μοί	ἐγώ	p	p1s---md-	Case=d|Gender=m|Number=s|Person=1	1	ADV	_	t_48|gloss=to-me
 4	ἐστιν	εἰμί	v	v3spia---	Mood=i|Number=s|Person=3|Tense=p|Voice=a	15	PRED	_	t_49|gloss=is
 5	,	,	u	u--------	_	0	AuxX	_	t_50|gloss=,
-6	ὦ	ὦ	i	i--------	_	7	AuxZ	_	t_51|gloss=o
+6	ὦ	ὦ	i	i--------	_	7	AuxZ	_	t_51|gloss=O-(in-address)
 7	Σώκρατες	σωκράτης	n	n-s---mv-	Case=v|Gender=m|Number=s	15	ExD	_	t_52|gloss=Socrates
 8	,	,	u	u--------	_	5	AuxX	_	t_53|gloss=,
 9	διὰ	διά	r	r--------	_	4	AuxP	_	t_54|gloss=on-account-of
@@ -169,7 +169,7 @@
 3	τὸν	ὁ	l	l-s---ma-	Case=a|Gender=m|Number=s	4	ATR	_	t_97|gloss=the
 4	Δία	ζεύς	n	n-d---fn-	Case=n|Gender=f|Number=d	2	ExD	_	t_98|gloss=Zeus
 5	,	,	u	u--------	_	0	AuxX	_	t_99|gloss=,
-6	ὦ	ὦ	i	i--------	_	7	AuxZ	_	t_100|gloss=O
+6	ὦ	ὦ	i	i--------	_	7	AuxZ	_	t_100|gloss=O-(in-address)
 7	Σώκρατες	σωκράτης	n	n-s---mv-	Case=v|Gender=m|Number=s	22	ExD	_	t_101|gloss=Socrates
 8	,	,	u	u--------	_	5	AuxX	_	t_102|gloss=,
 9	οὐ	οὐ	d	d--------	_	13	AuxZ	_	t_103|gloss=not
@@ -207,7 +207,7 @@
 2	ἐπίτηδές	ἐπίτηδες	d	d--------	_	5	ADV	_	t_127|gloss=on-purpose
 3	σε	σύ	p	p-s---ma-	Case=a|Gender=m|Number=s	5	OBJ	_	t_128|gloss=you
 4	οὐκ	οὐ	d	d--------	_	5	AuxZ	_	t_129|gloss=not
-5	ἤγειρον	ἀγείρω	v	v1siia---	Mood=i|Number=s|Person=1|Tense=i|Voice=a	0	PRED	_	t_130|gloss=i-woke
+5	ἤγειρον	ἀγείρω	v	v1siia---	Mood=i|Number=s|Person=1|Tense=i|Voice=a	0	PRED	_	t_130|gloss=I-woke
 6	ἵνα	ἵνα	c	c--------	_	5	AuxC	_	t_131|gloss=so-that
 7	ὡς	ὡς	d	d--------	_	8	AuxZ	_	t_132|gloss=as
 8	ἥδιστα	ἡδύς	a	a-p---nas	Case=a|Degree=s|Gender=n|Number=p	9	ADV	_	t_133|gloss=most-pleasantly
@@ -232,7 +232,7 @@
 9	παντὶ	πᾶς	a	a-s---md-	Case=d|Gender=m|Number=s	11	ATR	_	t_144|gloss=whole
 10	τῷ	ὁ	l	l-s---md-	Case=d|Gender=m|Number=s	11	ATR	_	t_145|gloss=the
 11	βίῳ	βίος	n	n-s---md-	Case=d|Gender=m|Number=s	8	ADV	_	t_146|gloss=life
-12	ηὐδαιμόνισα	εὐδαιμονίζω	v	v1saia---	Mood=i|Number=s|Person=1|Tense=a|Voice=a	0	PRED	_	t_147|gloss=i-counted-happy
+12	ηὐδαιμόνισα	εὐδαιμονίζω	v	v1saia---	Mood=i|Number=s|Person=1|Tense=a|Voice=a	0	PRED	_	t_147|gloss=I-counted-happy
 13	τοῦ	ὁ	l	l-s---mg-	Case=g|Gender=m|Number=s	14	ATR	_	t_148|gloss=the
 14	τρόπου	τρόπος	n	n-s---mg-	Case=g|Gender=m|Number=s	12	OBJ	_	t_149|gloss=character
 15	,	,	u	u--------	_	12	AuxX	_	t_150|gloss=,
@@ -264,7 +264,7 @@
 2	γὰρ	γάρ	d	d--------	_	9	AuxY	_	t_170|gloss=for
 3	ἄν	ἄν	d	d--------	_	9	AuxY	_	t_171|gloss=would
 4	,	,	u	u--------	_	9	AuxX	_	t_172|gloss=,
-5	ὦ	ὦ	i	i--------	_	6	AuxZ	_	t_173|gloss=o
+5	ὦ	ὦ	i	i--------	_	6	AuxZ	_	t_173|gloss=O-(in-address)
 6	Κρίτων	κρίτων	n	n-s---mv-	Case=v|Gender=m|Number=s	9	ExD	_	t_174|gloss=Crito
 7	,	,	u	u--------	_	9	AuxX	_	t_175|gloss=,
 8	πλημμελὲς	πλημμελής	a	a-s---nn-	Case=n|Gender=n|Number=s	9	PNOM	_	t_176|gloss=unseemly
@@ -288,7 +288,7 @@
 1	καὶ	καί	d	d--------	_	13	AuxY	_	t_188|gloss=and
 2	ἄλλοι	ἄλλος	p	p-p---mn-	Case=n|Gender=m|Number=p	11	SBJ	_	t_189|gloss=others
 3	,	,	u	u--------	_	0	AuxX	_	t_190|gloss=,
-4	ὦ	ὦ	i	i--------	_	5	AuxZ	_	t_191|gloss=o
+4	ὦ	ὦ	i	i--------	_	5	AuxZ	_	t_191|gloss=O-(in-address)
 5	Σώκρατες	σωκράτης	n	n-s---mv-	Case=v|Gender=m|Number=s	13	ExD	_	t_192|gloss=Socrates
 6	,	,	u	u--------	_	3	AuxX	_	t_193|gloss=,
 7	τηλικοῦτοι	τηλικοῦτος	p	p-p---mn-	Case=n|Gender=m|Number=p	2	ATR	_	t_194|gloss=of-such-an-age
@@ -347,7 +347,7 @@
 # literal_translation = Crito: [I bring] a message, O Socrates, bearing [it], a hard [message]—not for you, as to me it appears, but for me and for your friends, for all [of them], hard and also heavy—which I, as it seems to me, among the heaviest [things] would bear.
 1	ἀγγελίαν	ἀγγελία	n	n-s---fa-	Case=a|Gender=f|Number=s	6	OBJ	_	t_228|gloss=message
 2	,	,	u	u--------	_	40	AuxX	_	t_229|gloss=,
-3	ὦ	ὦ	i	i--------	_	4	AuxZ	_	t_230|gloss=O
+3	ὦ	ὦ	i	i--------	_	4	AuxZ	_	t_230|gloss=O-(in-address)
 4	Σώκρατες	σωκράτης	n	n-s---mv-	Case=v|Gender=m|Number=s	40	ExD	_	t_231|gloss=Socrates
 5	,	,	u	u--------	_	40	AuxX	_	t_232|gloss=,
 6	φέρων	φέρω	v	v-sppamn-	Case=n|Gender=m|Mood=p|Number=s|Tense=p|Voice=a	40	ADV	_	t_233|gloss=bringing
@@ -472,7 +472,7 @@
 13	αὔριον	αὔριον	d	d--------	_	12	ADV	_	t_322|gloss=tomorrow
 14	ἔσται	εἰμί	v	v3sfim---	Mood=i|Number=s|Person=3|Tense=f|Voice=m	9	PRED	_	t_323|gloss=it-will-be
 15	,	,	u	u--------	_	8	AuxX	_	t_324|gloss=,
-16	ὦ	ὦ	i	i--------	_	17	AuxZ	_	t_325|gloss=O
+16	ὦ	ὦ	i	i--------	_	17	AuxZ	_	t_325|gloss=O-(in-address)
 17	Σώκρατες	σωκράτης	n	n-s---mv-	Case=v|Gender=m|Number=s	14	ExD	_	t_326|gloss=Socrates
 18	,	,	u	u--------	_	8	AuxX	_	t_327|gloss=,
 19	τὸν	ὁ	l	l-s---ma-	Case=a|Gender=m|Number=s	20	ATR	_	t_328|gloss=the
@@ -491,7 +491,7 @@
 # literal_translation = But, O Crito, with good fortune, if in this way [it is] pleasing to the gods, let it be so in this way.
 1	ἀλλʼ	ἀλλά	d	d--------	_	16	AuxY	_	t_335|gloss=well
 2	,	,	u	u--------	_	16	AuxX	_	t_336|gloss=,
-3	ὦ	ὦ	i	i--------	_	4	AuxZ	_	t_337|gloss=o
+3	ὦ	ὦ	i	i--------	_	4	AuxZ	_	t_337|gloss=O-(in-address)
 4	Κρίτων	κρίτων	n	n-s---mv-	Case=v|Gender=m|Number=s	16	ExD	_	t_338|gloss=Crito
 5	,	,	u	u--------	_	16	AuxX	_	t_339|gloss=,
 6	τύχῃ	τύχη	n	n-s---fd-	Case=d|Gender=f|Number=s	16	ADV	_	t_340|gloss=fortune
@@ -517,7 +517,7 @@
 # literal_translation = Not however I-think it to-be-going-to-arrive today.
 1	οὐ	οὐ	d	d--------	_	3	AuxZ	_	t_352|gloss=not
 2	μέντοι	μέντοι	d	d--------	_	3	AuxY	_	t_353|gloss=however
-3	οἶμαι	οἴομαι	v	v1spie---	Mood=i|Number=s|Person=1|Tense=p|Voice=e	0	PRED	_	t_354|gloss=i-think
+3	οἶμαι	οἴομαι	v	v1spie---	Mood=i|Number=s|Person=1|Tense=p|Voice=e	0	PRED	_	t_354|gloss=I-think
 4	ἥξειν	ἥκω	v	v--fna---	Mood=n|Tense=f|Voice=a	3	OBJ	_	t_355|gloss=to-be-going-to-arrive
 5	αὐτὸ	αὐτός	p	p-s---na-	Case=a|Gender=n|Number=s	4	SBJ	_	t_356|gloss=it
 6	τήμερον	σήμερον	d	d--------	_	4	ADV	_	t_357|gloss=today
@@ -597,7 +597,7 @@
 3	τῆς	ὁ	l	l-s---fg-	Case=g|Gender=f|Number=s	5	ATR	_	t_399|gloss=on-the
 4	ἐπιούσης	ἔπειμι1	v	v-sppafg-	Case=g|Gender=f|Mood=p|Number=s|Tense=p|Voice=a	5	ATR	_	t_400|gloss=coming
 5	ἡμέρας	ἡμέρα	n	n-s---fg-	Case=g|Gender=f|Number=s	9	ADV	_	t_401|gloss=day
-6	οἶμαι	οἴομαι	v	v1spie---	Mood=i|Number=s|Person=1|Tense=p|Voice=e	0	PRED	_	t_402|gloss=i-think
+6	οἶμαι	οἴομαι	v	v1spie---	Mood=i|Number=s|Person=1|Tense=p|Voice=e	0	PRED	_	t_402|gloss=I-think
 7	αὐτὸ	αὐτός	p	p-s---na-	Case=a|Gender=n|Number=s	8	SBJ	_	t_403|gloss=it
 8	ἥξειν	ἥκω	v	v--fna---	Mood=n|Tense=f|Voice=a	6	OBJ	_	t_404|gloss=will-come
 9	ἀλλὰ	ἀλλά	c	c--------	_	8	COORD	_	t_405|gloss=but
@@ -613,13 +613,13 @@
 # translation_lang = en
 # prose_translation = I am guessing this from a dream I saw a little earlier tonight.
 # literal_translation = I conjecture [it], moreover, from a certain dream which I have seen, a little before, of this night.
-1	τεκμαίρομαι	τεκμαίρομαι	v	v1spie---	Mood=i|Number=s|Person=1|Tense=p|Voice=e	0	PRED	_	t_409|gloss=i-conjecture-[it]
+1	τεκμαίρομαι	τεκμαίρομαι	v	v1spie---	Mood=i|Number=s|Person=1|Tense=p|Voice=e	0	PRED	_	t_409|gloss=I-conjecture-[it]
 2	δὲ	δέ	d	d--------	_	1	AuxY	_	t_410|gloss=moreover
 3	ἔκ	ἐκ	r	r--------	_	1	AuxP	_	t_411|gloss=from
 4	τινος	τις	a	a-s---ng-	Case=g|Gender=n|Number=s	5	ATR	_	t_412|gloss=a-certain
 5	ἐνυπνίου	ἐνύπνιον	n	n-s---ng-	Case=g|Gender=n|Number=s	3	ADV	_	t_413|gloss=dream
 6	ὃ	ὅς	p	p-s---na-	Case=a|Gender=n|Number=s	7	OBJ	_	t_414|gloss=which
-7	ἑώρακα	ὁράω	v	v1sria---	Mood=i|Number=s|Person=1|Tense=r|Voice=a	5	ATR	_	t_415|gloss=i-have-seen
+7	ἑώρακα	ὁράω	v	v1sria---	Mood=i|Number=s|Person=1|Tense=r|Voice=a	5	ATR	_	t_415|gloss=I-have-seen
 8	ὀλίγον	ὀλίγος	a	a-s---na-	Case=a|Gender=n|Number=s	9	ADV	_	t_416|gloss=a-little
 9	πρότερον	πρότερος	a	a-s---na-	Case=a|Gender=n|Number=s	7	ADV	_	t_417|gloss=before
 10	ταύτης	οὗτος	a	a-s---fg-	Case=g|Gender=f|Number=s	12	ATR	_	t_418|gloss=this
@@ -692,7 +692,7 @@
 # translation_lang = en
 # prose_translation = “O Socrates, on the third day you might reach fertile Phthia.”
 # literal_translation = O Socrates, on the [third] day, on the third one, might you come to fertile Phthia.
-1	ὦ	ὦ	i	i--------	_	2	AuxZ	_	t_460|gloss=o
+1	ὦ	ὦ	i	i--------	_	2	AuxZ	_	t_460|gloss=O-(in-address)
 2	Σώκρατες	σωκράτης	n	n-s---mv-	Case=v|Gender=m|Number=s	9	ExD	_	t_461|gloss=Socrates
 3	,	,	u	u--------	_	9	AuxX	_	t_462|gloss=,
 4	ἤματί	ἦμαρ	n	n-s---nd-	Case=d|Gender=n|Number=s	9	ADV	_	t_463|gloss=on-the-day
@@ -735,7 +735,7 @@
 7	μοι	ἐγώ	p	p1s---md-	Case=d|Gender=m|Number=s|Person=1	8	OBJ	_	t_487|gloss=to-me
 8	δοκεῖ	δοκέω	v	v3spia---	Mood=i|Number=s|Person=3|Tense=p|Voice=a	5	ADV	_	t_488|gloss=it-seems
 9	,	,	u	u--------	_	12	AuxX	_	t_489|gloss=,
-10	ὦ	ὦ	i	i--------	_	11	AuxZ	_	t_490|gloss=O
+10	ὦ	ὦ	i	i--------	_	11	AuxZ	_	t_490|gloss=O-(in-address)
 11	Κρίτων	κρίτων	n	n-s---mv-	Case=v|Gender=m|Number=s	12	ExD	_	t_491|gloss=Crito
 12	[0]	[0]	-	---------	_	0	PRED	_	e_11
 13	.	.	u	u--------	_	12	AuxK	_	t_492|gloss=.
@@ -764,7 +764,7 @@
 # literal_translation = But, O strange Socrates, still even now obey me and be saved.
 1	ἀλλʼ	ἀλλά	d	d--------	_	12	AuxY	_	t_501|gloss=but
 2	,	,	u	u--------	_	0	AuxX	_	t_502|gloss=,
-3	ὦ	ὦ	i	i--------	_	5	AuxZ	_	t_503|gloss=o
+3	ὦ	ὦ	i	i--------	_	5	AuxZ	_	t_503|gloss=O-(in-address)
 4	δαιμόνιε	δαιμόνιος	a	a-s---mv-	Case=v|Gender=m|Number=s	5	ATR	_	t_504|gloss=strange-one
 5	Σώκρατες	σωκράτης	n	n-s---mv-	Case=v|Gender=m|Number=s	12	ExD	_	t_505|gloss=Socrates
 6	,	,	u	u--------	_	2	AuxX	_	t_506|gloss=,
@@ -898,7 +898,7 @@
 2	τί	τίς	a	a-s---na-	Case=a|Gender=n|Number=s	14	ADV	_	t_602|gloss=why
 3	ἡμῖν	ἐγώ	p	p-p---md-	Case=d|Gender=m|Number=p	14	OBJ	_	t_603|gloss=to-us
 4	,	,	u	u--------	_	14	AuxX	_	t_604|gloss=,
-5	ὦ	ὦ	i	i--------	_	7	AuxZ	_	t_605|gloss=o
+5	ὦ	ὦ	i	i--------	_	7	AuxZ	_	t_605|gloss=O-(in-address)
 6	μακάριε	μακάριος	a	a-s---mv-	Case=v|Gender=m|Number=s	7	ATR	_	t_606|gloss=blessed
 7	Κρίτων	κρίτων	n	n-s---mv-	Case=v|Gender=m|Number=s	14	ExD	_	t_607|gloss=Crito
 8	,	,	u	u--------	_	14	AuxX	_	t_608|gloss=,
@@ -949,7 +949,7 @@
 4	ὅτι	ὅτι	c	c--------	_	2	AuxC	_	t_638|gloss=that
 5	ἀνάγκη	ἀνάγκη	n	n-s---fn-	Case=n|Gender=f|Number=s	16	PNOM	_	t_639|gloss=[it-is]-necessary
 6	,	,	u	u--------	_	2	AuxX	_	t_640|gloss=,
-7	ὦ	ὦ	i	i--------	_	8	AuxZ	_	t_641|gloss=O
+7	ὦ	ὦ	i	i--------	_	8	AuxZ	_	t_641|gloss=O-(in-address)
 8	Σώκρατες	σωκράτης	n	n-s---mv-	Case=v|Gender=m|Number=s	2	ExD	_	t_642|gloss=Socrates
 9	,	,	u	u--------	_	2	AuxX	_	t_643|gloss=,
 10	καὶ	καί	d	d--------	_	13	AuxZ	_	t_644|gloss=also
@@ -1011,7 +1011,7 @@
 2	γὰρ	γάρ	d	d--------	_	27	AuxY	_	t_684|gloss=for
 3	ὤφελον	ὀφείλω	v	v3paia---	Mood=i|Number=p|Person=3|Tense=a|Voice=a	27	PRED	_	t_685|gloss=would-that
 4	,	,	u	u--------	_	0	AuxX	_	t_686|gloss=,
-5	ὦ	ὦ	i	i--------	_	6	AuxZ	_	t_687|gloss=o
+5	ὦ	ὦ	i	i--------	_	6	AuxZ	_	t_687|gloss=O-(in-address)
 6	Κρίτων	κρίτων	n	n-s---mv-	Case=v|Gender=m|Number=s	3	ExD	_	t_688|gloss=Crito
 7	,	,	u	u--------	_	4	AuxX	_	t_689|gloss=,
 8	οἷοί	οἷος	a	a-p---mn-	Case=n|Gender=m|Number=p	10	PNOM	_	t_690|gloss=able
@@ -1104,7 +1104,7 @@
 1	τάδε	ὅδε	p	p-p---na-	Case=a|Gender=n|Number=p	7	OBJ	_	t_745|gloss=this
 2	δέ	δέ	d	d--------	_	7	AuxY	_	t_746|gloss=but
 3	,	,	u	u--------	_	7	AuxX	_	t_747|gloss=,
-4	ὦ	ὦ	i	i--------	_	5	AuxZ	_	t_748|gloss=o
+4	ὦ	ὦ	i	i--------	_	5	AuxZ	_	t_748|gloss=O-(in-address)
 5	Σώκρατες	σωκράτης	n	n-s---mv-	Case=v|Gender=m|Number=s	7	ExD	_	t_749|gloss=Socrates
 6	,	,	u	u--------	_	7	AuxX	_	t_750|gloss=,
 7	εἰπέ	εἶπον	v	v2sama---	Mood=m|Number=s|Person=2|Tense=a|Voice=a	0	PRED	_	t_751|gloss=tell
@@ -1192,7 +1192,7 @@
 # literal_translation = For we, I suppose, are just [men], having saved you, to be running this risk, and if it be necessary, [running] still [risks] greater than this.
 1	ἡμεῖς	ἐγώ	p	p1p---mn-	Case=n|Gender=m|Number=p|Person=1	5	SBJ	_	t_812|gloss=we
 2	γάρ	γάρ	d	d--------	_	5	AuxY	_	t_813|gloss=for
-3	που	πού	d	d--------	_	5	ADV	_	t_814|gloss=i-suppose
+3	που	πού	d	d--------	_	5	ADV	_	t_814|gloss=I-suppose
 4	δίκαιοί	δίκαιος	a	a-p---mn-	Case=n|Gender=m|Number=p	5	PNOM	_	t_815|gloss=just
 5	ἐσμεν	εἰμί	v	v1ppia---	Mood=i|Number=p|Person=1|Tense=p|Voice=a	0	PRED	_	t_816|gloss=are
 6	σώσαντές	σώζω	v	v-papamn-	Case=n|Gender=m|Mood=p|Number=p|Tense=a|Voice=a	5	ADV	_	t_817|gloss=having-saved
@@ -1236,7 +1236,7 @@
 2	ταῦτα	οὗτος	p	p-p---na-	Case=a|Gender=n|Number=p	8	OBJ	_	t_841|gloss=these-things
 3	προμηθοῦμαι	προμηθέομαι	v	v1spie---	Mood=i|Number=s|Person=1|Tense=p|Voice=e	0	PRED	_	t_842|gloss=I-am-worried-about
 4	,	,	u	u--------	_	3	AuxX	_	t_843|gloss=,
-5	ὦ	ὦ	i	i--------	_	6	AuxZ	_	t_844|gloss=O
+5	ὦ	ὦ	i	i--------	_	6	AuxZ	_	t_844|gloss=O-(in-address)
 6	Κρίτων	κρίτων	n	n-s---mv-	Case=v|Gender=m|Number=s	3	ExD	_	t_845|gloss=Crito
 7	,	,	u	u--------	_	3	AuxX	_	t_846|gloss=,
 8	καὶ	καί	c	c--------	_	3	COORD	_	t_847|gloss=and
@@ -1393,7 +1393,7 @@
 1	ὥστε	ὥστε	d	d--------	_	15	AuxY	_	t_951|gloss=so-that
 2	,	,	u	u--------	_	0	AuxX	_	t_952|gloss=,
 3	ὅπερ	ὅσπερ	p	p-s---na-	Case=a|Gender=n|Number=s	15	AuxC	_	t_953|gloss=the-very-thing-which
-4	λέγω	λέγω3	v	v1spia---	Mood=i|Number=s|Person=1|Tense=p|Voice=a	3	ADV	_	t_954|gloss=i-say
+4	λέγω	λέγω3	v	v1spia---	Mood=i|Number=s|Person=1|Tense=p|Voice=a	3	ADV	_	t_954|gloss=I-say
 5	,	,	u	u--------	_	2	AuxX	_	t_955|gloss=,
 6	μή	μή	d	d--------	_	7	AuxY	_	t_956|gloss=not
 7	τε	τε	c	c--------	_	15	AuxY	_	t_957|gloss=both
@@ -1491,7 +1491,7 @@
 1	ἔτι	ἔτι	d	d--------	_	21	ADV	_	t_1025|gloss=still-further
 2	δέ	δέ	d	d--------	_	21	AuxY	_	t_1026|gloss=and
 3	,	,	u	u--------	_	0	AuxX	_	t_1027|gloss=,
-4	ὦ	ὦ	i	i--------	_	5	AuxZ	_	t_1028|gloss=O
+4	ὦ	ὦ	i	i--------	_	5	AuxZ	_	t_1028|gloss=O-(in-address)
 5	Σώκρατες	σωκράτης	n	n-s---mv-	Case=v|Gender=m|Number=s	21	ExD	_	t_1029|gloss=Socrates
 6	,	,	u	u--------	_	3	AuxX	_	t_1030|gloss=,
 7	οὐ	οὐ	d	d--------	_	9	AuxZ	_	t_1031|gloss=not
@@ -1769,7 +1769,7 @@
 1	ταῦτα	οὗτος	p	p-p---na-	Case=a|Gender=n|Number=p	7	OBJ	_	t_1254|gloss=these-things
 2	οὖν	οὖν	d	d--------	_	7	AuxY	_	t_1255|gloss=then
 3	,	,	u	u--------	_	7	AuxX	_	t_1256|gloss=,
-4	ὦ	ὦ	i	i--------	_	5	AuxZ	_	t_1257|gloss=O
+4	ὦ	ὦ	i	i--------	_	5	AuxZ	_	t_1257|gloss=O-(in-address)
 5	Σώκρατες	σωκράτης	n	n-s---mv-	Case=v|Gender=m|Number=s	7	ExD	_	t_1258|gloss=Socrates
 6	,	,	u	u--------	_	7	AuxX	_	t_1259|gloss=,
 7	ὅρα	ὁράω	v	v2spma---	Mood=m|Number=s|Person=2|Tense=p|Voice=a	0	PRED	_	t_1260|gloss=see
@@ -1852,7 +1852,7 @@
 2	παντὶ	πᾶς	a	a-s---md-	Case=d|Gender=m|Number=s	3	ATR	_	t_1311|gloss=every
 3	τρόπῳ	τρόπος	n	n-s---md-	Case=d|Gender=m|Number=s	10	ADV	_	t_1312|gloss=way
 4	,	,	u	u--------	_	0	AuxX	_	t_1313|gloss=,
-5	ὦ	ὦ	i	i--------	_	6	AuxZ	_	t_1314|gloss=O
+5	ὦ	ὦ	i	i--------	_	6	AuxZ	_	t_1314|gloss=O-(in-address)
 6	Σώκρατες	σωκράτης	n	n-s---mv-	Case=v|Gender=m|Number=s	10	ExD	_	t_1315|gloss=Socrates
 7	,	,	u	u--------	_	4	AuxX	_	t_1316|gloss=,
 8	πείθου	πείθω	v	v2spme---	Mood=m|Number=s|Person=2|Tense=p|Voice=e	10	PRED	_	t_1317|gloss=obey
@@ -1976,9 +1976,9 @@
 5	ἐν	ἐν	r	r--------	_	8	AuxP	_	t_1391|gloss=in
 6	τῷ	ὁ	l	l-s---md-	Case=d|Gender=m|Number=s	7	ATR	_	t_1392|gloss=the
 7	ἔμπροσθεν	ἔμπροσθεν	d	d--------	_	5	ADV	_	t_1393|gloss=former-time
-8	ἔλεγον	λέγω3	v	v1siia---	Mood=i|Number=s|Person=1|Tense=i|Voice=a	3	ATR	_	t_1394|gloss=i-was-saying
+8	ἔλεγον	λέγω3	v	v1siia---	Mood=i|Number=s|Person=1|Tense=i|Voice=a	3	ATR	_	t_1394|gloss=I-was-saying
 9	οὐ	οὐ	d	d--------	_	10	AuxZ	_	t_1395|gloss=not
-10	δύναμαι	δύναμαι	v	v1spie---	Mood=i|Number=s|Person=1|Tense=p|Voice=e	21	PRED	_	t_1396|gloss=i-am-able
+10	δύναμαι	δύναμαι	v	v1spie---	Mood=i|Number=s|Person=1|Tense=p|Voice=e	21	PRED	_	t_1396|gloss=I-am-able
 11	νῦν	νῦν	d	d--------	_	10	ADV	_	t_1397|gloss=now
 12	ἐκβαλεῖν	ἐκβάλλω	v	v--ana---	Mood=n|Tense=a|Voice=a	10	OBJ	_	t_1398|gloss=to-throw-out
 13	,	,	u	u--------	_	0	AuxX	_	t_1399|gloss=,
@@ -1999,9 +1999,9 @@
 28	καὶ	καί	c	c--------	_	21	COORD	_	t_1414|gloss=and
 29	τοὺς	ὁ	l	l-p---ma-	Case=a|Gender=m|Number=p	30	ATR	_	t_1415|gloss=the
 30	αὐτοὺς	αὐτός	p	p-p---ma-	Case=a|Gender=m|Number=p	33	OBJ	_	t_1416|gloss=same-ones
-31	πρεσβεύω	πρεσβεύω	v	v1spia---	Mood=i|Number=s|Person=1|Tense=p|Voice=a	32	PRED	_	t_1417|gloss=i-esteem
+31	πρεσβεύω	πρεσβεύω	v	v1spia---	Mood=i|Number=s|Person=1|Tense=p|Voice=a	32	PRED	_	t_1417|gloss=I-esteem
 32	καὶ	καί	c	c--------	_	28	COORD	_	t_1418|gloss=and
-33	τιμῶ	τιμάω	v	v1spia---	Mood=i|Number=s|Person=1|Tense=p|Voice=a	32	PRED	_	t_1419|gloss=i-honor
+33	τιμῶ	τιμάω	v	v1spia---	Mood=i|Number=s|Person=1|Tense=p|Voice=a	32	PRED	_	t_1419|gloss=I-honor
 34	οὕσπερ	ὅς	p	p-p---ma-	Case=a|Gender=m|Number=p	37	OBJ	_	t_1420|gloss=which
 35	καὶ	καί	d	d--------	_	36	AuxZ	_	t_1421|gloss=also
 36	πρότερον	πρότερος	a	a-s---na-	Case=a|Gender=n|Number=s	37	ADV	_	t_1422|gloss=before
@@ -2031,7 +2031,7 @@
 14	οὐ	οὐ	d	d--------	_	17	AuxZ	_	t_1437|gloss=not
 15	μή	μή	d	d--------	_	17	AuxZ	_	t_1438|gloss=certainly-not
 16	σοι	σύ	p	p-s---md-	Case=d|Gender=m|Number=s	17	OBJ	_	t_1439|gloss=with-you
-17	συγχωρήσω	συγχωρέω	v	v1sfia---	Mood=i|Number=s|Person=1|Tense=f|Voice=a	13	OBJ	_	t_1440|gloss=will-i-agree
+17	συγχωρήσω	συγχωρέω	v	v1sfia---	Mood=i|Number=s|Person=1|Tense=f|Voice=a	13	OBJ	_	t_1440|gloss=will-I-agree
 18	,	,	u	u--------	_	10	AuxX	_	t_1441|gloss=,
 19	οὐ	οὐ	d	d--------	_	33	AuxZ	_	t_1442|gloss=not
 20	δʼ	δέ	c	c--------	_	10	COORD	_	t_1443|gloss=but
@@ -2172,12 +2172,12 @@
 # translation_lang = en
 # prose_translation = Socrates: But I for my part, Crito, want to examine this question together with you — whether it will appear any different to me, once I'm in this state, or whether it will seem the same — and whether we shall dismiss it or go along with it.
 # literal_translation = Socrates: But I-indeed want, O Crito, to examine [it] in-common with you, whether [it] will-appear anything different to-me, since I-am-disposed thus, or the same [one], and whether we-will-let [it] go, or we-will-be-persuaded by-it.
-1	ἐπιθυμῶ	ἐπιθυμέω	v	v1spia---	Mood=i|Number=s|Person=1|Tense=p|Voice=a	0	PRED	_	t_1537|gloss=i-want
+1	ἐπιθυμῶ	ἐπιθυμέω	v	v1spia---	Mood=i|Number=s|Person=1|Tense=p|Voice=a	0	PRED	_	t_1537|gloss=I-want
 2	δʼ	δέ	d	d--------	_	1	AuxY	_	t_1538|gloss=but
 3	ἔγωγʼ	ἐγώ	p	p-s---mn-	Case=n|Gender=m|Number=s	1	SBJ	_	t_1539|gloss=I-for-my-part
 4	ἐπισκέψασθαι	ἐπισκέπτομαι	v	v--ane---	Mood=n|Tense=a|Voice=e	1	OBJ	_	t_1540|gloss=to-examine
 5	,	,	u	u--------	_	1	AuxX	_	t_1541|gloss=,
-6	ὦ	ὦ	i	i--------	_	7	AuxZ	_	t_1542|gloss=o
+6	ὦ	ὦ	i	i--------	_	7	AuxZ	_	t_1542|gloss=O-(in-address)
 7	Κρίτων	κρίτων	n	n-s---mv-	Case=v|Gender=m|Number=s	1	ExD	_	t_1543|gloss=Crito
 8	,	,	u	u--------	_	1	AuxX	_	t_1544|gloss=,
 9	κοινῇ	κοινῇ	d	d--------	_	4	ADV	_	t_1545|gloss=in-common
@@ -2191,7 +2191,7 @@
 17	,	,	u	u--------	_	1	AuxX	_	t_1553|gloss=,
 18	ἐπειδὴ	ἐπεί	c	c--------	_	16	AuxC	_	t_1554|gloss=since
 19	ὧδε	ὧδε	d	d--------	_	20	ADV	_	t_1555|gloss=thus
-20	ἔχω	ἔχω	v	v1spsa---	Mood=s|Number=s|Person=1|Tense=p|Voice=a	18	ADV	_	t_1556|gloss=i-am-disposed
+20	ἔχω	ἔχω	v	v1spsa---	Mood=s|Number=s|Person=1|Tense=p|Voice=a	18	ADV	_	t_1556|gloss=I-am-disposed
 21	,	,	u	u--------	_	1	AuxX	_	t_1557|gloss=,
 22	ἢ	ἤ1	c	c--------	_	16	COORD	_	t_1558|gloss=or
 23	ὁ	ὁ	l	l-s---mn-	Case=n|Gender=m|Number=s	24	ATR	_	t_1559|gloss=the
@@ -2217,7 +2217,7 @@
 3	πως	πως	d	d--------	_	1	ADV	_	t_1571|gloss=somehow
 4	,	,	u	u--------	_	1	AuxX	_	t_1572|gloss=,
 5	ὡς	ὡς	c	c--------	_	1	AuxC	_	t_1573|gloss=as
-6	ἐγ	ἐν	p	p1s---mn-	Case=n|Gender=m|Number=s|Person=1	7	SBJ	_	t_1574|gloss=I
+6	ἐγ	ἐγώ	p	p1s---mn-	Case=n|Gender=m|Number=s|Person=1	7	SBJ	_	t_1574|gloss=I
 7	ᾦμαι	οἴομαι	v	v1spie---	Mood=i|Number=s|Person=1|Tense=p|Voice=e	5	ADV	_	t_1575|gloss=think
 8	,	,	u	u--------	_	1	AuxX	_	t_1576|gloss=,
 9	ἑκάστοτε	ἑκάστοτε	d	d--------	_	1	ADV	_	t_1577|gloss=each-time
@@ -2264,7 +2264,7 @@
 2	πρὸς	πρός	r	r--------	_	9	AuxP	_	t_1609|gloss=by
 3	θεῶν	θεός	n	n-p---mg-	Case=g|Gender=m|Number=p	2	ExD	_	t_1610|gloss=the-gods
 4	,	,	u	u--------	_	9	AuxX	_	t_1611|gloss=,
-5	ὦ	ὦ	i	i--------	_	6	AuxZ	_	t_1612|gloss=O
+5	ὦ	ὦ	i	i--------	_	6	AuxZ	_	t_1612|gloss=O-(in-address)
 6	Κρίτων	κρίτων	n	n-s---mv-	Case=v|Gender=m|Number=s	9	ExD	_	t_1613|gloss=Crito
 7	,	,	u	u--------	_	9	AuxX	_	t_1614|gloss=,
 8	οὐ	οὐ	d	d--------	_	9	AuxZ	_	t_1615|gloss=not
@@ -2748,7 +2748,7 @@
 2	καὶ	καί	d	d--------	_	3	AuxZ	_	t_1917|gloss=also
 3	τἆλλα	ἄλλος	p	p-p---na-	Case=a|Gender=n|Number=p	45	ADV	_	t_1919|gloss=other-matters
 4	,	,	u	u--------	_	45	AuxX	_	t_1920|gloss=,
-5	ὦ	ὦ	i	i--------	_	6	AuxZ	_	t_1921|gloss=O
+5	ὦ	ὦ	i	i--------	_	6	AuxZ	_	t_1921|gloss=O-(in-address)
 6	Κρίτων	κρίτων	n	n-s---mv-	Case=v|Gender=m|Number=s	45	ExD	_	t_1922|gloss=Crito
 7	,	,	u	u--------	_	45	AuxX	_	t_1923|gloss=,
 8	οὕτως	οὕτως	d	d--------	_	45	ADV	_	t_1924|gloss=thus
@@ -2872,7 +2872,7 @@
 1	οἶμαι	οἴομαι	v	v1spie---	Mood=i|Number=s|Person=1|Tense=p|Voice=e	6	AuxY	_	t_2017|gloss=I-think
 2	ἔγωγε	ἐγώ	p	p1s---mn-	Case=n|Gender=m|Number=s|Person=1	6	SBJ	_	t_2018|gloss=I-at-least
 3	,	,	u	u--------	_	6	AuxX	_	t_2019|gloss=,
-4	ὦ	ὦ	i	i--------	_	5	AuxZ	_	t_2020|gloss=O
+4	ὦ	ὦ	i	i--------	_	5	AuxZ	_	t_2020|gloss=O-(in-address)
 5	Σώκρατες	σωκράτης	n	n-s---mv-	Case=v|Gender=m|Number=s	6	ExD	_	t_2021|gloss=Socrates
 6	[0]	[0]	-	---------	_	0	PRED	_	e_62
 7	.	.	u	u--------	_	6	AuxK	_	t_2022|gloss=.
@@ -2926,7 +2926,7 @@
 # literal_translation = It is, δέ [and] που [I suppose], this a body·
 1	ἔστι	εἰμί	v	v3spia---	Mood=i|Number=s|Person=3|Tense=p|Voice=a	0	PRED	_	t_2057|gloss=it-is
 2	δέ	δέ	d	d--------	_	1	AuxY	_	t_2058|gloss=and
-3	που	πού	d	d--------	_	1	AuxY	_	t_2059|gloss=i-suppose
+3	που	πού	d	d--------	_	1	AuxY	_	t_2059|gloss=I-suppose
 4	τοῦτο	οὗτος	p	p-s---nn-	Case=n|Gender=n|Number=s	1	SBJ	_	t_2060|gloss=this
 5	σῶμα	σῶμα	n	n-s---nn-	Case=n|Gender=n|Number=s	1	PNOM	_	t_2061|gloss=a-body
 6	·	·	u	u--------	_	1	AuxK	_	t_2062|gloss=·
@@ -3089,7 +3089,7 @@
 1	οὐκ	οὐ	d	d--------	_	10	AuxZ	_	t_2148|gloss=not
 2	ἄρα	ἄρα	d	d--------	_	17	AuxY	_	t_2149|gloss=then
 3	,	,	u	u--------	_	0	AuxX	_	t_2150|gloss=,
-4	ὦ	ὦ	i	i--------	_	5	AuxZ	_	t_2151|gloss=o
+4	ὦ	ὦ	i	i--------	_	5	AuxZ	_	t_2151|gloss=O-(in-address)
 5	βέλτιστε	βέλτιστος	a	a-s---mv-	Case=v|Gender=m|Number=s	17	ExD	_	t_2152|gloss=best-one
 6	,	,	u	u--------	_	3	AuxX	_	t_2153|gloss=,
 7	πάνυ	πάνυ	d	d--------	_	10	ADV	_	t_2154|gloss=so-very-much
@@ -3207,7 +3207,7 @@
 2	γὰρ	γάρ	d	d--------	_	1	AuxY	_	t_2233|gloss=for
 3	ἄν	ἄν	d	d--------	_	1	AuxY	_	t_2234|gloss=would
 4	,	,	u	u--------	_	1	AuxX	_	t_2235|gloss=,
-5	ὦ	ὦ	i	i--------	_	6	AuxZ	_	t_2236|gloss=O
+5	ὦ	ὦ	i	i--------	_	6	AuxZ	_	t_2236|gloss=O-(in-address)
 6	Σώκρατες	σωκράτης	n	n-s---mv-	Case=v|Gender=m|Number=s	1	ExD	_	t_2237|gloss=Socrates
 7	.	.	u	u--------	_	1	AuxK	_	t_2238|gloss=.
 
@@ -3231,7 +3231,7 @@
 # literal_translation = But, O wondrous one, this argument too which we have gone through still seems to me to be similar also as before.
 1	ἀλλʼ	ἀλλά	d	d--------	_	13	AuxY	_	t_2244|gloss=but
 2	,	,	u	u--------	_	13	AuxX	_	t_2245|gloss=,
-3	ὦ	ὦ	i	i--------	_	4	AuxZ	_	t_2246|gloss=o
+3	ὦ	ὦ	i	i--------	_	4	AuxZ	_	t_2246|gloss=O-(in-address)
 4	θαυμάσιε	θαυμάσιος	a	a-s---mv-	Case=v|Gender=m|Number=s	13	ExD	_	t_2247|gloss=wondrous-one
 5	,	,	u	u--------	_	13	AuxX	_	t_2248|gloss=,
 6	οὗτός	οὗτος	a	a-s---mn-	Case=n|Gender=m|Number=s	9	ATR	_	t_2249|gloss=this
@@ -3408,7 +3408,7 @@
 19	ἀληθῶς	ἀληθής	d	d--------	_	26	ADV	_	t_2369|gloss=truly
 20	ταῦτα	οὗτος	p	p-p---nn-	Case=n|Gender=n|Number=p	26	SBJ	_	t_2370|gloss=these
 21	,	,	u	u--------	_	26	AuxX	_	t_2371|gloss=,
-22	ὦ	ὦ	i	i--------	_	23	AuxZ	_	t_2372|gloss=o
+22	ὦ	ὦ	i	i--------	_	23	AuxZ	_	t_2372|gloss=O-(in-address)
 23	Κρίτων	κρίτων	n	n-s---mv-	Case=v|Gender=m|Number=s	26	ExD	_	t_2373|gloss=Crito
 24	,	,	u	u--------	_	26	AuxX	_	t_2374|gloss=,
 25	σκέμματα	σκέμμα	n	n-p---nn-	Case=n|Gender=n|Number=p	26	PNOM	_	t_2375|gloss=considerations
@@ -3542,7 +3542,7 @@
 4	δοκεῖς	δοκέω	v	v2spia---	Mood=i|Number=s|Person=2|Tense=p|Voice=a	11	PRED	_	t_2481|gloss=you-seem
 5	λέγειν	λέγω3	v	v--pna---	Mood=n|Tense=p|Voice=a	4	OBJ	_	t_2482|gloss=to-speak
 6	,	,	u	u--------	_	0	AuxX	_	t_2483|gloss=,
-7	ὦ	ὦ	i	i--------	_	8	AuxZ	_	t_2484|gloss=O
+7	ὦ	ὦ	i	i--------	_	8	AuxZ	_	t_2484|gloss=O-(in-address)
 8	Σώκρατες	σωκράτης	n	n-s---mv-	Case=v|Gender=m|Number=s	11	ExD	_	t_2485|gloss=Socrates
 9	,	,	u	u--------	_	6	AuxX	_	t_2486|gloss=,
 10	ὅρα	ὁράω	v	v2spma---	Mood=m|Number=s|Person=2|Tense=p|Voice=a	11	PRED	_	t_2487|gloss=consider
@@ -3560,7 +3560,7 @@
 # literal_translation = Socrates: Let-us-examine, O good-one, in-common, and if in-some-way you-have to-speak-against, while-I am-speaking, speak-against, and I-will-be-persuaded by-you.
 1	σκοπῶμεν	σκοπέω	v	v1ppsa---	Mood=s|Number=p|Person=1|Tense=p|Voice=a	8	PRED	_	t_2494|gloss=let-us-examine
 2	,	,	u	u--------	_	0	AuxX	_	t_2495|gloss=,
-3	ὦ	ὦ	i	i--------	_	4	AuxZ	_	t_2496|gloss=o
+3	ὦ	ὦ	i	i--------	_	4	AuxZ	_	t_2496|gloss=O-(in-address)
 4	ἀγαθέ	ἀγαθός	a	a-s---mv-	Case=v|Gender=m|Number=s	8	ExD	_	t_2497|gloss=good-one
 5	,	,	u	u--------	_	2	AuxX	_	t_2498|gloss=,
 6	κοινῇ	κοινῇ	d	d--------	_	1	ADV	_	t_2499|gloss=in-common
@@ -3593,7 +3593,7 @@
 5	παῦσαι	παύω	v	v2samm---	Mood=m|Number=s|Person=2|Tense=a|Voice=m	0	PRED	_	t_2518|gloss=stop
 6	ἤδη	ἤδη	d	d--------	_	5	ADV	_	t_2519|gloss=already
 7	,	,	u	u--------	_	5	AuxX	_	t_2520|gloss=,
-8	ὦ	ὦ	i	i--------	_	9	AuxZ	_	t_2521|gloss=o
+8	ὦ	ὦ	i	i--------	_	9	AuxZ	_	t_2521|gloss=O-(in-address)
 9	μακάριε	μακάριος	a	a-s---mv-	Case=v|Gender=m|Number=s	5	ExD	_	t_2522|gloss=blessed-one
 10	,	,	u	u--------	_	5	AuxX	_	t_2523|gloss=,
 11	πολλάκις	πολλάκις	d	d--------	_	13	ADV	_	t_2524|gloss=often
@@ -3758,7 +3758,7 @@
 16	καὶ	καί	c	c--------	_	15	COORD	_	t_2635|gloss=and
 17	πάλαι	πάλαι	d	d--------	_	29	ADV	_	t_2636|gloss=long-ago
 18	,	,	u	u--------	_	15	AuxX	_	t_2637|gloss=,
-19	ὦ	ὦ	i	i--------	_	20	AuxZ	_	t_2638|gloss=o
+19	ὦ	ὦ	i	i--------	_	20	AuxZ	_	t_2638|gloss=O-(in-address)
 20	Κρίτων	κρίτων	n	n-s---mv-	Case=v|Gender=m|Number=s	29	ExD	_	t_2639|gloss=Crito
 21	,	,	u	u--------	_	15	AuxX	_	t_2640|gloss=,
 22	ἄρα	ἄρα	d	d--------	_	29	AuxY	_	t_2641|gloss=so-then
@@ -3951,7 +3951,7 @@
 1	κακουργεῖν	κακουργέω	v	v--pna---	Mood=n|Tense=p|Voice=a	2	SBJ	_	t_2753|gloss=to-do-wrong
 2	δεῖ	δεῖ	v	v3spia---	Mood=i|Number=s|Person=3|Tense=p|Voice=a	7	PRED	_	t_2754|gloss=it-is-necessary
 3	,	,	u	u--------	_	0	AuxX	_	t_2755|gloss=,
-4	ὦ	ὦ	i	i--------	_	5	AuxZ	_	t_2756|gloss=o
+4	ὦ	ὦ	i	i--------	_	5	AuxZ	_	t_2756|gloss=O-(in-address)
 5	Κρίτων	κρίτων	n	n-s---mv-	Case=v|Gender=m|Number=s	7	ExD	_	t_2757|gloss=Crito
 6	,	,	u	u--------	_	3	AuxX	_	t_2758|gloss=,
 7	ἢ	ἤ1	c	c--------	_	3	COORD	_	t_2759|gloss=or
@@ -3969,7 +3969,7 @@
 2	δεῖ	δεῖ	v	v3spia---	Mood=i|Number=s|Person=3|Tense=p|Voice=a	0	PRED	_	t_2765|gloss=is-necessary
 3	δήπου	δήπου	d	d--------	_	2	ADV	_	t_2766|gloss=surely
 4	,	,	u	u--------	_	2	AuxX	_	t_2767|gloss=,
-5	ὦ	ὦ	i	i--------	_	6	AuxZ	_	t_2768|gloss=o
+5	ὦ	ὦ	i	i--------	_	6	AuxZ	_	t_2768|gloss=O-(in-address)
 6	Σώκρατες	σωκράτης	n	n-s---mv-	Case=v|Gender=m|Number=s	2	ExD	_	t_2769|gloss=Socrates
 7	.	.	u	u--------	_	2	AuxK	_	t_2770|gloss=.
 
@@ -4087,7 +4087,7 @@
 1	καὶ	καί	d	d--------	_	2	AuxY	_	t_2834|gloss=and
 2	ὅρα	ὁράω	v	v2spma---	Mood=m|Number=s|Person=2|Tense=p|Voice=a	0	PRED	_	t_2835|gloss=see-to-it
 3	,	,	u	u--------	_	2	AuxX	_	t_2836|gloss=,
-4	ὦ	ὦ	i	i--------	_	5	AuxZ	_	t_2837|gloss=O
+4	ὦ	ὦ	i	i--------	_	5	AuxZ	_	t_2837|gloss=O-(in-address)
 5	Κρίτων	κρίτων	n	n-s---mv-	Case=v|Gender=m|Number=s	2	ExD	_	t_2838|gloss=Crito
 6	,	,	u	u--------	_	2	AuxX	_	t_2839|gloss=,
 7	ταῦτα	οὗτος	p	p-p---na-	Case=a|Gender=n|Number=p	8	OBJ	_	t_2840|gloss=these-things
@@ -4107,7 +4107,7 @@
 # translation_lang = en
 # prose_translation = For I know that this seems so to only a few people, and will continue to seem so.
 # literal_translation = For I know that to few certain [people] these things both seem and will seem.
-1	οἶδα	οἶδα	v	v1sria---	Mood=i|Number=s|Person=1|Tense=r|Voice=a	0	PRED	_	t_2849|gloss=i-know
+1	οἶδα	οἶδα	v	v1sria---	Mood=i|Number=s|Person=1|Tense=r|Voice=a	0	PRED	_	t_2849|gloss=I-know
 2	γὰρ	γάρ	d	d--------	_	1	AuxY	_	t_2850|gloss=for
 3	ὅτι	ὅτι	c	c--------	_	1	AuxC	_	t_2851|gloss=that
 4	ὀλίγοις	ὀλίγος	a	a-p---md-	Case=d|Gender=m|Number=p	9	OBJ	_	t_2852|gloss=to-few
@@ -4262,7 +4262,7 @@
 # prose_translation = But I abide by it, and it seems good to me too.
 # literal_translation = But I abide [by it], and it seems-good also to-me.
 1	ἀλλʼ	ἀλλά	d	d--------	_	4	AuxY	_	t_2964|gloss=but
-2	ἐμμένω	ἐμμένω	v	v1spsa---	Mood=s|Number=s|Person=1|Tense=p|Voice=a	4	PRED	_	t_2965|gloss=i-abide-by-it
+2	ἐμμένω	ἐμμένω	v	v1spsa---	Mood=s|Number=s|Person=1|Tense=p|Voice=a	4	PRED	_	t_2965|gloss=I-abide-by-it
 3	τε	τε	d	d--------	_	4	AuxY	_	t_2966|gloss=and
 4	καὶ	καί	c	c--------	_	0	COORD	_	t_2967|gloss=also
 5	συνδοκεῖ	συνδοκέω	v	v3spia---	Mood=i|Number=s|Person=3|Tense=p|Voice=a	4	PRED	_	t_2968|gloss=it-seems-good
@@ -4287,7 +4287,7 @@
 # translation_lang = en
 # prose_translation = I'm telling you what comes next, or rather, let me put it as a question.
 # literal_translation = I am saying indeed in turn the [thing] after this; but rather I am asking [you]:
-1	λέγω	λέγω3	v	v1spia---	Mood=i|Number=s|Person=1|Tense=p|Voice=a	9	PRED	_	t_2976|gloss=i-am-saying
+1	λέγω	λέγω3	v	v1spia---	Mood=i|Number=s|Person=1|Tense=p|Voice=a	9	PRED	_	t_2976|gloss=I-am-saying
 2	δὴ	δή	d	d--------	_	1	AuxY	_	t_2977|gloss=indeed
 3	αὖ	αὖ	d	d--------	_	1	ADV	_	t_2978|gloss=in-turn
 4	τὸ	ὁ	l	l-s---na-	Case=a|Gender=n|Number=s	6	ATR	_	t_2979|gloss=the
@@ -4296,7 +4296,7 @@
 7	,	,	u	u--------	_	0	AuxX	_	t_2982|gloss=,
 8	μᾶλλον	μᾶλλον	d	d--------	_	10	ADV	_	t_2983|gloss=rather
 9	δʼ	δέ	d	d--------	_	7	COORD	_	t_2984|gloss=but
-10	ἐρωτῶ	ἐρωτάω	v	v2spme---	Mood=m|Number=s|Person=2|Tense=p|Voice=e	9	PRED	_	t_2985|gloss=i-am-asking-[you]
+10	ἐρωτῶ	ἐρωτάω	v	v2spme---	Mood=m|Number=s|Person=2|Tense=p|Voice=e	9	PRED	_	t_2985|gloss=I-am-asking-[you]
 11	·	·	u	u--------	_	7	AuxK	_	t_2986|gloss=·
 
 
@@ -4398,9 +4398,9 @@
 # prose_translation = Socrates: I don't know what to say, Socrates — I'm not able to answer what you're asking.
 # literal_translation = Socrates: Not I-have, O Socrates, to-answer to that-which you-are-asking;
 1	οὐκ	οὐ	d	d--------	_	2	AuxZ	_	t_3042|gloss=not
-2	ἔχω	ἔχω	v	v1spsa---	Mood=s|Number=s|Person=1|Tense=p|Voice=a	0	PRED	_	t_3043|gloss=i-have
+2	ἔχω	ἔχω	v	v1spsa---	Mood=s|Number=s|Person=1|Tense=p|Voice=a	0	PRED	_	t_3043|gloss=I-have
 3	,	,	u	u--------	_	2	AuxX	_	t_3044|gloss=,
-4	ὦ	ὦ	i	i--------	_	5	AuxZ	_	t_3045|gloss=o
+4	ὦ	ὦ	i	i--------	_	5	AuxZ	_	t_3045|gloss=O-(in-address)
 5	Σώκρατες	σωκράτης	n	n-s---mv-	Case=v|Gender=m|Number=s	2	ExD	_	t_3046|gloss=Socrates
 6	,	,	u	u--------	_	2	AuxX	_	t_3047|gloss=,
 7	ἀποκρίνασθαι	ἀποκρίνω	v	v--anm---	Mood=n|Tense=a|Voice=m	2	OBJ	_	t_3048|gloss=to-answer
@@ -4418,7 +4418,7 @@
 # literal_translation = For I do not understand.
 1	οὐ	οὐ	d	d--------	_	3	AuxZ	_	t_3053|gloss=not
 2	γὰρ	γάρ	g	g--------	_	3	AuxY	_	t_3054|gloss=for
-3	ἐννοῶ	ἐννοέω	v	v1spsa---	Mood=s|Number=s|Person=1|Tense=p|Voice=a	0	PRED	_	t_3055|gloss=i-understand
+3	ἐννοῶ	ἐννοέω	v	v1spsa---	Mood=s|Number=s|Person=1|Tense=p|Voice=a	0	PRED	_	t_3055|gloss=I-understand
 4	.	.	u	u--------	_	3	AuxK	_	t_3056|gloss=.
 
 
@@ -4478,7 +4478,7 @@
 1	εἰπέ	εἶπον	v	v2sama---	Mood=m|Number=s|Person=2|Tense=a|Voice=a	10	ExD	_	t_3089|gloss=Crito:-tell
 2	μοι	ἐγώ	p	p-s---md-	Case=d|Gender=m|Number=s	1	OBJ	_	t_3090|gloss=me
 3	,	,	u	u--------	_	10	AuxX	_	t_3091|gloss=,
-4	ὦ	ὦ	i	i--------	_	5	AuxZ	_	t_3092|gloss=o
+4	ὦ	ὦ	i	i--------	_	5	AuxZ	_	t_3092|gloss=O-(in-address)
 5	Σώκρατες	σωκράτης	n	n-s---mv-	Case=v|Gender=m|Number=s	10	ExD	_	t_3093|gloss=Socrates
 6	,	,	u	u--------	_	10	AuxX	_	t_3094|gloss=,
 7	τί	τίς	p	p-s---na-	Case=a|Gender=n|Number=s	11	OBJ	_	t_3095|gloss=what
@@ -4568,7 +4568,7 @@
 1	τί	τίς	p	p-s---na-	Case=a|Gender=n|Number=s	2	OBJ	_	t_3154|gloss=what
 2	ἐροῦμεν	λέγω	v	v1ppia---	Mood=i|Number=p|Person=1|Tense=p|Voice=a	0	PRED	_	t_3155|gloss=shall-we-say
 3	,	,	u	u--------	_	2	AuxX	_	t_3156|gloss=,
-4	ὦ	ὦ	i	i--------	_	5	AuxZ	_	t_3157|gloss=O
+4	ὦ	ὦ	i	i--------	_	5	AuxZ	_	t_3157|gloss=O-(in-address)
 5	Κρίτων	κρίτων	n	n-s---mv-	Case=v|Gender=m|Number=s	2	ExD	_	t_3158|gloss=Crito
 6	,	,	u	u--------	_	2	AuxX	_	t_3159|gloss=,
 7	πρὸς	πρός	r	r--------	_	2	AuxP	_	t_3160|gloss=in-reply-to
@@ -4661,7 +4661,7 @@
 2	νὴ	νή	r	r--------	_	7	AuxP	_	t_3217|gloss=by
 3	Δία	ζεύς	n	n-d---fn-	Case=n|Gender=f|Number=d	2	ExD	_	t_3218|gloss=zeus
 4	,	,	u	u--------	_	7	AuxX	_	t_3219|gloss=,
-5	ὦ	ὦ	i	i--------	_	6	AuxZ	_	t_3220|gloss=o
+5	ὦ	ὦ	i	i--------	_	6	AuxZ	_	t_3220|gloss=O-(in-address)
 6	Σώκρατες	σωκράτης	n	n-s---mv-	Case=v|Gender=m|Number=s	7	ExD	_	t_3221|gloss=Socrates
 7	[0]	[0]	-	---------	_	0	PRED	_	e_97
 8	.	.	u	u--------	_	7	AuxK	_	t_3222|gloss=.
@@ -4688,7 +4688,7 @@
 # translation_lang = en
 # prose_translation = Socrates: Was this in fact agreed between us, Socrates, that you would abide by whatever judgments the city rendered?
 # literal_translation = O Socrates, was indeed also this agreed by us and by you, [that you] would-abide-in the judgments in-which the city judges?
-1	ὦ	ὦ	i	i--------	_	2	AuxZ	_	t_3232|gloss=o
+1	ὦ	ὦ	i	i--------	_	2	AuxZ	_	t_3232|gloss=O-(in-address)
 2	Σώκρατες	σωκράτης	n	n-s---mv-	Case=v|Gender=m|Number=s	7	ExD	_	t_3233|gloss=Socrates
 3	,	,	u	u--------	_	7	AuxX	_	t_3234|gloss=,
 4	ἦ	ἦ	d	d--------	_	13	AuxY	_	t_3235|gloss=indeed
@@ -4728,7 +4728,7 @@
 8	ἂν	ἄν	d	d--------	_	9	AuxY	_	t_3261|gloss=would
 9	εἴποιεν	εἶπον	v	v3paoa---	Mood=o|Number=p|Person=3|Tense=a|Voice=a	0	PRED	_	t_3262|gloss=they-would-say
 10	ὅτι	ὅτι	c	c--------	_	9	AuxC	_	t_3263|gloss=that
-11	ὦ	ὦ	i	i--------	_	12	AuxZ	_	t_3264|gloss=o
+11	ὦ	ὦ	i	i--------	_	12	AuxZ	_	t_3264|gloss=O-(in-address)
 12	Σώκρατες	σωκράτης	n	n-s---mv-	Case=v|Gender=m|Number=s	18	ExD	_	t_3265|gloss=Socrates
 13	,	,	u	u--------	_	9	AuxX	_	t_3266|gloss=,
 14	μὴ	μή	d	d--------	_	15	AuxZ	_	t_3267|gloss=not
@@ -4834,9 +4834,9 @@
 # prose_translation = 'I would not complain,' I would say.
 # literal_translation = Not would-I-complain, I-would-say [ἄν].
 1	οὐ	οὐ	d	d--------	_	2	AuxZ	_	t_3337|gloss=not
-2	μέμφομαι	μέμφομαι	v	v1spie---	Mood=i|Number=s|Person=1|Tense=p|Voice=e	4	OBJ	_	t_3338|gloss=i-would-complain
+2	μέμφομαι	μέμφομαι	v	v1spie---	Mood=i|Number=s|Person=1|Tense=p|Voice=e	4	OBJ	_	t_3338|gloss=I-would-complain
 3	,	,	u	u--------	_	4	AuxX	_	t_3339|gloss=,
-4	φαίην	φημί	v	v1spoa---	Mood=o|Number=s|Person=1|Tense=p|Voice=a	0	PRED	_	t_3340|gloss=i-would-say
+4	φαίην	φημί	v	v1spoa---	Mood=o|Number=s|Person=1|Tense=p|Voice=a	0	PRED	_	t_3340|gloss=I-would-say
 5	ἄν	ἄν	d	d--------	_	4	AuxY	_	t_3341|gloss=would
 6	.	.	u	u--------	_	4	AuxK	_	t_3342|gloss=.
 
@@ -4905,7 +4905,7 @@
 # literal_translation = Socrates: "Well," I would say [it].
 1	καλῶς	καλός	d	d--------	_	3	ADV	_	t_3382|gloss=well
 2	,	,	u	u--------	_	3	AuxX	_	t_3383|gloss=,
-3	φαίην	φημί	v	v1spoa---	Mood=o|Number=s|Person=1|Tense=p|Voice=a	0	PRED	_	t_3384|gloss=i-would-say
+3	φαίην	φημί	v	v1spoa---	Mood=o|Number=s|Person=1|Tense=p|Voice=a	0	PRED	_	t_3384|gloss=I-would-say
 4	ἄν	ἄν	d	d--------	_	3	AuxY	_	t_3385|gloss=would
 5	.	.	u	u--------	_	3	AuxK	_	t_3386|gloss=.
 
@@ -5292,7 +5292,7 @@
 3	πρὸς	πρός	r	r--------	_	2	AuxP	_	t_3700|gloss=toward
 4	ταῦτα	οὗτος	p	p-p---na-	Case=a|Gender=n|Number=p	3	ADV	_	t_3701|gloss=these-things
 5	,	,	u	u--------	_	2	AuxX	_	t_3702|gloss=,
-6	ὦ	ὦ	i	i--------	_	7	AuxZ	_	t_3703|gloss=o
+6	ὦ	ὦ	i	i--------	_	7	AuxZ	_	t_3703|gloss=O-(in-address)
 7	Κρίτων	κρίτων	n	n-s---mv-	Case=v|Gender=m|Number=s	2	ExD	_	t_3704|gloss=Crito
 8	;	;	u	u--------	_	2	AuxK	_	t_3705|gloss=;
 
@@ -5333,7 +5333,7 @@
 1	σκόπει	σκοπέω	v	v2spma---	Mood=m|Number=s|Person=2|Tense=p|Voice=a	7	OBJ	_	t_3720|gloss=consider
 2	τοίνυν	τοίνυν	d	d--------	_	7	AuxY	_	t_3721|gloss=then
 3	,	,	u	u--------	_	7	AuxX	_	t_3722|gloss=,
-4	ὦ	ὦ	i	i--------	_	5	AuxZ	_	t_3723|gloss=o
+4	ὦ	ὦ	i	i--------	_	5	AuxZ	_	t_3723|gloss=O-(in-address)
 5	Σώκρατες	σωκράτης	n	n-s---mv-	Case=v|Gender=m|Number=s	7	ExD	_	t_3724|gloss=Socrates
 6	,	,	u	u--------	_	7	AuxX	_	t_3725|gloss=,
 7	φαῖεν	φημί	v	v3ppoa---	Mood=o|Number=p|Person=3|Tense=p|Voice=a	0	PRED	_	t_3726|gloss=would-say
@@ -5599,7 +5599,7 @@
 4	καὶ	καί	d	d--------	_	5	AuxZ	_	t_3957|gloss=also
 5	σέ	σύ	p	p-s---ma-	Case=a|Gender=m|Number=s	12	SBJ	_	t_3958|gloss=you
 6	,	,	u	u--------	_	3	AuxX	_	t_3959|gloss=,
-7	ὦ	ὦ	i	i--------	_	8	AuxZ	_	t_3960|gloss=O
+7	ὦ	ὦ	i	i--------	_	8	AuxZ	_	t_3960|gloss=O-(in-address)
 8	Σώκρατες	σωκράτης	n	n-s---mv-	Case=v|Gender=m|Number=s	3	ExD	_	t_3961|gloss=Socrates
 9	,	,	u	u--------	_	3	AuxX	_	t_3962|gloss=,
 10	ταῖς	ὁ	l	l-p---fd-	Case=d|Gender=f|Number=p	11	ATR	_	t_3963|gloss=the
@@ -5632,7 +5632,7 @@
 # literal_translation = If, then, I should say [this]—
 1	εἰ	εἰ	d	d--------	_	4	AuxY	_	t_3983|gloss=if
 2	οὖν	οὖν	d	d--------	_	4	AuxY	_	t_3984|gloss=then
-3	ἐγὼ	ἐγώ	p	p1s---mn-	Case=n|Gender=m|Number=s|Person=1	4	SBJ	_	t_3985|gloss=i
+3	ἐγὼ	ἐγώ	p	p1s---mn-	Case=n|Gender=m|Number=s|Person=1	4	SBJ	_	t_3985|gloss=I
 4	εἴποιμι	εἶπον	v	v1saoa---	Mood=o|Number=s|Person=1|Tense=a|Voice=a	0	PRED	_	t_3986|gloss=should-say
 5	·	·	u	u--------	_	4	AuxK	_	t_3987|gloss=—
 
@@ -5687,7 +5687,7 @@
 2	γὰρ	γάρ	d	d--------	_	1	AuxY	_	t_4012|gloss=for
 3	ἂν	ἄν	d	d--------	_	1	AuxY	_	t_4013|gloss=would
 4	ὅτι	ὅτι	c	c--------	_	1	AuxC	_	t_4014|gloss=that
-5	ὦ	ὦ	i	i--------	_	6	AuxZ	_	t_4015|gloss=o
+5	ὦ	ὦ	i	i--------	_	6	AuxZ	_	t_4015|gloss=O-(in-address)
 6	Σώκρατες	σωκράτης	n	n-s---mv-	Case=v|Gender=m|Number=s	12	ExD	_	t_4016|gloss=Socrates
 7	,	,	u	u--------	_	1	AuxX	_	t_4017|gloss=,
 8	μεγάλα	μέγας	a	a-p---na-	Case=a|Gender=n|Number=p	11	ATR	_	t_4018|gloss=great
@@ -5990,7 +5990,7 @@
 3	πρὸς	πρός	r	r--------	_	2	AuxP	_	t_4257|gloss=in-reply-to
 4	ταῦτα	οὗτος	p	p-p---na-	Case=a|Gender=n|Number=p	3	ADV	_	t_4258|gloss=these-things
 5	,	,	u	u--------	_	2	AuxX	_	t_4259|gloss=,
-6	ὦ	ὦ	i	i--------	_	7	AuxZ	_	t_4260|gloss=O
+6	ὦ	ὦ	i	i--------	_	7	AuxZ	_	t_4260|gloss=O-(in-address)
 7	Κρίτων	κρίτων	n	n-s---mv-	Case=v|Gender=m|Number=s	2	ExD	_	t_4261|gloss=Crito
 8	;	;	u	u--------	_	2	AuxK	_	t_4262|gloss=;
 
@@ -6016,7 +6016,7 @@
 # literal_translation = Crito: [It is] a necessity, O Socrates.
 1	ἀνάγκη	ἀνάγκη	n	n-s---fn-	Case=n|Gender=f|Number=s	5	PNOM	_	t_4270|gloss=a-necessity
 2	,	,	u	u--------	_	5	AuxX	_	t_4271|gloss=,
-3	ὦ	ὦ	i	i--------	_	4	AuxZ	_	t_4272|gloss=o
+3	ὦ	ὦ	i	i--------	_	4	AuxZ	_	t_4272|gloss=O-(in-address)
 4	Σώκρατες	σωκράτης	n	n-s---mv-	Case=v|Gender=m|Number=s	5	ExD	_	t_4273|gloss=Socrates
 5	[0]	[0]	-	---------	_	0	PRED	_	e_109
 6	.	.	u	u--------	_	5	AuxK	_	t_4274|gloss=.
@@ -6210,7 +6210,7 @@
 3	γε	γε	d	d--------	_	2	AuxZ	_	t_4414|gloss=indeed
 4	πείθῃ	πείθω	v	v2spse---	Mood=s|Number=s|Person=2|Tense=p|Voice=e	1	ADV	_	t_4415|gloss=you-are-persuaded
 5	,	,	u	u--------	_	8	AuxX	_	t_4416|gloss=,
-6	ὦ	ὦ	i	i--------	_	7	AuxZ	_	t_4417|gloss=o
+6	ὦ	ὦ	i	i--------	_	7	AuxZ	_	t_4417|gloss=O-(in-address)
 7	Σώκρατες	σωκράτης	n	n-s---mv-	Case=v|Gender=m|Number=s	8	ExD	_	t_4418|gloss=Socrates
 8	[0]	[0]	-	---------	_	0	PRED	_	e_114
 9	·	·	u	u--------	_	8	AuxK	_	t_4419|gloss=·
@@ -6326,7 +6326,7 @@
 22	πολέμιος	πολέμιος	a	a-s---mn-	Case=n|Gender=m|Number=s	23	PNOM	_	t_4495|gloss=an-enemy
 23	ἥξεις	ἥκω	v	v2sfia---	Mood=i|Number=s|Person=2|Tense=f|Voice=a	45	PRED	_	t_4496|gloss=you-will-come
 24	,	,	u	u--------	_	18	AuxX	_	t_4497|gloss=,
-25	ὦ	ὦ	i	i--------	_	26	AuxZ	_	t_4498|gloss=O
+25	ὦ	ὦ	i	i--------	_	26	AuxZ	_	t_4498|gloss=O-(in-address)
 26	Σώκρατες	σωκράτης	n	n-s---mv-	Case=v|Gender=m|Number=s	45	ExD	_	t_4499|gloss=Socrates
 27	,	,	u	u--------	_	18	AuxX	_	t_4500|gloss=,
 28	τῇ	ὁ	l	l-s---fd-	Case=d|Gender=f|Number=s	30	ATR	_	t_4501|gloss=to-the
@@ -6374,7 +6374,7 @@
 4	διαφθορεύς	διαφθορεύς	n	n-s---mn-	Case=n|Gender=m|Number=s	5	PNOM	_	t_4535|gloss=corrupter
 5	ἐστιν	εἰμί	v	v3spia---	Mood=i|Number=s|Person=3|Tense=p|Voice=a	8	SBJ	_	t_4536|gloss=is
 6	σφόδρα	σφόδρα	d	d--------	_	8	ADV	_	t_4537|gloss=very-much
-7	που	πού	d	d--------	_	8	ADV	_	t_4538|gloss=i-suppose
+7	που	πού	d	d--------	_	8	ADV	_	t_4538|gloss=I-suppose
 8	δόξειεν	δοκέω	v	v3saoa---	Mood=o|Number=s|Person=3|Tense=a|Voice=a	0	PRED	_	t_4539|gloss=would-seem
 9	ἂν	ἄν	d	d--------	_	8	AuxY	_	t_4540|gloss=would
 10	νέων	νέος	a	a-p---mg-	Case=g|Gender=m|Number=p	12	ATR	_	t_4541|gloss=young
@@ -6441,7 +6441,7 @@
 8	τίνας	τις	a	a-p---ma-	Case=a|Gender=m|Number=p	9	ATR	_	t_4578|gloss=what-sort-of
 9	λόγους	λόγος	n	n-p---ma-	Case=a|Gender=m|Number=p	4	OBJ	_	t_4579|gloss=words
 10	,	,	u	u--------	_	4	AuxX	_	t_4580|gloss=,
-11	ὦ	ὦ	i	i--------	_	12	AuxZ	_	t_4581|gloss=o
+11	ὦ	ὦ	i	i--------	_	12	AuxZ	_	t_4581|gloss=O-(in-address)
 12	Σώκρατες	σωκράτης	n	n-s---mv-	Case=v|Gender=m|Number=s	4	ExD	_	t_4582|gloss=Socrates
 13	;	;	u	u--------	_	4	AuxK	_	t_4583|gloss=;
 
@@ -6653,7 +6653,7 @@
 4	,	,	u	u--------	_	5	AuxX	_	t_4721|gloss=,
 5	ἀκούσῃ	ἀκούω	v	v2sfim---	Mood=i|Number=s|Person=2|Tense=f|Voice=m	0	PRED	_	t_4722|gloss=you-will-hear
 6	,	,	u	u--------	_	5	AuxX	_	t_4723|gloss=,
-7	ὦ	ὦ	i	i--------	_	8	AuxZ	_	t_4724|gloss=o
+7	ὦ	ὦ	i	i--------	_	8	AuxZ	_	t_4724|gloss=O-(in-address)
 8	Σώκρατες	σωκράτης	n	n-s---mv-	Case=v|Gender=m|Number=s	5	ExD	_	t_4725|gloss=Socrates
 9	,	,	u	u--------	_	5	AuxX	_	t_4726|gloss=,
 10	πολλὰ	πολύς	a	a-p---na-	Case=a|Gender=n|Number=p	12	ATR	_	t_4727|gloss=many-things
@@ -6879,7 +6879,7 @@
 # literal_translation = But, O Socrates, obeying us, your nurturers, make neither children nor the living nor anything else to be of more account than the just, so that having gone into Hades you may have all these things to say in defense to the rulers there.
 1	ἀλλʼ	ἀλλά	d	d--------	_	16	AuxY	_	t_4866|gloss=but
 2	,	,	u	u--------	_	16	AuxX	_	t_4867|gloss=,
-3	ὦ	ὦ	i	i--------	_	4	AuxZ	_	t_4868|gloss=o
+3	ὦ	ὦ	i	i--------	_	4	AuxZ	_	t_4868|gloss=O-(in-address)
 4	Σώκρατες	σωκράτης	n	n-s---mv-	Case=v|Gender=m|Number=s	16	ExD	_	t_4869|gloss=Socrates
 5	,	,	u	u--------	_	16	AuxX	_	t_4870|gloss=,
 6	πειθόμενος	πείθω	v	v-sppemn-	Case=n|Gender=m|Mood=p|Number=s|Tense=p|Voice=e	16	ADV	_	t_4871|gloss=obeying
@@ -7088,7 +7088,7 @@
 # literal_translation = Socrates: These things, O dear friend, comrade, Crito, know well that I myself seem to hear, just as those who are corybant-raving seem to hear of the flutes, and in me this same echo of these words buzzes and makes [me] not able to hear of the others.
 1	ταῦτα	οὗτος	p	p-p---na-	Case=a|Gender=n|Number=p	9	OBJ	_	t_5034|gloss=these-things
 2	,	,	u	u--------	_	9	AuxX	_	t_5035|gloss=,
-3	ὦ	ὦ	i	i--------	_	6	AuxZ	_	t_5036|gloss=o
+3	ὦ	ὦ	i	i--------	_	6	AuxZ	_	t_5036|gloss=O-(in-address)
 4	φίλε	φίλος	a	a-s---mv-	Case=v|Gender=m|Number=s	6	ATR	_	t_5037|gloss=dear
 5	ἑταῖρε	ἑταῖρος	n	n-s---mv-	Case=v|Gender=m|Number=s	6	ATR	_	t_5038|gloss=comrade
 6	Κρίτων	κρίτων	n	n-s---mv-	Case=v|Gender=m|Number=s	9	ExD	_	t_5039|gloss=Crito
@@ -7180,7 +7180,7 @@
 # literal_translation = Crito: But, O Socrates, not I-have to-say.
 1	ἀλλʼ	ἀλλά	c	c--------	_	7	AuxY	_	t_5104|gloss=but
 2	,	,	u	u--------	_	7	AuxX	_	t_5105|gloss=,
-3	ὦ	ὦ	i	i--------	_	4	AuxZ	_	t_5106|gloss=o
+3	ὦ	ὦ	i	i--------	_	4	AuxZ	_	t_5106|gloss=O-(in-address)
 4	Σώκρατες	σωκράτης	n	n-s---mv-	Case=v|Gender=m|Number=s	7	ExD	_	t_5107|gloss=Socrates
 5	,	,	u	u--------	_	7	AuxX	_	t_5108|gloss=,
 6	οὐκ	οὐ	d	d--------	_	7	AuxZ	_	t_5109|gloss=not
@@ -7198,7 +7198,7 @@
 1	ἔα	ἐάω	v	v2spma---	Mood=m|Number=s|Person=2|Tense=p|Voice=a	7	PRED	_	t_5115|gloss=allow-[it]
 2	τοίνυν	τοίνυν	d	d--------	_	7	AuxY	_	t_5116|gloss=then
 3	,	,	u	u--------	_	0	AuxX	_	t_5117|gloss=,
-4	ὦ	ὦ	i	i--------	_	5	AuxZ	_	t_5118|gloss=o
+4	ὦ	ὦ	i	i--------	_	5	AuxZ	_	t_5118|gloss=O-(in-address)
 5	Κρίτων	κρίτων	n	n-s---mn-	Case=n|Gender=m|Number=s	7	ExD	_	t_5119|gloss=Crito
 6	,	,	u	u--------	_	3	AuxX	_	t_5120|gloss=,
 7	καὶ	καί	c	c--------	_	3	COORD	_	t_5121|gloss=and
