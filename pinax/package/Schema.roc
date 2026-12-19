@@ -88,13 +88,15 @@ Schema :: [].{
 	]
 
 	# A link: `from` stands in `relation` to `to`, at `refs` of the work at either end (the `from` end if both are
-	# works). A ref is a passage ref of the work's units, or a range `<ref>-<ref>` in units order.
+	# works). A ref is a passage ref of the work's units, or a range `<ref>-<ref>` in units order. `greek`: the name as
+	# the work writes it at those refs (a mention of a place or person).
 	link_fields : List(Field)
 	link_fields = [
 		req("from", Id),
 		req("relation", Choice(List.map(relations, |r| r.name))),
 		req("to", Id),
 		opt("refs", Texts),
+		opt("greek", Text),
 		opt("note", Text),
 		req("provenance", Provenance),
 	]

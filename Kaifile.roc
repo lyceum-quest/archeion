@@ -19,6 +19,7 @@ kaifile = Std.kaifile([
 				"git",
 				"gnugrep",
 				"gnutar",
+				"gzip",
 				"openssh",
 				"rocpkgs.nightly-2026-09-19-d025939",
 				"rsync",
@@ -117,6 +118,18 @@ kaifile = Std.kaifile([
 	Task("pinax-build", [Use("dev"), Run(["roc", "pinax/cli/main.roc", "--", "build", "pinax/data", "conllu/generated", "pinax/build"])]),
 
 	Task("check-pinax", [Use("dev"), Run(["roc", "check", "pinax/cli/main.roc"])]),
+	# pinax-import (pinax/import/main.roc): fills pinax/data with a generated work's context. pinax-sources downloads
+	# OpenBible.info's and Pleiades' dumps into pinax/cache/ (git-ignored). kai run pinax-context -- <work> [--ai] reads
+	# pinax/seeds/<work>.json (the editorial choices: Wikidata items, composition date and place, timeline, museum
+	# objects, manuscripts and their Commons images), fetches each record from its API, then matches the places the
+	# text names (OpenBible.info for the New Testament and the Septuagint, Pleiades otherwise) with the Greek it uses;
+	# --ai has `claude -p` (Claude Code login, no API key) review the matches, kept in pinax/review/<work>.places.json.
+	# Then kai run pinax-build, and kai run pinax-prototype -- <prototype>/data/context.json [<archeion>=<id>...]
+	# merges the bundles into the Lyceum prototype's context file.
+	Task("pinax-sources", [Use("dev"), Run(["roc", "pinax/import/main.roc", "--", "sources"])]),
+	Task("pinax-context", [Use("dev"), Run(["roc", "pinax/import/main.roc", "--", "work"])]),
+	Task("pinax-prototype", [Use("dev"), Run(["roc", "pinax/import/main.roc", "--", "prototype", "pinax/build"])]),
+	Task("check-pinax-import", [Use("dev"), Run(["roc", "check", "pinax/import/main.roc"])]),
 
 	# Builds the committed works' preload into ARCHEION_RELEASE_DIR/preload-<version>/ and tags preload-<version>.
 	Task("release-preload", [Use("dev"), Run(["roc", "scripts/release-preload.roc", "build", "aristos"])]),

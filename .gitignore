@@ -31,3 +31,6 @@ conllu/generated/*/.scratch/
 
 # apo run stores and outputs (apo export writes finished runs into conllu/generated/)
 /apo/runs/
+
+# pinax-import: the downloaded OpenBible.info and Pleiades dumps (kai run pinax-sources)
+/pinax/cache/

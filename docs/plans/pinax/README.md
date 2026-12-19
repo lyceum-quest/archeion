@@ -6,8 +6,9 @@ the manuscripts and papyri that carry it (with images), artworks related to it, 
 reading apps (Lyceum Study, Lyceum) show it as context around any work. Every record says where it comes from and
 under what licence.
 
-Status: scaffold. The schema, the validator, the bundle builder and a one-work sample (Plato's *Crito*) are in
-place. No other data is filled in, and nothing is in a release yet (see [Wiring into the preload](#wiring-into-the-preload)).
+Status: filling in. The schema, the validator, the bundle builder and the importer (`pinax/import/`, with a seed per
+work in `pinax/seeds/`) are in place; the generated works have their places, and the newer ones their dates, authors,
+timelines, art and manuscripts. Nothing is in a release yet (see [Wiring into the preload](#wiring-into-the-preload)).
 
 `~/src/lyceum-prototype/data/context.json` (with its `SOURCES.md`) was the prototype. pinax keeps its content but not
 its shape. The prototype nests everything under each work, so Athens, Socrates or Codex Sinaiticus is copied into
@@ -89,7 +90,7 @@ astronomical years (`-0403` is 404 BCE) and must be converted.
 ```
 
 A link states that `from` stands in `relation` to `to`, with its own provenance. `note` is the caption the apps show
-for this connection; an artwork's reason for appearing beside a work goes here, not on the artwork. Each relation
+for this connection, and `greek` (on a mention) the name as the work writes it there; an artwork's reason for appearing beside a work goes here, not on the artwork. Each relation
 has a fixed direction and fixed kinds at each end (`Schema.relations`):
 
 | Relation | From → to | Refs |
@@ -230,5 +231,5 @@ Each step only adds lines to `pinax/data`. Validate after each one.
    Trismegistos and Pinakes/Diktyon numbers in `same_as`. Commons images go in `media` with `shows` refs.
 5. Artworks from museum open-access APIs (CC0 only), and events and periods from Wikidata and PeriodO for each
    work's timeline.
-6. Importing in bulk will need its own Roc tooling (the prototype's scratch scripts are JavaScript and are not
-   kept). Write it so that it fills in `provenance` from the API response it read.
+6. Importing in bulk: `pinax/import/main.roc` (`kai run pinax-context -- <work>`; see PIPELINE.md) reads a work's
+   seed, fills in each record and its `provenance` from the API response it read, and matches the places.

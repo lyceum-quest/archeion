@@ -143,6 +143,24 @@ kai run pinax-validate   # check pinax/data against the schema, the allowed lice
 kai run pinax-build      # validate, then write pinax.json and a bundle per work into pinax/build/
 ```
 
+A work's context is imported, not typed: `pinax/seeds/<work>.json` holds only the editorial choices (Wikidata items,
+the composition date and place with their reference, the timeline, museum objects with captions, manuscripts and their
+Commons images, and where its places come from), and `pinax/import/main.roc` fetches every record from its API with
+provenance, then matches the places the text names (OpenBible.info for the New Testament and the Septuagint, Pleiades
+otherwise) and records the Greek the text uses. Records are only added, never rewritten.
+
+```sh
+kai run pinax-sources                      # OpenBible.info and Pleiades dumps into pinax/cache/ (git-ignored)
+kai run pinax-context -- <work> --ai       # seed, then places; --ai: claude -p (Claude Code login) reviews the matches
+kai run pinax-validate && kai run pinax-build
+kai run pinax-prototype -- ~/src/lyceum-prototype/data/context.json iliad=iliad-1 truehistory=true-history-1 jonah=lxx-jonah
+```
+
+The model's place decisions, with a note each, are kept in `pinax/review/<work>.places.json`; edit one to correct it, and
+a rerun with the same candidates reuses them without a call. `pinax-prototype` merges the bundles into the Lyceum
+prototype's `data/context.json`: it keeps the entries already there, adds what they lack and the Greek name to their
+places, and copies the images into `data/img/pinax/`.
+
 ## CoNLL-U visualizer preload
 
 The visualizer at conllu.lyceum.quest preloads the treebanks listed in `conllu/conllu-viz.json` (its
