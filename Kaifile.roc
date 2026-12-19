@@ -64,6 +64,17 @@ kaifile = Std.kaifile([
 	# (scripts/generate/Coverage.roc, the check generate applies to passage replies).
 	Task("check-passages", [Use("dev"), Run(["roc", "scripts/generate/check-passages.roc"])]),
 
+	# kai run check-tokens [-- <conllu/generated/work-model>...]: fails naming every token of the generated works with a
+	# source artefact or tagging slip OGA's annotation leaves: words in unaccented capitals (speaker labels counted
+	# apart), capitals or digits inside a word, verbs tagged as nouns or with a case outside participles, a part of
+	# speech that disagrees with its tag, and ExD or APOS hung on punctuation.
+	Task("check-tokens", [Use("dev"), Run(["roc", "scripts/generate/check-tokens.roc"])]),
+
+	# kai run fix-tokens -- <conllu/generated/work-model>...: corrects a work in place with conllu/corrections/<work-model>.tsv
+	# and folds a dialogue's speaker labels (`ΣΩ .`) into `# speaker =` on the sentences they introduce; see the script.
+	Task("fix-tokens", [Use("dev"), Run(["roc", "scripts/generate/fix-tokens.roc"])]),
+	Task("check-fix-tokens-tool", [Use("dev"), Run(["roc", "check", "scripts/generate/fix-tokens.roc"])]),
+
 	# kai run lint -- <dir>: checks the .conllu files under <dir>. Nothing passes yet: it predates the generated
 	# works and expects a `# global.columns` header they lack.
 	Task("lint", [Use("dev"), Run(["roc", "scripts/lint.roc"])]),

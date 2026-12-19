@@ -21,6 +21,23 @@ applies the same check to every generated work (`release-staging` runs it first)
 Work configs are in `scripts/generate/works/`. `RESEARCH.md` and `experiments/` record how the prompts and models
 were chosen.
 
+### Token corrections
+
+OGA's annotation is automatic, and some of its source texts carry print conventions and artefacts it cannot analyse:
+Westcott-Hort prints each book's opening words and inscriptions in unaccented capitals (`ΕΝ ΑΡΧΗ`, tagged as two
+nominative nouns, lemma `αρχη`), Plato's speaker labels stand as sentences of their own (`ΣΩ .`), and crases have
+lost their coronis (`κ ἀγὼ`, `τ ἀληθῆ`). `kai run check-tokens` names every such token in the generated works:
+words in plain capitals, bare lemmas, capitals or digits inside a word, lone consonants, verbs tagged as nouns or with
+a case outside participles, parts of speech that disagree with their tags, ExD or APOS hung on punctuation, and
+sentences without exactly one root.
+
+`kai run fix-tokens -- conllu/generated/<work>-<model>` corrects a work in place: it applies
+`conllu/corrections/<work>-<model>.tsv` (one row per token, with a note for the reviewer; the format is at the top of
+`scripts/generate/fix-tokens.roc`), joins crases (κ ἀγὼ → κἀγὼ), and folds speaker labels into `# speaker = ΣΩ` and
+`# speaker_name = Socrates` on the sentences they introduce. Run it after `adopt-apo` (which brings the labels back
+from OGA) and before releasing; a second run changes nothing. The corrections are machine-made from context, like the
+glosses, and want human review.
+
 ### Continuing a work with apo (stopgap)
 
 [apo](https://github.com/lyceum-quest/apo) 0.1.0 glosses and translates OGA CoNLL-U with any model, but writes no
