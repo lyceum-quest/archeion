@@ -1,0 +1,1402 @@
+{
+ "work": "mark",
+ "source": "openbible",
+ "decided_by": "claude-sonnet-5",
+ "note": "Candidates are pinax-import's; each decision names the place (or null), the Greek the text uses, and why. Edit a decision to correct it; a rerun with the same candidates keeps it.",
+ "items": [
+  {
+   "item": "o1",
+   "place": "Arimathea (settlement; openbible:af3d9fc)",
+   "verses": "1",
+   "examples": [
+    "15.43: ἐλθὼν Ἰωσὴφ ἀπὸ Ἁριμαθαίας εὐσχήμων βουλευτής , ὃς καὶ αὐτὸς ἦν προσδεχόμενος τὴν βασιλείαν τοῦ θεοῦ , τολμήσας εἰσῆλθεν πρὸς τὸν Πειλᾶτον καὶ ᾐτήσατο τὸ σῶμα τοῦ Ἰησοῦ . | Joseph of Arimathea came, a prominent council member, who himself was also looking for the kingdom of God, and boldly went in to Pilate and asked for the body of Jesus."
+   ],
+   "names": [
+    {
+     "lemma": "ἁριμαθαία",
+     "forms": [
+      "Ἁριμαθαία",
+      "Ἁριμαθαίας"
+     ],
+     "at": "1 of 1 verses",
+     "score": "1"
+    },
+    {
+     "lemma": "πειλᾶτος",
+     "forms": [
+      "Πειλᾶτος"
+     ],
+     "at": "1 of 1 verses",
+     "score": "0.57"
+    },
+    {
+     "lemma": "ἰησοῦς",
+     "forms": [
+      "Ἰησοῦς"
+     ],
+     "at": "1 of 1 verses",
+     "score": "0.5"
+    },
+    {
+     "lemma": "ἰωσήφ",
+     "forms": [
+      "Ἰωσὴφ",
+      "Ἰωσήφ"
+     ],
+     "at": "1 of 1 verses",
+     "score": "0.5"
+    }
+   ]
+  },
+  {
+   "item": "o2",
+   "place": "Bethany (settlement; openbible:a4f35bc)",
+   "verses": "4",
+   "examples": [
+    "11.1: Καὶ ὅτε ἐγγίζουσιν εἰς Ἰεροσόλυμα εἰς Βηθφαγὴ καὶ Βηθανίαν πρὸς τὸ Ὄρος τῶν Ἐλαιῶν , ἀποστέλλει δύο τῶν μαθητῶν αὐτοῦ | And when they draw near to Jerusalem, to Bethphage and Bethany, at the Mount of Olives, he sends two of his disciples",
+    "11.11: Καὶ εἰσῆλθεν εἰς Ἰεροσόλυμα εἰς τὸ ἱερόν · καὶ περιβλεψάμενος πάντα ὀψὲ ἤδη οὔσης τῆς ὥρας ἐξῆλθεν εἰς Βηθανίαν μετὰ τῶν δώδεκα . | And he entered Jerusalem, into the temple. And having looked around at everything, since it was already late, he went out to Bethany with the twelve.",
+    "11.12: Καὶ τῇ ἐπαύριον ἐξελθόντων αὐτῶν ἀπὸ Βηθανίας ἐπείνασεν . | And on the next day, when they had gone out from Bethany, he was hungry."
+   ],
+   "names": [
+    {
+     "lemma": "βηθανία",
+     "forms": [
+      "Βηθανία",
+      "Βηθανίαν",
+      "Βηθανίας"
+     ],
+     "at": "4 of 4 verses",
+     "score": "0.86"
+    },
+    {
+     "lemma": "βηθφαγή",
+     "forms": [
+      "Βηθφαγή",
+      "Βηθφαγὴ"
+     ],
+     "at": "1 of 4 verses",
+     "score": "0.31"
+    },
+    {
+     "lemma": "ἱεροσόλυμα",
+     "forms": [
+      "Ἱεροσόλυμα",
+      "Ἰεροσολύμων"
+     ],
+     "at": "2 of 4 verses",
+     "score": "0.25"
+    },
+    {
+     "lemma": "σίμων",
+     "forms": [
+      "Σίμων",
+      "Σίμωνα",
+      "Σίμωνος"
+     ],
+     "at": "1 of 4 verses",
+     "score": "0.13"
+    },
+    {
+     "lemma": "ὄρος",
+     "forms": [
+      "Ὄρος"
+     ],
+     "at": "1 of 4 verses",
+     "score": "0.13"
+    }
+   ]
+  },
+  {
+   "item": "o3",
+   "place": "Bethphage (settlement; openbible:abff59d)",
+   "verses": "1",
+   "examples": [
+    "11.1: Καὶ ὅτε ἐγγίζουσιν εἰς Ἰεροσόλυμα εἰς Βηθφαγὴ καὶ Βηθανίαν πρὸς τὸ Ὄρος τῶν Ἐλαιῶν , ἀποστέλλει δύο τῶν μαθητῶν αὐτοῦ | And when they draw near to Jerusalem, to Bethphage and Bethany, at the Mount of Olives, he sends two of his disciples"
+   ],
+   "names": [
+    {
+     "lemma": "βηθφαγή",
+     "forms": [
+      "Βηθφαγή",
+      "Βηθφαγὴ"
+     ],
+     "at": "1 of 1 verses",
+     "score": "1"
+    },
+    {
+     "lemma": "βηθανία",
+     "forms": [
+      "Βηθανία",
+      "Βηθανίαν",
+      "Βηθανίας"
+     ],
+     "at": "1 of 1 verses",
+     "score": "0.67"
+    },
+    {
+     "lemma": "ἱεροσόλυμα",
+     "forms": [
+      "Ἱεροσόλυμα",
+      "Ἰεροσολύμων"
+     ],
+     "at": "1 of 1 verses",
+     "score": "0.5"
+    },
+    {
+     "lemma": "ὄρος",
+     "forms": [
+      "Ὄρος"
+     ],
+     "at": "1 of 1 verses",
+     "score": "0.5"
+    },
+    {
+     "lemma": "ἐλαία",
+     "forms": [
+      "Ἐλαία",
+      "Ἐλαιῶν"
+     ],
+     "at": "1 of 1 verses",
+     "score": "0.5"
+    }
+   ]
+  },
+  {
+   "item": "o4",
+   "place": "Bethsaida (settlement; openbible:a9fc13a)",
+   "verses": "2",
+   "examples": [
+    "6.45: Καὶ εὐθὺς ἠνάγκασεν τοὺς μαθητὰς αὐτοῦ ἐμβῆναι εἰς τὸ πλοῖον καὶ προάγειν εἰς τὸ πέραν πρὸς Βηθσαιδάν , ἕως αὐτὸς ἀπολύει τὸν ὄχλον . | And immediately he made his disciples get into the boat and go ahead to the other side, to Bethsaida, while he himself dismissed the crowd.",
+    "8.22: Καὶ ἔρχονται εἰς Βηθσαιδάν . Καὶ φέρουσιν αὐτῷ τυφλὸν καὶ παρακαλοῦσιν αὐτὸν ἵνα αὐτοῦ ἅψηται . | And they come to Bethsaida. And they bring to him a blind man, and they beg him to touch him."
+   ],
+   "names": [
+    {
+     "lemma": "βηθσαιδά",
+     "forms": [
+      "Βηθσαιδά",
+      "Βηθσαιδάν"
+     ],
+     "at": "2 of 2 verses",
+     "score": "1"
+    }
+   ]
+  },
+  {
+   "item": "o5",
+   "place": "Caesarea Philippi (settlement; openbible:ab7bf48)",
+   "verses": "1",
+   "examples": [
+    "8.27: Καὶ ἐξῆλθεν ὁ Ἰησοῦς καὶ οἱ μαθηταὶ αὐτοῦ εἰς τὰς κώμας Καισαρίας τῆς Φιλίππου · καὶ ἐν τῇ ὁδῷ ἐπηρώτα τοὺς μαθητὰς αὐτοῦ λέγων αὐτοῖς Τίνα με λέγουσιν οἱ ἄνθρωποι εἶναι ; | And Jesus and his disciples went out to the villages of Caesarea Philippi; and on the road he asked his disciples, saying to them, \"Who do people say that I am?\""
+   ],
+   "names": [
+    {
+     "lemma": "καισάρεια",
+     "forms": [
+      "Καισάρεια",
+      "Καισαρίας"
+     ],
+     "at": "1 of 1 verses",
+     "score": "0.79"
+    },
+    {
+     "lemma": "φίλιππος",
+     "forms": [
+      "Φίλιππος",
+      "Φίλιππον",
+      "Φιλίππου"
+     ],
+     "at": "1 of 1 verses",
+     "score": "0.71"
+    },
+    {
+     "lemma": "καί",
+     "forms": [
+      "Καί",
+      "Καὶ"
+     ],
+     "at": "1 of 1 verses",
+     "score": "0.63"
+    },
+    {
+     "lemma": "τίς",
+     "forms": [
+      "Τίς",
+      "Τί"
+     ],
+     "at": "1 of 1 verses",
+     "score": "0.57"
+    },
+    {
+     "lemma": "ἰησοῦς",
+     "forms": [
+      "Ἰησοῦς"
+     ],
+     "at": "1 of 1 verses",
+     "score": "0.5"
+    }
+   ]
+  },
+  {
+   "item": "o6",
+   "place": "Capernaum (settlement; openbible:af2161c)",
+   "verses": "4",
+   "examples": [
+    "1.21: Καὶ εἰσπορεύονται εἰς Καφαρναούμ . Καὶ εὐθὺς τοῖς σάββασιν εἰσελθὼν εἰς τὴν συναγωγὴν ἐδίδασκεν . | And they go into Capernaum. And immediately on the sabbath he entered into the synagogue and taught.",
+    "2.1: Καὶ εἰσελθὼν πάλιν εἰς Καφαρναοὺμ διʼ ἡμερῶν ἠκούσθη ὅτι ἐν οἴκῳ ἐστίν · | And when he had entered again into Capernaum after some days, it was heard that he was at home;",
+    "9.33: Καὶ ἦλθον εἰς Καφαρναούμ . Καὶ ἐν τῇ οἰκίᾳ γενόμενος ἐπηρώτα αὐτούς Τί ἐν τῇ ὁδῳ διελογίζεσθε ; | And they came into Capernaum. And when he was in the house, he asked them, \"What were you discussing on the road?\""
+   ],
+   "names": [
+    {
+     "lemma": "καφαρναούμ",
+     "forms": [
+      "Καφαρναούμ",
+      "Καφαρναοὺμ"
+     ],
+     "at": "3 of 4 verses",
+     "score": "0.69"
+    },
+    {
+     "lemma": "ἰορδάνης",
+     "forms": [
+      "Ἰορδάνης",
+      "Ἰορδάνῃ",
+      "Ἰορδάνην",
+      "Ἰορδάνου"
+     ],
+     "at": "1 of 4 verses",
+     "score": "0.13"
+    },
+    {
+     "lemma": "τίς",
+     "forms": [
+      "Τίς",
+      "Τί"
+     ],
+     "at": "1 of 4 verses",
+     "score": "0.13"
+    },
+    {
+     "lemma": "ἰουδαία",
+     "forms": [
+      "Ἰουδαία",
+      "Ἰουδαίας",
+      "Ἰουδαίᾳ"
+     ],
+     "at": "1 of 4 verses",
+     "score": "0.13"
+    }
+   ]
+  },
+  {
+   "item": "o7",
+   "place": "Cyrene (settlement; openbible:a81cdb5)",
+   "verses": "1",
+   "examples": [
+    "15.21: καὶ ἀγγαρεύουσιν παράγοντά τινα Σίμωνα Κυρηναῖον ἐρχόμενον ἀπʼ ἀγροῦ , τὸν πατέρα Ἀλεξάνδρου καὶ Ῥούφου , ἵνα ἄρῃ τὸν σταυρὸν αὐτοῦ . | And they compel a certain passer-by, Simon of Cyrene, coming from the field, the father of Alexander and Rufus, to carry his cross."
+   ],
+   "names": [
+    {
+     "lemma": "κυρηναῖος",
+     "forms": [
+      "Κυρηναῖος",
+      "Κυρηναῖον"
+     ],
+     "at": "1 of 1 verses",
+     "score": "0.81"
+    },
+    {
+     "lemma": "ἀλέξανδρος",
+     "forms": [
+      "Ἀλέξανδρος",
+      "Ἀλεξάνδρου"
+     ],
+     "at": "1 of 1 verses",
+     "score": "0.56"
+    },
+    {
+     "lemma": "σίμων",
+     "forms": [
+      "Σίμων",
+      "Σίμωνα",
+      "Σίμωνος"
+     ],
+     "at": "1 of 1 verses",
+     "score": "0.5"
+    },
+    {
+     "lemma": "ῥοῦφος",
+     "forms": [
+      "Ῥοῦφος",
+      "Ῥούφου"
+     ],
+     "at": "1 of 1 verses",
+     "score": "0.5"
+    }
+   ]
+  },
+  {
+   "item": "o8",
+   "place": "Dalmanutha (settlement; openbible:ae8d09d)",
+   "verses": "1",
+   "examples": [
+    "8.10: Καὶ εὐθὺς ἐμβὰς εἰς τὸ πλοῖον μετὰ τῶν μαθητῶν αὐτοῦ ἦλθεν εἰς τὰ μέρη Δαλμανουθά . | And immediately he got into the boat with his disciples and went to the parts of Dalmanutha."
+   ],
+   "names": [
+    {
+     "lemma": "δαλμανουθά",
+     "forms": [
+      "Δαλμανουθά"
+     ],
+     "at": "1 of 1 verses",
+     "score": "1"
+    }
+   ]
+  },
+  {
+   "item": "o9",
+   "place": "Decapolis (region; openbible:ae733a2)",
+   "verses": "2",
+   "examples": [
+    "5.20: καὶ ἀπῆλθεν καὶ ἤρξατο κηρύσσειν ἐν τῇ Δεκαπόλει ὅσα ἐποίησεν αὐτῷ ὁ Ἰησοῦς , καὶ πάντες ἐθαύμαζον . | And he went away and began to proclaim in the Decapolis how much Jesus had done for him, and everyone was amazed.",
+    "7.31: Καὶ πάλιν ἐξελθὼν ἐκ τῶν ὁρίων Τύρου ἦλθεν διὰ Σιδῶνος εἰς τὴν θάλασσαν τῆς Γαλιλαίας ἀνὰ μέσον τῶν ὁρίων Δεκαπόλεως . | And again, going out from the region of Tyre, he came through Sidon to the Sea of Galilee, through the midst of the region of the Decapolis."
+   ],
+   "names": [
+    {
+     "lemma": "δεκάπολις",
+     "forms": [
+      "Δεκάπολις",
+      "Δεκαπόλει",
+      "Δεκαπόλεως"
+     ],
+     "at": "2 of 2 verses",
+     "score": "1"
+    },
+    {
+     "lemma": "τύρος",
+     "forms": [
+      "Τύρος",
+      "Τύρον",
+      "Τύρου"
+     ],
+     "at": "1 of 2 verses",
+     "score": "0.35"
+    },
+    {
+     "lemma": "γαλιλαία",
+     "forms": [
+      "Γαλιλαία",
+      "Γαλιλαίας",
+      "Γαλιλαίαν"
+     ],
+     "at": "1 of 2 verses",
+     "score": "0.32"
+    },
+    {
+     "lemma": "ἰησοῦς",
+     "forms": [
+      "Ἰησοῦς"
+     ],
+     "at": "1 of 2 verses",
+     "score": "0.25"
+    },
+    {
+     "lemma": "σιδών",
+     "forms": [
+      "Σιδών",
+      "Σιδῶνα",
+      "Σιδῶνος"
+     ],
+     "at": "1 of 2 verses",
+     "score": "0.25"
+    }
+   ]
+  },
+  {
+   "item": "o10",
+   "place": "Galilee (region; openbible:a9cf1e8)",
+   "verses": "12",
+   "examples": [
+    "1.9: ΚΑΙ ΕΓΕΝΕΤΟ ἐν ἐκείναις ταῖς ἡμέραις ἦλθεν Ἰησοῦς ἀπὸ Ναζαρὲτ τῆς Γαλιλαίας καὶ ἐβαπτίσθη εἰς τὸν Ἰορδάνην ὑπὸ Ἰωάνου . | In those days it happened that Jesus came from Nazareth of Galilee and was baptized in the Jordan by John.",
+    "1.14: Καὶ μετὰ τὸ παραδοθῆναι τὸν Ἰωάνην ἦλθεν ὁ Ἰησοῦς εἰς τὴν Γαλιλαίαν κηρύσσων τὸ εὐαγγέλιον τοῦ θεοῦ | Now after John was handed over, Jesus came into Galilee, preaching the gospel of God",
+    "1.28: Καὶ ἐξῆλθεν ἡ ἀκοὴ αὐτοῦ εὐθὺς πανταχοῦ εἰς ὅλην την περίχωρον τῆς Γαλιλαίας . | And report of him went out immediately everywhere into the whole region around Galilee."
+   ],
+   "names": [
+    {
+     "lemma": "γαλιλαία",
+     "forms": [
+      "Γαλιλαία",
+      "Γαλιλαίας",
+      "Γαλιλαίαν"
+     ],
+     "at": "10 of 12 verses",
+     "score": "0.85"
+    },
+    {
+     "lemma": "φίλιππος",
+     "forms": [
+      "Φίλιππος",
+      "Φίλιππον",
+      "Φιλίππου"
+     ],
+     "at": "1 of 12 verses",
+     "score": "0.22"
+    },
+    {
+     "lemma": "ἰησοῦς",
+     "forms": [
+      "Ἰησοῦς"
+     ],
+     "at": "4 of 12 verses",
+     "score": "0.17"
+    },
+    {
+     "lemma": "ἰωάνης",
+     "forms": [
+      "Ἰωάνης"
+     ],
+     "at": "2 of 12 verses",
+     "score": "0.17"
+    },
+    {
+     "lemma": "καισάρεια",
+     "forms": [
+      "Καισάρεια",
+      "Καισαρίας"
+     ],
+     "at": "1 of 12 verses",
+     "score": "0.16"
+    }
+   ]
+  },
+  {
+   "item": "o11",
+   "place": "Gennesaret (region; openbible:a7de69e)",
+   "verses": "1",
+   "examples": [
+    "6.53: Καὶ διαπεράσαντες ἐπὶ τὴν γῆν ἦλθον εἰς Γεννησαρὲτ καὶ προσωρμίσθησαν . | And when they had crossed over to the land, they came to Gennesaret and moored there."
+   ],
+   "names": [
+    {
+     "lemma": "γεννησαρέτ",
+     "forms": [
+      "Γεννησαρέτ",
+      "Γεννησαρὲτ"
+     ],
+     "at": "1 of 1 verses",
+     "score": "1"
+    }
+   ]
+  },
+  {
+   "item": "o12",
+   "place": "Gerasa (settlement; openbible:ada6b64)",
+   "verses": "1",
+   "examples": [
+    "5.1: Καὶ ἦλθον εἰς τὸ πέραν τῆς θαλάσσης εἰς τὴν χώραν τῶν Γερασηνῶν . | And they came to the other side of the sea, into the region of the Gerasenes."
+   ],
+   "names": [
+    {
+     "lemma": "γερασηνός",
+     "forms": [
+      "Γερασηνός",
+      "Γερασηνῶν"
+     ],
+     "at": "1 of 1 verses",
+     "score": "0.9"
+    }
+   ]
+  },
+  {
+   "item": "o13",
+   "place": "Gethsemane (garden; openbible:a42418f)",
+   "verses": "1",
+   "examples": [
+    "14.32: Καὶ ἔρχονται εἰς χωρίον οὗ τὸ ὄνομα Γεθσημανεί , καὶ λέγει τοῖς μαθηταῖς αὐτοῦ Καθίσατε ὧδε ἕως προσεύξωμαι . | And they come to a place named Gethsemane, and he says to his disciples, \"Sit here while I pray.\""
+   ],
+   "names": [
+    {
+     "lemma": "γεθσημανεί",
+     "forms": [
+      "Γεθσημανεί"
+     ],
+     "at": "1 of 1 verses",
+     "score": "0.97"
+    },
+    {
+     "lemma": "καθίζω",
+     "forms": [
+      "Καθίζω",
+      "Καθίσατε"
+     ],
+     "at": "1 of 1 verses",
+     "score": "0.5"
+    }
+   ]
+  },
+  {
+   "item": "o14",
+   "place": "Golgotha (hill; openbible:a631d35)",
+   "verses": "1",
+   "examples": [
+    "15.22: καὶ φέρουσιν αὐτὸν ἐπὶ τὸν Γολγοθὰν τόπον , ὅ ἐστιν μεθερμηνευόμενος Κρανίου Τόπος . | And they bring him to the place Golgotha, which is translated Place of a Skull."
+   ],
+   "names": [
+    {
+     "lemma": "γολγοθά",
+     "forms": [
+      "Γολγοθά",
+      "Γολγοθὰν"
+     ],
+     "at": "1 of 1 verses",
+     "score": "1"
+    },
+    {
+     "lemma": "κρανίον",
+     "forms": [
+      "Κρανίον",
+      "Κρανίου"
+     ],
+     "at": "1 of 1 verses",
+     "score": "0.5"
+    },
+    {
+     "lemma": "τόπος",
+     "forms": [
+      "Τόπος"
+     ],
+     "at": "1 of 1 verses",
+     "score": "0.5"
+    }
+   ]
+  },
+  {
+   "item": "o15",
+   "place": "Gomorrah (settlement; openbible:aa572e2)",
+   "verses": "1",
+   "examples": [
+    "6.11: καὶ ὃς ἂν τόπος μὴ δέξηται ὑμᾶς μη δὲ ἀκούσωσιν ὑμῶν , ἐκπορευόμενοι ἐκεῖθεν ἐκτινάξατε τὸν χοῦν τὸν ὑποκάτω τῶν ποδῶν ὑμῶν εἰς μαρτύριον αὐτοῖς . | And if any place does not receive you, and they do not listen to you, as you go out from there, shake off the dust that is under your feet as a testimony to them."
+   ],
+   "names": []
+  },
+  {
+   "item": "o16",
+   "place": "Idumea (region; openbible:a2517a0)",
+   "verses": "1",
+   "examples": [
+    "3.8: καὶ ἀπὸ τῆς Ἰουδαίας καὶ ἀπὸ Ἰεροσολύμων καὶ ἀπὸ τῆς Ἰδουμαίας καὶ πέραν τοῦ Ἰορδάνου καὶ περὶ Τύρον καὶ Σιδῶνα , πλῆθος πολύ , ἀκούοντες ὅσα ποιεῖ ἦλθαν πρὸς αὐτόν . | and from Judea and from Jerusalem and from Idumea and beyond the Jordan and around Tyre and Sidon—a great multitude, hearing all that he was doing, came to him."
+   ],
+   "names": [
+    {
+     "lemma": "ἰδουμαία",
+     "forms": [
+      "Ἰδουμαία",
+      "Ἰδουμαίας"
+     ],
+     "at": "1 of 1 verses",
+     "score": "1"
+    },
+    {
+     "lemma": "ἰουδαία",
+     "forms": [
+      "Ἰουδαία",
+      "Ἰουδαίας",
+      "Ἰουδαίᾳ"
+     ],
+     "at": "1 of 1 verses",
+     "score": "0.68"
+    },
+    {
+     "lemma": "ἱεροσόλυμα",
+     "forms": [
+      "Ἱεροσόλυμα",
+      "Ἰεροσολύμων"
+     ],
+     "at": "1 of 1 verses",
+     "score": "0.63"
+    },
+    {
+     "lemma": "σιδών",
+     "forms": [
+      "Σιδών",
+      "Σιδῶνα",
+      "Σιδῶνος"
+     ],
+     "at": "1 of 1 verses",
+     "score": "0.61"
+    },
+    {
+     "lemma": "ἰορδάνης",
+     "forms": [
+      "Ἰορδάνης",
+      "Ἰορδάνῃ",
+      "Ἰορδάνην",
+      "Ἰορδάνου"
+     ],
+     "at": "1 of 1 verses",
+     "score": "0.5"
+    }
+   ]
+  },
+  {
+   "item": "o17",
+   "place": "Jericho (settlement; openbible:aaf03fa)",
+   "verses": "1",
+   "examples": [
+    "10.46: Καὶ ἔρχονται εἰς Ἰερειχώ . Καὶ ἐκπορευομένου αὐτοῦ ἀπὸ Ἰερειχὼ καὶ τῶν μαθητῶν αὐτοῦ καὶ ὄχλου ἱκανοῦ ὁ υἱὸς Τιμαίου Βαρτίμαιος τυφλὸς προσαίτης ἐκάθητο παρὰ τὴν ὁδόν . | And they come into Jericho. And as he was going out from Jericho with his disciples and a considerable crowd, the son of Timaeus, Bartimaeus, a blind beggar, was sitting beside the road."
+   ],
+   "names": [
+    {
+     "lemma": "ἰερειχώ",
+     "forms": [
+      "Ἰερειχώ",
+      "Ἰερειχὼ"
+     ],
+     "at": "1 of 1 verses",
+     "score": "0.86"
+    },
+    {
+     "lemma": "τιμαῖος",
+     "forms": [
+      "Τιμαῖος",
+      "Τιμαίου"
+     ],
+     "at": "1 of 1 verses",
+     "score": "0.5"
+    },
+    {
+     "lemma": "βαρτίμαιος",
+     "forms": [
+      "Βαρτίμαιος"
+     ],
+     "at": "1 of 1 verses",
+     "score": "0.5"
+    }
+   ]
+  },
+  {
+   "item": "o18",
+   "place": "Jerusalem (settlement; openbible:a15257a)",
+   "verses": "14",
+   "examples": [
+    "1.5: καὶ ἐξεπορεύετο πρὸς αὐτὸν πᾶσα ἡ Ἰουδαία χώρα καὶ οἱ Ἰεροσολυμεῖται πάντες , καὶ ἐβαπτίζοντο ὑπʼ αὐτοῦ ἐν τῷ Ἰορδάνῃ ποταμῷ ἐξομολογούμενοι τὰς ἁμαρτίας αὐτῶν . | And the whole region of Judea and all the people of Jerusalem went out to him, and they were being baptized by him in the Jordan River, confessing their sins.",
+    "3.8: καὶ ἀπὸ τῆς Ἰουδαίας καὶ ἀπὸ Ἰεροσολύμων καὶ ἀπὸ τῆς Ἰδουμαίας καὶ πέραν τοῦ Ἰορδάνου καὶ περὶ Τύρον καὶ Σιδῶνα , πλῆθος πολύ , ἀκούοντες ὅσα ποιεῖ ἦλθαν πρὸς αὐτόν . | and from Judea and from Jerusalem and from Idumea and beyond the Jordan and around Tyre and Sidon—a great multitude, hearing all that he was doing, came to him.",
+    "3.22: καὶ οἱ γραμματεῖς οἱ ἀπὸ Ἰεροσολύμων καταβάντες ἔλεγον ὅτι Βεεζεβοὺλ ἔχει , καὶ ὅτι ἐν τῷ ἄρχοντι τῶν δαιμονίων ἐκβάλλει τὰ δαιμόνια . | And the scribes who had come down from Jerusalem were saying, \"He has Beelzebul,\" and, \"By the ruler of the demons he casts out the demons.\""
+   ],
+   "names": [
+    {
+     "lemma": "ἱεροσόλυμα",
+     "forms": [
+      "Ἱεροσόλυμα",
+      "Ἰεροσολύμων"
+     ],
+     "at": "10 of 14 verses",
+     "score": "0.52"
+    },
+    {
+     "lemma": "ἰουδαία",
+     "forms": [
+      "Ἰουδαία",
+      "Ἰουδαίας",
+      "Ἰουδαίᾳ"
+     ],
+     "at": "1 of 14 verses",
+     "score": "0.41"
+    },
+    {
+     "lemma": "ἰουδαῖος",
+     "forms": [
+      "Ἰουδαῖοι",
+      "Ἰουδαία",
+      "Ἰουδαίων"
+     ],
+     "at": "1 of 14 verses",
+     "score": "0.37"
+    },
+    {
+     "lemma": "ἰησοῦς",
+     "forms": [
+      "Ἰησοῦς"
+     ],
+     "at": "1 of 14 verses",
+     "score": "0.32"
+    },
+    {
+     "lemma": "ἱεροσολυμείτης",
+     "forms": [
+      "Ἰεροσολυμεῖται"
+     ],
+     "at": "1 of 14 verses",
+     "score": "0.24"
+    }
+   ]
+  },
+  {
+   "item": "o19",
+   "place": "Jordan (river; openbible:ae686c9)",
+   "verses": "4",
+   "examples": [
+    "1.5: καὶ ἐξεπορεύετο πρὸς αὐτὸν πᾶσα ἡ Ἰουδαία χώρα καὶ οἱ Ἰεροσολυμεῖται πάντες , καὶ ἐβαπτίζοντο ὑπʼ αὐτοῦ ἐν τῷ Ἰορδάνῃ ποταμῷ ἐξομολογούμενοι τὰς ἁμαρτίας αὐτῶν . | And the whole region of Judea and all the people of Jerusalem went out to him, and they were being baptized by him in the Jordan River, confessing their sins.",
+    "1.9: ΚΑΙ ΕΓΕΝΕΤΟ ἐν ἐκείναις ταῖς ἡμέραις ἦλθεν Ἰησοῦς ἀπὸ Ναζαρὲτ τῆς Γαλιλαίας καὶ ἐβαπτίσθη εἰς τὸν Ἰορδάνην ὑπὸ Ἰωάνου . | In those days it happened that Jesus came from Nazareth of Galilee and was baptized in the Jordan by John.",
+    "3.8: καὶ ἀπὸ τῆς Ἰουδαίας καὶ ἀπὸ Ἰεροσολύμων καὶ ἀπὸ τῆς Ἰδουμαίας καὶ πέραν τοῦ Ἰορδάνου καὶ περὶ Τύρον καὶ Σιδῶνα , πλῆθος πολύ , ἀκούοντες ὅσα ποιεῖ ἦλθαν πρὸς αὐτόν . | and from Judea and from Jerusalem and from Idumea and beyond the Jordan and around Tyre and Sidon—a great multitude, hearing all that he was doing, came to him."
+   ],
+   "names": [
+    {
+     "lemma": "ἰορδάνης",
+     "forms": [
+      "Ἰορδάνης",
+      "Ἰορδάνῃ",
+      "Ἰορδάνην",
+      "Ἰορδάνου"
+     ],
+     "at": "4 of 4 verses",
+     "score": "0.92"
+    },
+    {
+     "lemma": "ἰουδαία",
+     "forms": [
+      "Ἰουδαία",
+      "Ἰουδαίας",
+      "Ἰουδαίᾳ"
+     ],
+     "at": "2 of 4 verses",
+     "score": "0.36"
+    },
+    {
+     "lemma": "ἰωάνης",
+     "forms": [
+      "Ἰωάνης"
+     ],
+     "at": "1 of 4 verses",
+     "score": "0.33"
+    },
+    {
+     "lemma": "ἰουδαῖος",
+     "forms": [
+      "Ἰουδαῖοι",
+      "Ἰουδαία",
+      "Ἰουδαίων"
+     ],
+     "at": "1 of 4 verses",
+     "score": "0.31"
+    },
+    {
+     "lemma": "σιδών",
+     "forms": [
+      "Σιδών",
+      "Σιδῶνα",
+      "Σιδῶνος"
+     ],
+     "at": "1 of 4 verses",
+     "score": "0.2"
+    }
+   ]
+  },
+  {
+   "item": "o20",
+   "place": "Judea (region; openbible:a149f13)",
+   "verses": "4",
+   "examples": [
+    "1.5: καὶ ἐξεπορεύετο πρὸς αὐτὸν πᾶσα ἡ Ἰουδαία χώρα καὶ οἱ Ἰεροσολυμεῖται πάντες , καὶ ἐβαπτίζοντο ὑπʼ αὐτοῦ ἐν τῷ Ἰορδάνῃ ποταμῷ ἐξομολογούμενοι τὰς ἁμαρτίας αὐτῶν . | And the whole region of Judea and all the people of Jerusalem went out to him, and they were being baptized by him in the Jordan River, confessing their sins.",
+    "3.7: Καὶ ὁ Ἰησοῦς μετὰ τῶν μαθητῶν αὐτοῦ ἀνεχώρησεν πρὸς τὴν θάλασσαν · καὶ πολὺ πλῆθος ἀπὸ τῆς Γαλιλαίας ἠκολούθησεν , | And Jesus withdrew with his disciples to the sea, and a great multitude from Galilee followed.",
+    "10.1: Καὶ ἐκεῖθεν ἀναστὰς ἔρχεται εἰς τὰ ὅρια τῆς Ἰουδαίας καὶ πέραν τοῦ Ἰορδάνου , καὶ συνπορεύονται πάλιν ὄχλοι πρὸς αὐτόν , καὶ ὡς εἰώθει πάλιν ἐδίδασκεν αὐτούς . | And rising up from there, he comes into the region of Judea and beyond the Jordan, and crowds gather to him again, and, as he was accustomed, he taught them again."
+   ],
+   "names": [
+    {
+     "lemma": "ἰουδαία",
+     "forms": [
+      "Ἰουδαία",
+      "Ἰουδαίας",
+      "Ἰουδαίᾳ"
+     ],
+     "at": "2 of 4 verses",
+     "score": "0.75"
+    },
+    {
+     "lemma": "ἰουδαῖος",
+     "forms": [
+      "Ἰουδαῖοι",
+      "Ἰουδαία",
+      "Ἰουδαίων"
+     ],
+     "at": "1 of 4 verses",
+     "score": "0.49"
+    },
+    {
+     "lemma": "γαλιλαία",
+     "forms": [
+      "Γαλιλαία",
+      "Γαλιλαίας",
+      "Γαλιλαίαν"
+     ],
+     "at": "1 of 4 verses",
+     "score": "0.46"
+    },
+    {
+     "lemma": "ἰησοῦς",
+     "forms": [
+      "Ἰησοῦς"
+     ],
+     "at": "1 of 4 verses",
+     "score": "0.41"
+    },
+    {
+     "lemma": "ἰορδάνης",
+     "forms": [
+      "Ἰορδάνης",
+      "Ἰορδάνῃ",
+      "Ἰορδάνην",
+      "Ἰορδάνου"
+     ],
+     "at": "2 of 4 verses",
+     "score": "0.35"
+    }
+   ]
+  },
+  {
+   "item": "o21",
+   "place": "Mount of Olives (hill; openbible:ac2c4c5)",
+   "verses": "3",
+   "examples": [
+    "11.1: Καὶ ὅτε ἐγγίζουσιν εἰς Ἰεροσόλυμα εἰς Βηθφαγὴ καὶ Βηθανίαν πρὸς τὸ Ὄρος τῶν Ἐλαιῶν , ἀποστέλλει δύο τῶν μαθητῶν αὐτοῦ | And when they draw near to Jerusalem, to Bethphage and Bethany, at the Mount of Olives, he sends two of his disciples",
+    "13.3: Καὶ καθημένου αὐτοῦ εἰς τὸ Ὄρος τῶν Ἐλαιῶν κατέναντι τοῦ ἱεροῦ ἐπηρώτα αὐτὸν κατʼ ἰδίαν Πέτρος καὶ Ἰάκωβος καὶ Ἰωάνης καὶ Ἀνδρέας | And as he sat on the Mount of Olives opposite the temple, Peter and James and John and Andrew asked him privately",
+    "14.26: Καὶ ὑμνήσαντες ἐξῆλθον εἰς τὸ Ὄρος τῶν Ἐλαιῶν . | And after singing a hymn, they went out to the Mount of Olives."
+   ],
+   "names": [
+    {
+     "lemma": "ὄρος",
+     "forms": [
+      "Ὄρος"
+     ],
+     "at": "3 of 3 verses",
+     "score": "0.58"
+    },
+    {
+     "lemma": "ἐλαία",
+     "forms": [
+      "Ἐλαία",
+      "Ἐλαιῶν"
+     ],
+     "at": "3 of 3 verses",
+     "score": "0.54"
+    },
+    {
+     "lemma": "ἱεροσόλυμα",
+     "forms": [
+      "Ἱεροσόλυμα",
+      "Ἰεροσολύμων"
+     ],
+     "at": "1 of 3 verses",
+     "score": "0.28"
+    },
+    {
+     "lemma": "πέτρος",
+     "forms": [
+      "Πέτρος"
+     ],
+     "at": "1 of 3 verses",
+     "score": "0.27"
+    },
+    {
+     "lemma": "ἰωάνης",
+     "forms": [
+      "Ἰωάνης"
+     ],
+     "at": "1 of 3 verses",
+     "score": "0.26"
+    }
+   ]
+  },
+  {
+   "item": "o22",
+   "place": "Nazareth (settlement; openbible:af5884f)",
+   "verses": "6",
+   "examples": [
+    "1.9: ΚΑΙ ΕΓΕΝΕΤΟ ἐν ἐκείναις ταῖς ἡμέραις ἦλθεν Ἰησοῦς ἀπὸ Ναζαρὲτ τῆς Γαλιλαίας καὶ ἐβαπτίσθη εἰς τὸν Ἰορδάνην ὑπὸ Ἰωάνου . | In those days it happened that Jesus came from Nazareth of Galilee and was baptized in the Jordan by John.",
+    "1.24: λέγων Τί ἡμῖν καὶ σοί , Ἰησοῦ Ναζαρηνέ ; ἦλθες ἀπολέσαι ἡμᾶς ; οἶδά σε τίς εἶ , ὁ ἅγιος τοῦ θεοῦ . | saying, \"What have we to do with you, Jesus of Nazareth? Have you come to destroy us? I know who you are, the Holy One of God.\"",
+    "6.1: Καὶ ἐξῆλθεν ἐκεῖθεν , καὶ ἔρχεται εἰς τὴν πατρίδα αὐτοῦ , καὶ ἀκολουθοῦσιν αὐτῷ οἱ μαθηταὶ αὐτοῦ . | And he went out from there, and he comes into his own hometown, and his disciples follow him."
+   ],
+   "names": [
+    {
+     "lemma": "ναζαρηνός",
+     "forms": [
+      "Ναζαρηνός",
+      "Ναζαρηνέ",
+      "Ναζαρηνοῦ",
+      "Ναζαρηνὸν"
+     ],
+     "at": "4 of 6 verses",
+     "score": "0.73"
+    },
+    {
+     "lemma": "ναζαρέτ",
+     "forms": [
+      "Ναζαρέτ",
+      "Ναζαρὲτ"
+     ],
+     "at": "1 of 6 verses",
+     "score": "0.58"
+    },
+    {
+     "lemma": "ἰησοῦς",
+     "forms": [
+      "Ἰησοῦς"
+     ],
+     "at": "4 of 6 verses",
+     "score": "0.33"
+    },
+    {
+     "lemma": "πέτρος",
+     "forms": [
+      "Πέτρος"
+     ],
+     "at": "1 of 6 verses",
+     "score": "0.17"
+    },
+    {
+     "lemma": "ἰωάνης",
+     "forms": [
+      "Ἰωάνης"
+     ],
+     "at": "1 of 6 verses",
+     "score": "0.17"
+    }
+   ]
+  },
+  {
+   "item": "o23",
+   "place": "Phoenicia (region; openbible:a33d53e)",
+   "verses": "1",
+   "examples": [
+    "7.26: ἡ δὲ γυνὴ ἦν Ἑλληνίς , Συροφοινίκισσα τῷ γένει · καὶ ἠρώτα αὐτὸν ἵνα τὸ δαιμόνιον ἐκβάλῃ ἐκ τῆς θυγατρὸς αὐτῆς . | Now the woman was a Greek, a Syrophoenician by race; And she was asking him to cast the demon out of her daughter."
+   ],
+   "names": [
+    {
+     "lemma": "συροφοινίκισσα",
+     "forms": [
+      "Συροφοινίκισσα"
+     ],
+     "at": "1 of 1 verses",
+     "score": "0.92"
+    },
+    {
+     "lemma": "ἑλληνίς",
+     "forms": [
+      "Ἑλληνίς"
+     ],
+     "at": "1 of 1 verses",
+     "score": "0.7"
+    }
+   ]
+  },
+  {
+   "item": "o24",
+   "place": "Sea of Galilee (body of water; openbible:a562fcc)",
+   "verses": "2",
+   "examples": [
+    "1.16: Καὶ παράγων παρὰ τὴν θάλασσαν τῆς Γαλιλαίας εἶδεν Σίμωνα καὶ Ἀνδρέαν τὸν ἀδελφὸν Σίμωνος ἀμφιβάλλοντας ἐν τῇ θαλάσσῃ , ἦσαν γὰρ ἁλεεῖς · | And passing along by the Sea of Galilee, he saw Simon and Andrew, Simon's brother, casting [a net] in the sea, for they were fishermen.",
+    "7.31: Καὶ πάλιν ἐξελθὼν ἐκ τῶν ὁρίων Τύρου ἦλθεν διὰ Σιδῶνος εἰς τὴν θάλασσαν τῆς Γαλιλαίας ἀνὰ μέσον τῶν ὁρίων Δεκαπόλεως . | And again, going out from the region of Tyre, he came through Sidon to the Sea of Galilee, through the midst of the region of the Decapolis."
+   ],
+   "names": [
+    {
+     "lemma": "γαλιλαία",
+     "forms": [
+      "Γαλιλαία",
+      "Γαλιλαίας",
+      "Γαλιλαίαν"
+     ],
+     "at": "2 of 2 verses",
+     "score": "0.74"
+    },
+    {
+     "lemma": "ἀνδρέας",
+     "forms": [
+      "Ἀνδρέας",
+      "Ἀνδρέαν",
+      "Ἀνδρέου"
+     ],
+     "at": "1 of 2 verses",
+     "score": "0.38"
+    },
+    {
+     "lemma": "τύρος",
+     "forms": [
+      "Τύρος",
+      "Τύρον",
+      "Τύρου"
+     ],
+     "at": "1 of 2 verses",
+     "score": "0.35"
+    },
+    {
+     "lemma": "δεκάπολις",
+     "forms": [
+      "Δεκάπολις",
+      "Δεκαπόλει",
+      "Δεκαπόλεως"
+     ],
+     "at": "1 of 2 verses",
+     "score": "0.31"
+    },
+    {
+     "lemma": "σίμων",
+     "forms": [
+      "Σίμων",
+      "Σίμωνα",
+      "Σίμωνος"
+     ],
+     "at": "1 of 2 verses",
+     "score": "0.25"
+    }
+   ]
+  },
+  {
+   "item": "o25",
+   "place": "Sidon (settlement; openbible:a98e4d7)",
+   "verses": "3",
+   "examples": [
+    "3.8: καὶ ἀπὸ τῆς Ἰουδαίας καὶ ἀπὸ Ἰεροσολύμων καὶ ἀπὸ τῆς Ἰδουμαίας καὶ πέραν τοῦ Ἰορδάνου καὶ περὶ Τύρον καὶ Σιδῶνα , πλῆθος πολύ , ἀκούοντες ὅσα ποιεῖ ἦλθαν πρὸς αὐτόν . | and from Judea and from Jerusalem and from Idumea and beyond the Jordan and around Tyre and Sidon—a great multitude, hearing all that he was doing, came to him.",
+    "7.24: Ἐκεῖθεν δὲ ἀναστὰς ἀπῆλθεν εἰς τὰ ὅρια Τύρου [ καὶ Σιδῶνος ] . Καὶ εἰσελθὼν εἰς οἰκίαν οὐδένα ἤθελεν γνῶναι , καὶ οὐκ ἠδυνάσθη λαθεῖν · | And rising up from there, he went away into the region of Tyre [and Sidon]. And entering into a house, he wanted no one to know it, and he could not escape notice;",
+    "7.31: Καὶ πάλιν ἐξελθὼν ἐκ τῶν ὁρίων Τύρου ἦλθεν διὰ Σιδῶνος εἰς τὴν θάλασσαν τῆς Γαλιλαίας ἀνὰ μέσον τῶν ὁρίων Δεκαπόλεως . | And again, going out from the region of Tyre, he came through Sidon to the Sea of Galilee, through the midst of the region of the Decapolis."
+   ],
+   "names": [
+    {
+     "lemma": "σιδών",
+     "forms": [
+      "Σιδών",
+      "Σιδῶνα",
+      "Σιδῶνος"
+     ],
+     "at": "3 of 3 verses",
+     "score": "1"
+    },
+    {
+     "lemma": "τύρος",
+     "forms": [
+      "Τύρος",
+      "Τύρον",
+      "Τύρου"
+     ],
+     "at": "3 of 3 verses",
+     "score": "0.5"
+    },
+    {
+     "lemma": "ἰδουμαία",
+     "forms": [
+      "Ἰδουμαία",
+      "Ἰδουμαίας"
+     ],
+     "at": "1 of 3 verses",
+     "score": "0.32"
+    },
+    {
+     "lemma": "ἰουδαία",
+     "forms": [
+      "Ἰουδαία",
+      "Ἰουδαίας",
+      "Ἰουδαίᾳ"
+     ],
+     "at": "1 of 3 verses",
+     "score": "0.25"
+    },
+    {
+     "lemma": "ἰορδάνης",
+     "forms": [
+      "Ἰορδάνης",
+      "Ἰορδάνῃ",
+      "Ἰορδάνην",
+      "Ἰορδάνου"
+     ],
+     "at": "1 of 3 verses",
+     "score": "0.24"
+    }
+   ]
+  },
+  {
+   "item": "o26",
+   "place": "Sodom (settlement; openbible:a0aa664)",
+   "verses": "1",
+   "examples": [
+    "6.11: καὶ ὃς ἂν τόπος μὴ δέξηται ὑμᾶς μη δὲ ἀκούσωσιν ὑμῶν , ἐκπορευόμενοι ἐκεῖθεν ἐκτινάξατε τὸν χοῦν τὸν ὑποκάτω τῶν ποδῶν ὑμῶν εἰς μαρτύριον αὐτοῖς . | And if any place does not receive you, and they do not listen to you, as you go out from there, shake off the dust that is under your feet as a testimony to them."
+   ],
+   "names": []
+  },
+  {
+   "item": "o27",
+   "place": "Tyre (settlement; openbible:a160272)",
+   "verses": "3",
+   "examples": [
+    "3.8: καὶ ἀπὸ τῆς Ἰουδαίας καὶ ἀπὸ Ἰεροσολύμων καὶ ἀπὸ τῆς Ἰδουμαίας καὶ πέραν τοῦ Ἰορδάνου καὶ περὶ Τύρον καὶ Σιδῶνα , πλῆθος πολύ , ἀκούοντες ὅσα ποιεῖ ἦλθαν πρὸς αὐτόν . | and from Judea and from Jerusalem and from Idumea and beyond the Jordan and around Tyre and Sidon—a great multitude, hearing all that he was doing, came to him.",
+    "7.24: Ἐκεῖθεν δὲ ἀναστὰς ἀπῆλθεν εἰς τὰ ὅρια Τύρου [ καὶ Σιδῶνος ] . Καὶ εἰσελθὼν εἰς οἰκίαν οὐδένα ἤθελεν γνῶναι , καὶ οὐκ ἠδυνάσθη λαθεῖν · | And rising up from there, he went away into the region of Tyre [and Sidon]. And entering into a house, he wanted no one to know it, and he could not escape notice;",
+    "7.31: Καὶ πάλιν ἐξελθὼν ἐκ τῶν ὁρίων Τύρου ἦλθεν διὰ Σιδῶνος εἰς τὴν θάλασσαν τῆς Γαλιλαίας ἀνὰ μέσον τῶν ὁρίων Δεκαπόλεως . | And again, going out from the region of Tyre, he came through Sidon to the Sea of Galilee, through the midst of the region of the Decapolis."
+   ],
+   "names": [
+    {
+     "lemma": "τύρος",
+     "forms": [
+      "Τύρος",
+      "Τύρον",
+      "Τύρου"
+     ],
+     "at": "3 of 3 verses",
+     "score": "1"
+    },
+    {
+     "lemma": "σιδών",
+     "forms": [
+      "Σιδών",
+      "Σιδῶνα",
+      "Σιδῶνος"
+     ],
+     "at": "3 of 3 verses",
+     "score": "0.5"
+    },
+    {
+     "lemma": "ἱεροσόλυμα",
+     "forms": [
+      "Ἱεροσόλυμα",
+      "Ἰεροσολύμων"
+     ],
+     "at": "1 of 3 verses",
+     "score": "0.32"
+    },
+    {
+     "lemma": "ἰουδαία",
+     "forms": [
+      "Ἰουδαία",
+      "Ἰουδαίας",
+      "Ἰουδαίᾳ"
+     ],
+     "at": "1 of 3 verses",
+     "score": "0.27"
+    },
+    {
+     "lemma": "ἰδουμαία",
+     "forms": [
+      "Ἰδουμαία",
+      "Ἰδουμαίας"
+     ],
+     "at": "1 of 3 verses",
+     "score": "0.26"
+    }
+   ]
+  }
+ ],
+ "decisions": [
+  {
+   "item": "o1",
+   "place": "Arimathea (settlement; openbible:af3d9fc)",
+   "lemma": "ἁριμαθαία",
+   "greek": "Ἁριμαθαία",
+   "confidence": "certain",
+   "note": "Joseph is said to be ἀπὸ Ἁριμαθαίας, the place name itself."
+  },
+  {
+   "item": "o2",
+   "place": "Bethany (settlement; openbible:a4f35bc)",
+   "lemma": "βηθανία",
+   "greek": "Βηθανία",
+   "confidence": "certain",
+   "note": "Βηθανία is the settlement name used repeatedly."
+  },
+  {
+   "item": "o3",
+   "place": "Bethphage (settlement; openbible:abff59d)",
+   "lemma": "βηθφαγή",
+   "greek": "Βηθφαγή",
+   "confidence": "certain",
+   "note": "Βηθφαγή is named alongside Bethany near Jerusalem."
+  },
+  {
+   "item": "o4",
+   "place": "Bethsaida (settlement; openbible:a9fc13a)",
+   "lemma": "βηθσαιδά",
+   "greek": "Βηθσαιδά",
+   "confidence": "certain",
+   "note": "Βηθσαιδά is explicitly the destination town."
+  },
+  {
+   "item": "o5",
+   "place": "Caesarea Philippi (settlement; openbible:ab7bf48)",
+   "lemma": "καισάρεια",
+   "greek": "Καισάρεια τοῦ Φιλίππου",
+   "confidence": "certain",
+   "note": "The villages of Καισαρία τοῦ Φιλίππου name this town, distinguishing it from the coastal Caesarea."
+  },
+  {
+   "item": "o6",
+   "place": "Capernaum (settlement; openbible:af2161c)",
+   "lemma": "καφαρναούμ",
+   "greek": "Καφαρναούμ",
+   "confidence": "certain",
+   "note": "Καφαρναούμ is the settlement repeatedly entered."
+  },
+  {
+   "item": "o7",
+   "place": null,
+   "lemma": null,
+   "greek": null,
+   "confidence": "certain",
+   "note": "Only Κυρηναῖος occurs, an ethnic adjective describing Simon, not the place name Cyrene itself."
+  },
+  {
+   "item": "o8",
+   "place": "Dalmanutha (settlement; openbible:ae8d09d)",
+   "lemma": "δαλμανουθά",
+   "greek": "Δαλμανουθά",
+   "confidence": "certain",
+   "note": "Δαλμανουθά names the district reached by boat."
+  },
+  {
+   "item": "o9",
+   "place": "Decapolis (region; openbible:ae733a2)",
+   "lemma": "δεκάπολις",
+   "greek": "Δεκάπολις",
+   "confidence": "certain",
+   "note": "Δεκάπολις is directly named as the region."
+  },
+  {
+   "item": "o10",
+   "place": "Galilee (region; openbible:a9cf1e8)",
+   "lemma": "γαλιλαία",
+   "greek": "Γαλιλαία",
+   "confidence": "certain",
+   "note": "Γαλιλαία is the region name used throughout."
+  },
+  {
+   "item": "o11",
+   "place": "Gennesaret (region; openbible:a7de69e)",
+   "lemma": "γεννησαρέτ",
+   "greek": "Γεννησαρέτ",
+   "confidence": "certain",
+   "note": "Γεννησαρέτ names the land they reach by boat."
+  },
+  {
+   "item": "o12",
+   "place": null,
+   "lemma": null,
+   "greek": null,
+   "confidence": "probable",
+   "note": "Only the ethnic plural Γερασηνῶν ('the Gerasenes', a people) occurs; the place name Gerasa itself is not used."
+  },
+  {
+   "item": "o13",
+   "place": "Gethsemane (garden; openbible:a42418f)",
+   "lemma": "γεθσημανεί",
+   "greek": "Γεθσημανεί",
+   "confidence": "certain",
+   "note": "The place is named Γεθσημανεί in the text."
+  },
+  {
+   "item": "o14",
+   "place": "Golgotha (hill; openbible:a631d35)",
+   "lemma": "γολγοθά",
+   "greek": "Γολγοθά",
+   "confidence": "certain",
+   "note": "Γολγοθά is explicitly named as the place of crucifixion."
+  },
+  {
+   "item": "o15",
+   "place": null,
+   "lemma": null,
+   "greek": null,
+   "confidence": "certain",
+   "note": "No candidate name refers to Gomorrah; the verse only has a generic reference to 'any place'."
+  },
+  {
+   "item": "o16",
+   "place": "Idumea (region; openbible:a2517a0)",
+   "lemma": "ἰδουμαία",
+   "greek": "Ἰδουμαία",
+   "confidence": "certain",
+   "note": "Ἰδουμαία is the region name directly listed among the regions."
+  },
+  {
+   "item": "o17",
+   "place": "Jericho (settlement; openbible:aaf03fa)",
+   "lemma": "ἰερειχώ",
+   "greek": "Ἰερειχώ",
+   "confidence": "certain",
+   "note": "Ἰερειχώ is the town entered and left."
+  },
+  {
+   "item": "o18",
+   "place": "Jerusalem (settlement; openbible:a15257a)",
+   "lemma": "ἱεροσόλυμα",
+   "greek": "Ἱεροσόλυμα",
+   "confidence": "certain",
+   "note": "Ἱεροσόλυμα is the city name used throughout, distinct from the people-term Ἰεροσολυμεῖται."
+  },
+  {
+   "item": "o19",
+   "place": "Jordan (river; openbible:ae686c9)",
+   "lemma": "ἰορδάνης",
+   "greek": "Ἰορδάνης",
+   "confidence": "certain",
+   "note": "Ἰορδάνης is the river name used for baptism and travel."
+  },
+  {
+   "item": "o20",
+   "place": "Judea (region; openbible:a149f13)",
+   "lemma": "ἰουδαία",
+   "greek": "Ἰουδαία",
+   "confidence": "certain",
+   "note": "Ἰουδαία is the region name, distinct from the ethnic term Ἰουδαῖοι."
+  },
+  {
+   "item": "o21",
+   "place": "Mount of Olives (hill; openbible:ac2c4c5)",
+   "lemma": "ὄρος",
+   "greek": "Ὄρος τῶν Ἐλαιῶν",
+   "confidence": "certain",
+   "note": "The phrase Ὄρος τῶν Ἐλαιῶν names this hill near Jerusalem."
+  },
+  {
+   "item": "o22",
+   "place": "Nazareth (settlement; openbible:af5884f)",
+   "lemma": "ναζαρέτ",
+   "greek": "Ναζαρέτ",
+   "confidence": "certain",
+   "note": "Ναζαρέτ is the actual place name; Ναζαρηνός is only the adjectival/demonym form describing Jesus."
+  },
+  {
+   "item": "o23",
+   "place": null,
+   "lemma": null,
+   "greek": null,
+   "confidence": "certain",
+   "note": "Συροφοινίκισσα and Ἑλληνίς describe the woman's ethnicity, not the region Phoenicia itself."
+  },
+  {
+   "item": "o24",
+   "place": "Sea of Galilee (body of water; openbible:a562fcc)",
+   "lemma": "γαλιλαία",
+   "greek": "θάλασσα τῆς Γαλιλαίας",
+   "confidence": "certain",
+   "note": "The phrase θάλασσα τῆς Γαλιλαίας directly names this body of water."
+  },
+  {
+   "item": "o25",
+   "place": "Sidon (settlement; openbible:a98e4d7)",
+   "lemma": "σιδών",
+   "greek": "Σιδών",
+   "confidence": "certain",
+   "note": "Σιδών is the town named alongside Tyre."
+  },
+  {
+   "item": "o26",
+   "place": null,
+   "lemma": null,
+   "greek": null,
+   "confidence": "certain",
+   "note": "No candidate name refers to Sodom; the verse only has a generic reference to 'any place'."
+  },
+  {
+   "item": "o27",
+   "place": "Tyre (settlement; openbible:a160272)",
+   "lemma": "τύρος",
+   "greek": "Τύρος",
+   "confidence": "certain",
+   "note": "Τύρος is the city named in the region borders."
+  }
+ ]
+}

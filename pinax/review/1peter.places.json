@@ -1,0 +1,396 @@
+{
+ "work": "1peter",
+ "source": "openbible",
+ "decided_by": "claude-sonnet-5",
+ "note": "Candidates are pinax-import's; each decision names the place (or null), the Greek the text uses, and why. Edit a decision to correct it; a rerun with the same candidates keeps it.",
+ "items": [
+  {
+   "item": "o1",
+   "place": "Asia (region; openbible:a197f19)",
+   "verses": "1",
+   "examples": [
+    "1.1: ΠΕΤΡΟΣ ἀπόστολος Ἰησοῦ Χριστοῦ ἐκλεκτοῖς παρεπιδήμοις διασπορᾶς Πόντου , Γαλατίας , Καππαδοκίας , Ἀσίας , καὶ Βιθυνίας , | Peter, an apostle of Jesus Christ, to the elect sojourners of the dispersion of Pontus, Galatia, Cappadocia, Asia, and Bithynia,"
+   ],
+   "names": [
+    {
+     "lemma": "ἀσία",
+     "forms": [
+      "Ἀσία",
+      "Ἀσίας"
+     ],
+     "at": "1 of 1 verses",
+     "score": "1"
+    },
+    {
+     "lemma": "καππαδοκία",
+     "forms": [
+      "Καππαδοκία",
+      "Καππαδοκίας"
+     ],
+     "at": "1 of 1 verses",
+     "score": "0.59"
+    },
+    {
+     "lemma": "ἰησοῦς",
+     "forms": [
+      "Ἰησοῦς",
+      "Ἰησοῦ"
+     ],
+     "at": "1 of 1 verses",
+     "score": "0.5"
+    },
+    {
+     "lemma": "χριστός",
+     "forms": [
+      "Χριστὸς",
+      "Χριστοῦ"
+     ],
+     "at": "1 of 1 verses",
+     "score": "0.5"
+    },
+    {
+     "lemma": "πόντος",
+     "forms": [
+      "Πόντος",
+      "Πόντου"
+     ],
+     "at": "1 of 1 verses",
+     "score": "0.5"
+    }
+   ]
+  },
+  {
+   "item": "o2",
+   "place": "Babylon (settlement, special; openbible:ae5ede9)",
+   "verses": "1",
+   "examples": [
+    "5.13: Ἀσπάζεται ὑμᾶς ἡ ἐν Βαβυλῶνι συνεκλεκτὴ καὶ Μάρκος ὁ υἱός μου . | She who is in Babylon, chosen together with you, greets you, and so does Mark my son."
+   ],
+   "names": [
+    {
+     "lemma": "βαβυλών",
+     "forms": [
+      "Βαβυλών",
+      "Βαβυλῶνι"
+     ],
+     "at": "1 of 1 verses",
+     "score": "1"
+    },
+    {
+     "lemma": "μάρκος",
+     "forms": [
+      "Μάρκος"
+     ],
+     "at": "1 of 1 verses",
+     "score": "0.5"
+    }
+   ]
+  },
+  {
+   "item": "o3",
+   "place": "Bithynia (region; openbible:a5c0cb0)",
+   "verses": "1",
+   "examples": [
+    "1.1: ΠΕΤΡΟΣ ἀπόστολος Ἰησοῦ Χριστοῦ ἐκλεκτοῖς παρεπιδήμοις διασπορᾶς Πόντου , Γαλατίας , Καππαδοκίας , Ἀσίας , καὶ Βιθυνίας , | Peter, an apostle of Jesus Christ, to the elect sojourners of the dispersion of Pontus, Galatia, Cappadocia, Asia, and Bithynia,"
+   ],
+   "names": [
+    {
+     "lemma": "βιθυνίη",
+     "forms": [
+      "Βιθυνίη",
+      "Βιθυνίας"
+     ],
+     "at": "1 of 1 verses",
+     "score": "0.92"
+    },
+    {
+     "lemma": "ἀσία",
+     "forms": [
+      "Ἀσία",
+      "Ἀσίας"
+     ],
+     "at": "1 of 1 verses",
+     "score": "0.61"
+    },
+    {
+     "lemma": "καππαδοκία",
+     "forms": [
+      "Καππαδοκία",
+      "Καππαδοκίας"
+     ],
+     "at": "1 of 1 verses",
+     "score": "0.57"
+    },
+    {
+     "lemma": "ἰησοῦς",
+     "forms": [
+      "Ἰησοῦς",
+      "Ἰησοῦ"
+     ],
+     "at": "1 of 1 verses",
+     "score": "0.5"
+    },
+    {
+     "lemma": "χριστός",
+     "forms": [
+      "Χριστὸς",
+      "Χριστοῦ"
+     ],
+     "at": "1 of 1 verses",
+     "score": "0.5"
+    }
+   ]
+  },
+  {
+   "item": "o4",
+   "place": "Cappadocia (region; openbible:a33fbde)",
+   "verses": "1",
+   "examples": [
+    "1.1: ΠΕΤΡΟΣ ἀπόστολος Ἰησοῦ Χριστοῦ ἐκλεκτοῖς παρεπιδήμοις διασπορᾶς Πόντου , Γαλατίας , Καππαδοκίας , Ἀσίας , καὶ Βιθυνίας , | Peter, an apostle of Jesus Christ, to the elect sojourners of the dispersion of Pontus, Galatia, Cappadocia, Asia, and Bithynia,"
+   ],
+   "names": [
+    {
+     "lemma": "καππαδοκία",
+     "forms": [
+      "Καππαδοκία",
+      "Καππαδοκίας"
+     ],
+     "at": "1 of 1 verses",
+     "score": "1"
+    },
+    {
+     "lemma": "ἀσία",
+     "forms": [
+      "Ἀσία",
+      "Ἀσίας"
+     ],
+     "at": "1 of 1 verses",
+     "score": "0.59"
+    },
+    {
+     "lemma": "ἰησοῦς",
+     "forms": [
+      "Ἰησοῦς",
+      "Ἰησοῦ"
+     ],
+     "at": "1 of 1 verses",
+     "score": "0.5"
+    },
+    {
+     "lemma": "χριστός",
+     "forms": [
+      "Χριστὸς",
+      "Χριστοῦ"
+     ],
+     "at": "1 of 1 verses",
+     "score": "0.5"
+    },
+    {
+     "lemma": "πόντος",
+     "forms": [
+      "Πόντος",
+      "Πόντου"
+     ],
+     "at": "1 of 1 verses",
+     "score": "0.5"
+    }
+   ]
+  },
+  {
+   "item": "o5",
+   "place": "Galatia (region; openbible:a0f440a)",
+   "verses": "1",
+   "examples": [
+    "1.1: ΠΕΤΡΟΣ ἀπόστολος Ἰησοῦ Χριστοῦ ἐκλεκτοῖς παρεπιδήμοις διασπορᾶς Πόντου , Γαλατίας , Καππαδοκίας , Ἀσίας , καὶ Βιθυνίας , | Peter, an apostle of Jesus Christ, to the elect sojourners of the dispersion of Pontus, Galatia, Cappadocia, Asia, and Bithynia,"
+   ],
+   "names": [
+    {
+     "lemma": "γαλατίη",
+     "forms": [
+      "Γαλατίη",
+      "Γαλατίας"
+     ],
+     "at": "1 of 1 verses",
+     "score": "0.92"
+    },
+    {
+     "lemma": "ἀσία",
+     "forms": [
+      "Ἀσία",
+      "Ἀσίας"
+     ],
+     "at": "1 of 1 verses",
+     "score": "0.61"
+    },
+    {
+     "lemma": "καππαδοκία",
+     "forms": [
+      "Καππαδοκία",
+      "Καππαδοκίας"
+     ],
+     "at": "1 of 1 verses",
+     "score": "0.57"
+    },
+    {
+     "lemma": "ἰησοῦς",
+     "forms": [
+      "Ἰησοῦς",
+      "Ἰησοῦ"
+     ],
+     "at": "1 of 1 verses",
+     "score": "0.5"
+    },
+    {
+     "lemma": "χριστός",
+     "forms": [
+      "Χριστὸς",
+      "Χριστοῦ"
+     ],
+     "at": "1 of 1 verses",
+     "score": "0.5"
+    }
+   ]
+  },
+  {
+   "item": "o6",
+   "place": "Pontus (region; openbible:a83a43e)",
+   "verses": "1",
+   "examples": [
+    "1.1: ΠΕΤΡΟΣ ἀπόστολος Ἰησοῦ Χριστοῦ ἐκλεκτοῖς παρεπιδήμοις διασπορᾶς Πόντου , Γαλατίας , Καππαδοκίας , Ἀσίας , καὶ Βιθυνίας , | Peter, an apostle of Jesus Christ, to the elect sojourners of the dispersion of Pontus, Galatia, Cappadocia, Asia, and Bithynia,"
+   ],
+   "names": [
+    {
+     "lemma": "πόντος",
+     "forms": [
+      "Πόντος",
+      "Πόντου"
+     ],
+     "at": "1 of 1 verses",
+     "score": "1"
+    },
+    {
+     "lemma": "χριστός",
+     "forms": [
+      "Χριστὸς",
+      "Χριστοῦ"
+     ],
+     "at": "1 of 1 verses",
+     "score": "0.68"
+    },
+    {
+     "lemma": "ἰησοῦς",
+     "forms": [
+      "Ἰησοῦς",
+      "Ἰησοῦ"
+     ],
+     "at": "1 of 1 verses",
+     "score": "0.61"
+    },
+    {
+     "lemma": "γαλατίη",
+     "forms": [
+      "Γαλατίη",
+      "Γαλατίας"
+     ],
+     "at": "1 of 1 verses",
+     "score": "0.5"
+    },
+    {
+     "lemma": "καππαδοκία",
+     "forms": [
+      "Καππαδοκία",
+      "Καππαδοκίας"
+     ],
+     "at": "1 of 1 verses",
+     "score": "0.5"
+    }
+   ]
+  },
+  {
+   "item": "o7",
+   "place": "Zion (settlement; openbible:af20c46)",
+   "verses": "1",
+   "examples": [
+    "2.6: διότι περιέχει ἐν γραφῇ Ἰδοὺ τίθημι ἐν Σιὼν λίθον ἐκλεκτὸν ἀκρογωνι αῖον ἔντιμον , καὶ ὁ πιστεύων ἐπʼ αὐτῷ οὐ μὴ καταισχυνθῇ . | For it is contained in scripture: 'Behold, I lay in Zion a chosen, precious cornerstone, and the one who believes in Him will by no means be put to shame.'"
+   ],
+   "names": [
+    {
+     "lemma": "σιών",
+     "forms": [
+      "Σιών",
+      "Σιὼν"
+     ],
+     "at": "1 of 1 verses",
+     "score": "1"
+    },
+    {
+     "lemma": "ἰδού",
+     "forms": [
+      "Ἰδού",
+      "Ἰδοὺ"
+     ],
+     "at": "1 of 1 verses",
+     "score": "0.5"
+    }
+   ]
+  }
+ ],
+ "decisions": [
+  {
+   "item": "o1",
+   "place": "Asia (region; openbible:a197f19)",
+   "lemma": "ἀσία",
+   "greek": "Ἀσία",
+   "confidence": "certain",
+   "note": "Ἀσίας directly names the region Asia in the list."
+  },
+  {
+   "item": "o2",
+   "place": "Babylon (settlement, special; openbible:ae5ede9)",
+   "lemma": "βαβυλών",
+   "greek": "Βαβυλών",
+   "confidence": "certain",
+   "note": "Βαβυλῶνι names Babylon where the greeting is sent from."
+  },
+  {
+   "item": "o3",
+   "place": "Bithynia (region; openbible:a5c0cb0)",
+   "lemma": "βιθυνίη",
+   "greek": "Βιθυνία",
+   "confidence": "certain",
+   "note": "Βιθυνίας names Bithynia in the list of regions."
+  },
+  {
+   "item": "o4",
+   "place": "Cappadocia (region; openbible:a33fbde)",
+   "lemma": "καππαδοκία",
+   "greek": "Καππαδοκία",
+   "confidence": "certain",
+   "note": "Καππαδοκίας names Cappadocia in the list."
+  },
+  {
+   "item": "o5",
+   "place": "Galatia (region; openbible:a0f440a)",
+   "lemma": "γαλατίη",
+   "greek": "Γαλατία",
+   "confidence": "certain",
+   "note": "Γαλατίας names Galatia in the list."
+  },
+  {
+   "item": "o6",
+   "place": "Pontus (region; openbible:a83a43e)",
+   "lemma": "πόντος",
+   "greek": "Πόντος",
+   "confidence": "certain",
+   "note": "Πόντου names Pontus in the list of regions."
+  },
+  {
+   "item": "o7",
+   "place": "Zion (settlement; openbible:af20c46)",
+   "lemma": "σιών",
+   "greek": "Σιών",
+   "confidence": "certain",
+   "note": "Σιών is the scriptural place name Zion."
+  }
+ ]
+}

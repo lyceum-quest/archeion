@@ -1,0 +1,212 @@
+{
+ "work": "meditations",
+ "source": "pleiades",
+ "decided_by": "claude-sonnet-5",
+ "note": "Candidates are pinax-import's; each decision names the place (or null), the Greek the text uses, and why. Edit a decision to correct it; a rerun with the same candidates keeps it.",
+ "items": [
+  {
+   "item": "p1",
+   "name": "ἀλέξανδρος",
+   "forms": [
+    "Ἀλέξανδρος",
+    "Ἀλεξάνδρου"
+   ],
+   "passages": "2",
+   "examples": [
+    "1.10.1: Παρὰ Ἀλεξάνδρου τοῦ γραμματικοῦ τὸ ἀνεπίπληκτον καὶ τὸ μὴ ὀνειδιστικῶς ἐπιλαμβάνεσθαι τῶν βάρβαρον ἢ σόλοικόν τι ἢ ἀπηχὲς προενεγκαμένων , ἀλλʼ ἐπιδεξίως αὐτὸ μόνον ἐκεῖνο ὃ ἔδει εἰρῆσθαι προφέρεσθαι ἐν τρόπῳ ἀποκρίσεως ἢ συνεπιμαρτυρήσεως ἢ συνδιαλήψεως περὶ αὐτοῦ τοῦ πράγματος , οὐχὶ περὶ τοῦ ῥήματος , ἢ διʼ ἑτέρας τινὸς τοιαύτης ἐμμελοῦς παρυπομνήσεως . | From Alexander the grammarian: to avoid faultfinding, and not to rebuke abusively those who had uttered some barbarism, solecism, or ill-sounding phrase, but skillfully to bring forward, in the manner of an answer, a corroborating testimony, or a joint consideration of the very matter itself, not of the word, only that particular expression which ought to have been used, or through some other such tactful indirect reminder.",
+    "1.12.1: Παρὰ Ἀλεξάνδρου τοῦ Πλατωνικοῦ τὸ μὴ πολλάκις μη δὲ χωρὶς ἀνάγκης λέγειν πρός τινα ἢ ἐν ἐπιστολῇ γράφειν ὅτι ἄσχολός εἰμι , μη δὲ διὰ τούτου τοῦ τρόπου συνεχῶς παραιτεῖσθαι τὰ κατὰ τὰς πρὸς τοὺς συμβιοῦντας σχέσεις καθήκοντα , προβαλλόμενον τὰ περιεστῶτα πράγματα . | From Alexander the Platonist: not to say often or without necessity to someone, or to write in a letter, that I am too busy, and not to use this way of continually excusing myself from the duties owed by my relations toward those I live with, by pleading the pressing business that surrounds me."
+   ],
+   "candidates": [
+    {
+     "place": "pleiades:658372",
+     "title": "Alexandros, Mon.",
+     "type": "basilica",
+     "at": "36.21276, 38.1284",
+     "description": "Monastery founded by  Alexander the Acoemete in 782 CE on the left bank of the Euphrates, near the modern village of Halawa."
+    }
+   ]
+  },
+  {
+   "item": "p2",
+   "name": "σεουήρου",
+   "forms": [
+    "Σεουήρου"
+   ],
+   "passages": "1",
+   "examples": [
+    "1.14.1: Παρὰ τοῦ ἀδελφοῦ μου Σεουήρου τὸ φιλοίκειον καὶ φιλάληθες καὶ φιλοδίκαιον · καὶ τὸ διʼ αὐτοῦ γνῶναι Θρασέαν , Ἑλβίδιον , Κάτωνα , Δίωνα , Βροῦτον , καὶ φαντασίαν λαβεῖν πολιτείας ἰσονόμου , κατʼ ἰσότητα καὶ ἰσηγορίαν διοικουμένης , καὶ βασιλείας τιμώσης πάντων μάλιστα τὴν ἐλευθερίαν τῶν ἀρχομένων · | From my brother Severus: love of family, love of truth, and love of justice; and through him I learned to come to know Thrasea, Helvidius, Cato, Dio, and Brutus, and to form a conception of a constitution based on equality, administered according to equality and equal freedom of speech, and of a kingship valuing above all else the freedom of the governed."
+   ],
+   "candidates": [
+    {
+     "place": "pleiades:737040",
+     "title": "Se(o)uerou",
+     "type": "settlement",
+     "at": "28.61315, 30.67606",
+     "description": "An ancient place, cited: BAtlas 75 D3 Se(o)uerou"
+    }
+   ]
+  },
+  {
+   "item": "p3",
+   "name": "δίων",
+   "forms": [
+    "Δίων",
+    "Δίωνα"
+   ],
+   "passages": "1",
+   "examples": [
+    "1.14.1: Παρὰ τοῦ ἀδελφοῦ μου Σεουήρου τὸ φιλοίκειον καὶ φιλάληθες καὶ φιλοδίκαιον · καὶ τὸ διʼ αὐτοῦ γνῶναι Θρασέαν , Ἑλβίδιον , Κάτωνα , Δίωνα , Βροῦτον , καὶ φαντασίαν λαβεῖν πολιτείας ἰσονόμου , κατʼ ἰσότητα καὶ ἰσηγορίαν διοικουμένης , καὶ βασιλείας τιμώσης πάντων μάλιστα τὴν ἐλευθερίαν τῶν ἀρχομένων · | From my brother Severus: love of family, love of truth, and love of justice; and through him I learned to come to know Thrasea, Helvidius, Cato, Dio, and Brutus, and to form a conception of a constitution based on equality, administered according to equality and equal freedom of speech, and of a kingship valuing above all else the freedom of the governed."
+   ],
+   "candidates": [
+    {
+     "place": "pleiades:491572",
+     "title": "Dion",
+     "type": "settlement",
+     "at": "40.17638, 22.49143",
+     "description": "Dion was a settlement of Pieria located on the border between Macedonia and Thessaly. It was held, traditionally, as the place of Orpheus' death and burial. In the Roman Imperial period, it became a Roman colonia. The adjacent modern village, now known as Dion, is sometimes also referenced by its earlier modern name Malathria."
+    },
+    {
+     "place": "pleiades:501400",
+     "title": "Dion",
+     "type": "settlement",
+     "at": "40.35594, 24.16378",
+     "description": "An ancient settlement, located on the Athos/Akte peninsula."
+    },
+    {
+     "place": "pleiades:540734",
+     "title": "Dion?",
+     "type": "settlement",
+     "at": "38.84958, 22.85055",
+     "description": "An ancient place, cited: BAtlas 55 D3 Dion?"
+    },
+    {
+     "place": "pleiades:543684",
+     "title": "Dion/Orchomenos",
+     "type": "settlement",
+     "at": "39.25, 22.25",
+     "description": "An ancient settlement, attested by literary or documentary sources, whose precise location cannot be determined today"
+    },
+    {
+     "place": "pleiades:177489",
+     "title": "Castrum Divionense",
+     "type": "settlement",
+     "at": "47.32718, 5.04407",
+     "description": "An ancient place, cited: BAtlas 18 C2 Castrum Divionense"
+    }
+   ]
+  },
+  {
+   "item": "p4",
+   "name": "βροῦτος",
+   "forms": [
+    "Βροῦτος",
+    "Βροῦτον"
+   ],
+   "passages": "1",
+   "examples": [
+    "1.14.1: Παρὰ τοῦ ἀδελφοῦ μου Σεουήρου τὸ φιλοίκειον καὶ φιλάληθες καὶ φιλοδίκαιον · καὶ τὸ διʼ αὐτοῦ γνῶναι Θρασέαν , Ἑλβίδιον , Κάτωνα , Δίωνα , Βροῦτον , καὶ φαντασίαν λαβεῖν πολιτείας ἰσονόμου , κατʼ ἰσότητα καὶ ἰσηγορίαν διοικουμένης , καὶ βασιλείας τιμώσης πάντων μάλιστα τὴν ἐλευθερίαν τῶν ἀρχομένων · | From my brother Severus: love of family, love of truth, and love of justice; and through him I learned to come to know Thrasea, Helvidius, Cato, Dio, and Brutus, and to form a conception of a constitution based on equality, administered according to equality and equal freedom of speech, and of a kingship valuing above all else the freedom of the governed."
+   ],
+   "candidates": [
+    {
+     "place": "pleiades:668215",
+     "title": "Bruttus",
+     "type": "station",
+     "at": "34.51619, 35.98053",
+     "description": "An ancient place, cited: BAtlas 68 A4 Bruttus"
+    }
+   ]
+  },
+  {
+   "item": "p5",
+   "name": "λωρίῳ",
+   "forms": [
+    "Λωρίῳ",
+    "Λωρίου"
+   ],
+   "passages": "1",
+   "examples": [
+    "1.16.8: οὐκ ἀωρὶ λούστης , οὐχὶ φιλοικοδόμος , οὐ περὶ τὰς ἐδωδὰς ἐπινοητής , οὐ περὶ ἐσθήτων ὑφὰς καὶ χρόας , οὐ περὶ σωμάτων ὥρας . ἡ ἀπὸ Λωρίου στολὴ ἀνάγουσα ἀπὸ τῆς κάτω ἐπαύλεως · χιτὼν ἐν Λανουβίῳ τὰ πολλά · τῷ φελώνῃ ἐν Τούσκλοις παραιτουμένῳ ὡς ἐχρήσατο καὶ πᾶς ὁ τοιοῦτος τρόπος . | Not to bathe at unseasonable hours; not to be fond of building; not to be inventive about food, or about the weave and color of clothing, or about the beauty of slaves' bodies. I learned about the robe from Lorium that leads up from the lower villa; to wear a simple tunic at Lanuvium for the most part; and how he treated the man who begged off returning his cloak at Tusculum, and every such manner of behavior likewise."
+   ],
+   "candidates": [
+    {
+     "place": "pleiades:422963",
+     "title": "Lorium",
+     "type": "station",
+     "at": "41.9021, 12.28476",
+     "description": "An ancient town on the Via Aurelia."
+    }
+   ]
+  },
+  {
+   "item": "p6",
+   "name": "καίητη",
+   "forms": [
+    "Καίητη",
+    "Καιήτῃ"
+   ],
+   "passages": "1",
+   "examples": [
+    "1.17.9: τὸ διʼ ὀνειράτων βοηθήματα δοθῆναι ἄλλα τε καὶ ὡς μὴ πτύειν αἷμα καὶ μὴ ἰλιγγιᾶν , καὶ τούτου ἐν Καιήτῃ ὥσπερ χρήσῃ · τὸ ὅπως ἐπεθύμησα φιλοσοφίας , μὴ ἐμπεσεῖν εἴς τινα σοφιστὴν μη δὲ ἀποκαθίσαι ἐπὶ τὸ συγγράφειν ἢ συλλογισμοὺς ἀναλύειν ἢ περὶ τὰ μετεωρολογικὰ καταγίνεσθαι . πάντα γὰρ ταῦτα ʽθεῶν βοηθῶν καὶ τύχης δεῖται . ʼ Τὰ ἐν Κουάδοις πρὸς τῷ Γρανούᾳ . | That through dreams remedies were given, among others, both against spitting blood and against dizziness, and also, at Caieta, an oracle telling how you would be treated, just as you were treated. That when I conceived a desire for philosophy, I did not fall into the hands of some sophist, nor waste my time writing treatises, working out syllogisms, or occupying myself with speculations about the heavens. For all these things require the gods' help and fortune's favor as well. Written among the Quadi, on the river Granua."
+   ],
+   "candidates": [
+    {
+     "place": "pleiades:432734",
+     "title": "Caieta",
+     "type": "settlement",
+     "at": "41.21407, 13.57098",
+     "description": "Caieta was a town of ancient Latium located on the Tyrrhenian Sea coast between Tarracina and Formiae."
+    }
+   ]
+  }
+ ],
+ "decisions": [
+  {
+   "item": "p1",
+   "place": null,
+   "lemma": null,
+   "greek": "Ἀλέξανδρος",
+   "confidence": "certain",
+   "note": "Refers to persons (Alexander the grammarian, Alexander the Platonist), not the monastery place."
+  },
+  {
+   "item": "p2",
+   "place": null,
+   "lemma": null,
+   "greek": "Σεουῆρος",
+   "confidence": "certain",
+   "note": "Refers to the author's brother Severus, a person, not the settlement."
+  },
+  {
+   "item": "p3",
+   "place": null,
+   "lemma": null,
+   "greek": "Δίων",
+   "confidence": "certain",
+   "note": "Refers to the philosopher Dio, a person, not any of the candidate places."
+  },
+  {
+   "item": "p4",
+   "place": null,
+   "lemma": null,
+   "greek": "Βροῦτος",
+   "confidence": "certain",
+   "note": "Refers to Brutus, a person, not the station Bruttus."
+  },
+  {
+   "item": "p5",
+   "place": "pleiades:422963",
+   "lemma": null,
+   "greek": "Λώριον",
+   "confidence": "certain",
+   "note": "The robe 'from Lorium' refers to the villa/town of Lorium near Rome."
+  },
+  {
+   "item": "p6",
+   "place": "pleiades:432734",
+   "lemma": null,
+   "greek": "Καιήτη",
+   "confidence": "certain",
+   "note": "Caieta on the Tyrrhenian coast matches the place where the oracle/dream occurred."
+  }
+ ]
+}

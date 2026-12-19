@@ -1,0 +1,144 @@
+{
+  "archeion": "martpolycarp",
+  "places": {
+    "source": "pleiades"
+  },
+  "wikidata": "Q1909841",
+  "greek": "Μαρτύριον τοῦ ἁγίου Πολυκάρπου",
+  "description": "A letter from the church of Smyrna to the church of Philomelium telling how their aged bishop Polycarp was arrested, refused to swear by Caesar in the stadium and was burned and stabbed, the earliest Christian martyr account outside the New Testament.",
+  "composed": {
+    "from": 155,
+    "to": 250,
+    "label": "soon after c. 155–160 CE; some scholars c. 200 or later",
+    "confidence": "probable",
+    "source": "wikipedia-en",
+    "url": "https://en.wikipedia.org/wiki/Martyrdom_of_Polycarp",
+    "note": "The letter looks forward to the first yearly feast of the martyrdom (18.3), so it presents itself as written within a year of it, usually dated 155–156 or the early 160s; Candida Moss has argued for c. 200 or later. Wikidata has no inception date."
+  },
+  "composed_at": {
+    "place": "pleiades:550893",
+    "confidence": "probable",
+    "note": "The letter is sent in the name of the church that lives at Smyrna, where Polycarp was bishop and died.",
+    "source": "wikipedia-en",
+    "url": "https://en.wikipedia.org/wiki/Martyrdom_of_Polycarp"
+  },
+  "timeline": [
+    {
+      "wikidata": "Q192371",
+      "kind": "person",
+      "note": "Polycarp, bishop of Smyrna, said to have known John the Apostle; before the proconsul he says he has served Christ for eighty-six years (9.3)."
+    },
+    {
+      "wikidata": "Q1429",
+      "kind": "person",
+      "note": "Antoninus Pius was emperor in 155–156, the date the appendix gives for the martyrdom, when Polycarp was told to swear by Caesar's fortune (9.2)."
+    },
+    {
+      "id": "pinax:martyrdom-of-polycarp",
+      "kind": "event",
+      "label": "Polycarp is burned in the stadium at Smyrna",
+      "when": {
+        "from": 155,
+        "to": 156,
+        "label": "23 February 155 or 156"
+      },
+      "source": "wikipedia-en",
+      "url": "https://en.wikipedia.org/wiki/Polycarp",
+      "note": "The appendix (21.1) dates the death to a great Sabbath, seven days before the Kalends of March, under the proconsul Statius Quadratus, which points to 155 or 156."
+    },
+    {
+      "wikidata": "Q182123",
+      "kind": "person",
+      "note": "Irenaeus heard Polycarp preach as a young man, and the closing notes trace the copies of the letter back to his writings (22.2)."
+    },
+    {
+      "wikidata": "Q1430",
+      "kind": "person",
+      "note": "Eusebius placed Polycarp's death under Marcus Aurelius, around 166–167, a later date some scholars still prefer."
+    },
+    {
+      "wikidata": "Q142999",
+      "kind": "person",
+      "note": "Eusebius quotes and summarises most of the letter in his Ecclesiastical History (4.15), stopping at 19.1; his text is a witness older than any surviving manuscript."
+    }
+  ],
+  "art": [
+    {
+      "museum": "aic",
+      "object": "10030",
+      "caption": "A silver denarius of Antoninus Pius struck in 157–158, the emperor by whose fortune the proconsul ordered Polycarp to swear (9.2–10.1)."
+    },
+    {
+      "museum": "aic",
+      "object": "142880",
+      "caption": "A bronze coin of Smyrna showing the Amazon Smyrna, the city's legendary founder, struck a few decades after Polycarp died there."
+    },
+    {
+      "museum": "met",
+      "object": "463713",
+      "caption": "A late Roman gold-glass bowl base whose miracle scenes include the three young men standing unburned in the furnace, a story echoed when the fire arches round Polycarp like a sail and does not consume him (15.1–2)."
+    },
+    {
+      "museum": "aic",
+      "object": "155615",
+      "caption": "Guillaume Courtois' etching of Saints Abdon and Sennen carrying away martyrs' bodies by torchlight, like the Smyrnaeans who gathered Polycarp's bones and laid them to rest (18.1–2)."
+    }
+  ],
+  "manuscripts": [
+    {
+      "id": "ms:bodleian:ms-barocci-238",
+      "label": "Codex Baroccianus 238",
+      "holder": "Bodleian Library, Oxford",
+      "shelfmark": "MS. Barocci 238",
+      "date": {
+        "from": 1001,
+        "to": 1100,
+        "label": "11th century"
+      },
+      "material": "parchment",
+      "note": "A Greek menologion manuscript and one of the main witnesses to the full letter; fol. 14v opens the text under the heading for 23 February.",
+      "image": {
+        "commons": "File:Bodleian-Library-MS-Barocci-238_00030_fol-14v_reduced.jpg",
+        "shows": [
+          "1.1-2.3"
+        ]
+      }
+    },
+    {
+      "id": "ms:bnf:grec-1452",
+      "label": "Codex Parisinus graecus 1452",
+      "holder": "Bibliothèque nationale de France, Paris",
+      "shelfmark": "grec 1452",
+      "date": {
+        "from": 901,
+        "to": 1000,
+        "label": "10th century"
+      },
+      "material": "parchment",
+      "note": "A tenth-century menologion, the oldest of the Greek manuscripts that carry the letter."
+    },
+    {
+      "id": "ms:moscow-state-historical-museum:synod-gr-390",
+      "label": "Codex Mosquensis (Moscow codex)",
+      "holder": "State Historical Museum, Moscow",
+      "shelfmark": "Synod. gr. 390",
+      "date": {
+        "from": 1201,
+        "to": 1300,
+        "label": "13th century"
+      },
+      "material": "parchment",
+      "note": "The odd one out among the Greek witnesses: it alone has the longer closing chapter about Irenaeus and the trumpet-voice at Rome (epilogus.alius.2–6 here)."
+    }
+  ],
+  "review": [
+    "No author: the letter is anonymous, sent in the name of the church of Smyrna. 20.1 says it was reported 'through our brother Marcion' and 20.2 names Evarestus as the writer (scribe). Wikidata P50 lists 'Church Fathers' (Q182603) and this Marcion (Q124744725); Marcion could be added with confidence 'possible' if you want a named author.",
+    "composed: Wikidata has no P571; the range 155–250 covers the traditional date (soon after the martyrdom) and Moss's c. 200 or later. Wikipedia gives no explicit upper bound; 250 is my conservative cap. Narrow to 155–170 if you follow the majority view.",
+    "composed_at: Smyrna/Eurydikeia (pleiades:550893), the Hellenistic and Roman city, not Old Smyrna (550771). The addressee Philomelium was not looked up in Pleiades.",
+    "Archeion's refs begin at 1.1; the letter's opening greeting (Smyrna to Philomelium) is visible on Barocci 238 fol. 14v but appears not to be a separate ref. The 'shows' range 1.1–2.3 is read from the image: column 1 ends at the start of 2.1, column 2 ends inside 2.3. The address on this leaf seems to read 'Philadelphia' rather than 'Philomelium'; worth a check by someone who can read the hand properly.",
+    "Manuscript dates and shelfmarks are from memory of the standard editions (Lightfoot, Dehandschutter), not checked: Pinakes and Gallica could not be reached. Barocci 238 is dated 11th century (Commons metadata says c. 1000); Paris gr. 1452 10th century; the Moscow codex 13th century (Wikipedia). The Moscow codex is also cited as Mosquensis 390 (Vladimir catalogue) or by an older Matthaei number; please confirm 'Synod. gr. 390'. No Diktyon numbers. Other Greek witnesses (Vienna hist. gr. 3, Jerusalem S. Sepulchri 1, Chalki, Sinai gr. 519) and the Latin and Slavonic versions are not listed.",
+    "Barocci 238 fol. 14v is the only free image of a manuscript of the letter I found on Commons. No free images of Paris gr. 1452, the Moscow codex, or an Eusebius Hist. eccl. 4.15 manuscript leaf were found. File:Polycarp of Smyrna, Menologion of Basil II.png (Vat. gr. 1613) shows Polycarp's martyrdom in a menologion, but that book carries only a short synaxarion notice, not this text, so it is not listed as a witness (it could serve as an illustration).",
+    "Art: no Polycarp-specific object is open access in the three museums. Met 420305 (Callot, 'S. Polycarpe, February 23rd') was rejected because its primaryImage actually shows St Felix of Metz (21 Feb), a catalogue mismatch. The four chosen objects relate to the setting (emperor, city), the fire miracle and the burial of the bones. Met 338457 (Cerruti, Martyrdom of Saint Anastasia, a burning at the stake) and AIC 5642 (aureus of Antoninus Pius) are alternatives.",
+    "Timeline: Lucius Statius Quadratus (Q1244042), the proconsul named in 21.1, has only a century-precision birth date and no death date in Wikidata, so he appears only in the pinax martyrdom event. I did not add Ussher's 1647 first edition because I could not verify it from a reference."
+  ]
+}

@@ -1,0 +1,124 @@
+{
+  "archeion": "apology",
+  "places": {
+    "source": "pleiades"
+  },
+  "wikidata": "Q273668",
+  "greek": "Ἀπολογία Σωκράτους",
+  "description": "Plato's version of the speech Socrates gave in his own defence at his trial for impiety in Athens, followed by his short addresses after the verdict and the sentence of death.",
+  "composed": {
+    "from": -399,
+    "to": -390,
+    "label": "after 399 BCE, probably within the following decade",
+    "confidence": "probable",
+    "source": "wikipedia-en",
+    "url": "https://en.wikipedia.org/wiki/Apology_(Plato)",
+    "note": "The speech belongs to the trial of 399 BCE, and most Socratic apologies were published in the decade after it. Wikidata P577 gives only the 390s BCE (decade precision)."
+  },
+  "authors": [
+    {
+      "wikidata": "Q859",
+      "confidence": "certain",
+      "note": "Plato wrote it; he was in court and Socrates names him among those present (34a, 38b)."
+    }
+  ],
+  "composed_at": {
+    "place": "pleiades:579885",
+    "confidence": "probable",
+    "note": "Plato lived and taught in Athens, where the trial took place.",
+    "source": "wikipedia-en",
+    "url": "https://en.wikipedia.org/wiki/Plato"
+  },
+  "timeline": [
+    {
+      "wikidata": "Q913",
+      "kind": "person",
+      "note": "The speaker of the whole work, who was about seventy at the trial (17d)."
+    },
+    {
+      "wikidata": "Q859",
+      "kind": "person",
+      "note": "The author, a young follower of Socrates who offered to help pay a fine (38b)."
+    },
+    {
+      "wikidata": "Q1356189",
+      "kind": "event",
+      "note": "Socrates cites his service at Potidaea, with Amphipolis and Delium, as proof that he holds his post under danger (28e)."
+    },
+    {
+      "wikidata": "Q33745",
+      "kind": "event",
+      "note": "The war against Sparta formed the generation of Socrates' accusers and jurors; Chaerephon went into exile with the democrats at its end (21a)."
+    },
+    {
+      "id": "pinax:rule-of-the-thirty",
+      "kind": "event",
+      "label": "Rule of the Thirty in Athens",
+      "when": {
+        "from": -404,
+        "to": -403,
+        "label": "404–403 BCE"
+      },
+      "source": "wikipedia-en",
+      "url": "https://en.wikipedia.org/wiki/Thirty_Tyrants",
+      "note": "Socrates recalls refusing the Thirty's order to arrest Leon of Salamis (32c-d)."
+    },
+    {
+      "wikidata": "Q3110066",
+      "kind": "event",
+      "note": "The trial the work presents, on charges of impiety and corrupting the young brought by Meletus, Anytus and Lycon."
+    },
+    {
+      "wikidata": "Q213220",
+      "kind": "person",
+      "note": "Aldus Manutius printed the first Greek edition of Plato's works in Venice in 1513."
+    }
+  ],
+  "art": [
+    {
+      "museum": "aic",
+      "object": "43145",
+      "caption": "Delphi, where Chaerephon asked the oracle whether anyone was wiser than Socrates, the story that sets off his lifelong questioning (20e-21a)."
+    },
+    {
+      "museum": "cma",
+      "object": "1941.317",
+      "caption": "The Acropolis seen from the Pnyx: the Athens of the assembly and the courts that Socrates addresses as 'men of Athens'."
+    },
+    {
+      "museum": "aic",
+      "object": "54083",
+      "caption": "A bust of Socrates on an 1840 title page: the face later centuries gave to the speaker of the Apology."
+    }
+  ],
+  "manuscripts": [
+    {
+      "id": "ms:bodleian:ms-e-d-clarke-39",
+      "label": "Clarke Plato",
+      "holder": "Bodleian Library, Oxford",
+      "shelfmark": "MS. E. D. Clarke 39",
+      "wikidata": "Q55342594",
+      "date": {
+        "from": 895,
+        "to": 895,
+        "label": "895 CE"
+      },
+      "material": "parchment",
+      "note": "The oldest dated manuscript of the first tetralogy (Euthyphro, Apology, Crito, Phaedo), copied for Arethas; editors' siglum B.",
+      "image": {
+        "commons": "File:Apologia beginning. Clarke Plato.jpg",
+        "shows": [
+          "17~1-18~3"
+        ]
+      }
+    }
+  ],
+  "review": [
+    "Clarke Plato image: the first page of the Apology (17a1 to about 18a8, ending mid-sentence in 18~3). It is a different file from the Crito image already used.",
+    "The Commons file 'Apologia end. Clarke Plato.jpg' actually shows the end of the Euthyphro (15b-16a, with the subscription ΠΛΑΤΩΝΟΣ ΕΥΘΥΦΡΩΝ); I used it for the Euthyphro, not here.",
+    "Paris gr. 1807 (A) does not contain the first tetralogy (it holds tetralogies 8–9 and the spuria), so it is not a witness for the Apology. Venetus T (Marc. gr. App. Cl. IV.1), Vienna suppl. gr. 7 (W) and the Aldine editio princeps (1513) have no free image on Commons that I could find, so they are left out (Aldus appears in the timeline instead).",
+    "Thirty Tyrants (Q643488) has no dates on Wikidata, so it is a pinax item.",
+    "No free Met object matched well apart from David's Death of Socrates (already used for the Crito) and his preparatory drawings (met:426600, met:679783), which I left out as too close to the Crito image.",
+    "aic:54083 is a small bust of Socrates on a book title page (Mudie, Man, 1840); a weak image, keep only if nothing better turns up."
+  ]
+}

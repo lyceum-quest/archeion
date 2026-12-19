@@ -1,0 +1,322 @@
+{
+ "work": "crito",
+ "source": "pleiades",
+ "decided_by": "claude-sonnet-5",
+ "note": "Candidates are pinax-import's; each decision names the place (or null), the Greek the text uses, and why. Edit a decision to correct it; a rerun with the same candidates keeps it.",
+ "items": [
+  {
+   "item": "p1",
+   "name": "ζεύς",
+   "forms": [
+    "Δία"
+   ],
+   "passages": "2",
+   "examples": [
+    "43~10: ΚΡ . οὐ μὰ τὸν Δία , ὦ Σώκρατες , οὐ δʼ ἂν αὐτὸς ἤθελον ἐν τοσαύτῃ τε ἀγρυπνίᾳ καὶ λύπῃ εἶναι , ἀλλὰ καὶ σοῦ πάλαι θαυμάζω αἰσθανόμενος ὡς ἡδέως καθεύδεις · καὶ ἐπίτηδές σε οὐκ ἤγειρον ἵνα ὡς ἥδιστα διάγῃς . καὶ πολλάκις μὲν δή σε καὶ πρότερον ἐν παντὶ τῷ βίῳ ηὐδαιμόνισα τοῦ τρόπου , πολὺ δὲ μάλιστα ἐν τῇ νῦν παρεστώσῃ συμφορᾷ , ὡς ῥᾳδίως αὐτὴν καὶ πρᾴως φέρεις . | Crito: No, by Zeus, Socrates, I myself would not want to be in so much sleeplessness and grief; but indeed I have long been marveling at you, noticing how pleasantly you sleep. And I woke you on purpose, so that you might spend the time as pleasantly as possible. And often before too, in your whole life, I have counted you fortunate for your character, but especially now in the misfortune that has come upon you, seeing how easily and gently you bear it.",
+    "50~6: ΚΡ . ταῦτα νὴ Δία , ὦ Σώκρατες . | Crito: Yes, by Zeus, this is so, Socrates."
+   ],
+   "candidates": [
+    {
+     "place": "pleiades:599541",
+     "title": "Athena, Zeus?, T.",
+     "type": "sanctuary",
+     "at": "36.432, 25.418",
+     "description": "An ancient place, cited: BAtlas 61 A5 Athena, Zeus?, T."
+    },
+    {
+     "place": "pleiades:570763",
+     "title": "Zeus, T.",
+     "type": "temple-2",
+     "at": "37.62103, 24.35907",
+     "description": "The temple of Zeus Ikmaios on Keos."
+    }
+   ]
+  },
+  {
+   "item": "p2",
+   "name": "δῆλος",
+   "forms": [
+    "Δῆλος",
+    "Δήλου"
+   ],
+   "passages": "1",
+   "examples": [
+    "43~15: ΣΩ . τίνα ταύτην ; ἢ τὸ πλοῖον ἀφῖκται ἐκ Δήλου , οὗ δεῖ ἀφικομένου τεθνάναι με ; | Socrates: What ever do you mean by this? Or has the ship arrived from Delos, upon whose arrival I am to die?"
+   ],
+   "candidates": [
+    {
+     "place": "pleiades:599588",
+     "title": "Delos (island)",
+     "type": "island",
+     "at": "37.39202, 25.27023",
+     "description": "The Aegean island of Delos, part of the Cyclades island group."
+    },
+    {
+     "place": "pleiades:599587",
+     "title": "Delos (settlement)",
+     "type": "settlement",
+     "at": "37.39727, 25.26819",
+     "description": "The ancient settlement of Delos, located on the Aegean island of the same name."
+    }
+   ]
+  },
+  {
+   "item": "p3",
+   "name": "σούνιον",
+   "forms": [
+    "Σούνιον",
+    "Σουνίου"
+   ],
+   "passages": "1",
+   "examples": [
+    "43~16: ΚΡ . οὔτοι δὴ ἀφῖκται , ἀλλὰ δοκεῖν μέν μοι ἥξει τήμερον ἐξ ὧν ἀπαγγέλλουσιν ἥκοντές τινες ἀπὸ Σουνίου καὶ καταλιπόντες ἐκεῖ αὐτό . δῆλον οὖν ἐκ τούτων ὅτι ἥξει τήμερον , καὶ ἀνάγκη δὴ εἰς αὔριον ἔσται , ὦ Σώκρατες , τὸν βίον σε τελευτᾶν . | Crito: It certainly hasn't arrived yet, but it seems to me it will come today, judging from what some people report who have arrived from Sunium and left it there. Well, it's clear from this that it will arrive today, and so it's necessary, Socrates, that tomorrow you will end your life."
+   ],
+   "candidates": [
+    {
+     "place": "pleiades:580107",
+     "title": "Sounion (Attica: settlement and deme)",
+     "type": "settlement",
+     "at": "37.65209, 24.02628",
+     "description": "The fortified port settlement at Sounion, a coastal deme of Leontis, served the Athenian grain ships originating in Euboea and was the site of the sanctuary of Poseidon, among others."
+    },
+    {
+     "place": "pleiades:590057",
+     "title": "Sounion? (Siphnos)",
+     "type": "cape",
+     "at": "37.04055, 24.63675",
+     "description": "An ancient cape of the island of Siphnos, mentioned by Stephanus. It is possibly to be identified with the extreme northwest tip of the island, known today as Cape Philippos."
+    }
+   ]
+  },
+  {
+   "item": "p4",
+   "name": "φθία",
+   "forms": [
+    "Φθία",
+    "Φθίην"
+   ],
+   "passages": "1",
+   "examples": [
+    "44~6: ΣΩ . ἐδόκει τίς μοι γυνὴ προσελθοῦσα καλὴ καὶ εὐειδής , λευκὰ ἱμάτια ἔχουσα , καλέσαι με καὶ εἰπεῖν · ὦ Σώκρατες , ἤματί κεν τριτάτῳ Φθίην ἐρίβωλον ἵκοιο . | Socrates: A woman seemed to come up to me, beautiful and fair, wearing white garments, and to call me and say, \"O Socrates, on the third day you might reach fertile Phthia.\""
+   ],
+   "candidates": [
+    {
+     "place": "pleiades:541052",
+     "title": "Phthiotis",
+     "type": "district",
+     "at": "39.3217, 22.37825",
+     "description": "Phthiotis was a tetras (district) of Thessaly, consisting of the Enipeus river valley, between the Revenia hills and Mount Othrys. In myth, it was the homeland of Achilles."
+    }
+   ]
+  },
+  {
+   "item": "p5",
+   "name": "θεσσαλία",
+   "forms": [
+    "Θεσσαλία",
+    "Θετταλίαν"
+   ],
+   "passages": "5",
+   "examples": [
+    "45~5: ἐὰν δὲ βούλῃ εἰς Θετταλίαν ἰέναι , εἰσὶν ἐμοὶ ἐκεῖ ξένοι οἵ σε περὶ πολλοῦ ποιήσονται καὶ ἀσφάλειάν σοι παρέξονται , ὥστε σε μηδένα λυπεῖν τῶν κατὰ Θετταλίαν . ἔτι δέ , ὦ Σώκρατες , οὐ δὲ δίκαιόν μοι δοκεῖς ἐπιχειρεῖν πρᾶγμα , σαυτὸν προδοῦναι , ἐξὸν σωθῆναι , καὶ τοιαῦτα σπεύδεις περὶ σαυτὸν γενέσθαι ἅπερ ἂν καὶ οἱ ἐχθροί σου σπεύσαιέν τε καὶ ἔσπευσαν σὲ διαφθεῖραι βουλόμενοι . | And if you wish to go to Thessaly, I have guest-friends there who will value you highly and will provide you with safety, so that no one in Thessaly will trouble you. And besides, Socrates, I don't think what you're attempting to do is even just—betraying yourself when it's possible for you to be saved—and you are hastening to bring such things upon yourself as even your enemies would hasten, and did hasten, to do, wishing to destroy you.",
+    "53~5: οἴεσθαί γε χρή . ἀλλʼ ἐκ μὲν τούτων τῶν τόπων ἀπαρεῖς , ἥξεις δὲ εἰς Θετταλίαν παρὰ τοὺς ξένους τοὺς Κρίτωνος ; ἐκεῖ γὰρ δὴ πλείστη ἀταξία καὶ ἀκολασία , καὶ ἴσως ἂν ἡδέως σου ἀκούοιεν ὡς γελοίως ἐκ τοῦ δεσμωτηρίου ἀπεδίδρασκες σκευήν τέ τινα περιθέμενος , ἢ διφθέραν λαβὼν ἢ ἄλλα οἷα δὴ εἰώθασιν ἐνσκευάζεσθαι οἱ ἀποδιδράσκοντες , καὶ τὸ σχῆμα τὸ σαυτοῦ μεταλλάξας · | Socrates: Yes, that's exactly what one must think. But you'll leave from this region, and come to Thessaly, to those friends of Crito's? For there, you know, there's the greatest disorder and lack of discipline, and perhaps they'd gladly hear about you — how ridiculously you ran away from the prison, putting on some disguise, either taking a leather jerkin or whatever else people on the run usually dress up in, and changing your own appearance.",
+    "53~6: ὅτι δὲ γέρων ἀνήρ , σμικροῦ χρόνου τῷ βίῳ λοιποῦ ὄντος ὡς τὸ εἰκός , ἐτόλμησας οὕτω γλίσχρως ἐπιθυμεῖν ζῆν , νόμους τοὺς μεγίστους παραβάς , οὐδεὶς ὃς ἐρεῖ ; ἴσως , ἂν μή τινα λυπῇς · εἰ δὲ μή , ἀκούσῃ , ὦ Σώκρατες , πολλὰ καὶ ἀνάξια σαυτοῦ . ὑπερχόμενος δὴ βιώσῃ πάντας ἀνθρώπους καὶ δουλεύων — τί ποιῶν ἢ εὐωχούμενος ἐν Θετταλίᾳ , ὥσπερ ἐπὶ δεῖπνον ἀποδεδημηκὼς εἰς Θετταλίαν ; | Won't there be someone who will say that, old man as you are, with little time of life likely left to you, you dared so greedily to desire to live, having transgressed the most important laws? Perhaps—unless you avoid upsetting anyone. But if not, Socrates, you will hear many things unworthy of yourself. Fawning on all men and playing the slave, you will live out your life—doing what, or rather feasting, in Thessaly, as if you had gone abroad to Thessaly just for a dinner?"
+   ],
+   "candidates": [
+    {
+     "place": "pleiades:1332",
+     "title": "Thessalia",
+     "type": "region",
+     "at": "39.44386, 22.29543",
+     "description": "Thessalia (Thessaly) was a region of ancient Greece."
+    },
+    {
+     "place": "pleiades:991374",
+     "title": "Thessalia (late Roman province)",
+     "type": "province-2",
+     "at": "37.5, 22.5",
+     "description": "A late province of the Roman empire according to the Verona List (ca. 303-324 CE), subordinate to the diocese of Moesiae."
+    }
+   ]
+  },
+  {
+   "item": "p6",
+   "name": "ἰσθμός",
+   "forms": [
+    "Ἰσθμός",
+    "Ἰσθμόν"
+   ],
+   "passages": "1",
+   "examples": [
+    "52~2: οὐ γὰρ ἄν ποτε τῶν ἄλλων Ἀθηναίων ἁπάντων διαφερόντως ἐν αὐτῇ ἐπεδήμεις εἰ μή σοι διαφερόντως ἤρεσκεν , καὶ οὔ τʼ ἐπὶ θεωρίαν πώποτʼ ἐκ τῆς πόλεως ἐξῆλθες , ὅτι μὴ ἅπαξ εἰς Ἰσθμόν , οὔ τε ἄλλοσε οὐδαμόσε , εἰ μή ποι στρατευσόμενος , οὔ τε ἄλλην ἀποδημίαν ἐποιήσω πώποτε ὥσπερ οἱ ἄλλοι ἄνθρωποι , οὐ δʼ ἐπιθυμία σε ἄλλης πόλεως οὐ δὲ ἄλλων νόμων ἔλαβεν εἰδέναι , ἀλλὰ ἡμεῖς σοι ἱκανοὶ ἦμεν καὶ ἡ ἡμετέρα πόλις · | For you would never have lived here, unlike all the other Athenians, so exceptionally, unless it had suited you exceptionally; and you never once went out of the city to a festival, except once to the Isthmus, nor anywhere else at any time, unless going somewhere on campaign; nor did you ever make any other trip abroad, as other people do; nor did any desire ever seize you to know another city or other laws, but we and our city were sufficient for you."
+   ],
+   "candidates": [
+    {
+     "place": "pleiades:570317",
+     "title": "Isthmos",
+     "type": "isthmus",
+     "at": "37.94138, 22.98777",
+     "description": "The Isthmus of Corinth is a narrow land bridge connecting the Peloponnese peninsula to the Greek mainland."
+    },
+    {
+     "place": "pleiades:599539",
+     "title": "Astypalaia/Isthmos",
+     "type": "settlement",
+     "at": "36.74699, 26.95877",
+     "description": "An ancient settlement on the island of Kos, in the vicinity of Kamares bay and Kefalos."
+    }
+   ]
+  },
+  {
+   "item": "p7",
+   "name": "λακεδαίμων",
+   "forms": [
+    "Λακεδαίμων",
+    "Λακεδαίμονα"
+   ],
+   "passages": "1",
+   "examples": [
+    "53~1: ΣΩ . σὺ δὲ οὔ τε Λακεδαίμονα προῃροῦ οὔ τε Κρήτην , ἃς δὴ ἑκάστοτε φῂς εὐνομεῖσθαι , οὔ τε ἄλλην οὐδεμίαν τῶν Ἑλληνίδων πόλεων οὐ δὲ τῶν βαρβαρικῶν , ἀλλὰ ἐλάττω ἐξ αὐτῆς ἀπεδήμησας ἢ οἱ χωλοί τε καὶ τυφλοὶ καὶ οἱ ἄλλοι ἀνάπηροι · οὕτω σοι διαφερόντως τῶν ἄλλων Ἀθηναίων ἤρεσκεν ἡ πόλις τε καὶ ἡμεῖς οἱ νόμοι δῆλον ὅτι · | Socrates: You never chose Sparta or Crete, which you're always saying are well-governed, nor any other Greek city or foreign one either, but you left it less than the lame, the blind, and the other cripples do—so clearly the city and we the laws pleased you especially, beyond the other Athenians;"
+   ],
+   "candidates": [
+    {
+     "place": "pleiades:570406",
+     "title": "Lacedaemon/Laconia",
+     "type": "region",
+     "at": "37.04572, 22.66035",
+     "description": "Lacedaemon/Laconia is a region comprising the south-eastern part of the Peloponnese."
+    }
+   ]
+  },
+  {
+   "item": "p8",
+   "name": "κρήτη",
+   "forms": [
+    "Κρήτη",
+    "Κρήτην"
+   ],
+   "passages": "1",
+   "examples": [
+    "53~1: ΣΩ . σὺ δὲ οὔ τε Λακεδαίμονα προῃροῦ οὔ τε Κρήτην , ἃς δὴ ἑκάστοτε φῂς εὐνομεῖσθαι , οὔ τε ἄλλην οὐδεμίαν τῶν Ἑλληνίδων πόλεων οὐ δὲ τῶν βαρβαρικῶν , ἀλλὰ ἐλάττω ἐξ αὐτῆς ἀπεδήμησας ἢ οἱ χωλοί τε καὶ τυφλοὶ καὶ οἱ ἄλλοι ἀνάπηροι · οὕτω σοι διαφερόντως τῶν ἄλλων Ἀθηναίων ἤρεσκεν ἡ πόλις τε καὶ ἡμεῖς οἱ νόμοι δῆλον ὅτι · | Socrates: You never chose Sparta or Crete, which you're always saying are well-governed, nor any other Greek city or foreign one either, but you left it less than the lame, the blind, and the other cripples do—so clearly the city and we the laws pleased you especially, beyond the other Athenians;"
+   ],
+   "candidates": [
+    {
+     "place": "pleiades:589748",
+     "title": "Creta (island)",
+     "type": "island",
+     "at": "35.20611, 25.12506",
+     "description": "The island of Crete is the largest of the Greek islands and the fifth-largest island in the Mediterranean Sea."
+    },
+    {
+     "place": "pleiades:1001897",
+     "title": "Krete",
+     "type": "province-2",
+     "at": "37.5, 22.5",
+     "description": "Krete was a Late Roman province in the Diocese of Macedonia of the Praetorian prefecture of Illyricum."
+    }
+   ]
+  },
+  {
+   "item": "p9",
+   "name": "μέγαρα",
+   "forms": [
+    "Μέγαρα",
+    "Μέγαράδε"
+   ],
+   "passages": "1",
+   "examples": [
+    "53~3: αὐτὸς δὲ πρῶτον μὲν ἐὰν εἰς τῶν ἐγγύτατά τινα πόλεων ἔλθῃς , ἢ Θήβαζε ἢ Μέγαράδε — εὐνομοῦνται γὰρ ἀμφότεραι — πολέμιος ἥξεις , ὦ Σώκρατες , τῇ τούτων πολιτείᾳ , καὶ ὅσοιπερ κήδονται τῶν αὑτῶν πόλεων ὑποβλέψονταί σε διαφθορέα ἡγούμενοι τῶν νόμων , καὶ βεβαιώσεις τοῖς δικασταῖς τὴν δόξαν , ὥστε δοκεῖν ὀρθῶς τὴν δίκην δικάσαι · ὅστις γὰρ νόμων διαφθορεύς ἐστιν σφόδρα που δόξειεν ἂν νέων γε καὶ ἀνοήτων ἀνθρώπων διαφθορεὺς εἶναι . | And you yourself—first of all, if you go to one of the nearest cities, either to Thebes or to Megara, for both are well governed—you will arrive, Socrates, as an enemy to their constitution, and all who care about their own cities will look at you askance, considering you a corrupter of the laws, and you will confirm for the jurors their opinion, so that they will seem to have judged the case correctly; for whoever is a corrupter of laws would surely seem, I suppose, very much to be a corrupter of young and foolish men too."
+   ],
+   "candidates": [
+    {
+     "place": "pleiades:570468",
+     "title": "Megara",
+     "type": "settlement",
+     "at": "37.98507, 23.34016",
+     "description": "Megara was an important ancient city of Greece, located in the northern part of the the Isthmus of Corinth opposite the island of Salamis."
+    },
+    {
+     "place": "pleiades:462307",
+     "title": "Megara Hyblaia",
+     "type": "settlement",
+     "at": "37.2038, 15.18228",
+     "description": "Megara Hyblaia was an ancient Greek colony in eastern Sicily founded in the eighth century B.C."
+    }
+   ]
+  }
+ ],
+ "decisions": [
+  {
+   "item": "p1",
+   "place": null,
+   "lemma": "ζεύς",
+   "greek": "Ζεύς",
+   "confidence": "certain",
+   "note": "Zeus is invoked here only in the oath formula 'by Zeus', referring to the god, not a place."
+  },
+  {
+   "item": "p2",
+   "place": "pleiades:599588",
+   "lemma": "δῆλος",
+   "greek": "Δῆλος",
+   "confidence": "probable",
+   "note": "The sacred ship is said to come from Delos, referring to the island as the destination of the Athenian theoria, not specifically the town."
+  },
+  {
+   "item": "p3",
+   "place": "pleiades:580107",
+   "lemma": "σούνιον",
+   "greek": "Σούνιον",
+   "confidence": "certain",
+   "note": "Sunium is the well-known Attic cape/deme where travelers report having left the ship, not the obscure Siphnian cape."
+  },
+  {
+   "item": "p4",
+   "place": "pleiades:541052",
+   "lemma": "φθία",
+   "greek": "Φθία",
+   "confidence": "probable",
+   "note": "Phthia, quoted from Homer, refers to the legendary Thessalian homeland region (Phthiotis)."
+  },
+  {
+   "item": "p5",
+   "place": "pleiades:1332",
+   "lemma": "θεσσαλία",
+   "greek": "Θεσσαλία",
+   "confidence": "certain",
+   "note": "Thessaly is the classical Greek region to which Crito urges Socrates to flee."
+  },
+  {
+   "item": "p6",
+   "place": "pleiades:570317",
+   "lemma": "ἰσθμός",
+   "greek": "Ἰσθμός",
+   "confidence": "certain",
+   "note": "The Isthmus is the famous Isthmus of Corinth, site of the Isthmian games Socrates once attended."
+  },
+  {
+   "item": "p7",
+   "place": "pleiades:570406",
+   "lemma": "λακεδαίμων",
+   "greek": "Λακεδαίμων",
+   "confidence": "certain",
+   "note": "Lacedaemon refers to the region/state of Sparta, praised for its laws."
+  },
+  {
+   "item": "p8",
+   "place": "pleiades:589748",
+   "lemma": "κρήτη",
+   "greek": "Κρήτη",
+   "confidence": "certain",
+   "note": "Crete is the well-governed island mentioned alongside Sparta."
+  },
+  {
+   "item": "p9",
+   "place": "pleiades:570468",
+   "lemma": "μέγαρα",
+   "greek": "Μέγαρα",
+   "confidence": "certain",
+   "note": "Megara here is the nearby well-governed city on the Isthmus, not the Sicilian colony."
+  }
+ ]
+}

@@ -1,0 +1,192 @@
+{
+  "archeion": "ignatius",
+  "places": {
+    "source": "pleiades"
+  },
+  "wikidata": "Q350126",
+  "greek": "Ἐπιστολαὶ Ἰγνατίου",
+  "description": "Seven letters that Ignatius, bishop of Antioch, wrote while being taken under guard to Rome to die in the arena: five to churches of Asia that sent people to meet him on the way, one ahead to the church at Rome begging it not to stop his martyrdom, and one to Polycarp, bishop of Smyrna.",
+  "composed": {
+    "from": 105,
+    "to": 135,
+    "label": "c. 105–135 CE (traditionally c. 110, under Trajan)",
+    "confidence": "probable",
+    "source": "wikipedia-en",
+    "url": "https://en.wikipedia.org/wiki/Ignatius_of_Antioch",
+    "note": "Tradition, going back to Eusebius, puts Ignatius' journey and death under Trajan (98–117), and many scholars accept a date around 108–110; others date the letters later, Pervo to c. 135–140 and Barnes to the 140s. Wikidata has no inception date for the corpus."
+  },
+  "authors": [
+    {
+      "wikidata": "Q44170",
+      "confidence": "probable",
+      "note": "Each letter opens 'Ignatius, also called Theophorus'; most scholars accept the seven letters of the middle recension as his, though a minority has argued since the 1970s that they are a forgery of c. 160–180."
+    }
+  ],
+  "composed_at": {
+    "place": "pleiades:550893",
+    "confidence": "probable",
+    "note": "The letters were written at two halts on the road to Rome: Ephesians, Magnesians, Trallians and Romans from Smyrna, and Philadelphians, Smyrnaeans and Polycarp from Troas; Smyrna is given for the collection as the place of the first and larger group.",
+    "source": "wikipedia-en",
+    "url": "https://en.wikipedia.org/wiki/Ignatius_of_Antioch"
+  },
+  "timeline": [
+    {
+      "wikidata": "Q44170",
+      "kind": "person",
+      "note": "Ignatius, second or third bishop of Antioch, called Theophorus, 'God-bearer'; nothing is known of his life beyond the letters and later tradition."
+    },
+    {
+      "wikidata": "Q1425",
+      "kind": "person",
+      "note": "Trajan was emperor when, by the tradition Eusebius reports, Ignatius was condemned at Antioch and sent to Rome to face the beasts."
+    },
+    {
+      "wikidata": "Q192371",
+      "kind": "person",
+      "note": "Polycarp, the young bishop of Smyrna who received Ignatius on his journey and the addressee of the seventh letter; his own letter to the Philippians mentions collecting Ignatius' letters."
+    },
+    {
+      "id": "pinax:martyrdom-of-ignatius",
+      "kind": "event",
+      "label": "Ignatius is killed by beasts in Rome",
+      "when": {
+        "from": 108,
+        "to": 140,
+        "label": "traditionally c. 108–110; some scholars 135–140 or later"
+      },
+      "source": "wikipedia-en",
+      "url": "https://en.wikipedia.org/wiki/Ignatius_of_Antioch",
+      "note": "In Romans he asks to be 'ground by the teeth of wild beasts' (Rom. 4.1); Eusebius reports that this happened, Jerome first names lions, and John Chrysostom first places the death in the Colosseum."
+    },
+    {
+      "wikidata": "Q142999",
+      "kind": "person",
+      "note": "Eusebius tells the story of the journey and names exactly these seven letters in his Ecclesiastical History (3.36), quoting Romans 5 and Smyrnaeans 3; he is the earliest witness to the collection."
+    },
+    {
+      "id": "pinax:ussher-latin-middle-recension",
+      "kind": "event",
+      "label": "Ussher publishes the Latin middle recension",
+      "when": {
+        "from": 1644,
+        "to": 1644,
+        "label": "1644"
+      },
+      "source": "wikipedia-en",
+      "url": "https://en.wikipedia.org/wiki/James_Ussher",
+      "note": "Until then only the interpolated long recension of thirteen letters was known; Archbishop James Ussher spotted its anachronisms, found an old Latin translation of the shorter text in English libraries and printed it at Oxford."
+    },
+    {
+      "id": "pinax:vossius-greek-editio-princeps",
+      "kind": "event",
+      "label": "Isaac Vossius prints the Greek of six letters from the Florentine codex",
+      "when": {
+        "from": 1646,
+        "to": 1646,
+        "label": "1646"
+      },
+      "source": "wikipedia-en",
+      "url": "https://en.wikipedia.org/wiki/List_of_editiones_principes_in_Greek",
+      "note": "Vossius published the Greek middle recension of six letters at Amsterdam from the Medicean manuscript in Florence; the Greek of Romans followed only in 1689, when Ruinart printed it with the Martyrium Ignatii."
+    },
+    {
+      "id": "pinax:lightfoot-ignatius-edition",
+      "kind": "event",
+      "label": "J. B. Lightfoot's edition of Ignatius and Polycarp",
+      "when": {
+        "from": 1885,
+        "to": 1885,
+        "label": "1885"
+      },
+      "source": "wikipedia-en",
+      "url": "https://en.wikipedia.org/wiki/J._B._Lightfoot",
+      "note": "Lightfoot's three volumes, with Theodor Zahn's work, settled the case for the middle recension against the Syriac short recension, and remain the last full critical edition."
+    }
+  ],
+  "art": [
+    {
+      "museum": "met",
+      "object": "420248",
+      "caption": "Jacques Callot's tiny print for Ignatius' feast on 1 February shows the bishop in the amphitheatre, seized by a lion under the eyes of the crowd, the death he begged the Romans not to prevent (Rom. 4–5)."
+    },
+    {
+      "museum": "aic",
+      "object": "10016",
+      "caption": "A silver denarius of Trajan struck around 106–107, the years in which tradition places Ignatius' condemnation and his journey under guard to Rome."
+    },
+    {
+      "museum": "aic",
+      "object": "142891",
+      "caption": "A bronze coin of Smyrna from Trajan's reign with Tyche on the front and Homonoia, Concord, on the back: the city where Ignatius wrote four of the letters, and the concord (homonoia) he urges on every church (Eph. 4.1–2)."
+    },
+    {
+      "museum": "aic",
+      "object": "48147",
+      "caption": "Piranesi's etching of the ruined interior of the Colosseum, where later tradition, first in John Chrysostom, set Ignatius' death among the beasts."
+    }
+  ],
+  "manuscripts": [
+    {
+      "id": "ms:bml:plut-57.7",
+      "label": "Codex Mediceo-Laurentianus",
+      "holder": "Biblioteca Medicea Laurenziana, Florence",
+      "shelfmark": "Plut. 57.7",
+      "date": {
+        "from": 1001,
+        "to": 1100,
+        "label": "11th century"
+      },
+      "material": "parchment",
+      "note": "The only Greek manuscript of the middle recension of six letters (all but Romans), mixed in with the spurious letters of the long recension; Vossius printed the editio princeps from it in 1646.",
+      "image": {
+        "commons": "File:Ignatius an Polykarp.jpg",
+        "shows": [
+          "6.12.2-7.4.1"
+        ]
+      }
+    },
+    {
+      "id": "ms:bnf:grec-1457",
+      "label": "Codex Colbertinus (Parisinus graecus 1457)",
+      "holder": "Bibliothèque nationale de France, Paris",
+      "shelfmark": "grec 1457",
+      "date": {
+        "from": 901,
+        "to": 1000,
+        "label": "10th century"
+      },
+      "material": "parchment",
+      "note": "Carries the Greek middle-recension text of Romans, embedded in the Martyrium Ignatii (Antiochene acts) at the end of a menologion; it is the only Greek witness to Romans in this form and the source of Ruinart's 1689 edition."
+    },
+    {
+      "id": "ms:jhu-bibliotheca-fictiva:4102639",
+      "label": "Isaac Vossius, Epistolae genuinae S. Ignatii Martyris (Amsterdam, 1646)",
+      "holder": "Johns Hopkins University, Sheridan Libraries (Bibliotheca Fictiva)",
+      "shelfmark": "Bib# 4102639",
+      "date": {
+        "from": 1646,
+        "to": 1646,
+        "label": "1646"
+      },
+      "material": "paper",
+      "note": "The first printed Greek text of six genuine letters, taken from the Florentine codex, with Ussher's old Latin translation; another copy of this edition is the book in which Morton Smith reported the Mar Saba letter.",
+      "image": {
+        "commons": "File:Epistolæ genuinæ S. Ignatii martyris- quæ nunc primum lucem vident ex bibliotheca Florentina. Adduntur S. Ignatii epistollæ (IA bib fict 4102639).pdf"
+      }
+    }
+  ],
+  "review": [
+    "Archeion source: tlg1443.tlg001.1st1K-grc1 (OGA). Refs are in the units' 'label' field (not 'ref'): letter.chapter.section with 'praef' for each greeting, 1 = Ephesians … 7 = Polycarp, 205 units from 1.praef.1 to 7.8.3.",
+    "composed: the brief's 105–135 is used; Wikipedia also reports Pervo's 135–140 and Barnes's 140s, so 'to' could be raised to 140 or 150 if those views should be covered. The martyrdom event uses 108–140 to span the traditional and Pervo dates.",
+    "composed_at: Smyrna/Eurydikeia (pleiades:550893) for letters 1–4; letters 5–7 were written at Troas, Pleiades 550434 'Antigoneia/(Col. Augusta) Alexandria Troas' if a per-letter place is ever wanted. Romans 10.1–3 says it is written from Smyrna and dates it to 24 August.",
+    "Wikidata: Q350126 'Letters of Ignatius' (P50 = Q44170) has no inception date; Q44170 has P569 35 and P570 108 at year precision; Q1425, Q192371, Q142999 have year-or-better dates. Ussher (Q333481), Vossius (Q3112766) and Lightfoot (Q1706574) exist with exact dates but I used pinax events for their editions instead, which tie them to this work.",
+    "Ussher/Vossius: the Ignatius Wikipedia article says Ussher found the Latin c. 1628 and 'published it in 1646', which conflicts with the James Ussher article (1644, used here) and the editiones principes list (Vossius' Greek, Amsterdam 1646). I believe the Ignatius article conflates the two.",
+    "Mediceus image: File:Ignatius an Polykarp.jpg (Public domain; Commons describes it as the start of the letter to Polycarp in the Codex Mediceo-Laurentianus, folio not given). Reading it, the page opens with the end of Smyrnaeans 12.2 ('grace to you, mercy, peace…'), then 13.1–2, the heading and greeting to Polycarp, and runs to the first words of Pol. 4.1 ('let not widows be neglected'); shows is '6.12.2-7.4.1' with both ends partial. Worth a second reader. The shelfmark Plut. 57.7 follows the brief and standard editions; no Diktyon number checked (Pinakes not consulted).",
+    "Paris gr. 1457: the Ignatius article calls it '10th-century Codex Colbertinus'; the 10th-century dating and its Martyrium/menologion context are from standard editions, not verified. No free image found on Commons (Gallica not checked).",
+    "Syriac: Add. MS 14618 and its date are from memory of Cureton/Lightfoot (Cureton used Add. 12175, 14618 and 17192); please verify shelfmark and date before import, or drop the entry. The Latin witness Ussher used (Caius College, Cambridge MS 395, and the lost Montacutianus) is not listed because I could not verify it; Armenian, Coptic and Arabic versions are not listed either.",
+    "Vossius 1646 entry: a printed editio princeps, not a manuscript, entered under an ms: id for a specific scanned copy (Johns Hopkins Bibliotheca Fictiva, per the Commons description; 'Bib# 4102639' is the collection's record number, not a true shelfmark). Its Commons file is a PDF (Public domain, 1310×1731), so the importer may need to take a page thumbnail; no 'shows' given. Drop the image or the entry if PDFs are not wanted.",
+    "Art: no Ignatius of Antioch object in Cleveland or AIC; Met's 'Ignatius' hits are almost all Ignatius of Loyola. Met 420248 (Callot, 'S. Ignace, martyr', 1 Feb) was checked visually: it really shows the bishop and a lion in an amphitheatre (unlike the Callot Polycarp sheet rejected for martpolycarp). The Smyrna coin is worn but legible. Alternatives: AIC 5775 (tetradrachm of Otho struck at Antioch, 69 CE) for Ignatius' city, AIC 5632 (aureus of Trajan, 114–115), AIC 155947 (another Piranesi Colosseum interior).",
+    "Not used: File:Ignatius of Antioch (Menologion of Basil II).jpg and File:Martyrdom of St Ignatius of Antioch.jpg on Commons are illustrations, not textual witnesses, and art must come from the museum APIs.",
+    "BL Add MS 14618 (Syriac) dropped: shelfmark and date unverified."
+  ]
+}

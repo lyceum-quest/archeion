@@ -1,0 +1,191 @@
+{
+  "archeion": "1john",
+  "places": {
+    "source": "openbible",
+    "book": "1John"
+  },
+  "wikidata": "Q131101",
+  "greek": "Ἰωάννου ἐπιστολὴ πρώτη",
+  "description": "A letter-sermon without greeting or farewell that urges a divided community to hold to Jesus come in the flesh and to love one another, because God is love.",
+  "composed": {
+    "from": 95,
+    "to": 110,
+    "label": "c. 95–110 CE",
+    "confidence": "probable",
+    "source": "wikipedia-en",
+    "url": "https://en.wikipedia.org/wiki/First_Epistle_of_John",
+    "note": "Usually placed after the Gospel of John, around the turn of the second century. Wikidata has no composition date for the work."
+  },
+  "authors": [
+    {
+      "wikidata": "Q328804",
+      "confidence": "traditional",
+      "note": "The letter names no author; tradition gives it to John the Evangelist, writing in old age at Ephesus, and its style is close to the Fourth Gospel's, though many critics since Holtzmann and Dodd think the two have different authors."
+    }
+  ],
+  "composed_at": {
+    "place": "pleiades:599612",
+    "confidence": "possible",
+    "note": "Tradition and many scholars place John's later life and these letters at Ephesus; the letter itself names no place.",
+    "source": "wikipedia-en",
+    "url": "https://en.wikipedia.org/wiki/First_Epistle_of_John"
+  },
+  "timeline": [
+    {
+      "wikidata": "Q328804",
+      "kind": "person",
+      "note": "John the Evangelist, to whom tradition assigns this letter along with the Fourth Gospel."
+    },
+    {
+      "wikidata": "Q192371",
+      "kind": "person",
+      "note": "Polycarp of Smyrna's letter to the Philippians (7.1) echoes 1 John 4.2–3, the earliest sign that the letter was being read."
+    },
+    {
+      "wikidata": "Q273053",
+      "kind": "person",
+      "note": "Eusebius reports that Papias of Hierapolis used testimonies from the first letter of John."
+    },
+    {
+      "id": "pinax:muratorian-fragment",
+      "kind": "event",
+      "label": "The Muratorian fragment quotes 1 John",
+      "when": {
+        "from": 150,
+        "to": 200,
+        "label": "late 2nd century (disputed)"
+      },
+      "source": "wikipedia-en",
+      "url": "https://en.wikipedia.org/wiki/Muratorian_fragment",
+      "note": "This early list of New Testament books quotes 1 John 1.1–3 while discussing the Gospel of John."
+    },
+    {
+      "id": "pinax:augustine-preaches-on-1-john",
+      "kind": "event",
+      "label": "Augustine's homilies on 1 John",
+      "when": {
+        "from": 407,
+        "to": 415,
+        "label": "early 5th century"
+      },
+      "source": "wikipedia-en",
+      "url": "https://en.wikipedia.org/wiki/First_Epistle_of_John",
+      "note": "Augustine of Hippo's Latin sermons on the letter, addressed 'to the Parthians', made 'God is love' central to Western preaching."
+    },
+    {
+      "id": "pinax:erasmus-prints-the-johannine-comma",
+      "kind": "event",
+      "label": "Erasmus prints the Johannine Comma",
+      "when": {
+        "from": 1522,
+        "to": 1522,
+        "label": "1522"
+      },
+      "source": "wikipedia-en",
+      "url": "https://en.wikipedia.org/wiki/Johannine_Comma",
+      "note": "In his third Greek New Testament Erasmus added the Trinitarian gloss at 5.7–8, found in no Greek manuscript before the fifteenth century, and it passed into the Textus Receptus and the King James Bible."
+    }
+  ],
+  "art": [
+    {
+      "museum": "met",
+      "object": "437651",
+      "caption": "Segna di Buonaventura's gold-ground panel of John the Evangelist, the apostle tradition credits with this letter."
+    },
+    {
+      "museum": "met",
+      "object": "464549",
+      "caption": "A Byzantine cloisonné enamel of John the Evangelist from an icon frame, as the Greek church that kept his letters pictured him."
+    },
+    {
+      "museum": "cma",
+      "object": "1928.753",
+      "caption": "John resting on Christ's shoulder at the Last Supper, a German devotional image of the beloved disciple whose letter makes love its theme."
+    }
+  ],
+  "manuscripts": [
+    {
+      "id": "ga:P9",
+      "label": "Papyrus 9 (P.Oxy. III 402)",
+      "holder": "Houghton Library, Harvard University",
+      "shelfmark": "MS Gr SM3736",
+      "wikidata": "Q2051090",
+      "date": {
+        "from": 200,
+        "to": 300,
+        "label": "3rd century"
+      },
+      "material": "papyrus",
+      "note": "The earliest surviving piece of 1 John, a single leaf from Oxyrhynchus with parts of chapter 4.",
+      "image": {
+        "commons": "File:Cambridge MA, Harvard Houghton Library MS Gr SM3736 - P. Oxy. III 402 (Papyrus 9) recto 1 John, 4, 11–12.jpg",
+        "shows": [
+          "4.11-4.12"
+        ]
+      }
+    },
+    {
+      "id": "ga:03",
+      "label": "Codex Vaticanus",
+      "holder": "Vatican Library",
+      "shelfmark": "Vat. gr. 1209",
+      "wikidata": "Q209285",
+      "date": {
+        "from": 300,
+        "to": 350,
+        "label": "c. 300–350"
+      },
+      "material": "parchment",
+      "note": "The oldest complete copy of 1 John."
+    },
+    {
+      "id": "ga:01",
+      "label": "Codex Sinaiticus",
+      "holder": "British Library",
+      "shelfmark": "Add MS 43725",
+      "wikidata": "Q152962",
+      "date": {
+        "from": 330,
+        "to": 360,
+        "label": "c. 330–360"
+      },
+      "material": "parchment",
+      "note": "A complete fourth-century text; at 5.7–8 it reads only 'the Spirit, the water and the blood', without the later Trinitarian Comma.",
+      "image": {
+        "commons": "File:CODEX SINAITICUS 1 John 5 7 8 Comma Johanneum.JPG",
+        "shows": [
+          "5.6-5.9"
+        ]
+      }
+    },
+    {
+      "id": "ga:61",
+      "label": "Codex Montfortianus",
+      "holder": "Trinity College Dublin",
+      "shelfmark": "MS 30",
+      "wikidata": "Q569892",
+      "date": {
+        "from": 1515,
+        "to": 1525,
+        "label": "c. 1520"
+      },
+      "material": "paper",
+      "note": "The sixteenth-century Greek manuscript with the Johannine Comma that led Erasmus to print it in 1522.",
+      "image": {
+        "commons": "File:Codex Montfortianus (Comma).jpg",
+        "shows": [
+          "5.7-5.9"
+        ]
+      }
+    }
+  ],
+  "review": [
+    "author: Wikidata's P50 for Q131101 is John the Presbyter (Q1698707), and the app already uses Q1698707 for 2 and 3 John; Wikipedia states the tradition as John the Evangelist (Q328804), which matches the app's Gospel of John. John the Apostle (Q44015) is a third option. Choose one id consistently for the Johannine works.",
+    "composed_at Ephesus is tradition-led; no place is certain.",
+    "Augustine's Tractates on 1 John are usually dated 407; Wikipedia's 1 John article says 'around 415', so the range 407–415 is used.",
+    "Muratorian fragment date is traditional (second half of the 2nd century); some scholars (Sundberg) argue for the 4th century.",
+    "Codex Montfortianus: Wikidata P571 says 11th century (1001, century precision), which is wrong; the c. 1520 date is from Wikipedia. Its material (paper) and shelfmark (TCD MS 30) are from memory and should be checked.",
+    "Not used because already in used-images: the Alexandrinus page with the start of 1 John and the Sinaiticus page with the end of 1 John. No free image of 1 John in Vaticanus was found.",
+    "The Sinaiticus Comma crop is small (481×419) and bright red-on-white; it is legible but not a photograph of the whole page."
+  ]
+}

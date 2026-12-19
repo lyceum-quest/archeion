@@ -1,0 +1,189 @@
+{
+ "work": "jonah",
+ "source": "openbible",
+ "decided_by": "claude-sonnet-5",
+ "note": "Candidates are pinax-import's; each decision names the place (or null), the Greek the text uses, and why. Edit a decision to correct it; a rerun with the same candidates keeps it.",
+ "items": [
+  {
+   "item": "o1",
+   "place": "Joppa (settlement; openbible:ae023a9)",
+   "verses": "1",
+   "examples": [
+    "1.3: καὶ ἀνέστη Ἰωνᾶς τοῦ φυγεῖν εἰς Θαρσεὶς ἐκ προσώπου Κυρίου , καὶ κατέβη εἰς Ἰόππην · καὶ εὗρεν πλοῖον βαδίζον εἰς Θαρσείς , καὶ ἔδωκεν τὸ ναῦλον αὐτοῦ καὶ ἐνέβη εἰς αὐτὸ τοῦ πλεῦσαι μετʼ αὐτῶν εἰς Θαρσεὶς ἐκ προσώπου Κυρίου . | And Jonah rose up to flee to Tarshish from the presence of the Lord, and he went down to Joppa; And he found a ship going to Tarshish, and he paid its fare, and he went aboard it to sail with them to Tarshish, away from the presence of the Lord."
+   ],
+   "names": [
+    {
+     "lemma": "ἰόππη",
+     "forms": [
+      "Ἰόππη",
+      "Ἰόππην"
+     ],
+     "at": "1 of 1 verses",
+     "score": "0.83"
+    },
+    {
+     "lemma": "ἰωνᾶς",
+     "forms": [
+      "Ἰωνᾶ",
+      "Ἰωνᾶς"
+     ],
+     "at": "1 of 1 verses",
+     "score": "0.64"
+    },
+    {
+     "lemma": "κύριος",
+     "forms": [
+      "Κύριος"
+     ],
+     "at": "1 of 1 verses",
+     "score": "0.63"
+    },
+    {
+     "lemma": "θαρσέω",
+     "forms": [
+      "Θαρσέω",
+      "Θαρσεὶς",
+      "Θαρσείς"
+     ],
+     "at": "1 of 1 verses",
+     "score": "0.5"
+    }
+   ]
+  },
+  {
+   "item": "o2",
+   "place": "Nineveh (settlement; openbible:a70fd5d)",
+   "verses": "8",
+   "examples": [
+    "1.2: ʼἈνάστηθι καὶ πορεύθητι εἰς Νινευὴ τὴν πόλιν τὴν μεγάλην καὶ κήρυξον ἐν αὐτῇ , ὅτι ἀνέβη ἡ κραυγὴ τῆς κακίας αὐτῆς πρὸς μέ . | Arise and go to Nineveh, the great city, and preach in it, for the cry of its wickedness has come up to me.",
+    "3.2: Ἀνάστηθι πορεύθητι εἰς Νινευὴ τὴν πόλιν τὴν μεγάλην , καὶ κήρυξον ἐν αὐτῇ κατὰ τὸ κήρυγμα τὸ ἔμπροσθεν ὃ ἐγὼ ἐλάλησα πρὸς σέ . | Arise, go to Nineveh, the great city, and preach in it according to the preaching that I spoke to you before.",
+    "3.3: καὶ ἀνέστη Ἰωνᾶς καὶ ἐπορεύθη εἰς Νινευή , καθὰ ἐλάλησεν Κύριος · ἡ δὲ Νινευὴ ἦν πόλις μεγάλη τῷ θεῷ , ὡσεὶ πορείας ὁδοῦ ἡμερῶν τριῶν . | And Jonah rose up and went to Nineveh, just as the Lord had spoken. Now Nineveh was an exceedingly great city before God, a journey of three days' distance."
+   ],
+   "names": [
+    {
+     "lemma": "νινευή",
+     "forms": [
+      "Νινευὴ"
+     ],
+     "at": "8 of 8 verses",
+     "score": "0.8"
+    },
+    {
+     "lemma": "ἀνίστημι",
+     "forms": [
+      "Ἀνίστημι",
+      "Ἀνάστηθι"
+     ],
+     "at": "1 of 8 verses",
+     "score": "0.2"
+    },
+    {
+     "lemma": "ἰωνᾶς",
+     "forms": [
+      "Ἰωνᾶ",
+      "Ἰωνᾶς"
+     ],
+     "at": "2 of 8 verses",
+     "score": "0.13"
+    },
+    {
+     "lemma": "κύριος",
+     "forms": [
+      "Κύριος"
+     ],
+     "at": "1 of 8 verses",
+     "score": "0.06"
+    },
+    {
+     "lemma": "ἔτι",
+     "forms": [
+      "Ἔτι"
+     ],
+     "at": "1 of 8 verses",
+     "score": "0.06"
+    }
+   ]
+  },
+  {
+   "item": "o3",
+   "place": "Tarshish (island, region, settlement, special; openbible:a5f43dd)",
+   "verses": "2",
+   "examples": [
+    "1.3: καὶ ἀνέστη Ἰωνᾶς τοῦ φυγεῖν εἰς Θαρσεὶς ἐκ προσώπου Κυρίου , καὶ κατέβη εἰς Ἰόππην · καὶ εὗρεν πλοῖον βαδίζον εἰς Θαρσείς , καὶ ἔδωκεν τὸ ναῦλον αὐτοῦ καὶ ἐνέβη εἰς αὐτὸ τοῦ πλεῦσαι μετʼ αὐτῶν εἰς Θαρσεὶς ἐκ προσώπου Κυρίου . | And Jonah rose up to flee to Tarshish from the presence of the Lord, and he went down to Joppa; And he found a ship going to Tarshish, and he paid its fare, and he went aboard it to sail with them to Tarshish, away from the presence of the Lord.",
+    "4.2: καὶ προσεύξατο πρὸς Κύριον καὶ εἶπεν Ὦ Κύριε , οὐχ οὗτοι οἱ λόγοι μου , ἔτι ὄντος μου ἐν τῇ γῇ μου διὰ τοῦτο προέφθασα τοῦ φυγεῖν εἰς Θαρσείς , διότι ἔγνων ὅτι σὺ ἐλεήμων καὶ οἰκτίρμων , μακρόθυμος καὶ πολυέλεος καὶ μετανοῶν ἐπὶ ταῖς κακίαις . | And he prayed to the Lord and said, \"O Lord, are not these [the very] words I spoke while I was still in my own country? Therefore I fled beforehand to Tarshish, because I knew that you are merciful and compassionate, patient and abundant in mercy, and one who relents from evildoing.\""
+   ],
+   "names": [
+    {
+     "lemma": "θαρσέω",
+     "forms": [
+      "Θαρσέω",
+      "Θαρσεὶς",
+      "Θαρσείς"
+     ],
+     "at": "2 of 2 verses",
+     "score": "0.8"
+    },
+    {
+     "lemma": "κύριος",
+     "forms": [
+      "Κύριος"
+     ],
+     "at": "2 of 2 verses",
+     "score": "0.5"
+    },
+    {
+     "lemma": "ἰωνᾶς",
+     "forms": [
+      "Ἰωνᾶ",
+      "Ἰωνᾶς"
+     ],
+     "at": "1 of 2 verses",
+     "score": "0.25"
+    },
+    {
+     "lemma": "ἰόππη",
+     "forms": [
+      "Ἰόππη",
+      "Ἰόππην"
+     ],
+     "at": "1 of 2 verses",
+     "score": "0.25"
+    },
+    {
+     "lemma": "ὦ",
+     "forms": [
+      "Ὦ"
+     ],
+     "at": "1 of 2 verses",
+     "score": "0.25"
+    }
+   ]
+  }
+ ],
+ "decisions": [
+  {
+   "item": "o1",
+   "place": "Joppa (settlement; openbible:ae023a9)",
+   "lemma": "ἰόππη",
+   "greek": "Ἰόππη",
+   "confidence": "certain",
+   "note": "Ἰόππη is clearly the place name Joppa in the text."
+  },
+  {
+   "item": "o2",
+   "place": "Nineveh (settlement; openbible:a70fd5d)",
+   "lemma": "νινευή",
+   "greek": "Νινευή",
+   "confidence": "certain",
+   "note": "Νινευή is explicitly named as the great city Nineveh."
+  },
+  {
+   "item": "o3",
+   "place": "Tarshish (island, region, settlement, special; openbible:a5f43dd)",
+   "lemma": "θαρσέω",
+   "greek": "Θαρσείς",
+   "confidence": "certain",
+   "note": "Θαρσείς is the destination Tarshish Jonah flees to, despite lemma mislabeling as a verb form."
+  }
+ ]
+}

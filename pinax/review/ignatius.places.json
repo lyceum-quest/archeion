@@ -1,0 +1,723 @@
+{
+ "work": "ignatius",
+ "source": "pleiades",
+ "decided_by": "claude-sonnet-5",
+ "note": "Candidates are pinax-import's; each decision names the place (or null), the Greek the text uses, and why. Edit a decision to correct it; a rerun with the same candidates keeps it.",
+ "items": [
+  {
+   "item": "p1",
+   "name": "ἰησοῦς",
+   "forms": [
+    "Ἰησοῦς",
+    "Ἰησοῦ"
+   ],
+   "passages": "101",
+   "examples": [
+    "1.praef.1: Ἰγνάτιος , ὁ καὶ Θεοφόρος , τῇ εὐλογημένῃ ἐν μεγέθει θεοῦ πατρὸς πληρώματι , τῇ προωρισμένῃ πρὸ αἰώνων εἶναι διὰ παντὸς εἰς δόξαν παράμονον ἄτρεπτον , ἡνωμένῃ καὶ ἐκλελεγμένῃ ἐν πάθει ἀληθινῷ , ἐν θελήματι τοῦ πατρὸς καὶ Ἰησοῦ Χριστοῦ τοῦ θεοῦ ἡμῶν , τῇ ἐκκλησίᾳ τῇ ἀξιομακαρίστῳ , τῇ οὔσῃ ἐν Ἐφέσῳ τῆς Ἀσίας , πλεῖστα ἐν Ἰησοῦ Χριστῷ καὶ ἐν ἀμώμῳ χαρᾷ χαίρειν . | Ignatius, also called Theophorus, to the church that is blessed in the greatness of God the Father's fullness, predestined before the ages to be always and unchangeably destined for abiding glory, united and chosen through genuine suffering, by the will of the Father and of Jesus Christ our God, [the church] worthy of all blessedness, which is at Ephesus in Asia: abundant greetings in Jesus Christ and in blameless joy.",
+    "1.1.1: Ἀποδεξάμενος ἐν θεῷ τὸ πολυαγάπητόν σου ὀνομα , ὃ κέκτησθε φύσει δικαίᾳ κατὰ πίστιν καὶ ἀγάπην ἐν Χριστῷ Ἰησοῦ , τῷ σωτῆρι ἡμῶν : μιμηταὶ ὄντες θεοῦ , ἀναζωπυρήσαντες ἐν αἵματι θεοῦ τὸ συγγενικὸν ἔργον τελείως ἀπηρτίσατε : | Having welcomed in God your much-beloved name, which you possess by a righteous nature according to faith and love in Christ Jesus our Savior: Being imitators of God, having rekindled yourselves in the blood of God, you have perfectly accomplished the task that is natural to kindred:",
+    "1.1.3: ἐπεὶ οὖν τὴν πολυπλήθειαν ὑμῶν ἐν ὀνόματι θεοῦ ἀπείληφα ἐν Ὀνησίμῳ , τῷ ἐν ἀγάπῃ ἀδιηγήτῳ , ὑμῶν δὲ ἐπισκόπῳ , ὄν εὔχομαι κατὰ Ἰησοῦν Χριστὸν ὑμᾶς ἀγαπᾶν καὶ πάντας ὑμᾶς αὐτῷ ἐν ὁμοιότητι εἶναι . εὐλογητὸς γὰρ ὁ χαρισάμενος ὑμῖν ἀξίοις οὖσι τοιοῦτον ἐπίσκοπον κεκτῆσθαι . | Since, therefore, I have received in Onesimus, your bishop, a man of inexpressible love, the full measure of your multitude, I pray, being as I am in accordance with Jesus Christ, that you all love him, and that you all be in his likeness. For blessed is he who graciously granted you, being worthy, to possess such a bishop."
+   ],
+   "candidates": [
+    {
+     "place": "pleiades:246428",
+     "title": "Ies(s)os",
+     "type": "settlement",
+     "at": "41.78715, 1.29023",
+     "description": "An ancient place, cited: BAtlas 25 G4 Ies(s)os"
+    }
+   ]
+  },
+  {
+   "item": "p2",
+   "name": "ἔφεσος",
+   "forms": [
+    "Ἔφεσος",
+    "Ἐφέσῳ"
+   ],
+   "passages": "1",
+   "examples": [
+    "1.praef.1: Ἰγνάτιος , ὁ καὶ Θεοφόρος , τῇ εὐλογημένῃ ἐν μεγέθει θεοῦ πατρὸς πληρώματι , τῇ προωρισμένῃ πρὸ αἰώνων εἶναι διὰ παντὸς εἰς δόξαν παράμονον ἄτρεπτον , ἡνωμένῃ καὶ ἐκλελεγμένῃ ἐν πάθει ἀληθινῷ , ἐν θελήματι τοῦ πατρὸς καὶ Ἰησοῦ Χριστοῦ τοῦ θεοῦ ἡμῶν , τῇ ἐκκλησίᾳ τῇ ἀξιομακαρίστῳ , τῇ οὔσῃ ἐν Ἐφέσῳ τῆς Ἀσίας , πλεῖστα ἐν Ἰησοῦ Χριστῷ καὶ ἐν ἀμώμῳ χαρᾷ χαίρειν . | Ignatius, also called Theophorus, to the church that is blessed in the greatness of God the Father's fullness, predestined before the ages to be always and unchangeably destined for abiding glory, united and chosen through genuine suffering, by the will of the Father and of Jesus Christ our God, [the church] worthy of all blessedness, which is at Ephesus in Asia: abundant greetings in Jesus Christ and in blameless joy."
+   ],
+   "candidates": [
+    {
+     "place": "pleiades:599612",
+     "title": "Ephesus/Arsinoe(ia)",
+     "type": "settlement",
+     "at": "37.94016, 27.3424",
+     "description": "Ephesus/Arsinoe(ia) was the most important ancient metropolis of Ionian Asia Minor."
+    }
+   ]
+  },
+  {
+   "item": "p3",
+   "name": "ἀσία",
+   "forms": [
+    "Ἀσία",
+    "Ἀσίας"
+   ],
+   "passages": "4",
+   "examples": [
+    "1.praef.1: Ἰγνάτιος , ὁ καὶ Θεοφόρος , τῇ εὐλογημένῃ ἐν μεγέθει θεοῦ πατρὸς πληρώματι , τῇ προωρισμένῃ πρὸ αἰώνων εἶναι διὰ παντὸς εἰς δόξαν παράμονον ἄτρεπτον , ἡνωμένῃ καὶ ἐκλελεγμένῃ ἐν πάθει ἀληθινῷ , ἐν θελήματι τοῦ πατρὸς καὶ Ἰησοῦ Χριστοῦ τοῦ θεοῦ ἡμῶν , τῇ ἐκκλησίᾳ τῇ ἀξιομακαρίστῳ , τῇ οὔσῃ ἐν Ἐφέσῳ τῆς Ἀσίας , πλεῖστα ἐν Ἰησοῦ Χριστῷ καὶ ἐν ἀμώμῳ χαρᾷ χαίρειν . | Ignatius, also called Theophorus, to the church that is blessed in the greatness of God the Father's fullness, predestined before the ages to be always and unchangeably destined for abiding glory, united and chosen through genuine suffering, by the will of the Father and of Jesus Christ our God, [the church] worthy of all blessedness, which is at Ephesus in Asia: abundant greetings in Jesus Christ and in blameless joy.",
+    "3.praef.1: Ἰγνάτιος , ὁ καὶ Θεοφόρος , ἠγαπημένῃ θεῷ , πατρὶ Ἰησοῦ Χριστοῦ , ἐκκλησίᾳ ἁγίᾳ τῇ οὔσῃ ἐν Τράλλεσιν τῆς Ἀσίας , ἐκλεκτῇ καὶ ἀξιοθέῳ , εἰρηνευούσῃ ἐν σαρκὶ καὶ πνεύματι τῷ πάθει Ἰησοῦ Χριστοῦ , τῆς ἐλπίδος ἡμῶν ἐν τῇ εἰς αὐτὸν ἀναστάσει : ἣν καὶ ἀσπάζομαι ἐν τῷ πληρώματι ἐν ἀποστολικῷ χαρακτῆρι καὶ εὔχομαι πλεῖστα χαίρειν . | Ignatius, also called Theophorus, to the church beloved by God the Father of Jesus Christ, which is at Tralles in Asia, chosen and worthy of God, having peace in flesh and spirit through the suffering of Jesus Christ, which is our hope in the resurrection unto him: [many greetings]. I also greet her whom I greet in the fullness [of grace], in apostolic character, and I wish her abundant joy.",
+    "5.praef.1: Ἰγνάτιος , ὁ καὶ Θεοφόρος , ἐκκλησίᾳ θεοῦ πατρὸς καὶ κυρίου Ἰησοῦ Χριστοῦ τῇ οὔσῃ ἐν Φιλαδελφίᾳ τῆς Ἀσίας , ἠλεημένῃ καὶ ἡδρασμένῃ ἐν ὁμονοίᾳ θεοῦ καὶ ἀγαλλιωμένῃ ἐν τῷ πάθει τοῦ κυρίου ἡμῶν ἀδιακρίτως καὶ ἐν τῇ ἀναστάσει αὐτοῦ πεπληροφορημένῃ ἐν παντὶ ἐλέει , ἣν ἀσπάζομαι ἐν αἵματι Ἰησοῦ Χριστοῦ , ἥτις ἐστὶν χαρὰ αἰώνιος καὶ παράμονος , μάλιστα ἐὰν ἐν ἑνὶ ὦσιν σὺν τῷ ἐπισκόπῳ καὶ τοῖς σὺν αὐτῷ πρεσβυτέροις καὶ διακόνοις ἀποδεδειγμένοις ἐν γνώμῃ Ἰησοῦ Χριστοῦ , οὓς κατὰ τὸ ἴδιον θέλημα ἐστήριξεν ἐν βεβαιωσύνῃ τῷ ἁγίῳ αὐτοῦ πνεύματι . | Ignatius, also called Theophorus, to the church of God the Father and of the Lord Jesus Christ which is in Philadelphia of Asia, which has obtained mercy and is firmly established in the concord of God, and rejoices without wavering in the suffering of our Lord and in his resurrection, being fully assured in all mercy; which church I greet in the blood of Jesus Christ, which is eternal and abiding joy, especially if they are of one mind with the bishop and the presbyters with him, and the deacons appointed according to the mind of Jesus Christ, whom he confirmed in steadfastness by his Holy Spirit according to his own will — abundant greetings."
+   ],
+   "candidates": [
+    {
+     "place": "pleiades:981509",
+     "title": "Asia (Roman province)",
+     "type": "province-2",
+     "at": "38.46072, 27.7761",
+     "description": "The Roman province of Asia, located on the eastern coast of the Aegean Sea. The region was bequeathed to the Roman Republic by Attalus III of Pergamum in 133 BCE. It was divided into seven smaller provinces by Diocletian in the 4th century CE."
+    },
+    {
+     "place": "pleiades:383669",
+     "title": "Hasta",
+     "type": "settlement",
+     "at": "44.90089, 8.20675",
+     "description": "An ancient place, cited: BAtlas 39 C4 Hasta"
+    },
+    {
+     "place": "pleiades:599527",
+     "title": "*Asia",
+     "type": "labeled feature",
+     "at": "38.08499, 27.4427",
+     "description": "An ancient place, cited: BAtlas 61 E1 *Asia"
+    },
+    {
+     "place": "pleiades:462104",
+     "title": "Assia? (river)",
+     "type": "river",
+     "at": "37.25, 15.25",
+     "description": "An ancient place, cited: BAtlas 47 G4 Assia? fl."
+    }
+   ]
+  },
+  {
+   "item": "p4",
+   "name": "συρία",
+   "forms": [
+    "Συρία",
+    "Συρίας",
+    "Συρίᾳ"
+   ],
+   "passages": "15",
+   "examples": [
+    "1.1.2: ἀκούσαντες γὰρ δεδεμένον ἀπὸ Συρίας ὑπὲρ τοῦ κοινοῦ ὀνόματος καὶ ἐλπίδος , ἐλπίζοντα τῇ προσευχῇ ὑμῶν ἐπιτυχεῖν ἐν Ῥώμῃ θηριομαχῆσαι , ἵνα διὰ τοῦ ἐπιτυχεῖν δυνηθῶ μαθητὴς εἶναι , ἰδεῖν ἐσπουδάσατε : | For when you heard that I was bound, coming from Syria for the sake of the common name and hope, hoping through your prayer to attain to God in Rome by fighting with beasts, that through this attaining I might be able to be a disciple, you were eager to see me:",
+    "1.21.2: προσεύχεσθε ὑπὲρ τῆς ἐκκλησίας τῆς ἐν Συρίᾳ , ὅθεν δεδεμένος εἰς Ῥώμην ἀπάγομαι , ἔσχατος ὢν τῶν ἐκεῖ πιστῶν , ὥσπερ ἠξιώθην εἰς τιμὴν θεοῦ εὑρεθῆναι . ἔρρωσθε ἐν θεῷ πατρὶ καὶ ἐν Ἰησοῦ Χριστῷ , τῇ κοινῇ ἐλπίδι ἡμῶν . | Pray for the church in Syria, from whence I am led bound to Rome, being the last of the faithful who are there, just as I was deemed worthy to be found unto the honor of God. Farewell in God the Father and in Jesus Christ, our common hope.",
+    "2.14.1: Εἰδώς , ὅτι θεοῦ γέμετε , συντόμως παρεκέλευσα ὑμᾶς . μνημονεύετέ μου ἐν ταῖς προσευχαῖς ὑμῶν . ἵνα θεοῦ ἐπιτύχω , καὶ τῆς ἐν Συρίᾳ ἐκκλησίας , ὅθεν οὐκ ἄξιός εἰμι καλεῖσθαι : ἐπιδέομαι γὰρ τῆς ἡνωμένης ὑμῶν ἐν θεῷ προσευχῆς καὶ ἀγάπης , εἰς τὸ ἀξιωθῆναι τὴν ἐν Συρίᾳ ἐκκλησίαν διὰ τῆς ἐκκλησίας ὑμῶν δροσισθῆναι . | Knowing that you are full of God, I have exhorted you briefly. Remember me in your prayers. so that I may attain to God, and to the church which is in Syria, from which I am not worthy to be called [a member]: For I need your united prayer and love in God, that the church which is in Syria may be deemed worthy to be refreshed with dew through your church."
+   ],
+   "candidates": [
+    {
+     "place": "pleiades:29492",
+     "title": "Assyria (kingdom)",
+     "type": "region",
+     "at": "36.20599, 43.2705",
+     "description": "Aššur, later Māt Aššur ('the land of the god Aššur'), grew from a small city-state and important trading center to a powerful, wide-spread empire. At is zenith in the seventh century BC, the Assyrian Empire (883-609 BC) dominated much of the Middle East and the Eastern Mediterranean, stretching from the Persian Gulf in the south to the Mediterranean Sea in the west. Assyria's heartland, an area also referred to as Subartu, roughly corresponds to northern Iraq (Nineveh Governorate) and includes the numerous important cities, especially Aššur (Assyria's traditional religious and administrative capital), Kalhu, Dur-Šarrukin, and Nineveh (the capital of the Assyrian Empire)."
+    },
+    {
+     "place": "pleiades:569131178",
+     "title": "(As)Syria (region) ",
+     "type": "region",
+     "at": "36.10511, 43.24518",
+     "description": "The long-lived, ancient region of Assyria, which originated with ancient Aššur and its empire in the early first millennium BCE. Understanding of its extent shifted with time and the perspectives of ancient writers. For Herodotus, Pliny, and Strabo (whose individual understanding seems to have differed), it was a broad region, centered on Mesopotamia. For the Assyrian kings and subsequent imperial powers of the region (as well as Biblical authors), it was confined to a more specific area along the Tigris, corresponding to what is now sometimes referred to as the \"Assyrian Homeland\". It seems likely that this tighter definition also applied to the ephemeral Roman province of Assyria that is reported to have been established during Trajan's short-lived incursion into Mesopotamia."
+    },
+    {
+     "place": "pleiades:981550",
+     "title": "Syria (Roman imperial province)",
+     "type": "province-2",
+     "at": "37.5, 37.5",
+     "description": "The Roman imperial province of Syria."
+    },
+    {
+     "place": "pleiades:1306",
+     "title": "Syria",
+     "type": "region",
+     "at": "37.5, 37.5",
+     "description": "An ancient place, cited: BAtlas 1 K3 Syria"
+    }
+   ]
+  },
+  {
+   "item": "p5",
+   "name": "ῥώμη",
+   "forms": [
+    "Ῥώμη",
+    "Ῥώμῃ",
+    "Ῥώμην",
+    "Ῥώμης"
+   ],
+   "passages": "4",
+   "examples": [
+    "1.1.2: ἀκούσαντες γὰρ δεδεμένον ἀπὸ Συρίας ὑπὲρ τοῦ κοινοῦ ὀνόματος καὶ ἐλπίδος , ἐλπίζοντα τῇ προσευχῇ ὑμῶν ἐπιτυχεῖν ἐν Ῥώμῃ θηριομαχῆσαι , ἵνα διὰ τοῦ ἐπιτυχεῖν δυνηθῶ μαθητὴς εἶναι , ἰδεῖν ἐσπουδάσατε : | For when you heard that I was bound, coming from Syria for the sake of the common name and hope, hoping through your prayer to attain to God in Rome by fighting with beasts, that through this attaining I might be able to be a disciple, you were eager to see me:",
+    "1.21.2: προσεύχεσθε ὑπὲρ τῆς ἐκκλησίας τῆς ἐν Συρίᾳ , ὅθεν δεδεμένος εἰς Ῥώμην ἀπάγομαι , ἔσχατος ὢν τῶν ἐκεῖ πιστῶν , ὥσπερ ἠξιώθην εἰς τιμὴν θεοῦ εὑρεθῆναι . ἔρρωσθε ἐν θεῷ πατρὶ καὶ ἐν Ἰησοῦ Χριστῷ , τῇ κοινῇ ἐλπίδι ἡμῶν . | Pray for the church in Syria, from whence I am led bound to Rome, being the last of the faithful who are there, just as I was deemed worthy to be found unto the honor of God. Farewell in God the Father and in Jesus Christ, our common hope.",
+    "4.5.1: Ἀπὸ Συρίας μέχρι Ῥώμης θηριομαχῶ , διὰ γῆς καὶ θαλάσσης , νυκτὸς καὶ ἧμερας , δεδεμένος δέκα λεοπάρδοις , ὅ ἐστιν στρατιωτικὸν τάγμα : οἲ καὶ εὐεργετούμενοι χείρους γίνονται . ἐν δὲ τοῖς ἀδικήμασιν αὐτῶν μᾶλλον μαθητεύομαι , ἀλλʼ οὐ παρὰ τοῦτο δεδικαίωμαι . | From Syria to Rome I am fighting with wild beasts, by land and sea, by night and day, bound to ten leopards (that is, [to] a company of soldiers), [who,] the more kindly they are treated, the worse they behave: Those who are even well treated become worse. But in their wrongdoings I am rather instructed as a disciple, but not by this am I justified."
+   ],
+   "candidates": [
+    {
+     "place": "pleiades:423025",
+     "title": "Roma",
+     "type": "urban",
+     "at": "41.88986, 12.49168",
+     "description": "The capital of the Roman Republic and Empire."
+    }
+   ]
+  },
+  {
+   "item": "p6",
+   "name": "βούρρος",
+   "forms": [
+    "Βούρρος",
+    "Βούρρου",
+    "Βούρρῳ"
+   ],
+   "passages": "3",
+   "examples": [
+    "1.2.1: Περὶ δὲ τοῦ συνδούλου μου Βούρρου , τοῦ κατὰ θεὸν διακόνου ὑμῶν ἐν πᾶσιν εὐλογημένου , εὔχομαι παραμεῖναι αὐτὸν εἰς τιμὴν ὑμῶν καὶ τοῦ ἐπισκόπου : καὶ Κρόκος δέ , ὁ θεοῦ ἄξιος καὶ ὑμῶν , ὅν ἐξεμπλάριον τῆς ἀφʼ ὑμῶν ἀγάπης ἀπέλαβον , κατὰ πάντα με ἀνέπαυσεν , ὡς καὶ αὐτὸν ὁ πατὴρ Ἰησοῦ Χριστοῦ ἀναψύξαι , ἅμα Ὀνησίμῳ καὶ Βούρρῳ καὶ Εὔπλῳ καὶ Φρόντωνι , δἰ ὦν πάντας ὑμᾶς κατὰ ἀγάπην εἶδον . | But concerning my fellow servant Burrhus, your deacon according to God, blessed in all things, I pray that he may remain on, to the honor of you and of [your] bishop: And Crocus also, who is worthy of God and of you, whom I received as an example of the love that comes from you, refreshed me in every way—as also may the Father of Jesus Christ refresh him—together with Onesimus and Burrhus and Euplus and Fronto, through whom I saw all of you in love.",
+    "5.11.2: ἀσπάζεται ὑμᾶς ἡ ἀγάπη τῶν ἀδελφῶν τῶν ἐν Τρωάδι : ὅθεν καὶ γράφω ὑμῖν διὰ Βούρρου πεμφθέντος ἄμα ἐμοὶ ἀπὸ Ἐφεσίων καὶ Σμυρναίων εἰς λόγον τιμῆς . τιμήσει αὐτοὺς ὁ κύριος Ἰησοῦς Χριστός , εἰς ὃν ἐλπίζουσιν σαρκί , ψυχῇ , πνεύματι , πίστει , ἀγάπῃ , ὁμονοίᾳ , ἔρρωσθε ἐν Χριστῷ Ἰησοῦ , τῇ κοινῇ ἐλπίδι ἡμῶν . | The love of the brothers who are in Troas greets you: For this reason I write to you also through Burrhus, who was sent with me from the Ephesians and Smyrnaeans as a mark of honor. The Lord Jesus Christ, in whom they hope, will honor them in flesh, soul, spirit, faith, love, and harmony — fare you well in Christ Jesus, our common hope.",
+    "6.12.1: Ἀσπάζεται ὑμᾶς ἡ ἀγάπη τῶν ἀδελφῶν τῶν ἐν Τρωάδι , ὅθεν καὶ γράφω ὑμῖν διὰ Βούρρου , ὅν ἀπεστείλατε μετʼ ἐμοῦ ἅμα Ἐφεσίοις , τοῖς ἀδελφοῖς ὑμῶν , ὃς κατὰ πάντα με ἀνέπαυσεν . καὶ ὄφελον πάντες αὐτὸν ἐμιμοῦντο , ὄντα ἐξεμπλάριον θεοῦ διακονίας . ἀμείψεται αὐτὸν ἡ χάρις κατὰ πάντα . | The love of the brothers who are in Troas greets you, from where also I am writing to you through Burrhus, whom you sent with me along with the Ephesians, your brothers, who in every way refreshed me. And would that all imitated him, he being an example of the service of God. may grace repay him in all things"
+   ],
+   "candidates": [
+    {
+     "place": "pleiades:187330",
+     "title": "Burrus (river)",
+     "type": "river",
+     "at": "46.75387, 11.96332",
+     "description": "The modern Rienz (German) or Rienza (Italian) river flows from the Dolomite mountains in South Tyrol, Italy, to join the Eisack river at the city of Brixen."
+    }
+   ]
+  },
+  {
+   "item": "p7",
+   "name": "παῦλος",
+   "forms": [
+    "Παῦλος",
+    "Παύλου"
+   ],
+   "passages": "2",
+   "examples": [
+    "1.12.2: πάροδός ἐστε τῶν εἰς θεὸν ἀναιρουμένων , Παύλου συμμύσται τοῦ ἡγιασμένου . τοῦ μεμαρτυρημένου , ἀξιομακαρίστου , οὖ γένοιτό μοι ὑπὸ τὰ ἴχνη εὑρεθῆναι , ὅταν θεοῦ ἐπιτύχω , ὃς ἐν πάσῃ ἐπιστολῇ μνημονεύει ὑμῶν ἐν Χριστῷ Ἰησοῦ . | You are a passing-place for those who are being killed on their way to God, fellow-initiates of Paul, who was sanctified. [May this be granted] to me by [Onesimus], who has been witnessed to, worthy of blessing, in whose footsteps may it be granted me to be found, when I attain to God, who in every letter remembers you in Christ Jesus.",
+    "4.4.3: οὐχ ὡς Πέτρος καὶ Παῦλος διατάσσομαι ὑμῖν . ἐκεῖνοι ἀπόστολοι , ἐγὼ κατάκριτος : ἐκεῖνοι ἐλεύθεροι , ἐγὼ δὲ μέχρι νῦν δοῦλος . ἀλλʼ ἐὰν πάθω , ἀπελεύθερος γενήσομαι Ἰησοῦ Χριστοῦ καὶ ἀναστήσομαι ἐν αὐτῷ ἐλεύθερος . νῦν μανθάνω δεδεμένος μηδὲν ἐπιθυμεῖν . | Not as Peter and Paul did I command you. Those were apostles; I am [a] condemned man: Those men are free, but I am until now a slave. But if I suffer, I will become a freedman of Jesus Christ, and I will rise free in him. Now, being bound, I am learning to desire nothing."
+   ],
+   "candidates": [
+    {
+     "place": "pleiades:540980",
+     "title": "Olmones",
+     "type": "ruin",
+     "at": "38.54184, 23.0977",
+     "description": "An ancient village (kome) of Boeotia, mentioned by Pausanias and Stephanus of Byzantium. It is generally identified with a paliokastro located 1km north-northeast of modern Pavlon (1.75km south-southwest of the site of Hyettos); however, the ToposText editors note a recent proposal that it be identified with \"unexcavated remains at Monachou-Paliochori 4.3 km E of Hyettos.\""
+    }
+   ]
+  },
+  {
+   "item": "p8",
+   "name": "σμύρνα",
+   "forms": [
+    "Σμύρνα",
+    "Σμύρναν",
+    "Σμύρνης"
+   ],
+   "passages": "4",
+   "examples": [
+    "1.21.1: Ἀντίψυχον ὑμῶν ἐγὼ καὶ ὧν ἐπέμψατε εἰς θεοῦ τιμὴν εἰς Σμύρναν , ὅθεν καὶ γράφω ὑμῖν , εὐχαριστῶν τῷ κυρίῳ , ἀγαπῶν Πολύκαρπον ὡς καὶ ὑμᾶς : μνημονεύετέ μου , ὡς καὶ ὑμῶν Ἰησοῦς Χριστός . | I am a substitute for your souls, and for those whom you sent to Smyrna for the honor of God, from where also I write to you, giving thanks to the Lord, loving Polycarp as also [I love] you: Remember me, as also Jesus Christ [remembers] you.",
+    "2.15.1: Ἀσπάζονται ὑμᾶς Ἐφέσιοι ἀπὸ Σμύρνης , ὅθεν καὶ γράφω ὑμῖν , παρόντες εἰς δόξαν θεοῦ , ὥσπερ καὶ ὑμεῖς οἲ κατὰ πάντα με ἀνέπαυσαν ἅμα Πολυκάρπῳ , ἐπισκόπῳ Σμυρναίων . καὶ αἱ λοιπαὶ δὲ ἐκκλησίαι ἐν τιμῇ Ἰησοῦ Χριστοῦ ἀσπάζονται ὑμᾶς . ἔρρωσθε ἐν ὁμονοίᾳ θεοῦ , κεκτημένοι ἀδιάκριτον πνεῦμα , ὅς ἐστιν Ἰησοῦς Χριστός . | The Ephesians from Smyrna greet you, whence also I write to you, being present for the glory of God, just as you also refreshed me in every way together with Polycarp, bishop of the Smyrnaeans. And the other churches also, in the honor of Jesus Christ, greet you. Farewell in the harmony of God, possessing an undivided spirit, which is Jesus Christ.",
+    "3.12.1: Ἀσπάζομαι ὑμᾶς ἀπὸ Σμύρνης ἅμα ταῖς συμπαρούσαις μοι ἐκκλησίαις τοῦ θεοῦ , οἲ κατὰ πάντα με ἀνέπαυσαν σαρκί τε καὶ πνεύματι . | I greet you from Smyrna, along with the churches of God that are present with me, who have refreshed me in every way, both in flesh and in spirit."
+   ],
+   "candidates": [
+    {
+     "place": "pleiades:550893",
+     "title": "Smyrna/Eurydikeia",
+     "type": "settlement",
+     "at": "38.41719, 27.14138",
+     "description": "An ancient settlement of Asia Minor, modern Izmir in Turkey."
+    },
+    {
+     "place": "pleiades:550771",
+     "title": "Naulochon/Smyrna/Palaia Smyrna",
+     "type": "settlement",
+     "at": "38.46404, 27.17044",
+     "description": "An ancient settlement on the Gulf of Smyrna, east of Bayraklı (about 4 km north of Izmir, Turkey). Archaeological evidence indicates the earliest Hellenic activity dates to the 11th or 10th centuries BCE."
+    }
+   ]
+  },
+  {
+   "item": "p9",
+   "name": "μαγνησία",
+   "forms": [
+    "Μαγνησία",
+    "Μαγνησίᾳ"
+   ],
+   "passages": "1",
+   "examples": [
+    "2.praef.1: Ἰγνάτιος , ὁ καὶ Θεοφόρος , τῇ εὐλογημένῃ ἐν χάριτι θεοῦ πατρὸς ἐν Χριστῷ Ἰησοῦ τῷ σωτῆρι ἡμῶν , ἐν ᾧ ἀσπάζομαι τὴν ἐκκλησίαν τὴν οὖσαν ἐν Μαγνησίᾳ τῇ πρὸς Μαιάνδρῳ καὶ εὔχομαι ἐν θεῷ πατρὶ καῖ ἐν Ἰησοῦ Χριστῷ πλεῖστα χαίρειν . | Ignatius, also called Theophorus, to the church blessed in the grace of God the Father in Christ Jesus our Savior, which is in Magnesia near the Maeander, in whom I greet it and wish it very many greetings in God the Father and in Jesus Christ."
+   ],
+   "candidates": [
+    {
+     "place": "pleiades:540923",
+     "title": "Magnesia (region)",
+     "type": "region",
+     "at": "39.50667, 22.92051",
+     "description": "A coastal region of Thessaly, including the long, narrow peninsula stretching into the Aegean on the southeast. Magnesia gives its name to the modern Greek regional unit."
+    },
+    {
+     "place": "pleiades:599778",
+     "title": "Magnesia ad Maeandrum/Leukophrys",
+     "type": "settlement",
+     "at": "37.84986, 27.52317",
+     "description": "Magnesia ad Maeandrum was an ancient city on the Maeander River in Ionia, site of an important sanctuary of Artemis Leukophryene (\"of the white eyebrow\"). Its extensive remains are located near the modern village of Tekin in Turkey's Aydın Province."
+    },
+    {
+     "place": "pleiades:550706",
+     "title": "Magnesia ad Sipylum",
+     "type": "settlement",
+     "at": "38.61257, 27.43339",
+     "description": "Magnesia ad Sipylum was an ancient city in Lydia in Asia Minor (modern Manisa in Turkey). Lucius Cornelius Scipio Asiaticus defeated Antiochus the Great at the battle of Magnesia in 190 BC."
+    }
+   ]
+  },
+  {
+   "item": "p10",
+   "name": "μαίανδρος",
+   "forms": [
+    "Μαίανδρος",
+    "Μαιάνδρῳ"
+   ],
+   "passages": "1",
+   "examples": [
+    "2.praef.1: Ἰγνάτιος , ὁ καὶ Θεοφόρος , τῇ εὐλογημένῃ ἐν χάριτι θεοῦ πατρὸς ἐν Χριστῷ Ἰησοῦ τῷ σωτῆρι ἡμῶν , ἐν ᾧ ἀσπάζομαι τὴν ἐκκλησίαν τὴν οὖσαν ἐν Μαγνησίᾳ τῇ πρὸς Μαιάνδρῳ καὶ εὔχομαι ἐν θεῷ πατρὶ καῖ ἐν Ἰησοῦ Χριστῷ πλεῖστα χαίρειν . | Ignatius, also called Theophorus, to the church blessed in the grace of God the Father in Christ Jesus our Savior, which is in Magnesia near the Maeander, in whom I greet it and wish it very many greetings in God the Father and in Jesus Christ."
+   ],
+   "candidates": [
+    {
+     "place": "pleiades:59904",
+     "title": "Maiandros (mountain)",
+     "type": "mountain",
+     "at": "23.61534, 93.73105",
+     "description": "A mountain chain in Arakan."
+    },
+    {
+     "place": "pleiades:599779",
+     "title": "Maiandros/Maiandroupolis?",
+     "type": "settlement",
+     "at": "37.75185, 27.41027",
+     "description": "An ancient place, cited: BAtlas 61 E2 Maiandros/Maiandroupolis?"
+    }
+   ]
+  },
+  {
+   "item": "p11",
+   "name": "τράλλις",
+   "forms": [
+    "Τράλλις",
+    "Τράλλεσιν"
+   ],
+   "passages": "1",
+   "examples": [
+    "3.praef.1: Ἰγνάτιος , ὁ καὶ Θεοφόρος , ἠγαπημένῃ θεῷ , πατρὶ Ἰησοῦ Χριστοῦ , ἐκκλησίᾳ ἁγίᾳ τῇ οὔσῃ ἐν Τράλλεσιν τῆς Ἀσίας , ἐκλεκτῇ καὶ ἀξιοθέῳ , εἰρηνευούσῃ ἐν σαρκὶ καὶ πνεύματι τῷ πάθει Ἰησοῦ Χριστοῦ , τῆς ἐλπίδος ἡμῶν ἐν τῇ εἰς αὐτὸν ἀναστάσει : ἣν καὶ ἀσπάζομαι ἐν τῷ πληρώματι ἐν ἀποστολικῷ χαρακτῆρι καὶ εὔχομαι πλεῖστα χαίρειν . | Ignatius, also called Theophorus, to the church beloved by God the Father of Jesus Christ, which is at Tralles in Asia, chosen and worthy of God, having peace in flesh and spirit through the suffering of Jesus Christ, which is our hope in the resurrection unto him: [many greetings]. I also greet her whom I greet in the fullness [of grace], in apostolic character, and I wish her abundant joy."
+   ],
+   "candidates": [
+    {
+     "place": "pleiades:599987",
+     "title": "Tralles/Dia/Seleuceia ad Maeandrum/Kaisareia",
+     "type": "settlement",
+     "at": "37.85983, 27.8346",
+     "description": "Tralles/Dia/Seleuceia ad Maeandrum/Kaisareia was an ancient city founded by Argives and Trallians that then fell under the sway of the Persian Empire and, later, Hellenistic kings."
+    }
+   ]
+  },
+  {
+   "item": "p12",
+   "name": "σμύρνη",
+   "forms": [
+    "Σμύρνη",
+    "Σμύρνῃ"
+   ],
+   "passages": "2",
+   "examples": [
+    "3.1.1: Ἄμωμον διάνοιαν καὶ ἀδιάκριτον ἐν ὑπομονῇ ἔγνων ὑμᾶς ἔχοντας , οὐ κατὰ χρῆσιν ἀλλὰ κατὰ φύσιν , καθὼς ἐδήλωσέν μοι Πολύβιος , ὁ ἐπίσκοπος ὑμῶν , ὃς παρεγένετο θελήματι θεοῦ καὶ Ἰησοῦ Χριστοῦ ἐν Σμύρνῃ καὶ οὕτως μοι συνεχάρη δεδεμένῳ ἐν Χριστῷ Ἰησοῦ , ὥστε με τὸ πᾶν πλῆθος ὑμῶν ἐν αὐτῷ θεωρεῖσθαι . | I have known that you have a blameless mind and unwavering in endurance, not by habit but by nature, as Polybius, your bishop, made clear to me, who came by the will of God and of Jesus Christ to Smyrna, and so rejoiced with me, bound as I am in Christ Jesus, that in him I beheld your whole multitude.",
+    "6.praef.1: Ἰγνάτιος , ὁ καὶ Θεοφόρος , ἐκκλησίᾳ θεοῦ πατρὸς καὶ τοῦ ἠγαπημένου Ἰησοῦ Χριστοῦ , ἠλεημένῃ ἐν παντὶ χαρίσματι , πεπληρωμένῃ ἐν πίστει καὶ ἀγάπῃ , ἀνυστερήτῳ οὔσῃ παντὸς χαρίσματος , θεοπρεπεστάτῃ καὶ ἁγιοφόρῳ , τῇ οὔσῃ ἐν Σμύρνῃ τῆς Ἀσίας . ἐν ἀμώμῳ πνεύματι καὶ λόγῳ θεοῦ πλεῖστα χαίρειν . | Ignatius, also called Theophorus, to the church of God the Father and of Jesus Christ the beloved, which has been shown mercy in every gift, filled with faith and love, lacking in no gift, most godly and bearing holy things, [the church] that is in Smyrna of Asia: many greetings. in blameless spirit and in the word of God, very many greetings."
+   ],
+   "candidates": [
+    {
+     "place": "pleiades:550893",
+     "title": "Smyrna/Eurydikeia",
+     "type": "settlement",
+     "at": "38.41719, 27.14138",
+     "description": "An ancient settlement of Asia Minor, modern Izmir in Turkey."
+    },
+    {
+     "place": "pleiades:550771",
+     "title": "Naulochon/Smyrna/Palaia Smyrna",
+     "type": "settlement",
+     "at": "38.46404, 27.17044",
+     "description": "An ancient settlement on the Gulf of Smyrna, east of Bayraklı (about 4 km north of Izmir, Turkey). Archaeological evidence indicates the earliest Hellenic activity dates to the 11th or 10th centuries BCE."
+    }
+   ]
+  },
+  {
+   "item": "p13",
+   "name": "φιλαδέλφεια",
+   "forms": [
+    "Φιλαδέλφεια",
+    "Φιλαδελφίᾳ"
+   ],
+   "passages": "1",
+   "examples": [
+    "5.praef.1: Ἰγνάτιος , ὁ καὶ Θεοφόρος , ἐκκλησίᾳ θεοῦ πατρὸς καὶ κυρίου Ἰησοῦ Χριστοῦ τῇ οὔσῃ ἐν Φιλαδελφίᾳ τῆς Ἀσίας , ἠλεημένῃ καὶ ἡδρασμένῃ ἐν ὁμονοίᾳ θεοῦ καὶ ἀγαλλιωμένῃ ἐν τῷ πάθει τοῦ κυρίου ἡμῶν ἀδιακρίτως καὶ ἐν τῇ ἀναστάσει αὐτοῦ πεπληροφορημένῃ ἐν παντὶ ἐλέει , ἣν ἀσπάζομαι ἐν αἵματι Ἰησοῦ Χριστοῦ , ἥτις ἐστὶν χαρὰ αἰώνιος καὶ παράμονος , μάλιστα ἐὰν ἐν ἑνὶ ὦσιν σὺν τῷ ἐπισκόπῳ καὶ τοῖς σὺν αὐτῷ πρεσβυτέροις καὶ διακόνοις ἀποδεδειγμένοις ἐν γνώμῃ Ἰησοῦ Χριστοῦ , οὓς κατὰ τὸ ἴδιον θέλημα ἐστήριξεν ἐν βεβαιωσύνῃ τῷ ἁγίῳ αὐτοῦ πνεύματι . | Ignatius, also called Theophorus, to the church of God the Father and of the Lord Jesus Christ which is in Philadelphia of Asia, which has obtained mercy and is firmly established in the concord of God, and rejoices without wavering in the suffering of our Lord and in his resurrection, being fully assured in all mercy; which church I greet in the blood of Jesus Christ, which is eternal and abiding joy, especially if they are of one mind with the bishop and the presbyters with him, and the deacons appointed according to the mind of Jesus Christ, whom he confirmed in steadfastness by his Holy Spirit according to his own will — abundant greetings."
+   ],
+   "candidates": [
+    {
+     "place": "pleiades:697728",
+     "title": "Amman/Philadelpheia",
+     "type": "settlement",
+     "at": "31.95495, 35.93462",
+     "description": "An ancient settlement in northwest Jordan (modern Amman) received a Macedonian settlement and the name of Philadelphia from Ptolemy II Philadelphos (285-246 BC). The modern Amman, Jordan."
+    },
+    {
+     "place": "pleiades:550822",
+     "title": "Philadelpheia",
+     "type": "settlement",
+     "at": "38.35037, 28.51662",
+     "description": "An ancient settlement of Asia Minor, modern Alaşehir, Turkey."
+    },
+    {
+     "place": "pleiades:737008",
+     "title": "Philadelpheia",
+     "type": "settlement",
+     "at": "29.45378, 31.08033",
+     "description": "An ancient place, cited: BAtlas 75 E2 Philadelpheia."
+    },
+    {
+     "place": "pleiades:648736",
+     "title": "Philadelpheia?",
+     "type": "settlement",
+     "at": "36.62276, 33.02509",
+     "description": "An ancient place, cited: BAtlas 66 C3 Philadelpheia?"
+    }
+   ]
+  },
+  {
+   "item": "p14",
+   "name": "κιλικία",
+   "forms": [
+    "Κιλικία",
+    "Κιλικίας"
+   ],
+   "passages": "1",
+   "examples": [
+    "5.11.1: Περὶ δὲ Φίλωνος τοῦ διακόνου ἀπὸ Κιλικίας , ἀνδρὸς μεμαρτυρημένου , ὃς καὶ νῦν ἐν λόγῳ θεοῦ ὑπηρετεῖ μοι ἅμα Ῥέῳ Ἀγαθόποδι , ἀνδρὶ ἐκλεκτῷ , ὃς ἀπὸ Συρίας μοι ἀκολουθεῖ ἀποταξάμενος τῷ βίῳ , οἳ καὶ μαρτυροῦσιν ὑμῖν , κ ἀγὼ τῷ θεῷ εὐχαριστῶ ὑπὲρ ὑμῶν , ὅτι ἐδέξασθε αὐτούς , ὡς καὶ ὑμᾶς ὁ κύριος : οἱ δὲ ἀτιμάσαντες αὐτοὺς λυτρωθείησαν ἐν τῇ χάριτι τοῦ Ἰησοῦ Χριστοῦ . | Concerning Philo the deacon, from Cilicia, a man who is well attested, who also now serves me in the word of God together with Rheus Agathopous, a chosen man, who follows me from Syria, having renounced this life, and who also bear witness to you: [so] I too give thanks to God on your behalf, because you received them, as the Lord also [received] you. But those who dishonored them, having rejected them, should be delivered by the grace of Jesus Christ."
+   ],
+   "candidates": [
+    {
+     "place": "pleiades:981514",
+     "title": "Cilicia (Roman province)",
+     "type": "province-2",
+     "at": "37.03815, 34.18126",
+     "description": "A Roman province, first established in 102 BCE coincident with the region of the same name on the southern coast of Asia Minor, which by Roman times at least was said to be bounded by the Taurus mountains to the north, the river Melas in the west, and the Amanus mountains in the east."
+    },
+    {
+     "place": "pleiades:658440",
+     "title": "Cilicia (region)",
+     "type": "region",
+     "at": "36.58645, 33.91058",
+     "description": "An ancient region, stretching along the southern coast of Asia Minor as far north as the Taurus mountains and westward from the Amanus mountains to the river Melas or, according to some ancient commentators, all the way to the coastal city of Korakesion (modern Alanya in Turkey)"
+    },
+    {
+     "place": "pleiades:628957",
+     "title": "Cilicia",
+     "type": "region",
+     "at": "38.67449, 35.78865",
+     "description": "An ancient place, cited: BAtlas 64 B4 Cilicia"
+    }
+   ]
+  },
+  {
+   "item": "p15",
+   "name": "τρωάς",
+   "forms": [
+    "Τρωάς",
+    "Τρωάδι",
+    "Τρωάδος"
+   ],
+   "passages": "3",
+   "examples": [
+    "5.11.2: ἀσπάζεται ὑμᾶς ἡ ἀγάπη τῶν ἀδελφῶν τῶν ἐν Τρωάδι : ὅθεν καὶ γράφω ὑμῖν διὰ Βούρρου πεμφθέντος ἄμα ἐμοὶ ἀπὸ Ἐφεσίων καὶ Σμυρναίων εἰς λόγον τιμῆς . τιμήσει αὐτοὺς ὁ κύριος Ἰησοῦς Χριστός , εἰς ὃν ἐλπίζουσιν σαρκί , ψυχῇ , πνεύματι , πίστει , ἀγάπῃ , ὁμονοίᾳ , ἔρρωσθε ἐν Χριστῷ Ἰησοῦ , τῇ κοινῇ ἐλπίδι ἡμῶν . | The love of the brothers who are in Troas greets you: For this reason I write to you also through Burrhus, who was sent with me from the Ephesians and Smyrnaeans as a mark of honor. The Lord Jesus Christ, in whom they hope, will honor them in flesh, soul, spirit, faith, love, and harmony — fare you well in Christ Jesus, our common hope.",
+    "6.12.1: Ἀσπάζεται ὑμᾶς ἡ ἀγάπη τῶν ἀδελφῶν τῶν ἐν Τρωάδι , ὅθεν καὶ γράφω ὑμῖν διὰ Βούρρου , ὅν ἀπεστείλατε μετʼ ἐμοῦ ἅμα Ἐφεσίοις , τοῖς ἀδελφοῖς ὑμῶν , ὃς κατὰ πάντα με ἀνέπαυσεν . καὶ ὄφελον πάντες αὐτὸν ἐμιμοῦντο , ὄντα ἐξεμπλάριον θεοῦ διακονίας . ἀμείψεται αὐτὸν ἡ χάρις κατὰ πάντα . | The love of the brothers who are in Troas greets you, from where also I am writing to you through Burrhus, whom you sent with me along with the Ephesians, your brothers, who in every way refreshed me. And would that all imitated him, he being an example of the service of God. may grace repay him in all things",
+    "7.8.1: Ἐπεὶ πάσαις ταῖς ἐκκλησίαις οὐκ ἠδυνήθην γράψαι διὰ τὸ ἐξαίφνης πλεῖν με ἀπὸ Τρωάδος εἰς Νεάπολιν , ὡς τὸ θέλημα προστάσσει , γράψεις ταῖς ἔμπροσθεν ἐκκλησίαις , ὡς θεοῦ γνώμην κεκτημένος , εἰς τὸ καὶ αὐτοὺς τὸ αὐτὸ ποιῆσαι , ʽοἱ μὲν δυνάμενοι πεζοὺς πέμψαι , οἱ δὲ ἐπιστολὰς διὰ τῶν ὑπό σου πεμπομένων . ἵνα δοξασθῆτε αἰωνίῳ ἔργῳ . ʼ ὡς ἄξιος ὤν . | Since I was not able to write to all the churches, because of sailing suddenly from Troas to Neapolis, as the will [of God] commands, you will write to the churches further on, since you have [as it were] the mind of God, so that they too may do the same thing — those who are able to send men on foot [sending them], and the others [sending] letters through those sent by you. [so] that you may be glorified by an eternal work since [he/she/it is] worthy of it."
+   ],
+   "candidates": [
+    {
+     "place": "pleiades:550944",
+     "title": "Troas (region)",
+     "type": "region",
+     "at": "39.89048, 26.29769",
+     "description": "Troas (or the Troad) is an historical region that occupies the Biga peninsula in northwestern Asia Minor."
+    }
+   ]
+  },
+  {
+   "item": "p16",
+   "name": "ἄλκη",
+   "forms": [
+    "Ἄλκη",
+    "Ἄλκην"
+   ],
+   "passages": "2",
+   "examples": [
+    "6.13.2: ἀσπάζομαι τὸν οἶκον Ταουΐας , ἣν εὔχομαι ἑδρᾶσθαι πίστει καὶ ἀγάπῃ σαρκικῇ τε καὶ πνευματικῇ . ἀσπάζομαι Ἄλκην , τὸ ποθητόν μοι ὄνομα , καὶ Δάφνον τὸν ἀσύγκριτον καὶ Εὔτεκνον καὶ πάντας κατʼ ὄνομα . ἔρρωσθε ἐν χάριτι θεοῦ . | I greet the household of Tavia, which I pray may be firmly established in faith and love, both fleshly and spiritual. I greet Alce, the name dear to me, and Daphnus the incomparable, and Eutecnus, and all by name. Farewell in the grace of God.",
+    "7.8.3: ἐρρῶσθαι ὑμᾶς διὰ παντὸς ἐν θεῷ ἡμῶν Ἰησοῦ Χριστῷ εὔχομαι , ἐν ᾧ διαμείνητε ἐν ἑνότητι θεοῦ καὶ ἐπισκοπῇ . ἀσπάζομαι Ἄλκην , τὸ ποθητόν μοι ὄνομα . ἔρρωσθε ἐν κυρίῳ . | I pray that you be strong always in God our Lord Jesus Christ, in whom may you remain in the unity and oversight of God. I greet Alce, a name dear to me. Farewell in the Lord."
+   ],
+   "candidates": [
+    {
+     "place": "pleiades:265790",
+     "title": "Alce(s)",
+     "type": "station",
+     "at": "39.61188, -3.15496",
+     "description": "An ancient place, cited: BAtlas 27 B2 Alce(s)"
+    }
+   ]
+  },
+  {
+   "item": "p17",
+   "name": "δάφνη",
+   "forms": [
+    "Δάφνη",
+    "Δάφνον"
+   ],
+   "passages": "1",
+   "examples": [
+    "6.13.2: ἀσπάζομαι τὸν οἶκον Ταουΐας , ἣν εὔχομαι ἑδρᾶσθαι πίστει καὶ ἀγάπῃ σαρκικῇ τε καὶ πνευματικῇ . ἀσπάζομαι Ἄλκην , τὸ ποθητόν μοι ὄνομα , καὶ Δάφνον τὸν ἀσύγκριτον καὶ Εὔτεκνον καὶ πάντας κατʼ ὄνομα . ἔρρωσθε ἐν χάριτι θεοῦ . | I greet the household of Tavia, which I pray may be firmly established in faith and love, both fleshly and spiritual. I greet Alce, the name dear to me, and Daphnus the incomparable, and Eutecnus, and all by name. Farewell in the grace of God."
+   ],
+   "candidates": [
+    {
+     "place": "pleiades:658450",
+     "title": "Daphne",
+     "type": "settlement",
+     "at": "36.13363, 36.13786",
+     "description": "Described by Strabo as a village (katoikia) about 40 stadia (~6 km) outside Antioch, Daphne today is known as Harbiye, in Turkey's Hatay province. In ancient times, it was home to a sacred grove and sanctuary of Apollo and Artemis, but today there are no visible monumental structures of ancient date."
+    },
+    {
+     "place": "pleiades:579874",
+     "title": "Aphrodite sanctuary at Dafni",
+     "type": "sanctuary",
+     "at": "38.0128, 23.6159",
+     "description": "An ancient sanctuary of the goddess Aphrodite, described by Pausanias and located at modern Dafni (Daphne) along the ancient sacred way from Athens to Eleusis."
+    },
+    {
+     "place": "pleiades:521041",
+     "title": "Iasonion/Daphne",
+     "type": "settlement",
+     "at": "41.04359, 29.0019",
+     "description": "An ancient place, cited: BAtlas 53 B2 Iasonion/Daphne"
+    },
+    {
+     "place": "pleiades:678110",
+     "title": "Daphne",
+     "type": "spring",
+     "at": "33.23012, 35.63916",
+     "description": "An ancient place, cited: BAtlas 69 C3 Daphne"
+    }
+   ]
+  },
+  {
+   "item": "p18",
+   "name": "νεάπολις",
+   "forms": [
+    "Νεάπολις",
+    "Νεάπολιν"
+   ],
+   "passages": "1",
+   "examples": [
+    "7.8.1: Ἐπεὶ πάσαις ταῖς ἐκκλησίαις οὐκ ἠδυνήθην γράψαι διὰ τὸ ἐξαίφνης πλεῖν με ἀπὸ Τρωάδος εἰς Νεάπολιν , ὡς τὸ θέλημα προστάσσει , γράψεις ταῖς ἔμπροσθεν ἐκκλησίαις , ὡς θεοῦ γνώμην κεκτημένος , εἰς τὸ καὶ αὐτοὺς τὸ αὐτὸ ποιῆσαι , ʽοἱ μὲν δυνάμενοι πεζοὺς πέμψαι , οἱ δὲ ἐπιστολὰς διὰ τῶν ὑπό σου πεμπομένων . ἵνα δοξασθῆτε αἰωνίῳ ἔργῳ . ʼ ὡς ἄξιος ὤν . | Since I was not able to write to all the churches, because of sailing suddenly from Troas to Neapolis, as the will [of God] commands, you will write to the churches further on, since you have [as it were] the mind of God, so that they too may do the same thing — those who are able to send men on foot [sending them], and the others [sending] letters through those sent by you. [so] that you may be glorified by an eternal work since [he/she/it is] worthy of it."
+   ],
+   "candidates": [
+    {
+     "place": "pleiades:433014",
+     "title": "Parthenope/Neapolis",
+     "type": "urban",
+     "at": "40.83999, 14.25287",
+     "description": "Founded as Parthenope by Greeks in the eighth century B.C., the site eventually gave rise to Neapolis in the sixth century B.C. and was one of the most prominent cities of Magna Graecia. Present-day Naples, Italy."
+    },
+    {
+     "place": "pleiades:315093",
+     "title": "Neapolis",
+     "type": "settlement",
+     "at": "36.44033, 10.71835",
+     "description": "Neapolis (modern Nabeul, Tunisia) is a coastal town on the Cap Bon peninsula that was founded by Greeks from Cyrene in the fifth century B.C."
+    },
+    {
+     "place": "pleiades:471977",
+     "title": "Neapolis (Sardinia)",
+     "type": "settlement",
+     "at": "39.68713, 8.55332",
+     "description": "Neapolis was an ancient city of Sardinia, located on the west coast of the island at the southern extremity of the Gulf of Oristano, near the present-day località of Santa Maria di Nabui."
+    },
+    {
+     "place": "pleiades:344448",
+     "title": "Neapolis/Lepcis Magna",
+     "type": "settlement",
+     "at": "32.63644, 14.29709",
+     "description": "Originally a Phoenician colony founded ca. 1100 B.C., Lepcis Magna became a prominent Roman city and birthplace of the emperor Septimius Severus."
+    },
+    {
+     "place": "pleiades:501523",
+     "title": "Neapolis (Kavalla)",
+     "type": "settlement",
+     "at": "40.93432, 24.41403",
+     "description": "An ancient port city on the coast of Thrace, Neapolis (modern Kavalla in the Decentralized Administration of Macedonia and Thrace in Greece) was probably founded from Thasos in the seventh century BCE. It served as the port for Philippi in Hellenistic and Roman times, and was refortified by Justinian in the sixth century CE."
+    },
+    {
+     "place": "pleiades:570156",
+     "title": "Boia(i)",
+     "type": "settlement",
+     "at": "36.5137, 23.05866",
+     "description": "An ancient settlement on the west coast of the Parnon peninsula (Peloponnese), now the site of modern Neapolis."
+    }
+   ]
+  }
+ ],
+ "decisions": [
+  {
+   "item": "p1",
+   "place": null,
+   "lemma": null,
+   "greek": "Ἰησοῦς",
+   "confidence": "certain",
+   "note": "Ἰησοῦς here is the person Jesus Christ, not the settlement Ies(s)os in Hispania."
+  },
+  {
+   "item": "p2",
+   "place": "pleiades:599612",
+   "lemma": null,
+   "greek": "Ἔφεσος",
+   "confidence": "certain",
+   "note": "The church addressed is explicitly located ἐν Ἐφέσῳ, the Ionian metropolis."
+  },
+  {
+   "item": "p3",
+   "place": "pleiades:981509",
+   "lemma": null,
+   "greek": "Ἀσία",
+   "confidence": "certain",
+   "note": "'τῆς Ἀσίας' repeatedly locates Ephesus/Tralles/Smyrna/Philadelphia within the Roman province of Asia."
+  },
+  {
+   "item": "p4",
+   "place": "pleiades:981550",
+   "lemma": null,
+   "greek": "Συρία",
+   "confidence": "probable",
+   "note": "Refers to the Roman province of Syria, home of Ignatius' church at Antioch, not Assyria."
+  },
+  {
+   "item": "p5",
+   "place": "pleiades:423025",
+   "lemma": null,
+   "greek": "Ῥώμη",
+   "confidence": "certain",
+   "note": "Rome, the imperial capital Ignatius is being taken to for martyrdom."
+  },
+  {
+   "item": "p6",
+   "place": null,
+   "lemma": null,
+   "greek": "Βούρρος",
+   "confidence": "certain",
+   "note": "Burrhus is a deacon/person carrying letters, not the Alpine river Burrus."
+  },
+  {
+   "item": "p7",
+   "place": null,
+   "lemma": null,
+   "greek": "Παῦλος",
+   "confidence": "certain",
+   "note": "Paul the apostle, a person, unrelated to the Boeotian village Olmones."
+  },
+  {
+   "item": "p8",
+   "place": "pleiades:550893",
+   "lemma": null,
+   "greek": "Σμύρνα",
+   "confidence": "probable",
+   "note": "Smyrna in Ignatius' own (2nd c.) time refers to the Hellenistic/Roman city (Eurydikeia), not the earlier abandoned Palaia Smyrna."
+  },
+  {
+   "item": "p9",
+   "place": "pleiades:599778",
+   "lemma": null,
+   "greek": "Μαγνησία",
+   "confidence": "certain",
+   "note": "Explicitly qualified as 'πρὸς Μαιάνδρῳ', identifying it as Magnesia ad Maeandrum."
+  },
+  {
+   "item": "p10",
+   "place": null,
+   "lemma": null,
+   "greek": "Μαίανδρος",
+   "confidence": "certain",
+   "note": "Refers to the river Maeander, but no candidate represents the river (one is a mountain in Arakan, the other an uncertain settlement)."
+  },
+  {
+   "item": "p11",
+   "place": "pleiades:599987",
+   "lemma": null,
+   "greek": "Τράλλις",
+   "confidence": "certain",
+   "note": "Tralles in Asia, the city addressed in this letter."
+  },
+  {
+   "item": "p12",
+   "place": "pleiades:550893",
+   "lemma": null,
+   "greek": "Σμύρνη",
+   "confidence": "probable",
+   "note": "Same city as item p8, the Roman-era Smyrna (Eurydikeia), not the earlier Old Smyrna site."
+  },
+  {
+   "item": "p13",
+   "place": "pleiades:550822",
+   "lemma": null,
+   "greek": "Φιλαδέλφεια",
+   "confidence": "certain",
+   "note": "Explicitly 'τῆς Ἀσίας', identifying it as Philadelphia in Lydia, not the Jordanian or Egyptian namesakes."
+  },
+  {
+   "item": "p14",
+   "place": "pleiades:658440",
+   "lemma": null,
+   "greek": "Κιλικία",
+   "confidence": "probable",
+   "note": "Cilicia as the homeland region of the deacon Philo."
+  },
+  {
+   "item": "p15",
+   "place": "pleiades:550944",
+   "lemma": null,
+   "greek": "Τρωάς",
+   "confidence": "certain",
+   "note": "The region/city of Troas from which Ignatius writes and sails to Neapolis."
+  },
+  {
+   "item": "p16",
+   "place": null,
+   "lemma": null,
+   "greek": "Ἄλκη",
+   "confidence": "certain",
+   "note": "Alce is a person greeted by name ('τὸ ποθητόν μοι ὄνομα'), not the Hispanic station Alce(s)."
+  },
+  {
+   "item": "p17",
+   "place": null,
+   "lemma": null,
+   "greek": "Δάφνη",
+   "confidence": "certain",
+   "note": "Daphnus here is a man greeted alongside Alce and Eutecnus, not the place Daphne."
+  },
+  {
+   "item": "p18",
+   "place": "pleiades:501523",
+   "lemma": null,
+   "greek": "Νεάπολις",
+   "confidence": "certain",
+   "note": "The Thracian/Macedonian port Neapolis (near Kavalla), reached by sea from Troas on the way to Philippi."
+  }
+ ]
+}

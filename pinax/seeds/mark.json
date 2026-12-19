@@ -1,0 +1,230 @@
+{
+  "archeion": "mark",
+  "places": {
+    "source": "openbible",
+    "book": "Mark"
+  },
+  "wikidata": "Q107388",
+  "greek": "Κατὰ Μᾶρκον",
+  "description": "The shortest of the four gospels, a fast-moving account of Jesus' preaching and healing in Galilee and his last week, death and empty tomb in Jerusalem.",
+  "composed": {
+    "from": 66,
+    "to": 75,
+    "label": "c. 66–75 CE",
+    "confidence": "probable",
+    "source": "wikipedia-en",
+    "url": "https://en.wikipedia.org/wiki/Gospel_of_Mark",
+    "note": "Most scholars date Mark around 70 CE, because the prophecy of the temple's fall in chapter 13 seems to reflect the Jewish War of 66–74. Wikidata has no composition date for the work."
+  },
+  "authors": [
+    {
+      "wikidata": "Q31966",
+      "confidence": "traditional",
+      "note": "The text names no author; from Papias onward tradition credits Mark, Peter's interpreter, with writing down Peter's preaching."
+    }
+  ],
+  "composed_at": {
+    "place": "pleiades:423025",
+    "confidence": "possible",
+    "note": "Clement of Alexandria places it in Rome and many scholars agree, though a growing number prefer Syria (Antioch) and some Galilee.",
+    "source": "wikipedia-en",
+    "url": "https://en.wikipedia.org/wiki/Gospel_of_Mark"
+  },
+  "timeline": [
+    {
+      "wikidata": "Q302",
+      "kind": "person",
+      "note": "Jesus of Nazareth, whose ministry, death and reported resurrection Mark narrates."
+    },
+    {
+      "wikidata": "Q31966",
+      "kind": "person",
+      "note": "Mark the Evangelist, the companion of Peter to whom tradition assigns the gospel."
+    },
+    {
+      "wikidata": "Q215231",
+      "kind": "event",
+      "note": "The fire of 64 and Nero's punishment of Rome's Christians that followed form the backdrop if the gospel was written in Rome."
+    },
+    {
+      "wikidata": "Q202578",
+      "kind": "event",
+      "note": "The Jewish revolt against Rome is the war that Mark 13's talk of wars and desolation seems to reflect."
+    },
+    {
+      "wikidata": "Q844886",
+      "kind": "event",
+      "note": "The Roman capture of Jerusalem and burning of the temple, which Jesus foretells in Mark 13.2, is the main anchor for dating the gospel."
+    },
+    {
+      "wikidata": "Q273053",
+      "kind": "person",
+      "note": "Papias, quoted by Eusebius, gives the earliest report that Mark wrote down what Peter remembered of Jesus."
+    },
+    {
+      "id": "pinax:tischendorf-brings-codex-sinaiticus-to-light",
+      "kind": "event",
+      "label": "Tischendorf brings Codex Sinaiticus to light",
+      "when": {
+        "from": 1859,
+        "to": 1859,
+        "label": "1859"
+      },
+      "source": "wikipedia-en",
+      "url": "https://en.wikipedia.org/wiki/Codex_Sinaiticus",
+      "note": "Tischendorf's acquisition of the codex at Saint Catherine's Monastery made public one of the two oldest witnesses that end Mark at 16.8."
+    }
+  ],
+  "art": [
+    {
+      "museum": "aic",
+      "object": "16197",
+      "caption": "Perugino paints the baptism in the Jordan, the scene where Mark's story of Jesus begins (1.9–11)."
+    },
+    {
+      "museum": "aic",
+      "object": "16169",
+      "caption": "Giovanni di Paolo's panel shows the beheading of John the Baptist, which Mark tells at unusual length (6.17–29)."
+    },
+    {
+      "museum": "met",
+      "object": "464414",
+      "caption": "A twelfth-century French enamel of the winged lion, the symbol by which Mark the Evangelist was recognised in Christian art."
+    }
+  ],
+  "manuscripts": [
+    {
+      "id": "ga:P137",
+      "label": "Papyrus 137 (P.Oxy. LXXXIII 5345)",
+      "holder": "Sackler Library, Oxford (Egypt Exploration Society)",
+      "shelfmark": "P.Oxy. LXXXIII 5345",
+      "wikidata": "Q55628560",
+      "date": {
+        "from": 150,
+        "to": 250,
+        "label": "late 2nd or early 3rd century"
+      },
+      "material": "papyrus",
+      "note": "A small codex scrap from Oxyrhynchus and one of the earliest surviving pieces of Mark, published in 2018.",
+      "image": {
+        "commons": "File:Oxford, Sackler Library Ms P. Oxy LXXXIII 5345 (Papyrus 137) recto Mark 1, 7-9 (left) verso Mark 1, 16-18 (right).jpg",
+        "shows": [
+          "1.7-1.9",
+          "1.16-1.18"
+        ]
+      }
+    },
+    {
+      "id": "ga:P45",
+      "label": "Papyrus 45 (P. Chester Beatty I)",
+      "holder": "Chester Beatty Library, Dublin",
+      "shelfmark": "BP I",
+      "wikidata": "Q697885",
+      "date": {
+        "from": 200,
+        "to": 300,
+        "label": "3rd century (c. 250)"
+      },
+      "material": "papyrus",
+      "note": "The oldest substantial copy of Mark, part of a third-century codex of the four gospels and Acts.",
+      "image": {
+        "commons": "File:P45 Marc 8.35-9.1.jpg",
+        "shows": [
+          "8.35-9.1"
+        ]
+      }
+    },
+    {
+      "id": "ga:01",
+      "label": "Codex Sinaiticus",
+      "holder": "British Library",
+      "shelfmark": "Add MS 43725",
+      "wikidata": "Q152962",
+      "date": {
+        "from": 330,
+        "to": 360,
+        "label": "c. 330–360"
+      },
+      "material": "parchment",
+      "note": "With Vaticanus one of the two oldest complete copies of Mark, and like it the gospel ends at 16.8; this page is a replacement leaf written by scribe D.",
+      "image": {
+        "commons": "File:Ende Markusevangelium.jpg",
+        "shows": [
+          "16.2-16.5",
+          "16.8"
+        ]
+      }
+    },
+    {
+      "id": "ga:03",
+      "label": "Codex Vaticanus",
+      "holder": "Vatican Library",
+      "shelfmark": "Vat. gr. 1209",
+      "wikidata": "Q209285",
+      "date": {
+        "from": 300,
+        "to": 350,
+        "label": "c. 300–350"
+      },
+      "material": "parchment",
+      "note": "Ends Mark at 16.8 but leaves a blank column after it, often read as the scribe's awareness of a longer ending.",
+      "image": {
+        "commons": "File:Mark16-B.JPG",
+        "shows": [
+          "16.7-16.8"
+        ]
+      }
+    },
+    {
+      "id": "ga:02",
+      "label": "Codex Alexandrinus",
+      "holder": "British Library",
+      "shelfmark": "Royal MS 1 D VIII",
+      "wikidata": "Q318233",
+      "date": {
+        "from": 400,
+        "to": 450,
+        "label": "5th century"
+      },
+      "material": "parchment",
+      "note": "The oldest near-complete Greek Bible with the Byzantine form of the gospel text, including the longer ending of Mark.",
+      "image": {
+        "commons": "File:Codex Alexandrinus 013a Mc 6,27-54.JPG",
+        "shows": [
+          "6.27-6.54"
+        ]
+      }
+    },
+    {
+      "id": "ga:032",
+      "label": "Codex Washingtonianus (W)",
+      "holder": "Freer Gallery of Art, Washington",
+      "shelfmark": "F1906.274",
+      "wikidata": "Q606424",
+      "date": {
+        "from": 350,
+        "to": 450,
+        "label": "late 4th or early 5th century"
+      },
+      "material": "parchment",
+      "note": "Alone among known manuscripts it adds the 'Freer Logion' after Mark 16.14 inside the longer ending.",
+      "image": {
+        "commons": "File:Codex Washingtonianus W (032) Mk 16,12-17.JPG",
+        "shows": [
+          "16.12-16.17"
+        ]
+      }
+    }
+  ],
+  "review": [
+    "composed: Wikipedia says 'around 70 CE'; 66–75 is the conservative range around the Jewish War (66–74). Some scholars argue for the 40s or the 80s.",
+    "composed_at: Rome is given as 'possible' only; Syria/Antioch (pleiades:658381) is the main alternative.",
+    "Q302 (Jesus Christ) has several year-precision birth values (-7, -2) and day-precision death values (30, 33); the importer must pick or show a range.",
+    "Mark the Evangelist (Q31966) has two birth years on Wikidata (12, 20).",
+    "Sinaiticus image: the left column is cropped, so the exact verses visible (about 16.2–16.5) should be confirmed; the middle column clearly shows the end of 16.8 and the subscription, the right column the start of Luke.",
+    "Vaticanus image Mark16-B.JPG is low resolution (280×266); it is the only free Commons image of that page found.",
+    "P45 image (P45 Marc 8.35-9.1.jpg) is small (640×280); its shelfmark (CBL BP I) covers the whole Dublin portion of the codex.",
+    "P137 holder: the Commons file says Sackler Library; Oxyrhynchus papyri are owned by the Egypt Exploration Society, and the Sackler is now part of the Bodleian (Art, Archaeology and Ancient World Library).",
+    "Considered but not used: Met 437913 (Vivarini, 'A Saint (Mark?) Reading', identity uncertain); CMA 1964.40.27.a (St Mark in the Hours of Charles the Noble) is a good alternative evangelist portrait."
+  ]
+}

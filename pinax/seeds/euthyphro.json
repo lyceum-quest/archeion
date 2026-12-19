@@ -1,0 +1,118 @@
+{
+  "archeion": "euthyphro",
+  "places": {
+    "source": "pleiades"
+  },
+  "wikidata": "Q648889",
+  "greek": "Εὐθύφρων",
+  "description": "A short Platonic dialogue in which Socrates, on his way to answer the charge of impiety, questions the self-assured seer Euthyphro about what piety is and leaves the question unanswered.",
+  "composed": {
+    "from": -399,
+    "to": -387,
+    "label": "after 399 BCE, among the early dialogues (before c. 387 BCE)",
+    "confidence": "probable",
+    "source": "sep",
+    "url": "https://plato.stanford.edu/entries/plato/",
+    "note": "Wikidata P577 gives only the 4th century BCE. The dramatic date is just before the trial of 399 BCE, and the usual chronology puts the dialogue among the early ones."
+  },
+  "authors": [
+    {
+      "wikidata": "Q859",
+      "confidence": "certain",
+      "note": "Transmitted under Plato's name as the first dialogue of the first tetralogy; its authenticity is not seriously doubted."
+    }
+  ],
+  "composed_at": {
+    "place": "pleiades:579885",
+    "confidence": "probable",
+    "note": "Plato lived and taught in Athens; the dialogue is set at the porch of the King Archon there.",
+    "source": "wikipedia-en",
+    "url": "https://en.wikipedia.org/wiki/Euthyphro"
+  },
+  "timeline": [
+    {
+      "wikidata": "Q913",
+      "kind": "person",
+      "note": "Socrates meets Euthyphro while waiting to answer Meletus' indictment for impiety."
+    },
+    {
+      "wikidata": "Q859",
+      "kind": "person",
+      "note": "The author."
+    },
+    {
+      "id": "pinax:athenian-cleruchy-on-naxos",
+      "kind": "event",
+      "label": "Athenian colonists settled on Naxos",
+      "when": {
+        "from": -447,
+        "to": -404,
+        "label": "447–404 BCE"
+      },
+      "source": "wikipedia-en",
+      "url": "https://en.wikipedia.org/wiki/Euthyphro",
+      "note": "Euthyphro's family farmed on Naxos, where his father let a labourer die, the case Euthyphro is now prosecuting (4c)."
+    },
+    {
+      "wikidata": "Q3110066",
+      "kind": "event",
+      "note": "The dialogue is set in the weeks before this trial, at the preliminary hearing before the King Archon (2a)."
+    },
+    {
+      "wikidata": "Q664748",
+      "kind": "person",
+      "note": "Henri Estienne's 1578 edition of Plato gave the page numbers (Stephanus pages) by which the dialogue is still cited."
+    }
+  ],
+  "art": [
+    {
+      "museum": "met",
+      "object": "253349",
+      "caption": "Hephaistos brought back to Olympus, on a krater by Lydos: Socrates cites quarrels like that of Hephaistos and Hera to show that the gods disagree about what is dear to them (8b)."
+    },
+    {
+      "museum": "aic",
+      "object": "23711",
+      "caption": "Saturn (Kronos), whom Zeus is said to have bound for devouring his children: Euthyphro's precedent for prosecuting his own father (5e-6a)."
+    },
+    {
+      "museum": "cma",
+      "object": "1926.242",
+      "caption": "A warrior sacrificing a ram: piety as 'knowing how to sacrifice and pray', the last definition Socrates tests (14b-c)."
+    },
+    {
+      "museum": "aic",
+      "object": "149019",
+      "caption": "Daedalus, whose statues were said to walk away; Socrates, who claimed him as an ancestor, says Euthyphro's definitions will not stay put either (11b-d, 15b)."
+    }
+  ],
+  "manuscripts": [
+    {
+      "id": "ms:bodleian:ms-e-d-clarke-39",
+      "label": "Clarke Plato",
+      "holder": "Bodleian Library, Oxford",
+      "shelfmark": "MS. E. D. Clarke 39",
+      "wikidata": "Q55342594",
+      "date": {
+        "from": 895,
+        "to": 895,
+        "label": "895 CE"
+      },
+      "material": "parchment",
+      "note": "The Euthyphro opens the codex, so its first page is the oldest dated surviving page of the dialogue; editors' siglum B.",
+      "image": {
+        "commons": "File:Euthyphron beginning. Clarke Plato.jpg",
+        "shows": [
+          "2~1-3~4"
+        ]
+      }
+    }
+  ],
+  "review": [
+    "Clarke Plato: two free images. I chose the first page (2a1 to about 3b8, ending inside 3~4). Alternative: 'File:Apologia end. Clarke Plato.jpg', which despite its name shows the end of the Euthyphro, 15b-16a (refs 15~5-16~1), with the subscription ΠΛΑΤΩΝΟΣ ΕΥΘΥΦΡΩΝ; the Commons description should be corrected. 'File:Clarke Plato page 1 recto.jpg' is a smaller copy of the same first page.",
+    "Venetus T and Vienna W also carry the first tetralogy, but I found no free images; Paris gr. 1807 (A) lacks the Euthyphro.",
+    "met:253349 (accession 31.11.11, column-krater attributed to Lydos): I identified the subject as the Return of Hephaistos from the accession number and the API tags (Dionysus, maenads, satyrs); the API has no description, so confirm it on the Met page.",
+    "Euthyphro of Prospalta (Q5414544) and Meletus (Q1175697) have no dates on Wikidata, so they are not in the timeline.",
+    "Only five timeline items: nothing else firmly datable bears on the dialogue."
+  ]
+}

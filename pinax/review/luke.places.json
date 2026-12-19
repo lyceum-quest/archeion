@@ -1,0 +1,1606 @@
+{
+ "work": "luke",
+ "source": "openbible",
+ "decided_by": "claude-sonnet-5",
+ "note": "Candidates are pinax-import's; each decision names the place (or null), the Greek the text uses, and why. Edit a decision to correct it; a rerun with the same candidates keeps it.",
+ "items": [
+  {
+   "item": "o1",
+   "place": "Abilene (region; openbible:a498faa)",
+   "verses": "1",
+   "examples": [
+    "3.1: ΕΝ ΕΤΕΙ δὲ πεντεκαιδεκάτῳ τῆς ἡγεμονίας Τιβερίου Καίσαρος , ἡγεμονεύοντος Ποντίου Πειλάτου τῆς Ἰουδαίας , καὶ τετρααρχοῦντος τῆς Γαλιλαίας Ἡρῴδου , Φιλίππου δὲ τοῦ ἀδελφοῦ αὐτοῦ τετρααρχοῦντος τῆς Ἰτουραίας καὶ Τραχωνίτιδος χώρας , καὶ Λυσανίου τῆς Ἀβειληνῆς τετρααρχοῦντος , | In the fifteenth year of the reign of Tiberius Caesar, while Pontius Pilate was governor of Judea, and Herod was tetrarch of Galilee, and his brother Philip was tetrarch of the region of Ituraea and Trachonitis, and Lysanias was tetrarch of Abilene,"
+   ],
+   "names": [
+    {
+     "lemma": "ἀβειληνός",
+     "forms": [
+      "Ἀβειληνός",
+      "Ἀβειληνῆς"
+     ],
+     "at": "1 of 1 verses",
+     "score": "0.79"
+    },
+    {
+     "lemma": "φίλιππος",
+     "forms": [
+      "Φίλιππος",
+      "Φιλίππου",
+      "Φίλιππον"
+     ],
+     "at": "1 of 1 verses",
+     "score": "0.58"
+    },
+    {
+     "lemma": "γαλιλαία",
+     "forms": [
+      "Γαλιλαία",
+      "Γαλιλαίας",
+      "Γαλιλαίαν"
+     ],
+     "at": "1 of 1 verses",
+     "score": "0.58"
+    },
+    {
+     "lemma": "πειλάτος",
+     "forms": [
+      "Πειλᾶτος"
+     ],
+     "at": "1 of 1 verses",
+     "score": "0.58"
+    },
+    {
+     "lemma": "ἡρῴδης",
+     "forms": [
+      "Ἡρῴδης"
+     ],
+     "at": "1 of 1 verses",
+     "score": "0.5"
+    }
+   ]
+  },
+  {
+   "item": "o2",
+   "place": "Arimathea (settlement; openbible:af3d9fc)",
+   "verses": "1",
+   "examples": [
+    "23.50: Καὶ ἰδοὺ ἀνὴρ ὀνόματι Ἰωσὴφ βουλευτὴς ὑπάρχων , ἀνὴρ ἀγαθὸς καὶ δίκαιος , | And behold, a man named Joseph, a council member, a good and righteous man—"
+   ],
+   "names": [
+    {
+     "lemma": "ἰωσήφ",
+     "forms": [
+      "Ἰωσὴφ"
+     ],
+     "at": "1 of 1 verses",
+     "score": "0.5"
+    }
+   ]
+  },
+  {
+   "item": "o3",
+   "place": "Bethany (settlement; openbible:a4f35bc)",
+   "verses": "2",
+   "examples": [
+    "19.29: Καὶ ἐγένετο ὡς ἤγγισεν εἰς Βηθφαγὴ καὶ Βηθανιὰ πρὸς τὸ ὄρος τὸ καλούμενον Ἐλαιῶν , ἀπέστειλεν δύο τῶν μαθητῶν | And it happened, as he drew near to Bethphage and Bethany, at the mountain called [the Mount] of Olives, that he sent two of the disciples,",
+    "24.50: Ἐξήγαγεν δὲ αὐτοὺς ἕως πρὸς Βηθανίαν , καὶ ἐπάρας τὰς χεῖρας αὐτοῦ εὐλόγησεν αὐτούς . | Then he led them out as far as Bethany, and lifting up his hands he blessed them."
+   ],
+   "names": [
+    {
+     "lemma": "βηθανιά",
+     "forms": [
+      "Βηθανιά",
+      "Βηθανιὰ",
+      "Βηθανίαν"
+     ],
+     "at": "2 of 2 verses",
+     "score": "0.86"
+    },
+    {
+     "lemma": "βηθφαγή",
+     "forms": [
+      "Βηθφαγὴ"
+     ],
+     "at": "1 of 2 verses",
+     "score": "0.43"
+    },
+    {
+     "lemma": "ἐλαία",
+     "forms": [
+      "Ἐλαία",
+      "Ἐλαιῶν"
+     ],
+     "at": "1 of 2 verses",
+     "score": "0.25"
+    }
+   ]
+  },
+  {
+   "item": "o4",
+   "place": "Bethlehem (settlement; openbible:a112427)",
+   "verses": "3",
+   "examples": [
+    "2.4: Ἀνέβη δὲ καὶ Ἰωσὴφ ἀπὸ τῆς Γαλιλαίας ἐκ πόλεως Ναζαρὲτ εἰς τὴν Ἰουδαίαν εἰς πόλιν Δαυεὶδ ἥτις καλεῖται Βηθλεἐμ , διὰ τὸ εἶναι αὐτὸν ἐξ οἴκου καὶ πατριᾶς Δαυείδ , | And Joseph also went up from Galilee, from the city of Nazareth, into Judea, to the city of David which is called Bethlehem, because he was of the house and lineage of David,",
+    "2.11: ὅτι ἐτέχθη ὑμῖν σήμερον σωτὴρ ὅς ἐστιν χριστὸς κύριος ἐν πόλει Δαυείδ · | that today a Savior was born for you, who is Christ the Lord, in the city of David;",
+    "2.15: Καὶ ἐγένετο ὡς ἀπῆλθον ἀπʼ αὐτῶν εἰς τὸν οὐρανὸν οἱ ἄγγελοι , οἱ ποιμένες ἐλάλουν πρὸς ἀλλήλους Διέλθωμεν δὴ ἕως Βηθλεὲμ καὶ ἴδωμεν τὸ ῥῆμα τοῦτο τὸ γεγονὸς ὃ ὁ κύριος ἐγνώρισεν ἡμῖν . | And it happened, when the angels went away from them into heaven, that the shepherds said to one another, \"Let us go now as far as Bethlehem and see this thing that has happened, which the Lord has made known to us.\""
+   ],
+   "names": [
+    {
+     "lemma": "βηθλεέμ",
+     "forms": [
+      "Βηθλεἐμ",
+      "Βηθλεὲμ"
+     ],
+     "at": "2 of 3 verses",
+     "score": "0.83"
+    },
+    {
+     "lemma": "δαυείδ",
+     "forms": [
+      "Δαυεὶδ",
+      "Δαυείδ"
+     ],
+     "at": "2 of 3 verses",
+     "score": "0.4"
+    },
+    {
+     "lemma": "ἰουδαία",
+     "forms": [
+      "Ἰουδαία",
+      "Ἰουδαίας",
+      "Ἰουδαίαν"
+     ],
+     "at": "1 of 3 verses",
+     "score": "0.38"
+    },
+    {
+     "lemma": "ναζαρέτ",
+     "forms": [
+      "Ναζαρέτ",
+      "Ναζαρὲτ"
+     ],
+     "at": "1 of 3 verses",
+     "score": "0.26"
+    },
+    {
+     "lemma": "ἰωσήφ",
+     "forms": [
+      "Ἰωσὴφ"
+     ],
+     "at": "1 of 3 verses",
+     "score": "0.23"
+    }
+   ]
+  },
+  {
+   "item": "o5",
+   "place": "Bethphage (settlement; openbible:abff59d)",
+   "verses": "1",
+   "examples": [
+    "19.29: Καὶ ἐγένετο ὡς ἤγγισεν εἰς Βηθφαγὴ καὶ Βηθανιὰ πρὸς τὸ ὄρος τὸ καλούμενον Ἐλαιῶν , ἀπέστειλεν δύο τῶν μαθητῶν | And it happened, as he drew near to Bethphage and Bethany, at the mountain called [the Mount] of Olives, that he sent two of the disciples,"
+   ],
+   "names": [
+    {
+     "lemma": "βηθφαγή",
+     "forms": [
+      "Βηθφαγὴ"
+     ],
+     "at": "1 of 1 verses",
+     "score": "1"
+    },
+    {
+     "lemma": "βηθανιά",
+     "forms": [
+      "Βηθανιά",
+      "Βηθανιὰ",
+      "Βηθανίαν"
+     ],
+     "at": "1 of 1 verses",
+     "score": "0.67"
+    },
+    {
+     "lemma": "ἐλαία",
+     "forms": [
+      "Ἐλαία",
+      "Ἐλαιῶν"
+     ],
+     "at": "1 of 1 verses",
+     "score": "0.5"
+    }
+   ]
+  },
+  {
+   "item": "o6",
+   "place": "Bethsaida (settlement; openbible:a91b732)",
+   "verses": "1",
+   "examples": [
+    "10.13: Οὐαί σοι , Χοραζείν · οὐαί σοι , Βηθσαιδά · ὅτι εἰ ἐν Τύρῳ καὶ Σιδῶνι ἐγενήθησαν αἱ δυνάμεις αἱ γενόμεναι ἐν ὑμῖν , πάλαι ἂν ἐν σάκκῳ καὶ σποδῷ καθήμενοι μετενόησαν . | Woe to you, Chorazin! Woe to you, Bethsaida! For if the mighty works that happened in you had happened in Tyre and Sidon, they would long ago have repented, sitting in sackcloth and ashes."
+   ],
+   "names": [
+    {
+     "lemma": "βηθσαιδά",
+     "forms": [
+      "Βηθσαιδά"
+     ],
+     "at": "1 of 1 verses",
+     "score": "1"
+    },
+    {
+     "lemma": "σιδών",
+     "forms": [
+      "Σιδών",
+      "Σιδῶνος",
+      "Σιδῶνι"
+     ],
+     "at": "1 of 1 verses",
+     "score": "0.59"
+    },
+    {
+     "lemma": "τύρος",
+     "forms": [
+      "Τύρος",
+      "Τύρου",
+      "Τύρῳ"
+     ],
+     "at": "1 of 1 verses",
+     "score": "0.5"
+    },
+    {
+     "lemma": "χοραζείν",
+     "forms": [
+      "Χοραζείν"
+     ],
+     "at": "1 of 1 verses",
+     "score": "0.5"
+    }
+   ]
+  },
+  {
+   "item": "o7",
+   "place": "Bethsaida (settlement; openbible:a9fc13a)",
+   "verses": "1",
+   "examples": [
+    "9.10: Καὶ ὑποστρέψαντες οἱ ἀπόστολοι διηγήσαντο αὐτῷ ὅσα ἐποίησαν . Καὶ παραλαβὼν αὐτοὺς ὑπεχώρησεν κατʼ ἰδίαν εἰς πόλιν καλουμένην Βηθσαιδά . | And when the apostles returned, they related to him everything they had done. And taking them along, he withdrew privately to a town called Bethsaida."
+   ],
+   "names": [
+    {
+     "lemma": "βηθσαιδά",
+     "forms": [
+      "Βηθσαιδά"
+     ],
+     "at": "1 of 1 verses",
+     "score": "1"
+    }
+   ]
+  },
+  {
+   "item": "o8",
+   "place": "Capernaum (settlement; openbible:af2161c)",
+   "verses": "4",
+   "examples": [
+    "4.23: καὶ εἶπεν πρὸς αὐτούς Πάντως ἐρεῖτέ μοι τὴν παραβολὴν ταύτην Ἰατρέ , θεράπευσον σεαυτόν · ὅσα ἠκούσαμεν γενόμενα εἰς τὴν — Καφαρναοὺμ ποίησον καὶ ὧδε ἐν τῇ πατρίδι σου . | And he said to them, \"You will surely say this proverb to me: 'Physician, heal yourself.'\" \"Whatever things we heard happened in Capernaum, do here also in your own hometown.\"",
+    "4.31: Καὶ κατῆλθεν εἰς Καφαρναοὺμ πόλιν τῆς Γαλιλαίας . Καὶ ἦν διδάσκων αὐτοὺς ἐν τοῖς σάββασιν · | And he went down to Capernaum, a city of Galilee. And he was teaching them on the Sabbath.",
+    "7.1: Επειδὴ ἐπλήρωσεν πάντα τὰ ῥήματα αὐτοῦ εἰς τὰς ἀκοὰς τοῦ λαοῦ , εἰσῆλθεν εἰς Καφαρναούμ . | Since he had fulfilled all his words in the hearing of the people, he entered Capernaum."
+   ],
+   "names": [
+    {
+     "lemma": "καφαρναοὺμ",
+     "forms": [
+      "Καφαρναοὺμ",
+      "Καφαρναούμ"
+     ],
+     "at": "3 of 4 verses",
+     "score": "0.69"
+    },
+    {
+     "lemma": "γαλιλαία",
+     "forms": [
+      "Γαλιλαία",
+      "Γαλιλαίας",
+      "Γαλιλαίαν"
+     ],
+     "at": "1 of 4 verses",
+     "score": "0.13"
+    },
+    {
+     "lemma": "πάντως",
+     "forms": [
+      "Πάντως"
+     ],
+     "at": "1 of 4 verses",
+     "score": "0.13"
+    },
+    {
+     "lemma": "ἰατρός",
+     "forms": [
+      "Ἰατρός",
+      "Ἰατρέ"
+     ],
+     "at": "1 of 4 verses",
+     "score": "0.13"
+    }
+   ]
+  },
+  {
+   "item": "o9",
+   "place": "Chorazin (settlement; openbible:a593a48)",
+   "verses": "1",
+   "examples": [
+    "10.13: Οὐαί σοι , Χοραζείν · οὐαί σοι , Βηθσαιδά · ὅτι εἰ ἐν Τύρῳ καὶ Σιδῶνι ἐγενήθησαν αἱ δυνάμεις αἱ γενόμεναι ἐν ὑμῖν , πάλαι ἂν ἐν σάκκῳ καὶ σποδῷ καθήμενοι μετενόησαν . | Woe to you, Chorazin! Woe to you, Bethsaida! For if the mighty works that happened in you had happened in Tyre and Sidon, they would long ago have repented, sitting in sackcloth and ashes."
+   ],
+   "names": [
+    {
+     "lemma": "χοραζείν",
+     "forms": [
+      "Χοραζείν"
+     ],
+     "at": "1 of 1 verses",
+     "score": "0.88"
+    },
+    {
+     "lemma": "τύρος",
+     "forms": [
+      "Τύρος",
+      "Τύρου",
+      "Τύρῳ"
+     ],
+     "at": "1 of 1 verses",
+     "score": "0.5"
+    },
+    {
+     "lemma": "σιδών",
+     "forms": [
+      "Σιδών",
+      "Σιδῶνος",
+      "Σιδῶνι"
+     ],
+     "at": "1 of 1 verses",
+     "score": "0.5"
+    },
+    {
+     "lemma": "βηθσαιδά",
+     "forms": [
+      "Βηθσαιδά"
+     ],
+     "at": "1 of 1 verses",
+     "score": "0.5"
+    }
+   ]
+  },
+  {
+   "item": "o10",
+   "place": "Cyrene (settlement; openbible:a81cdb5)",
+   "verses": "1",
+   "examples": [
+    "23.26: Καὶ ὡς ἀπήγαγον αὐτόν , ἐπιλαβόμενοι Σίμωνά τινα Κυρηναῖον ἐρχόμενον ἀπʼ ἀγροῦ ἐπέθηκαν αὐτῷ τὸν σταυρὸν φέρειν ὄπισθεν τοῦ Ἰησοῦ . | And as they led him away, they seized a certain Simon of Cyrene, who was coming from the field, and laid the cross on him to carry it behind Jesus."
+   ],
+   "names": [
+    {
+     "lemma": "κυρηναῖος",
+     "forms": [
+      "Κυρηναῖος",
+      "Κυρηναῖον"
+     ],
+     "at": "1 of 1 verses",
+     "score": "0.81"
+    },
+    {
+     "lemma": "ἰησοῦς",
+     "forms": [
+      "Ἰησοῦς"
+     ],
+     "at": "1 of 1 verses",
+     "score": "0.5"
+    },
+    {
+     "lemma": "σίμων",
+     "forms": [
+      "Σίμων"
+     ],
+     "at": "1 of 1 verses",
+     "score": "0.5"
+    }
+   ]
+  },
+  {
+   "item": "o11",
+   "place": "Emmaus (settlement; openbible:ae7274b)",
+   "verses": "3",
+   "examples": [
+    "24.13: Καὶ ἰδοὺ δύο ἐξ αὐτῶν ἐν αὐτῇ τῇ ἡμέρᾳ ἦσαν πορευόμενοι εἰς κώμην ἀπέχουσαν σταδίους ἑξήκοντα ἀπὸ Ἰερουσαλήμ , ᾗ ὄνομα Ἐμμαούς , | And behold, two of them were going that same day to a village named Emmaus, sixty stades from Jerusalem,",
+    "24.28: Καὶ ἤγγισαν εἰς τὴν κώμην οὗ ἐπορεύοντο , καὶ αὐτὸς προσεποιήσατο πορρώτερον πορεύεσθαι . | And they drew near to the village where they were going, and he acted as though he were going farther.",
+    "24.35: καὶ αὐτοὶ ἐξηγοῦντο τὰ ἐν τῇ ὁδῷ καὶ ὡς ἐγνώσθη αὐτοῖς ἐν τῇ κλάσει τοῦ ἄρτου . | And they themselves related what had happened on the road, and how he was made known to them in the breaking of the bread."
+   ],
+   "names": [
+    {
+     "lemma": "ἐμμαός",
+     "forms": [
+      "Ἐμμαός",
+      "Ἐμμαούς"
+     ],
+     "at": "1 of 3 verses",
+     "score": "0.67"
+    },
+    {
+     "lemma": "ἰερουσαλὴμ",
+     "forms": [
+      "Ἰερουσαλὴμ",
+      "Ἰερουσαλήμ"
+     ],
+     "at": "1 of 3 verses",
+     "score": "0.25"
+    }
+   ]
+  },
+  {
+   "item": "o12",
+   "place": "Galilee (region; openbible:a9cf1e8)",
+   "verses": "19",
+   "examples": [
+    "1.26: Ἐν δὲ τῷ μηνὶ τῷ ἕκτῳ ἀπεστάλη ὁ ἄγγελος Γαβριὴλ ἀπὸ τοῦ θεοῦ εἰς πόλιν τῆς Γαλιλαίας ᾗ ὄνομα Ναζαρὲτ | In the sixth month, the angel Gabriel was sent from God to a city of Galilee called Nazareth,",
+    "2.4: Ἀνέβη δὲ καὶ Ἰωσὴφ ἀπὸ τῆς Γαλιλαίας ἐκ πόλεως Ναζαρὲτ εἰς τὴν Ἰουδαίαν εἰς πόλιν Δαυεὶδ ἥτις καλεῖται Βηθλεἐμ , διὰ τὸ εἶναι αὐτὸν ἐξ οἴκου καὶ πατριᾶς Δαυείδ , | And Joseph also went up from Galilee, from the city of Nazareth, into Judea, to the city of David which is called Bethlehem, because he was of the house and lineage of David,",
+    "2.39: Καὶ ὡς ἐτέλεσαν πάντα τὰ κατὰ τὸν νόμον Κυρίου , ἐπέστρεψαν εἰς τὴν Γαλιλαίαν εἰς πόλιν ἑαυτῶν Ναζαρέτ . | And when they had finished everything according to the law of the Lord, they returned to Galilee, to their own city Nazareth."
+   ],
+   "names": [
+    {
+     "lemma": "γαλιλαία",
+     "forms": [
+      "Γαλιλαία",
+      "Γαλιλαίας",
+      "Γαλιλαίαν"
+     ],
+     "at": "13 of 19 verses",
+     "score": "0.78"
+    },
+    {
+     "lemma": "γαλιλαῖος",
+     "forms": [
+      "Γαλιλαῖός",
+      "Γαλιλαῖοι",
+      "Γαλιλαίων"
+     ],
+     "at": "3 of 19 verses",
+     "score": "0.43"
+    },
+    {
+     "lemma": "ἰουδαία",
+     "forms": [
+      "Ἰουδαία",
+      "Ἰουδαίας",
+      "Ἰουδαίαν"
+     ],
+     "at": "4 of 19 verses",
+     "score": "0.25"
+    },
+    {
+     "lemma": "φίλιππος",
+     "forms": [
+      "Φίλιππος",
+      "Φιλίππου",
+      "Φίλιππον"
+     ],
+     "at": "1 of 19 verses",
+     "score": "0.21"
+    },
+    {
+     "lemma": "ἰερουσαλὴμ",
+     "forms": [
+      "Ἰερουσαλὴμ",
+      "Ἰερουσαλήμ"
+     ],
+     "at": "2 of 19 verses",
+     "score": "0.21"
+    }
+   ]
+  },
+  {
+   "item": "o13",
+   "place": "Gennesaret (region; openbible:a7de69e)",
+   "verses": "1",
+   "examples": [
+    "5.1: Ἐγένετο δὲ ἐν τῷ τὸν ὄχλον ἐπικεῖσθαι αὐτῷ καὶ ἀκούειν τὸν λόγον τοῦ θεοῦ καὶ αὐτὸς ἦν ἑστὼς παρὰ τὴν λίμνην Γεννησαρέτ , | Now it happened that as the crowd was pressing upon him and listening to the word of God, he was standing by the lake of Gennesaret,"
+   ],
+   "names": [
+    {
+     "lemma": "γεννησαρέτ",
+     "forms": [
+      "Γεννησαρέτ"
+     ],
+     "at": "1 of 1 verses",
+     "score": "1"
+    }
+   ]
+  },
+  {
+   "item": "o14",
+   "place": "Gerasa (settlement; openbible:ada6b64)",
+   "verses": "2",
+   "examples": [
+    "8.26: Καὶ κατέπλευσαν εἰς τὴν χώραν τῶν Γερασηνῶν , ἥτις ἐστὶν ἀντίπερα τῆς Γαλιλαίας . | And they sailed to the country of the Gerasenes, which is opposite Galilee.",
+    "8.37: καὶ ἠρώτησεν αὐτὸν ἅπαν τὸ πλῆθος τῆς περιχώρου τῶν Γερασηνῶν ἀπελθεῖν ἀπʼ αὐτῶν , ὅτι φόβῳ μεγάλῳ συνείχοντο · αὐτὸς δὲ ἐμβὰς εἰς πλοῖον ὑπέστρεψεν . | And the whole multitude of the surrounding country of the Gerasenes asked him to depart from them, because they were seized with great fear; And he got into a boat and returned."
+   ],
+   "names": [
+    {
+     "lemma": "γερασηνός",
+     "forms": [
+      "Γερασηνός",
+      "Γερασηνῶν"
+     ],
+     "at": "2 of 2 verses",
+     "score": "0.9"
+    },
+    {
+     "lemma": "γαλιλαία",
+     "forms": [
+      "Γαλιλαία",
+      "Γαλιλαίας",
+      "Γαλιλαίαν"
+     ],
+     "at": "1 of 2 verses",
+     "score": "0.32"
+    }
+   ]
+  },
+  {
+   "item": "o15",
+   "place": "Golgotha (hill; openbible:a631d35)",
+   "verses": "1",
+   "examples": [
+    "23.33: Καὶ ὅτε ἦλθαν ἐπὶ τὸν τόπον τὸν καλούμενον Κρανίον , ἐκεῖ ἐσταύρωσαν αὐτὸν καὶ τοὺς κακούργους , ὃν μὲν ἐκ δεξιῶν ὃν δὲ ἐξ ἀριστερῶν . | And when they came to the place called Skull, there they crucified him and the criminals, one on his right and the other on his left."
+   ],
+   "names": [
+    {
+     "lemma": "κρανίον",
+     "forms": [
+      "Κρανίον"
+     ],
+     "at": "1 of 1 verses",
+     "score": "0.5"
+    }
+   ]
+  },
+  {
+   "item": "o16",
+   "place": "Holy Place (room; openbible:ab60a74)",
+   "verses": "3",
+   "examples": [
+    "1.9: κατὰ τὸ ἔθος τῆς ἱερατίας ἔλαχε τοῦ θυμιᾶσαι εἰσελθὼν εἰς τὸν ναὸν τοῦ κυρίου , | and, according to the custom of the priesthood, it fell to him by lot to enter the temple of the Lord and burn incense,",
+    "1.21: καὶ ἦν ὁ λαὸς προσδοκῶν τὸν Ζαχαρίαν , καὶ ἐθαύμαζον ἐν τῷ χρονίζειν ἐν τῷ ναῷ αὐτόν . | Meanwhile the people were waiting for Zechariah, and they were amazed that he was staying so long in the temple.",
+    "1.22: ἐξελθὼν δὲ οὐκ ἐδύνατο λαλῆσαι αὐτοῖς , καὶ ἐπέγνωσαν ὅτι ὀπτασίαν ἑώρακεν ἐν τῷ ναῷ · καὶ αὐτὸς ἦν διανεύων αὐτοῖς , καὶ διέμενεν κωφός . | When he came out, he was unable to speak to them, and they realized that he had seen a vision in the temple; and he kept making signs to them, and remained mute."
+   ],
+   "names": [
+    {
+     "lemma": "ζαχαρίας",
+     "forms": [
+      "Ζαχαρίας"
+     ],
+     "at": "1 of 3 verses",
+     "score": "0.17"
+    }
+   ]
+  },
+  {
+   "item": "o17",
+   "place": "Ituraea (region; openbible:aa9e265)",
+   "verses": "1",
+   "examples": [
+    "3.1: ΕΝ ΕΤΕΙ δὲ πεντεκαιδεκάτῳ τῆς ἡγεμονίας Τιβερίου Καίσαρος , ἡγεμονεύοντος Ποντίου Πειλάτου τῆς Ἰουδαίας , καὶ τετρααρχοῦντος τῆς Γαλιλαίας Ἡρῴδου , Φιλίππου δὲ τοῦ ἀδελφοῦ αὐτοῦ τετρααρχοῦντος τῆς Ἰτουραίας καὶ Τραχωνίτιδος χώρας , καὶ Λυσανίου τῆς Ἀβειληνῆς τετρααρχοῦντος , | In the fifteenth year of the reign of Tiberius Caesar, while Pontius Pilate was governor of Judea, and Herod was tetrarch of Galilee, and his brother Philip was tetrarch of the region of Ituraea and Trachonitis, and Lysanias was tetrarch of Abilene,"
+   ],
+   "names": [
+    {
+     "lemma": "ἰτουρία",
+     "forms": [
+      "Ἰτουρία",
+      "Ἰτουραίας"
+     ],
+     "at": "1 of 1 verses",
+     "score": "0.86"
+    },
+    {
+     "lemma": "ἰουδαία",
+     "forms": [
+      "Ἰουδαία",
+      "Ἰουδαίας",
+      "Ἰουδαίαν"
+     ],
+     "at": "1 of 1 verses",
+     "score": "0.68"
+    },
+    {
+     "lemma": "γαλιλαία",
+     "forms": [
+      "Γαλιλαία",
+      "Γαλιλαίας",
+      "Γαλιλαίαν"
+     ],
+     "at": "1 of 1 verses",
+     "score": "0.65"
+    },
+    {
+     "lemma": "τραχωνῖτις",
+     "forms": [
+      "Τραχωνῖτις",
+      "Τραχωνίτιδος"
+     ],
+     "at": "1 of 1 verses",
+     "score": "0.63"
+    },
+    {
+     "lemma": "καῖσαρ",
+     "forms": [
+      "Καίσαρος",
+      "Καίσαρι"
+     ],
+     "at": "1 of 1 verses",
+     "score": "0.59"
+    }
+   ]
+  },
+  {
+   "item": "o18",
+   "place": "Jericho (settlement; openbible:aaf03fa)",
+   "verses": "3",
+   "examples": [
+    "10.30: ὑπολαβὼν ὁ Ἰησοῦς εἶπεν Ἄνθρωπός τις κατέβαινεν ἀπὸ Ἰερουσαλὴμ εἰς Ἰερειχὼ καὶ λῃσταῖς περιέπεσεν , οἳ καὶ ἐκδύσαντες αὐτὸν καὶ πληγὰς ἐπιθέντες ἀπῆλθον ἀφέντες ἡμιθανῆ . | Jesus took it up and said, \"A certain man was going down from Jerusalem to Jericho, and he fell among robbers, who both stripped him and inflicted wounds on him, and went away, leaving him half dead.\"",
+    "18.35: Ἐγένετο δὲ ἐν τῷ ἐγγίζειν αὐτὸν εἰς Ἰερειχὼ τυφλός τις ἐκάθητο παρὰ τὴν ὁδὸν ἐπαιτῶν . | Now it happened that, as he was approaching Jericho, a certain blind man sat by the road, begging.",
+    "19.1: Καὶ εἰσελθὼν διήρχετο τὴν Ἰερειχώ . | And entering, he passed through Jericho."
+   ],
+   "names": [
+    {
+     "lemma": "ἰερειχώ",
+     "forms": [
+      "Ἰερειχώ",
+      "Ἰερειχὼ"
+     ],
+     "at": "3 of 3 verses",
+     "score": "0.86"
+    },
+    {
+     "lemma": "ἰερουσαλὴμ",
+     "forms": [
+      "Ἰερουσαλὴμ",
+      "Ἰερουσαλήμ"
+     ],
+     "at": "1 of 3 verses",
+     "score": "0.32"
+    },
+    {
+     "lemma": "ἰησοῦς",
+     "forms": [
+      "Ἰησοῦς"
+     ],
+     "at": "1 of 3 verses",
+     "score": "0.28"
+    },
+    {
+     "lemma": "ἄνθρωπος",
+     "forms": [
+      "Ἄνθρωπος",
+      "Ἄνθρωπός"
+     ],
+     "at": "1 of 3 verses",
+     "score": "0.17"
+    }
+   ]
+  },
+  {
+   "item": "o19",
+   "place": "Jerusalem (settlement; openbible:a15257a)",
+   "verses": "38",
+   "examples": [
+    "2.22: Καὶ ὅτε ἐπλήσθησαν αἱ ἡμέραι τοῦ καθαρισμοῦ αὐτῶν κατὰ τὸν νόμον Μωυσέως , ἀνήγαγον αὐτὸν εἰς Ἰεροσόλυμα παραστῆσαι τῷ κυρίῳ , | And when the days of their purification according to the law of Moses were fulfilled, they brought him up to Jerusalem to present him to the Lord,",
+    "2.25: Καὶ ἰδοὺ ἄνθρωπος ἦν ἐν Ἰερουσαλὴμ ᾧ ὄνομα Συμεών , καὶ ὁ ἄνθρωπος οὗτος δίκαιος καὶ εὐλαβής , προσδεχόμενος παράκλησιν τοῦ Ἰσραήλ , καὶ πνεῦμα ἦν ἅγιον ἐπʼ αὐτόν · | And behold, there was a man in Jerusalem whose name was Simeon, and this man was righteous and devout, awaiting the consolation of Israel, and the Holy Spirit was upon him;",
+    "2.38: καὶ αὐτῇ τῇ ὥρᾳ ἐπιστᾶσα ἀνθωμολογεῖτο τῷ θεῷ καὶ ἐλάλει περὶ αὐτοῦ πᾶσιν τοῖς προσδεχομένοις λύτρωσιν Ἰερουσαλήμ . | And coming up at that very hour, she gave thanks to God and spoke about him to all who were waiting for the redemption of Jerusalem."
+   ],
+   "names": [
+    {
+     "lemma": "ἰερουσαλὴμ",
+     "forms": [
+      "Ἰερουσαλὴμ",
+      "Ἰερουσαλήμ"
+     ],
+     "at": "26 of 38 verses",
+     "score": "0.84"
+    },
+    {
+     "lemma": "ἰουδαία",
+     "forms": [
+      "Ἰουδαία",
+      "Ἰουδαίας",
+      "Ἰουδαίαν"
+     ],
+     "at": "4 of 38 verses",
+     "score": "0.43"
+    },
+    {
+     "lemma": "ἰησοῦς",
+     "forms": [
+      "Ἰησοῦς"
+     ],
+     "at": "3 of 38 verses",
+     "score": "0.33"
+    },
+    {
+     "lemma": "ἰεροσόλυμα",
+     "forms": [
+      "Ἰεροσόλυμα"
+     ],
+     "at": "3 of 38 verses",
+     "score": "0.21"
+    },
+    {
+     "lemma": "θυγάτηρ",
+     "forms": [
+      "Θυγάτηρ",
+      "Θυγατέρες"
+     ],
+     "at": "1 of 38 verses",
+     "score": "0.2"
+    }
+   ]
+  },
+  {
+   "item": "o20",
+   "place": "Jordan (river; openbible:ae686c9)",
+   "verses": "2",
+   "examples": [
+    "3.3: καὶ ἦλθεν εἰς πᾶσαν περίχωρον τοῦ Ἰορδάνου κηρύσσων βάπτισμα μετανοίας εἰς ἄφεσιν ἁμαρτιῶν , | And he went into all the region around the Jordan, preaching a baptism of repentance for the forgiveness of sins,",
+    "4.1: Ἰησοῦς δὲ πλήρης πνεύματος ἁγίου ὑπέστρεψεν ἀπὸ τοῦ Ἰορδάνου , καὶ ἤγετο ἐν τῷ πνεύματι ἐν τῇ ἐρήμῳ | And Jesus, full of the Holy Spirit, returned from the Jordan, and was led by the Spirit in the wilderness"
+   ],
+   "names": [
+    {
+     "lemma": "ἰορδάνης",
+     "forms": [
+      "Ἰορδάνης",
+      "Ἰορδάνου"
+     ],
+     "at": "2 of 2 verses",
+     "score": "0.92"
+    }
+   ]
+  },
+  {
+   "item": "o21",
+   "place": "Judea (region; openbible:a149f13)",
+   "verses": "12",
+   "examples": [
+    "1.5: ΕΓΕΝΕΤΟ ἐν ταῖς ἡμέραις Ἡρῴδου βασιλέως τῆς Ἰουδαίας ἱερεύς τις ὀνόματι Ζαχαρίας ἐξ ἐφημερίας Ἀβιά , καὶ γυνὴ αὐτῷ ἐκ τῶν θυγατέρων Ἀαρών , καὶ τὸ ὄνομα αὐτῆς Ἐλεισάβετ . | In the days of Herod, king of Judea, there was a certain priest named Zacharias, of the division of Abijah; and he had a wife from the daughters of Aaron, and her name was Elizabeth.",
+    "1.39: Ἀναστᾶσα δὲ Μαριὰμ ἐν ταῖς ἡμέραις ταύταις ἐπορεύθη εἰς τὴν ὀρινὴν μετὰ σπουδῆς εἰς πόλιν Ἰούδα , | In those days Mary set out and went with haste into the hill country, to a town of Judah,",
+    "1.65: Καὶ ἐγένετο ἐπὶ πάντας φόβος τοὺς περιοικοῦντας αὐτούς , καὶ ἐν ὅλῃ τῇ ὀρινῇ τῆς Ἰουδαίας διελαλεῖτο πάντα τὰ ῥήματα ταῦτα , | And fear came upon all who lived around them, and all these words were talked about throughout the whole hill country of Judea,"
+   ],
+   "names": [
+    {
+     "lemma": "ἰουδαία",
+     "forms": [
+      "Ἰουδαία",
+      "Ἰουδαίας",
+      "Ἰουδαίαν"
+     ],
+     "at": "10 of 12 verses",
+     "score": "0.92"
+    },
+    {
+     "lemma": "γαλιλαία",
+     "forms": [
+      "Γαλιλαία",
+      "Γαλιλαίας",
+      "Γαλιλαίαν"
+     ],
+     "at": "4 of 12 verses",
+     "score": "0.5"
+    },
+    {
+     "lemma": "ἰούδας",
+     "forms": [
+      "Ἰούδα",
+      "Ἰούδας"
+     ],
+     "at": "1 of 12 verses",
+     "score": "0.47"
+    },
+    {
+     "lemma": "ἰουδαῖος",
+     "forms": [
+      "Ἰουδαῖος",
+      "Ἰουδαίων"
+     ],
+     "at": "1 of 12 verses",
+     "score": "0.41"
+    },
+    {
+     "lemma": "ἰερουσαλὴμ",
+     "forms": [
+      "Ἰερουσαλὴμ",
+      "Ἰερουσαλήμ"
+     ],
+     "at": "2 of 12 verses",
+     "score": "0.25"
+    }
+   ]
+  },
+  {
+   "item": "o22",
+   "place": "Mount of Olives (hill; openbible:ac2c4c5)",
+   "verses": "4",
+   "examples": [
+    "19.29: Καὶ ἐγένετο ὡς ἤγγισεν εἰς Βηθφαγὴ καὶ Βηθανιὰ πρὸς τὸ ὄρος τὸ καλούμενον Ἐλαιῶν , ἀπέστειλεν δύο τῶν μαθητῶν | And it happened, as he drew near to Bethphage and Bethany, at the mountain called [the Mount] of Olives, that he sent two of the disciples,",
+    "19.37: ἐγγίζοντος δὲ αὐτοῦ ἤδη πρὸς τῇ καταβάσει τοῦ Ὄρους τῶν Ἐλαιῶν ἤρξαντο ἅπαν τὸ πλῆθος τῶν μαθητῶν χαίροντες αἰνεῖν τὸν θεὸν φωνῇ μεγάλῃ περὶ πασῶν ὧν εἶδον δυνάμεων , | and as he was now drawing near, at the descent of the Mount of Olives, the whole crowd of the disciples began, rejoicing, to praise God with a loud voice for all the mighty works they had seen,",
+    "21.37: Ἦν δὲ τὰς ἡμέρας ἐν τῷ ἱερῷ διδάσκων , τὰς δὲ νύκτας ἐξερχόμενος ηὐλίζετο εἰς τὸ ὄρος τὸ καλούμενον Ἐλαιῶν · | but at night he would go out and lodge on the mountain called the Mount of Olives"
+   ],
+   "names": [
+    {
+     "lemma": "ἐλαία",
+     "forms": [
+      "Ἐλαία",
+      "Ἐλαιῶν"
+     ],
+     "at": "4 of 4 verses",
+     "score": "0.54"
+    },
+    {
+     "lemma": "ὄρος",
+     "forms": [
+      "Ὄρος",
+      "Ὄρους"
+     ],
+     "at": "2 of 4 verses",
+     "score": "0.33"
+    },
+    {
+     "lemma": "βηθφαγή",
+     "forms": [
+      "Βηθφαγὴ"
+     ],
+     "at": "1 of 4 verses",
+     "score": "0.22"
+    },
+    {
+     "lemma": "βηθανιά",
+     "forms": [
+      "Βηθανιά",
+      "Βηθανιὰ",
+      "Βηθανίαν"
+     ],
+     "at": "1 of 4 verses",
+     "score": "0.22"
+    }
+   ]
+  },
+  {
+   "item": "o23",
+   "place": "Nain (settlement; openbible:aee679c)",
+   "verses": "1",
+   "examples": [
+    "7.11: Καὶ ἐγένετο ἐν τῷ ἑξῆς ἐπορεύθη εἰς πόλιν καλουμένην Ναίν , καὶ συνεπορεύοντο αὐτῷ οἱ μαθηταὶ αὐτοῦ καὶ ὄχλος πολύς . | And it happened on the next day that he went to a city called Nain, and his disciples and a great crowd went with him."
+   ],
+   "names": [
+    {
+     "lemma": "ναί",
+     "forms": [
+      "Ναί",
+      "Ναίν"
+     ],
+     "at": "1 of 1 verses",
+     "score": "0.9"
+    }
+   ]
+  },
+  {
+   "item": "o24",
+   "place": "Nazareth (settlement; openbible:af5884f)",
+   "verses": "9",
+   "examples": [
+    "1.26: Ἐν δὲ τῷ μηνὶ τῷ ἕκτῳ ἀπεστάλη ὁ ἄγγελος Γαβριὴλ ἀπὸ τοῦ θεοῦ εἰς πόλιν τῆς Γαλιλαίας ᾗ ὄνομα Ναζαρὲτ | In the sixth month, the angel Gabriel was sent from God to a city of Galilee called Nazareth,",
+    "2.4: Ἀνέβη δὲ καὶ Ἰωσὴφ ἀπὸ τῆς Γαλιλαίας ἐκ πόλεως Ναζαρὲτ εἰς τὴν Ἰουδαίαν εἰς πόλιν Δαυεὶδ ἥτις καλεῖται Βηθλεἐμ , διὰ τὸ εἶναι αὐτὸν ἐξ οἴκου καὶ πατριᾶς Δαυείδ , | And Joseph also went up from Galilee, from the city of Nazareth, into Judea, to the city of David which is called Bethlehem, because he was of the house and lineage of David,",
+    "2.39: Καὶ ὡς ἐτέλεσαν πάντα τὰ κατὰ τὸν νόμον Κυρίου , ἐπέστρεψαν εἰς τὴν Γαλιλαίαν εἰς πόλιν ἑαυτῶν Ναζαρέτ . | And when they had finished everything according to the law of the Lord, they returned to Galilee, to their own city Nazareth."
+   ],
+   "names": [
+    {
+     "lemma": "ναζαρέτ",
+     "forms": [
+      "Ναζαρέτ",
+      "Ναζαρὲτ"
+     ],
+     "at": "4 of 9 verses",
+     "score": "0.72"
+    },
+    {
+     "lemma": "ναζαρηνός",
+     "forms": [
+      "Ναζαρηνός",
+      "Ναζαρηνέ",
+      "Ναζαρηνοῦ"
+     ],
+     "at": "2 of 9 verses",
+     "score": "0.51"
+    },
+    {
+     "lemma": "ναζαρά",
+     "forms": [
+      "Ναζαρά"
+     ],
+     "at": "1 of 9 verses",
+     "score": "0.42"
+    },
+    {
+     "lemma": "ἰησοῦς",
+     "forms": [
+      "Ἰησοῦς"
+     ],
+     "at": "4 of 9 verses",
+     "score": "0.22"
+    },
+    {
+     "lemma": "ναζωραῖος",
+     "forms": [
+      "Ναζωραῖος"
+     ],
+     "at": "1 of 9 verses",
+     "score": "0.2"
+    }
+   ]
+  },
+  {
+   "item": "o25",
+   "place": "Nineveh (settlement; openbible:a70fd5d)",
+   "verses": "2",
+   "examples": [
+    "11.30: καθὼς γὰρ ἐγένετο [ ὁ ] Ἰωνᾶς τοῖς Νινευείταις σημεῖον , οὕτως ἔσται καὶ ὁ υἱὸς τοῦ ἀνθρώπου τῇ γενεᾷ ταύτῃ . | For just as [Jonah] became a sign to the Ninevites, so will the Son of Man also be to this generation.",
+    "11.32: ἄνδρες Νινευεῖται ἀναστήσονται ἐν τῇ κρίσει μετὰ τῆς γενεᾶς ταύτης καὶ κατακρινοῦσιν αὐτήν · ὅτι μετενόησαν εἰς τὸ κήρυγμα Ἰωνᾶ , καὶ ἰδοὺ πλεῖον Ἰωνᾶ ὧδε . | The men of Nineveh will rise up in the judgment with this generation and condemn it, because they repented at the preaching of Jonah; and behold, [something] greater than Jonah is here."
+   ],
+   "names": [
+    {
+     "lemma": "νινευίτης",
+     "forms": [
+      "Νινευίτης",
+      "Νινευείταις"
+     ],
+     "at": "1 of 2 verses",
+     "score": "0.63"
+    },
+    {
+     "lemma": "ἰωνᾶς",
+     "forms": [
+      "Ἰωνᾶς",
+      "Ἰωνᾶ"
+     ],
+     "at": "2 of 2 verses",
+     "score": "0.5"
+    },
+    {
+     "lemma": "νινευεῖται",
+     "forms": [
+      "Νινευεῖται"
+     ],
+     "at": "1 of 2 verses",
+     "score": "0.49"
+    }
+   ]
+  },
+  {
+   "item": "o26",
+   "place": "Samaria (region; openbible:a282dce)",
+   "verses": "1",
+   "examples": [
+    "17.11: Καὶ ἐγένετο ἐν τῷ πορεύεσθαι εἰς Ἰερουσαλὴμ καὶ αὐτὸς διήρχετο διὰ μέσον Σαμαρίας καὶ Γαλιλαίας . | And it happened that while he was going to Jerusalem, he himself was passing through the midst of Samaria and Galilee."
+   ],
+   "names": [
+    {
+     "lemma": "σαμαρία",
+     "forms": [
+      "Σαμαρία",
+      "Σαμαρίας"
+     ],
+     "at": "1 of 1 verses",
+     "score": "1"
+    },
+    {
+     "lemma": "γαλιλαία",
+     "forms": [
+      "Γαλιλαία",
+      "Γαλιλαίας",
+      "Γαλιλαίαν"
+     ],
+     "at": "1 of 1 verses",
+     "score": "0.58"
+    },
+    {
+     "lemma": "ἰερουσαλὴμ",
+     "forms": [
+      "Ἰερουσαλὴμ",
+      "Ἰερουσαλήμ"
+     ],
+     "at": "1 of 1 verses",
+     "score": "0.57"
+    }
+   ]
+  },
+  {
+   "item": "o27",
+   "place": "Sidon (settlement; openbible:a98e4d7)",
+   "verses": "4",
+   "examples": [
+    "4.26: καὶ πρὸς οὐδεμίαν αὐτῶν ἐπέμφθη Ἠλείας εἰ μὴ εἰς Σάρεπτα τῆς Σιδωνίας πρὸς γυναῖκα χήραν . | and Elijah was sent to none of them, but only to a widow woman in Zarephath of Sidon.",
+    "6.17: καὶ καταβὰς μετʼ αὐτῶν ἔστη ἐπὶ τόπου πεδινοῦ , καὶ ὄχλος πολὺς μαθητῶν αὐτοῦ , καὶ πλῆθος πολὺ τοῦ λαοῦ ἀπὸ πάσης τῆς Ἰουδαίας καὶ Ἰερουσαλὴμ καὶ τῆς παραλίου Τύρου καὶ Σιδῶνος , | and he came down with them and stood on a level place, with a great crowd of his disciples, and a great multitude of the people from all Judea and Jerusalem and the coastal region of Tyre and Sidon,",
+    "10.13: Οὐαί σοι , Χοραζείν · οὐαί σοι , Βηθσαιδά · ὅτι εἰ ἐν Τύρῳ καὶ Σιδῶνι ἐγενήθησαν αἱ δυνάμεις αἱ γενόμεναι ἐν ὑμῖν , πάλαι ἂν ἐν σάκκῳ καὶ σποδῷ καθήμενοι μετενόησαν . | Woe to you, Chorazin! Woe to you, Bethsaida! For if the mighty works that happened in you had happened in Tyre and Sidon, they would long ago have repented, sitting in sackcloth and ashes."
+   ],
+   "names": [
+    {
+     "lemma": "σιδών",
+     "forms": [
+      "Σιδών",
+      "Σιδῶνος",
+      "Σιδῶνι"
+     ],
+     "at": "3 of 4 verses",
+     "score": "0.88"
+    },
+    {
+     "lemma": "τύρος",
+     "forms": [
+      "Τύρος",
+      "Τύρου",
+      "Τύρῳ"
+     ],
+     "at": "3 of 4 verses",
+     "score": "0.38"
+    },
+    {
+     "lemma": "βηθσαιδά",
+     "forms": [
+      "Βηθσαιδά"
+     ],
+     "at": "1 of 4 verses",
+     "score": "0.25"
+    },
+    {
+     "lemma": "ἠλεία",
+     "forms": [
+      "Ἠλείας",
+      "Ἠλεία"
+     ],
+     "at": "1 of 4 verses",
+     "score": "0.22"
+    },
+    {
+     "lemma": "τυρία",
+     "forms": [
+      "Τυρία",
+      "Σιδωνίας"
+     ],
+     "at": "1 of 4 verses",
+     "score": "0.22"
+    }
+   ]
+  },
+  {
+   "item": "o28",
+   "place": "Siloam (pool; openbible:a294859)",
+   "verses": "1",
+   "examples": [
+    "13.4: ἢ ἐκεῖνοι οἱ δέκα ὀκτὼ ἐφʼ οὓς ἔπεσεν ὁ πύργος ἐν τῷ Σιλωὰμ καὶ ἀπέκτεινεν αὐτούς , δοκεῖτε ὅτι αὐτοὶ ὀφειλέται ἐγένοντο παρὰ πάντας τοὺς ἀνθρώπους τοὺς κατοικοῦντας Ἰερουσαλήμ ; | Or those eighteen on whom the tower in Siloam fell and killed them, do you think that they were worse debtors than all the men dwelling in Jerusalem?"
+   ],
+   "names": [
+    {
+     "lemma": "σιλωάμ",
+     "forms": [
+      "Σιλωάμ",
+      "Σιλωὰμ"
+     ],
+     "at": "1 of 1 verses",
+     "score": "1"
+    },
+    {
+     "lemma": "ἰερουσαλὴμ",
+     "forms": [
+      "Ἰερουσαλὴμ",
+      "Ἰερουσαλήμ"
+     ],
+     "at": "1 of 1 verses",
+     "score": "0.5"
+    }
+   ]
+  },
+  {
+   "item": "o29",
+   "place": "Sodom (settlement; openbible:a0aa664)",
+   "verses": "2",
+   "examples": [
+    "10.12: λέγω ὑμῖν ὅτι Σοδόμοις ἐν τῇ ἡμέρᾳ ἐκείνῃ ἀνεκτότερον ἔσται ἢ τῇ πόλει ἐκείνῃ . | I tell you that it will be more tolerable for Sodom on that day than for that city.",
+    "17.29: ἐφύτευον , ᾠκοδόμουν · ᾗ δὲ ἡμέρᾳ ἐξῆλθεν Λὼτ ἀπὸ Σοδόμων , ἔβρεξεν πῦρ καὶ θεῖον ἀπʼ οὐρανοῦ καὶ ἀπώλεσεν πάντας . | they were planting, they were building; but on the day that Lot went out from Sodom, it rained fire and sulfur from heaven and destroyed them all."
+   ],
+   "names": [
+    {
+     "lemma": "σόδομα",
+     "forms": [
+      "Σόδομα",
+      "Σοδόμοις",
+      "Σοδόμων"
+     ],
+     "at": "2 of 2 verses",
+     "score": "1"
+    },
+    {
+     "lemma": "λὼτ",
+     "forms": [
+      "Λὼτ"
+     ],
+     "at": "1 of 2 verses",
+     "score": "0.25"
+    }
+   ]
+  },
+  {
+   "item": "o30",
+   "place": "South (region; openbible:a422f1c)",
+   "verses": "1",
+   "examples": [
+    "11.31: βασίλισσα νότου ἐγερθήσεται ἐν τῇ κρίσει μετὰ τῶν ἀνδρῶν τῆς γενεᾶς ταύτης καὶ κατακρινεῖ αὐτούς · ὅτι ἦλθεν ἐκ τῶν περάτων τῆς γῆς ἀκοῦσαι τὴν σοφίαν Σολομῶνος , καὶ ἰδοὺ πλεῖον Σολομῶνος ὧδε . | The queen of the south will rise up in the judgment with the men of this generation and condemn them, because she came from the ends of the earth to hear the wisdom of Solomon, and behold, something greater than Solomon is here."
+   ],
+   "names": [
+    {
+     "lemma": "σολομῶν",
+     "forms": [
+      "Σολομὼν",
+      "Σολομῶνος"
+     ],
+     "at": "1 of 1 verses",
+     "score": "0.5"
+    }
+   ]
+  },
+  {
+   "item": "o31",
+   "place": "Syria (region; openbible:a890adf)",
+   "verses": "1",
+   "examples": [
+    "2.2: ( αὕτη ἀπογραφὴ πρώτη ἐγένετο ἡγεμονεύοντος τῆς Συρίας Κυρηνίο · ) | (This was the first census taken while Quirinius was governing Syria.)"
+   ],
+   "names": [
+    {
+     "lemma": "συρία",
+     "forms": [
+      "Συρία",
+      "Συρίας"
+     ],
+     "at": "1 of 1 verses",
+     "score": "1"
+    },
+    {
+     "lemma": "κυρηνίος",
+     "forms": [
+      "Κυρηνίος",
+      "Κυρηνίο"
+     ],
+     "at": "1 of 1 verses",
+     "score": "0.59"
+    }
+   ]
+  },
+  {
+   "item": "o32",
+   "place": "Trachonitis (region; openbible:a85a60a)",
+   "verses": "1",
+   "examples": [
+    "3.1: ΕΝ ΕΤΕΙ δὲ πεντεκαιδεκάτῳ τῆς ἡγεμονίας Τιβερίου Καίσαρος , ἡγεμονεύοντος Ποντίου Πειλάτου τῆς Ἰουδαίας , καὶ τετρααρχοῦντος τῆς Γαλιλαίας Ἡρῴδου , Φιλίππου δὲ τοῦ ἀδελφοῦ αὐτοῦ τετρααρχοῦντος τῆς Ἰτουραίας καὶ Τραχωνίτιδος χώρας , καὶ Λυσανίου τῆς Ἀβειληνῆς τετρααρχοῦντος , | In the fifteenth year of the reign of Tiberius Caesar, while Pontius Pilate was governor of Judea, and Herod was tetrarch of Galilee, and his brother Philip was tetrarch of the region of Ituraea and Trachonitis, and Lysanias was tetrarch of Abilene,"
+   ],
+   "names": [
+    {
+     "lemma": "τραχωνῖτις",
+     "forms": [
+      "Τραχωνῖτις",
+      "Τραχωνίτιδος"
+     ],
+     "at": "1 of 1 verses",
+     "score": "1"
+    },
+    {
+     "lemma": "πόντιος",
+     "forms": [
+      "Πόντιος",
+      "Ποντίου"
+     ],
+     "at": "1 of 1 verses",
+     "score": "0.63"
+    },
+    {
+     "lemma": "καῖσαρ",
+     "forms": [
+      "Καίσαρος",
+      "Καίσαρι"
+     ],
+     "at": "1 of 1 verses",
+     "score": "0.57"
+    },
+    {
+     "lemma": "ἰτουρία",
+     "forms": [
+      "Ἰτουρία",
+      "Ἰτουραίας"
+     ],
+     "at": "1 of 1 verses",
+     "score": "0.57"
+    },
+    {
+     "lemma": "τιβέριος",
+     "forms": [
+      "Τιβέριος",
+      "Τιβερίου"
+     ],
+     "at": "1 of 1 verses",
+     "score": "0.56"
+    }
+   ]
+  },
+  {
+   "item": "o33",
+   "place": "Tyre (settlement; openbible:a160272)",
+   "verses": "3",
+   "examples": [
+    "6.17: καὶ καταβὰς μετʼ αὐτῶν ἔστη ἐπὶ τόπου πεδινοῦ , καὶ ὄχλος πολὺς μαθητῶν αὐτοῦ , καὶ πλῆθος πολὺ τοῦ λαοῦ ἀπὸ πάσης τῆς Ἰουδαίας καὶ Ἰερουσαλὴμ καὶ τῆς παραλίου Τύρου καὶ Σιδῶνος , | and he came down with them and stood on a level place, with a great crowd of his disciples, and a great multitude of the people from all Judea and Jerusalem and the coastal region of Tyre and Sidon,",
+    "10.13: Οὐαί σοι , Χοραζείν · οὐαί σοι , Βηθσαιδά · ὅτι εἰ ἐν Τύρῳ καὶ Σιδῶνι ἐγενήθησαν αἱ δυνάμεις αἱ γενόμεναι ἐν ὑμῖν , πάλαι ἂν ἐν σάκκῳ καὶ σποδῷ καθήμενοι μετενόησαν . | Woe to you, Chorazin! Woe to you, Bethsaida! For if the mighty works that happened in you had happened in Tyre and Sidon, they would long ago have repented, sitting in sackcloth and ashes.",
+    "10.14: πλὴν Τύρῳ καὶ Σιδῶνι ἀνεκτότερον ἔσται ἐν τῇ κρίσει ἢ ὑμῖν . | But it will be more tolerable for Tyre and Sidon in the judgment than for you."
+   ],
+   "names": [
+    {
+     "lemma": "τύρος",
+     "forms": [
+      "Τύρος",
+      "Τύρου",
+      "Τύρῳ"
+     ],
+     "at": "3 of 3 verses",
+     "score": "1"
+    },
+    {
+     "lemma": "σιδών",
+     "forms": [
+      "Σιδών",
+      "Σιδῶνος",
+      "Σιδῶνι"
+     ],
+     "at": "3 of 3 verses",
+     "score": "0.5"
+    },
+    {
+     "lemma": "ἰερουσαλὴμ",
+     "forms": [
+      "Ἰερουσαλὴμ",
+      "Ἰερουσαλήμ"
+     ],
+     "at": "1 of 3 verses",
+     "score": "0.33"
+    },
+    {
+     "lemma": "ἰουδαία",
+     "forms": [
+      "Ἰουδαία",
+      "Ἰουδαίας",
+      "Ἰουδαίαν"
+     ],
+     "at": "1 of 3 verses",
+     "score": "0.27"
+    },
+    {
+     "lemma": "χοραζείν",
+     "forms": [
+      "Χοραζείν"
+     ],
+     "at": "1 of 3 verses",
+     "score": "0.26"
+    }
+   ]
+  },
+  {
+   "item": "o34",
+   "place": "Zarephath (settlement; openbible:a6fa2d3)",
+   "verses": "1",
+   "examples": [
+    "4.26: καὶ πρὸς οὐδεμίαν αὐτῶν ἐπέμφθη Ἠλείας εἰ μὴ εἰς Σάρεπτα τῆς Σιδωνίας πρὸς γυναῖκα χήραν . | and Elijah was sent to none of them, but only to a widow woman in Zarephath of Sidon."
+   ],
+   "names": [
+    {
+     "lemma": "σάρεπτος",
+     "forms": [
+      "Σάρεπτος",
+      "Σάρεπτα"
+     ],
+     "at": "1 of 1 verses",
+     "score": "0.88"
+    },
+    {
+     "lemma": "ἠλεία",
+     "forms": [
+      "Ἠλείας",
+      "Ἠλεία"
+     ],
+     "at": "1 of 1 verses",
+     "score": "0.5"
+    },
+    {
+     "lemma": "τυρία",
+     "forms": [
+      "Τυρία",
+      "Σιδωνίας"
+     ],
+     "at": "1 of 1 verses",
+     "score": "0.5"
+    }
+   ]
+  }
+ ],
+ "decisions": [
+  {
+   "item": "o1",
+   "place": "a498faa",
+   "lemma": "ἀβειληνός",
+   "greek": "Ἀβειληνή",
+   "confidence": "certain",
+   "note": "Ἀβειληνῆς names the tetrarchy of Lysanias, i.e. Abilene."
+  },
+  {
+   "item": "o2",
+   "place": null,
+   "lemma": null,
+   "greek": null,
+   "confidence": "certain",
+   "note": "Only Ἰωσήφ (a person) is a candidate; the toponym Ἁριμαθαία does not occur among the names."
+  },
+  {
+   "item": "o3",
+   "place": "a4f35bc",
+   "lemma": "βηθανιά",
+   "greek": "Βηθανιά",
+   "confidence": "certain",
+   "note": "Βηθανιά is directly named as the village/town Bethany."
+  },
+  {
+   "item": "o4",
+   "place": "a112427",
+   "lemma": "βηθλεέμ",
+   "greek": "Βηθλεέμ",
+   "confidence": "certain",
+   "note": "Βηθλεέμ is explicitly named as the city of David."
+  },
+  {
+   "item": "o5",
+   "place": "abff59d",
+   "lemma": "βηθφαγή",
+   "greek": "Βηθφαγή",
+   "confidence": "certain",
+   "note": "Βηθφαγή is directly named alongside Bethany."
+  },
+  {
+   "item": "o6",
+   "place": "a91b732",
+   "lemma": "βηθσαιδά",
+   "greek": "Βηθσαιδά",
+   "confidence": "certain",
+   "note": "Βηθσαιδά is directly named in the woe-saying."
+  },
+  {
+   "item": "o7",
+   "place": "a9fc13a",
+   "lemma": "βηθσαιδά",
+   "greek": "Βηθσαιδά",
+   "confidence": "certain",
+   "note": "Βηθσαιδά is named as the town Jesus withdrew to."
+  },
+  {
+   "item": "o8",
+   "place": "af2161c",
+   "lemma": "καφαρναοὺμ",
+   "greek": "Καφαρναούμ",
+   "confidence": "certain",
+   "note": "Καφαρναούμ is directly named as the city."
+  },
+  {
+   "item": "o9",
+   "place": "a593a48",
+   "lemma": "χοραζείν",
+   "greek": "Χοραζείν",
+   "confidence": "certain",
+   "note": "Χοραζείν is directly named in the woe-saying."
+  },
+  {
+   "item": "o10",
+   "place": null,
+   "lemma": null,
+   "greek": null,
+   "confidence": "certain",
+   "note": "Only the demonym Κυρηναῖος ('a Cyrenian', describing Simon) occurs; the toponym Κυρήνη itself is not used."
+  },
+  {
+   "item": "o11",
+   "place": "ae7274b",
+   "lemma": "ἐμμαός",
+   "greek": "Ἐμμαούς",
+   "confidence": "certain",
+   "note": "Ἐμμαούς is directly named as the village the disciples were going to."
+  },
+  {
+   "item": "o12",
+   "place": "a9cf1e8",
+   "lemma": "γαλιλαία",
+   "greek": "Γαλιλαία",
+   "confidence": "certain",
+   "note": "Γαλιλαία is the region's name, distinct from the people-adjective Γαλιλαῖος."
+  },
+  {
+   "item": "o13",
+   "place": "a7de69e",
+   "lemma": "γεννησαρέτ",
+   "greek": "Γεννησαρέτ",
+   "confidence": "certain",
+   "note": "Γεννησαρέτ is directly named as the lake region."
+  },
+  {
+   "item": "o14",
+   "place": "ada6b64",
+   "lemma": "γερασηνός",
+   "greek": "χώρα τῶν Γερασηνῶν",
+   "confidence": "probable",
+   "note": "The region is named only by its inhabitants, 'the country of the Gerasenes', the standard way this place is referenced."
+  },
+  {
+   "item": "o15",
+   "place": "a631d35",
+   "lemma": "κρανίον",
+   "greek": "Κρανίον",
+   "confidence": "certain",
+   "note": "Luke translates Golgotha as 'Κρανίον' (Skull), the name used for the place here."
+  },
+  {
+   "item": "o16",
+   "place": null,
+   "lemma": null,
+   "greek": null,
+   "confidence": "certain",
+   "note": "Only Ζαχαρίας (a person) is listed; no term for the sanctuary/Holy Place is among the candidates."
+  },
+  {
+   "item": "o17",
+   "place": "aa9e265",
+   "lemma": "ἰτουρία",
+   "greek": "Ἰτουραία",
+   "confidence": "certain",
+   "note": "Ἰτουραίας names the tetrarchy of Philip, i.e. Ituraea."
+  },
+  {
+   "item": "o18",
+   "place": "aaf03fa",
+   "lemma": "ἰερειχώ",
+   "greek": "Ἰερειχώ",
+   "confidence": "certain",
+   "note": "Ἰερειχώ is directly named as the town."
+  },
+  {
+   "item": "o19",
+   "place": "a15257a",
+   "lemma": "ἰερουσαλὴμ",
+   "greek": "Ἰερουσαλήμ",
+   "confidence": "certain",
+   "note": "Ἰερουσαλήμ is the dominant and clear name for the city in this text."
+  },
+  {
+   "item": "o20",
+   "place": "ae686c9",
+   "lemma": "ἰορδάνης",
+   "greek": "Ἰορδάνης",
+   "confidence": "certain",
+   "note": "Ἰορδάνης is directly named as the river."
+  },
+  {
+   "item": "o21",
+   "place": "a149f13",
+   "lemma": "ἰουδαία",
+   "greek": "Ἰουδαία",
+   "confidence": "certain",
+   "note": "Ἰουδαία is the region's actual name, not the person Ἰούδας or the people Ἰουδαῖος."
+  },
+  {
+   "item": "o22",
+   "place": "ac2c4c5",
+   "lemma": "ἐλαία",
+   "greek": "Ὄρος τῶν Ἐλαιῶν",
+   "confidence": "certain",
+   "note": "The mountain is explicitly called 'Ὄρος τῶν Ἐλαιῶν' (Mount of Olives)."
+  },
+  {
+   "item": "o23",
+   "place": "aee679c",
+   "lemma": "ναί",
+   "greek": "Ναίν",
+   "confidence": "certain",
+   "note": "Ναίν is directly named as the city Jesus went to."
+  },
+  {
+   "item": "o24",
+   "place": "af5884f",
+   "lemma": "ναζαρέτ",
+   "greek": "Ναζαρέτ",
+   "confidence": "certain",
+   "note": "Ναζαρέτ is directly named as Jesus' home city."
+  },
+  {
+   "item": "o25",
+   "place": null,
+   "lemma": null,
+   "greek": null,
+   "confidence": "certain",
+   "note": "Only the demonyms Νινευίτης/Νινευεῖται ('Ninevites') and the person Ἰωνᾶς occur; the toponym Νινευή itself is not a candidate."
+  },
+  {
+   "item": "o26",
+   "place": "a282dce",
+   "lemma": "σαμαρία",
+   "greek": "Σαμαρία",
+   "confidence": "certain",
+   "note": "Σαμαρία is directly named as the region traversed."
+  },
+  {
+   "item": "o27",
+   "place": "a98e4d7",
+   "lemma": "σιδών",
+   "greek": "Σιδών",
+   "confidence": "certain",
+   "note": "Σιδών/Σιδῶνος is directly named as the city."
+  },
+  {
+   "item": "o28",
+   "place": "a294859",
+   "lemma": "σιλωάμ",
+   "greek": "Σιλωάμ",
+   "confidence": "certain",
+   "note": "Σιλωάμ is directly named as the location of the tower."
+  },
+  {
+   "item": "o29",
+   "place": "a0aa664",
+   "lemma": "σόδομα",
+   "greek": "Σόδομα",
+   "confidence": "certain",
+   "note": "Σόδομα is directly named."
+  },
+  {
+   "item": "o30",
+   "place": null,
+   "lemma": null,
+   "greek": null,
+   "confidence": "certain",
+   "note": "Only Σολομῶν (a person) is listed; the word for 'south' (νότος) used in the verse is not offered as a candidate."
+  },
+  {
+   "item": "o31",
+   "place": "a890adf",
+   "lemma": "συρία",
+   "greek": "Συρία",
+   "confidence": "certain",
+   "note": "Συρία is directly named as the province Quirinius governed."
+  },
+  {
+   "item": "o32",
+   "place": "a85a60a",
+   "lemma": "τραχωνῖτις",
+   "greek": "Τραχωνῖτις",
+   "confidence": "certain",
+   "note": "Τραχωνίτιδος names the region in Philip's tetrarchy, i.e. Trachonitis."
+  },
+  {
+   "item": "o33",
+   "place": "a160272",
+   "lemma": "τύρος",
+   "greek": "Τύρος",
+   "confidence": "certain",
+   "note": "Τύρος/Τύρῳ is directly named as the city."
+  },
+  {
+   "item": "o34",
+   "place": "a6fa2d3",
+   "lemma": "σάρεπτος",
+   "greek": "Σάρεπτα",
+   "confidence": "certain",
+   "note": "Σάρεπτα is directly named as the town of Sidon where the widow lived."
+  }
+ ]
+}

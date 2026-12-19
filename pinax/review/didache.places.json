@@ -1,0 +1,41 @@
+{
+ "work": "didache",
+ "source": "pleiades",
+ "decided_by": "claude-sonnet-5",
+ "note": "Candidates are pinax-import's; each decision names the place (or null), the Greek the text uses, and why. Edit a decision to correct it; a rerun with the same candidates keeps it.",
+ "items": [
+  {
+   "item": "p1",
+   "name": "ἰησοῦς",
+   "forms": [
+    "Ἰησοῦς",
+    "Ἰησοῦ"
+   ],
+   "passages": "4",
+   "examples": [
+    "9.2: πρῶτον περὶ τοῦ ποτηρίου : Εὐχαριστοῦμέν σοι , πάτερ ἡμῶν , ὑπὲρ τῆς ἁγίας ἀμπέλου Δαυεὶδ τοῦ παιδός σου , ἦς ἐγνώρισας ἡμῖν διὰ Ἰησοῦ τοῦ παιδός σου : σοὶ ἡ δόξα εἰς τοὺς αἰῶνας . | First, concerning the cup: We thank You, our Father, for the holy vine of David Your servant, which You made known to us through Jesus Your servant: [For] yours is the glory forever.",
+    "9.3: περὶ δὲ τοῦ κλάσματος : Εὐχαριστοῦμέν σοι , πάτερ ἡμῶν , ὑπὲρ τῆς ζωῆς καὶ γνώσεως , ἦς ἐγνώρισας ἡμῖν διὰ Ἰησοῦ τοῦ παιδός σου . σοὶ ἡ δόξα εἰς τοὺς αἰῶνας . | Now concerning the broken [bread]: We give thanks to You, our Father, for the life and knowledge which You made known to us through Jesus Your servant. [For] yours is the glory forever.",
+    "9.4: ὥσπερ ἦν τοῦτο τὸ κλάσμα διεσκορπισμένον ἐπάνω τῶν ὀρέων καὶ συναχθὲν ἐγένετο ἕν , οὕτω συναχθήτω σου ἡ ἐκκλησία ἀπὸ τῶν περάτων τῆς γῆς εἰς τὴν σὴν βασιλείαν . ὅτι σοῦ ἐστιν ἡ δόξα καὶ ἡ δύναμις διὰ Ἰησοῦ Χριστοῦ εἰς τοὺς αἰῶνας . | As this broken bread was scattered upon the mountains and, gathered together, became one, so let Your Church be gathered together from the ends of the earth into Your kingdom. for yours is the glory and the power through Jesus Christ for ever."
+   ],
+   "candidates": [
+    {
+     "place": "pleiades:246428",
+     "title": "Ies(s)os",
+     "type": "settlement",
+     "at": "41.78715, 1.29023",
+     "description": "An ancient place, cited: BAtlas 25 G4 Ies(s)os"
+    }
+   ]
+  }
+ ],
+ "decisions": [
+  {
+   "item": "p1",
+   "place": null,
+   "lemma": null,
+   "greek": null,
+   "confidence": "certain",
+   "note": "Ἰησοῦς here refers to Jesus Christ, a person, not the place Ies(s)os."
+  }
+ ]
+}

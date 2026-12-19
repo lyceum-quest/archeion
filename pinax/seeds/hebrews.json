@@ -1,0 +1,163 @@
+{
+  "archeion": "hebrews",
+  "places": {
+    "source": "openbible",
+    "book": "Heb"
+  },
+  "wikidata": "Q128608",
+  "greek": "Πρὸς Ἑβραίους",
+  "description": "A polished sermon in letter form arguing from the Jewish scriptures that Jesus is the great high priest after the order of Melchizedek, whose single sacrifice fulfils the old covenant, and urging wavering believers to hold fast.",
+  "composed": {
+    "from": 60,
+    "to": 100,
+    "label": "c. 60–100 CE",
+    "confidence": "probable",
+    "source": "wikipedia-en",
+    "url": "https://en.wikipedia.org/wiki/Epistle_to_the_Hebrews",
+    "note": "Some date it before 70 because it speaks of temple-style sacrifice as still going on; others, such as Attridge, place it between 70 and 100. 1 Clement, usually dated c. 96, already echoes it."
+  },
+  "timeline": [
+    {
+      "wikidata": "Q9200",
+      "kind": "person",
+      "note": "Paul the Apostle, to whom most Greek manuscripts and the later church assigned Hebrews, though its style is unlike his and ancient writers already doubted it."
+    },
+    {
+      "wikidata": "Q844886",
+      "kind": "event",
+      "note": "Whether Hebrews was written before or after the Roman destruction of the temple in 70 is the main question in dating it."
+    },
+    {
+      "id": "pinax:first-clement-echoes-hebrews",
+      "kind": "event",
+      "label": "1 Clement echoes Hebrews",
+      "when": {
+        "from": 90,
+        "to": 100,
+        "label": "c. 96"
+      },
+      "source": "wikipedia-en",
+      "url": "https://en.wikipedia.org/wiki/First_Epistle_of_Clement",
+      "note": "The Roman church's letter to Corinth, most often dated to the end of Domitian's reign, borrows Hebrews' language and is the earliest evidence the work existed."
+    },
+    {
+      "wikidata": "Q170472",
+      "kind": "person",
+      "note": "Origen admired the epistle's thought but judged its Greek not Paul's, concluding that only God knows who wrote it."
+    },
+    {
+      "wikidata": "Q44248",
+      "kind": "person",
+      "note": "Jerome, with Augustine, supported Pauline authorship, and the Latin church then counted Hebrews as Paul's fourteenth letter until the Reformation."
+    },
+    {
+      "id": "pinax:erasmus-novum-instrumentum",
+      "kind": "event",
+      "label": "Erasmus publishes the first Greek New Testament",
+      "when": {
+        "from": 1516,
+        "to": 1516,
+        "label": "1516"
+      },
+      "source": "wikipedia-en",
+      "url": "https://en.wikipedia.org/wiki/Novum_Instrumentum_omne",
+      "note": "The first published Greek New Testament brought Hebrews' Greek to print and reopened the old question of its author."
+    }
+  ],
+  "art": [
+    {
+      "museum": "aic",
+      "object": "111378",
+      "caption": "Tiepolo's drawing of Melchizedek meeting Abraham, the priest-king whose order Hebrews says Christ's priesthood follows (7.1–3)."
+    },
+    {
+      "museum": "cma",
+      "object": "1937.577",
+      "caption": "Andrea del Sarto's Sacrifice of Isaac, the act of faith Hebrews holds up in its roll-call of the faithful (11.17–19)."
+    },
+    {
+      "museum": "met",
+      "object": "466404",
+      "caption": "A twelfth-century French stone figure of Aaron, the first high priest, against whose priesthood Hebrews measures Christ's (5.4; 7.11)."
+    }
+  ],
+  "manuscripts": [
+    {
+      "id": "ga:P46",
+      "label": "Papyrus 46 (P. Chester Beatty II)",
+      "holder": "Chester Beatty Library, Dublin (other leaves University of Michigan)",
+      "shelfmark": "BP II; P.Mich. inv. 6238",
+      "wikidata": "Q1513469",
+      "date": {
+        "from": 175,
+        "to": 225,
+        "label": "c. 200"
+      },
+      "material": "papyrus",
+      "note": "The oldest copy of Paul's letters, which places Hebrews right after Romans, showing how early it was grouped with Paul."
+    },
+    {
+      "id": "ga:P13",
+      "label": "Papyrus 13 (P.Oxy. IV 657 + PSI 1292)",
+      "holder": "British Library",
+      "shelfmark": "Papyrus 1532 (verso)",
+      "wikidata": "Q2050994",
+      "date": {
+        "from": 200,
+        "to": 300,
+        "label": "3rd century"
+      },
+      "material": "papyrus",
+      "note": "Written on the back of a roll that held an epitome of Livy, it preserves large parts of Hebrews 2–5 and 10–12.",
+      "image": {
+        "commons": "File:London, British Library Ms Inv. Nr. 1532v (Papyrus 13) Fragment 1 recto Hebrews 4,2-12.jpg",
+        "shows": [
+          "4.2-4.12"
+        ]
+      }
+    },
+    {
+      "id": "ga:03",
+      "label": "Codex Vaticanus",
+      "holder": "Vatican Library",
+      "shelfmark": "Vat. gr. 1209",
+      "wikidata": "Q209285",
+      "date": {
+        "from": 300,
+        "to": 350,
+        "label": "c. 300–350"
+      },
+      "material": "parchment",
+      "note": "Places Hebrews after 2 Thessalonians among Paul's letters; the original codex breaks off at Hebrews 9.14 and the rest was supplied in the fifteenth century.",
+      "image": {
+        "commons": "File:Codex Vaticanus B, 2Thess. 3,11-18, Hebr. 1,1-2,2.jpg",
+        "shows": [
+          "1.1-2.2"
+        ]
+      }
+    },
+    {
+      "id": "ga:01",
+      "label": "Codex Sinaiticus",
+      "holder": "British Library",
+      "shelfmark": "Add MS 43725",
+      "wikidata": "Q152962",
+      "date": {
+        "from": 330,
+        "to": 360,
+        "label": "c. 330–360"
+      },
+      "material": "parchment",
+      "note": "The oldest complete text of Hebrews, likewise set among Paul's letters before the Pastorals."
+    }
+  ],
+  "review": [
+    "No author entry: the work is anonymous. Paul (Q9200) is in the timeline instead; if an author entry is wanted, use Q9200 with confidence 'traditional'. Other ancient and modern proposals: Barnabas, Apollos, Luke, Clement of Rome, Priscilla.",
+    "composed_at omitted: nobody knows where it was written. 13.24 ('those from Italy greet you') is read by some as Rome or Italy, by others as Italians abroad.",
+    "composed: Wikidata P571 on Q128608 is the single year 63 (from the Catholic Encyclopedia's 63/64); I used a conservative 60–100 range from Wikipedia instead.",
+    "P46 has no free Commons image showing Hebrews; all P46 images found are of Romans, 1–2 Corinthians, Ephesians, Galatians, Philippians.",
+    "P13: the British Library fragment is the main part; a further piece (PSI 1292) is shown on Commons as being in the Egyptian Museum, Cairo. The Livy-epitome recto is from memory (it is P.Oxy. 668) and should be checked.",
+    "Vaticanus breaking off at Heb 9.14 and the supplement (minuscule 1957) are from memory; widely stated but please verify.",
+    "No free Sinaiticus image of Hebrews was found."
+  ]
+}

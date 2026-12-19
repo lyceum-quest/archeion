@@ -1,0 +1,85 @@
+{
+  "archeion": "aesop",
+  "places": {
+    "source": "pleiades"
+  },
+  "wikidata": "Q865902",
+  "greek": "Αἰσώπου μῦθοι",
+  "description": "Short Greek prose fables, mostly about talking animals, each ending in a moral, handed down under the name of Aesop; Lyceum reads a selection of forty-five.",
+  "composed": {
+    "from": -600,
+    "to": 500,
+    "label": "told from the 6th century BCE; the prose collections compiled under the Roman Empire",
+    "confidence": "possible",
+    "source": "wikipedia-en",
+    "url": "https://en.wikipedia.org/wiki/Aesop%27s_Fables",
+    "note": "Fables were credited to Aesop by the 5th century BCE, Demetrius of Phalerum collected them in the 4th, and the surviving Greek prose collections were put together in the Roman imperial period. Wikidata has no date."
+  },
+  "authors": [
+    {
+      "wikidata": "Q43423",
+      "confidence": "traditional",
+      "note": "Ancient writers from Herodotus on describe Aesop as a slave storyteller of the 6th century BCE; the surviving prose texts were written down long after him by unknown compilers."
+    }
+  ],
+  "timeline": [
+    {
+      "wikidata": "Q43423",
+      "kind": "person",
+      "note": "The storyteller to whom the fables are credited; Wikidata's dates follow the traditional account."
+    },
+    {
+      "wikidata": "Q184462",
+      "kind": "person",
+      "note": "The king of Lydia at whose court the ancient Life of Aesop and later tradition place Aesop."
+    },
+    {
+      "wikidata": "Q313286",
+      "kind": "person",
+      "note": "Compiled the earliest recorded collection of Aesopic fables, in ten books, for orators."
+    },
+    {
+      "wikidata": "Q218672",
+      "kind": "person",
+      "note": "The Byzantine scholar traditionally linked with a revised fable collection and a Life of Aesop that prefaced early printed editions."
+    },
+    {
+      "id": "pinax:aesop-editio-princeps",
+      "kind": "event",
+      "label": "First printed Greek Aesop",
+      "when": {
+        "from": 1478,
+        "to": 1480,
+        "label": "Milan, c. 1478–1480"
+      },
+      "source": "wikipedia-en",
+      "url": "https://en.wikipedia.org/wiki/Editio_princeps",
+      "note": "Bonus Accursius printed the Greek fables with a Latin translation in Milan, one of the first Greek books printed."
+    }
+  ],
+  "art": [
+    {
+      "museum": "met",
+      "object": "333957",
+      "caption": "Goya's etching after Velázquez's imagined portrait of Aesop, a ragged storyteller holding a book."
+    },
+    {
+      "museum": "met",
+      "object": "344569",
+      "caption": "A 1485 printed edition of Aesop's Life and Fables with woodcut illustrations, the form in which the fables spread through Renaissance Europe."
+    },
+    {
+      "museum": "aic",
+      "object": "129325",
+      "caption": "A woodcut of an Aesopic fox and rooster from an early printed Fabulae et Vita, typical of how the fables' animal pairs were pictured."
+    }
+  ],
+  "manuscripts": [],
+  "review": [
+    "Numbering: the ref labels look like Halm's numbering (each fable's header cites Furia 'F.', Coraes 'C.' and others, e.g. '33. The Fox and the Grapes (S. 15. C. 156. F. 5…)'), not Perry or Chambry. Confirm before any ref-level linking.",
+    "Manuscripts: no free images found for the Codex Pierpont Morgan (Morgan Library MS M.397, 10th century, Augustana recension plus Babrius) or other Greek fable manuscripts, so per the brief none is listed. Commons has 'Hic rhodus aesop-medici.png' (the Medici Aesop, NYPL), but that fable is not in this selection.",
+    "Art: the selection lacks the fox and crow and the tortoise and hare. Of its own fables, only the fox and the grapes (33) turned up a free image, met:392752 (Rowlandson, 1808), which is a Napoleonic political satire, so I left it out. Alternative Aesop portraits: met:231007 (Pierre Legros bronze), cma:1985.130 and aic:38164 (other impressions of the Goya). aic:129325 shows a fable (fox and rooster) outside this selection.",
+    "No composed_at: the fables have no single place of composition.",
+    "Babrius (Q455523) and Phaedrus have only century dates on Wikidata, so they are left out of the timeline."
+  ]
+}

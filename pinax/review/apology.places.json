@@ -1,0 +1,646 @@
+{
+ "work": "apology",
+ "source": "pleiades",
+ "decided_by": "claude-sonnet-5",
+ "note": "Candidates are pinax-import's; each decision names the place (or null), the Greek the text uses, and why. Edit a decision to correct it; a rerun with the same candidates keeps it.",
+ "items": [
+  {
+   "item": "p1",
+   "name": "ζεύς",
+   "forms": [
+    "Ζεύς",
+    "Δία",
+    "Διὸς",
+    "Δίʼ"
+   ],
+   "passages": "7",
+   "examples": [
+    "17~7: οὗτοι μὲν οὖν , ὥσπερ ἐγὼ λέγω , ἤ τι ἢ οὐδὲν ἀληθὲς εἰρήκασιν , ὑμεῖς δέ μου ἀκούσεσθε πᾶσαν τὴν ἀλήθειαν — οὐ μέντοι μὰ Δία , ὦ ἄνδρες Ἀθηναῖοι , κεκαλλιεπημένους γε λόγους , ὥσπερ οἱ τούτων , ῥήμασί τε καὶ ὀνόμασιν οὐ δὲ κεκοσμημένους , ἀλλʼ ἀκούσεσθε εἰκῇ λεγόμενα τοῖς ἐπιτυχοῦσιν ὀνόμασιν — πιστεύω γὰρ δίκαια εἶναι ἃ λέγω — καὶ μηδεὶς ὑμῶν προσδοκησάτω ἄλλως · | These men, then, have said little or nothing true, but from me you will hear the whole truth—not, by Zeus, gentlemen of Athens, speeches finely tricked out with phrases and words like theirs, nor elegantly arranged, but you will hear things said at random in whatever words I happen upon—for I trust that what I say is just—and let none of you expect otherwise.",
+    "25~21: ἔτι δὲ ἡμῖν εἰπέ , ὦ πρὸς Διὸς Μέλητε , πότερόν ἐστιν οἰκεῖν ἄμεινον ἐν πολίταις χρηστοῖς ἢ πονηροῖς ; | Tell us still further, Meletus, by Zeus: is it better to live among good citizens or bad ones?",
+    "26~16: μὰ Δίʼ , ὦ ἄνδρες δικασταί , ἐπεὶ τὸν μὲν ἥλιον λίθον φησὶν εἶναι , τὴν δὲ σελήνην γῆν . | No, by Zeus, jurymen, since he says the sun is a stone and the moon earth."
+   ],
+   "candidates": [
+    {
+     "place": "pleiades:599541",
+     "title": "Athena, Zeus?, T.",
+     "type": "sanctuary",
+     "at": "36.432, 25.418",
+     "description": "An ancient place, cited: BAtlas 61 A5 Athena, Zeus?, T."
+    },
+    {
+     "place": "pleiades:570763",
+     "title": "Zeus, T.",
+     "type": "temple-2",
+     "at": "37.62103, 24.35907",
+     "description": "The temple of Zeus Ikmaios on Keos."
+    }
+   ]
+  },
+  {
+   "item": "p2",
+   "name": "μέλητος",
+   "forms": [
+    "Μέλητός",
+    "Μέλητος"
+   ],
+   "passages": "13",
+   "examples": [
+    "19~6: ἀναλάβωμεν οὖν ἐξ ἀρχῆς τίς ἡ κατηγορία ἐστὶν ἐξ ἧς ἡ ἐμὴ διαβολὴ γέγονεν , ᾗ δὴ καὶ πιστεύων Μέλητός με ἐγράψατο τὴν γραφὴν ταύτην . | Let us take up, then, from the beginning what the accusation is, from which the slander against me has arisen—relying on which, indeed, Meletus actually brought this indictment against me.",
+    "19~13: καὶ οὐχ ὡς ἀτιμάζων λέγω τὴν τοιαύτην ἐπιστήμην , εἴ τις περὶ τῶν τοιούτων σοφός ἐστιν — μή πως ἐγὼ ὑπὸ Μελήτου τοσαύτας δίκας φεύγοιμι — ἀλλὰ γὰρ ἐμοὶ τούτων , ὦ ἄνδρες Ἀθηναῖοι , οὐδὲν μέτεστιν . | And I do not say this to disparage such knowledge, if anyone is wise about such things—lest somehow I be liable to Meletus for so many such lawsuits—but in fact, men of Athens, I have no share in these matters.",
+    "24~1: ἐκ τούτων καὶ Μέλητός μοι ἐπέθετο καὶ Ἄνυτος καὶ Λύκων , Μέλητος μὲν ὑπὲρ τῶν ποιητῶν ἀχθόμενος , Ἄνυτος δὲ ὑπὲρ τῶν δημιουργῶν καὶ τῶν πολιτικῶν , Λύκων δὲ ὑπὲρ τῶν ῥητόρων · | It was from these men, then, that Meletus set upon me, as did Anytus and Lycon too — Meletus angry on behalf of the poets, Anytus on behalf of the craftsmen and the politicians, and Lycon on behalf of the orators."
+   ],
+   "candidates": [
+    {
+     "place": "pleiades:550730",
+     "title": "Meletos/Smyrnaeus Sinus",
+     "type": "water-open",
+     "at": "38.53586, 26.75491",
+     "description": "The Gulf of İzmir."
+    }
+   ]
+  },
+  {
+   "item": "p3",
+   "name": "κέως",
+   "forms": [
+    "Κεῖος"
+   ],
+   "passages": "1",
+   "examples": [
+    "19~16: ἐπεὶ καὶ τοῦτό γέ μοι δοκεῖ καλὸν εἶναι , εἴ τις οἷός τʼ εἴη παιδεύειν ἀνθρώπους ὥσπερ Γοργίας τε ὁ Λεοντῖνος καὶ Πρόδικος ὁ Κεῖος καὶ Ἱππίας ὁ Ἠλεῖος . | Since this too seems to me a fine thing, if someone were able to educate men, as Gorgias of Leontini, and Prodicus of Ceos, and Hippias of Elis [were able to do]."
+   ],
+   "candidates": [
+    {
+     "place": "pleiades:570348",
+     "title": "Keos (island)",
+     "type": "island",
+     "at": "37.61385, 24.32655",
+     "description": "One of the islands of the Cyclades."
+    }
+   ]
+  },
+  {
+   "item": "p4",
+   "name": "καλλίας",
+   "forms": [
+    "Καλλίας",
+    "Καλλίᾳ"
+   ],
+   "passages": "1",
+   "examples": [
+    "20~3: ἔτυχον γὰρ προσελθὼν ἀνδρὶ ὃς τετέλεκε χρήματα σοφισταῖς πλείω ἢ σύμπαντες οἱ ἄλλοι , Καλλίᾳ τῷ Ἱππονίκου · | For I happened to have gone up to a man who has paid out more money to sophists than all the others [combined]—Callias, the son of Hipponicus."
+   ],
+   "candidates": [
+    {
+     "place": "pleiades:716575",
+     "title": "Kalamaion/Kallias",
+     "type": "station",
+     "at": "31.19575, 27.43688",
+     "description": "An ancient place, cited: None"
+    }
+   ]
+  },
+  {
+   "item": "p5",
+   "name": "εὔηνος",
+   "forms": [
+    "Εὔηνος",
+    "Εὔηνον"
+   ],
+   "passages": "1",
+   "examples": [
+    "20~12: καὶ ἐγὼ τὸν Εὔηνον ἐμακάρισα εἰ ὡς ἀληθῶς ἔχοι ταύτην τὴν τέχνην καὶ οὕτως ἐμμελῶς διδάσκει . | And I called Evenus blessed, if he really did possess this art, and teaches it so skillfully."
+   ],
+   "candidates": [
+    {
+     "place": "pleiades:540780",
+     "title": "Euenos (river)",
+     "type": "river",
+     "at": "38.32639, 21.51846",
+     "description": "The Euenos (modern Evinos) is a river of western Greece that flows into the Gulf of Patras."
+    },
+    {
+     "place": "pleiades:550537",
+     "title": "Euenos (river)",
+     "type": "river",
+     "at": "39.53687, 27.01758",
+     "description": "An ancient place, cited: BAtlas 56 E2 Euenos fl."
+    }
+   ]
+  },
+  {
+   "item": "p6",
+   "name": "δελφοί",
+   "forms": [
+    "Δελφοί",
+    "Δελφοῖς",
+    "Δελφοὺς"
+   ],
+   "passages": "2",
+   "examples": [
+    "20~32: τῆς γὰρ ἐμῆς , εἰ δή τίς ἐστιν σοφία καὶ οἵα , μάρτυρα ὑμῖν παρέξομαι τὸν θεὸν τὸν ἐν Δελφοῖς . | For if indeed there is some wisdom of my own, and of whatever sort it is, I will offer you the god at Delphi as witness of it.",
+    "21~3: καὶ δή ποτε καὶ εἰς Δελφοὺς ἐλθὼν ἐτόλμησε τοῦτο μαντεύσασθαι — καί , ὅπερ λέγω , μὴ θορυβεῖτε , ὦ ἄνδρες — ἤρετο γὰρ δὴ εἴ τις ἐμοῦ εἴη σοφώτερος . | And indeed he once actually went to Delphi and had the nerve to ask this as an oracle — and, mind you, don't make a disturbance, gentlemen — he asked whether anyone was wiser than I."
+   ],
+   "candidates": [
+    {
+     "place": "pleiades:540726",
+     "title": "Delphi",
+     "type": "sanctuary",
+     "at": "38.48228, 22.50116",
+     "description": "The ancient panhellenic sanctuary of Delphi in Greece, seat of the oracle of Apollo."
+    }
+   ]
+  },
+  {
+   "item": "p7",
+   "name": "μέλης",
+   "forms": [
+    "Μέλης",
+    "Μέλητε"
+   ],
+   "passages": "17",
+   "examples": [
+    "24~16: καί μοι δεῦρο , ὦ Μέλητε , εἰπέ · | Come now, Meletus, tell me:",
+    "24~23: — ὁρᾷς , ὦ Μέλητε , ὅτι σιγᾷς καὶ οὐκ ἔχεις εἰπεῖν ; | —Do you see, Meletus, that you're silent and have nothing to say?",
+    "24~29: πῶς λέγεις , ὦ Μέλητε ; | What do you mean, Meletus?"
+   ],
+   "candidates": [
+    {
+     "place": "pleiades:845016",
+     "title": "Meles (river)",
+     "type": "river",
+     "at": "41.5, 32.5",
+     "description": "An ancient place, cited: BAtlas 86 C2 Meles fl."
+    },
+    {
+     "place": "pleiades:550729",
+     "title": "Meles (river)",
+     "type": "river",
+     "at": "38.25, 27.25",
+     "description": "An ancient place, cited: BAtlas 56 E5 Meles fl."
+    }
+   ]
+  },
+  {
+   "item": "p8",
+   "name": "ἥρα",
+   "forms": [
+    "Ἥρα",
+    "Ἥραν"
+   ],
+   "passages": "1",
+   "examples": [
+    "24~34: εὖ γε νὴ τὴν Ἥραν λέγεις καὶ πολλὴν ἀφθονίαν τῶν ὠφελούντων . | By Hera, well said indeed - and a great abundance of benefactors!"
+   ],
+   "candidates": [
+    {
+     "place": "pleiades:442610",
+     "title": "Temple of Hera at Foce del Sele",
+     "type": "sanctuary",
+     "at": "40.48838, 14.97002",
+     "description": "A sanctuary at the mouth of the Sele river in Italy with an octastyle temple dedicated to the Argive Hera."
+    },
+    {
+     "place": "pleiades:707515",
+     "title": "Hera, T.",
+     "type": "sanctuary",
+     "at": "34.89892, 32.61602",
+     "description": "An ancient place, cited: BAtlas 72 B3 Hera, T."
+    },
+    {
+     "place": "pleiades:442611",
+     "title": "Hera temple",
+     "type": "sanctuary",
+     "at": "40.41607, 16.81677",
+     "description": "The so-called 'Tavole Palatine' is the site of the ruins of a sixth century B.C. Doric temple sacred to Hera and associated with the city of Metapontum."
+    },
+    {
+     "place": "pleiades:452332",
+     "title": "Temple of Hera Lacinia",
+     "type": "sanctuary",
+     "at": "39.02769, 17.20494",
+     "description": "An ancient place, cited: BAtlas 46 F3 Hera, T."
+    }
+   ]
+  },
+  {
+   "item": "p9",
+   "name": "τροία",
+   "forms": [
+    "Τροία",
+    "Τροίᾳ",
+    "Τροίαν"
+   ],
+   "passages": "2",
+   "examples": [
+    "28~9: φαῦλοι γὰρ ἂν τῷ γε σῷ λόγῳ εἶεν τῶν ἡμιθέων ὅσοι ἐν Τροίᾳ τετελευτήκασιν οἵ τε ἄλλοι καὶ ὁ τῆς Θέτιδος υἱός , ὃς τοσοῦτον τοῦ κινδύνου κατεφρόνησεν παρὰ τὸ αἰσχρόν τι ὑπομεῖναι ὥστε , ἐπειδὴ εἶπεν ἡ μήτηρ αὐτῷ προθυμουμένῳ Ἕκτορα ἀποκτεῖναι , θεὸς οὖσα , οὑτωσί πως , ὡς ἐγὼ οἶμαι · | For they would surely be worthless, at least by your account, who died at Troy, both the rest and the son of Thetis, who so despised danger in comparison with suffering something shameful that, when his mother—who was a goddess—said to him, eager as he was to kill Hector, something like this, [so], as I think:",
+    "41~5: ἐπὶ πόσῳ δʼ ἄν τις , ὦ ἄνδρες δικασταί , δέξαιτο ἐξετάσαι τὸν ἐπὶ Τροίαν ἀγαγόντα τὴν πολλὴν στρατιὰν ἢ Ὀδυσσέα ἢ Σίσυφον ἢ ἄλλους μυρίους ἄν τις εἴποι καὶ ἄνδρας καὶ γυναῖκας , οἷς ἐκεῖ διαλέγεσθαι καὶ συνεῖναι καὶ ἐξετάζειν ἀμήχανον ἂν εἴη εὐδαιμονίας ; | And how much would someone give, gentlemen of the jury, to examine the man who led the great army against Troy, or Odysseus, or Sisyphus, or countless other men and women one might mention besides—conversing and associating with them there and examining them would be immeasurable happiness!"
+   ],
+   "candidates": [
+    {
+     "place": "pleiades:550595",
+     "title": "Ilium/Troia",
+     "type": "settlement",
+     "at": "39.95743, 26.23851",
+     "description": "An ancient city of northwest Anatolia with occupation ranging from the Bronze Age to the Roman period. Troy features as the central setting of Homer's Iliad."
+    },
+    {
+     "place": "pleiades:727252",
+     "title": "Troia",
+     "type": "settlement",
+     "at": "30.25, 31.25",
+     "description": "An ancient place, cited: BAtlas 74 E4 Troia"
+    },
+    {
+     "place": "pleiades:423107",
+     "title": "Troia?",
+     "type": "settlement",
+     "at": "41.64991, 12.4399",
+     "description": "A place in Latium where tradition holds that Aeneas disembarked."
+    }
+   ]
+  },
+  {
+   "item": "p10",
+   "name": "πάτροκλος",
+   "forms": [
+    "Πάτροκλος",
+    "Πατρόκλῳ"
+   ],
+   "passages": "1",
+   "examples": [
+    "28~10: ὦ παῖ , εἰ τιμωρήσεις Πατρόκλῳ τῷ ἑταίρῳ τὸν φόνον καὶ Ἕκτορα ἀποκτενεῖς , αὐτὸς ἀποθανῇ — αὐτίκα γάρ τοι , φησί , μεθʼ Ἕκτορα πότμος ἑτοῖμος — ὁ δὲ τοῦτο ἀκούσας τοῦ μὲν θανάτου καὶ τοῦ κινδύνου ὠλιγώρησε , πολὺ δὲ μᾶλλον δείσας τὸ ζῆν κακὸς ὢν καὶ τοῖς φίλοις μὴ τιμωρεῖν , αὐτίκα , φησί , τεθναίην , δίκην ἐπιθεὶς τῷ ἀδικοῦντι , ἵνα μὴ ἐνθάδε μένω καταγέλαστος παρὰ νηυσὶ κορωνίσιν ἄχθος ἀρούρης . | 'My child, if you avenge Patroclus your comrade and kill Hector, you yourself will die'—for straightway, I tell you, after Hector your own fate is ready—but he, hearing this, made light of death and danger, and feared much more to live as a coward and not avenge his friends, [and said]: 'Let me die at once, once I have inflicted justice on the wrongdoer, rather than remain here, a laughingstock beside the curved ships, a burden on the earth.'"
+   ],
+   "candidates": [
+    {
+     "place": "pleiades:580060",
+     "title": "Patroklou Charax (island)",
+     "type": "island",
+     "at": "37.65047, 23.95053",
+     "description": "An ancient place, cited: BAtlas 59 C4 Patroklou Charax Ins."
+    }
+   ]
+  },
+  {
+   "item": "p11",
+   "name": "ποτειδαία",
+   "forms": [
+    "Ποτειδαία",
+    "Ποτειδαίᾳ"
+   ],
+   "passages": "1",
+   "examples": [
+    "28~14: ἐγὼ οὖν δεινὰ ἂν εἴην εἰργασμένος , ὦ ἄνδρες Ἀθηναῖοι , εἰ ὅτε μέν με οἱ ἄρχοντες ἔταττον , οὓς ὑμεῖς εἵλεσθε ἄρχειν μου , καὶ ἐν Ποτειδαίᾳ καὶ ἐν Ἀμφιπόλει καὶ ἐπὶ Δηλίῳ , τότε μὲν οὗ ἐκεῖνοι ἔταττον ἔμενον ὥσπερ καὶ ἄλλος τις καὶ ἐκινδύνευον ἀποθανεῖν , τοῦ δὲ θεοῦ τάττοντος , ὡς ἐγὼ ᾠήθην τε καὶ ὑπέλαβον , φιλοσοφοῦντά με δεῖν ζῆν καὶ ἐξετάζοντα ἐμαυτὸν καὶ τοὺς ἄλλους , ἐνταῦθα δὲ φοβηθεὶς ἢ θάνατον ἢ ἄλλʼ ὁτιοῦν πρᾶγμα λίποιμι τὴν τάξιν . | I would be doing something terrible, men of Athens, if, when the officers whom you chose stationed me — both at Potidaea and at Amphipolis and at Delium — I remained where they stationed me just like anyone else, and ran the risk of dying, but when the god stationed me, as I believed and understood, to live philosophizing and examining myself and others, I were then to abandon my post here for fear of death or of any other thing whatsoever."
+   ],
+   "candidates": [
+    {
+     "place": "pleiades:491701",
+     "title": "Poteidaia/Kassandreia",
+     "type": "settlement",
+     "at": "40.19369, 23.32781",
+     "description": "Poteidaia/Kassandreia was a Greek colony founded ca. 600 BC by Corinthians on the peninsula of Pallene in western Chalcidice. The site received a Roman colony in 43 B.C. and in 30 B.C. Augustus settled veterans there, renaming it as Colonia Iulia Augusta Cassandrensis."
+    }
+   ]
+  },
+  {
+   "item": "p12",
+   "name": "δήλιον",
+   "forms": [
+    "Δήλιον",
+    "Δηλίῳ"
+   ],
+   "passages": "1",
+   "examples": [
+    "28~14: ἐγὼ οὖν δεινὰ ἂν εἴην εἰργασμένος , ὦ ἄνδρες Ἀθηναῖοι , εἰ ὅτε μέν με οἱ ἄρχοντες ἔταττον , οὓς ὑμεῖς εἵλεσθε ἄρχειν μου , καὶ ἐν Ποτειδαίᾳ καὶ ἐν Ἀμφιπόλει καὶ ἐπὶ Δηλίῳ , τότε μὲν οὗ ἐκεῖνοι ἔταττον ἔμενον ὥσπερ καὶ ἄλλος τις καὶ ἐκινδύνευον ἀποθανεῖν , τοῦ δὲ θεοῦ τάττοντος , ὡς ἐγὼ ᾠήθην τε καὶ ὑπέλαβον , φιλοσοφοῦντά με δεῖν ζῆν καὶ ἐξετάζοντα ἐμαυτὸν καὶ τοὺς ἄλλους , ἐνταῦθα δὲ φοβηθεὶς ἢ θάνατον ἢ ἄλλʼ ὁτιοῦν πρᾶγμα λίποιμι τὴν τάξιν . | I would be doing something terrible, men of Athens, if, when the officers whom you chose stationed me — both at Potidaea and at Amphipolis and at Delium — I remained where they stationed me just like anyone else, and ran the risk of dying, but when the god stationed me, as I believed and understood, to live philosophizing and examining myself and others, I were then to abandon my post here for fear of death or of any other thing whatsoever."
+   ],
+   "candidates": [
+    {
+     "place": "pleiades:570230",
+     "title": "(Epi)Delion",
+     "type": "settlement",
+     "at": "36.53568, 23.15248",
+     "description": "An ancient place, cited: BAtlas 58 E4 (Epi)Delion"
+    },
+    {
+     "place": "pleiades:599586",
+     "title": "Delion",
+     "type": "sanctuary",
+     "at": "37.10347, 25.15481",
+     "description": "An ancient place, cited: BAtlas 61 A3 Delion"
+    },
+    {
+     "place": "pleiades:540725",
+     "title": "Delion",
+     "type": "settlement",
+     "at": "38.3462, 23.66135",
+     "description": "An ancient place, cited: BAtlas 55 F4 Delion"
+    }
+   ]
+  },
+  {
+   "item": "p13",
+   "name": "σαλαμίς",
+   "forms": [
+    "Σαλαμίς",
+    "Σαλαμῖνος",
+    "Σαλαμῖνα"
+   ],
+   "passages": "2",
+   "examples": [
+    "32~9: ἐπειδὴ δὲ ὀλιγαρχία ἐγένετο , οἱ τριάκοντα αὖ μεταπεμψάμενοί με πέμπτον αὐτὸν εἰς τὴν θόλον προσέταξαν ἀγαγεῖν ἐκ Σαλαμῖνος Λέοντα τὸν Σαλαμίνιον ἵνα ἀποθάνοι , οἷα δὴ καὶ ἄλλοις ἐκεῖνοι πολλοῖς πολλὰ προσέταττον , βουλόμενοι ὡς πλείστους ἀναπλῆσαι αἰτιῶν . | But when the oligarchy came into being, the Thirty, having summoned me along with four others to the Rotunda, ordered us to bring Leon the Salaminian from Salamis so that he might be put to death—just the sort of thing they often ordered many others too, wishing to implicate as many people as possible in guilt.",
+    "32~11: ἐμὲ γὰρ ἐκείνη ἡ ἀρχὴ οὐκ ἐξέπληξεν , οὕτως ἰσχυρὰ οὖσα , ὥστε ἄδικόν τι ἐργάσασθαι , ἀλλʼ ἐπειδὴ ἐκ τῆς θόλου ἐξήλθομεν , οἱ μὲν τέτταρες ᾤχοντο εἰς Σαλαμῖνα καὶ ἤγαγον Λέοντα , ἐγὼ δὲ ᾠχόμην ἀπιὼν οἴκαδε . | For that command did not frighten me so strongly as to make me willing to do anything unjust; rather, when we came out of the Rotunda, the other four went off to Salamis and brought back Leon, but I went off, departing for home."
+   ],
+   "candidates": [
+    {
+     "place": "pleiades:707617",
+     "title": "Salamis/Konstantia",
+     "type": "settlement",
+     "at": "35.17958, 33.90285",
+     "description": "An ancient settlement on the east coast of Cyprus, located northwest of Ammokhostos."
+    },
+    {
+     "place": "pleiades:580100",
+     "title": "Salamis (settlement)",
+     "type": "settlement",
+     "at": "37.94876, 23.53033",
+     "description": "The ancient city of Salamis was located on the Saronic island of the same name, overlooking the modern Ampelaki Bay to the east. The site was likely largely in the area now covered by the modern city of Ambelaki/Ampelaki."
+    },
+    {
+     "place": "pleiades:580101",
+     "title": "Salamis (island)",
+     "type": "island",
+     "at": "37.94266, 23.48433",
+     "description": "Salamis is the largest island of the Saronic Gulf."
+    }
+   ]
+  },
+  {
+   "item": "p14",
+   "name": "λέων",
+   "forms": [
+    "Λέων",
+    "Λέοντα"
+   ],
+   "passages": "2",
+   "examples": [
+    "32~9: ἐπειδὴ δὲ ὀλιγαρχία ἐγένετο , οἱ τριάκοντα αὖ μεταπεμψάμενοί με πέμπτον αὐτὸν εἰς τὴν θόλον προσέταξαν ἀγαγεῖν ἐκ Σαλαμῖνος Λέοντα τὸν Σαλαμίνιον ἵνα ἀποθάνοι , οἷα δὴ καὶ ἄλλοις ἐκεῖνοι πολλοῖς πολλὰ προσέταττον , βουλόμενοι ὡς πλείστους ἀναπλῆσαι αἰτιῶν . | But when the oligarchy came into being, the Thirty, having summoned me along with four others to the Rotunda, ordered us to bring Leon the Salaminian from Salamis so that he might be put to death—just the sort of thing they often ordered many others too, wishing to implicate as many people as possible in guilt.",
+    "32~11: ἐμὲ γὰρ ἐκείνη ἡ ἀρχὴ οὐκ ἐξέπληξεν , οὕτως ἰσχυρὰ οὖσα , ὥστε ἄδικόν τι ἐργάσασθαι , ἀλλʼ ἐπειδὴ ἐκ τῆς θόλου ἐξήλθομεν , οἱ μὲν τέτταρες ᾤχοντο εἰς Σαλαμῖνα καὶ ἤγαγον Λέοντα , ἐγὼ δὲ ᾠχόμην ἀπιὼν οἴκαδε . | For that command did not frighten me so strongly as to make me willing to do anything unjust; rather, when we came out of the Rotunda, the other four went off to Salamis and brought back Leon, but I went off, departing for home."
+   ],
+   "candidates": [
+    {
+     "place": "pleiades:236512",
+     "title": "Legio VII Gemina",
+     "type": "fort-2",
+     "at": "42.59967, -5.5692",
+     "description": "The Roman Legio VII Gemina was based in Tarraconensis and gave its name to the settlement. This ancient place is now León, Spain, which is built atop the ancient settlement."
+    },
+    {
+     "place": "pleiades:462278",
+     "title": "Leon",
+     "type": "settlement",
+     "at": "37.11562, 15.23553",
+     "description": "An ancient place, cited: BAtlas 47 G4 Leon"
+    }
+   ]
+  },
+  {
+   "item": "p15",
+   "name": "ὅμηρος",
+   "forms": [
+    "Ὅμηρος",
+    "Ὁμήρου",
+    "Ὁμήρῳ"
+   ],
+   "passages": "2",
+   "examples": [
+    "34~11: καὶ γὰρ τοῦτο αὐτὸ τὸ τοῦ Ὁμήρου , οὐ δʼ ἐγὼ ἀπὸ δρυὸς οὐ δʼ ἀπὸ πέτρης πέφυκα ἀλλʼ ἐξ ἀνθρώπων , ὥστε καὶ οἰκεῖοί μοί εἰσι καὶ ὑεῖς γε , ὦ ἄνδρες Ἀθηναῖοι , τρεῖς , εἷς μὲν μειράκιον ἤδη , δύο δὲ παιδία · | For indeed this very thing too, [just like] Homer's [saying], I am not sprung from an oak or a rock, but from men, so that I also have relatives, and indeed sons, men of Athens — three [of them], one already a young man, and two [still] children.",
+    "41~2: ἢ αὖ Ὀρφεῖ συγγενέσθαι καὶ Μουσαίῳ καὶ Ἡσιόδῳ καὶ Ὁμήρῳ ἐπὶ πόσῳ ἄν τις δέξαιτʼ ἂν ὑμῶν ; | Or again, at how much would any of you value meeting Orpheus and Musaeus and Hesiod and Homer?"
+   ],
+   "candidates": [
+    {
+     "place": "pleiades:658558",
+     "title": "Omeros?",
+     "type": "settlement",
+     "at": "36.65439, 36.96678",
+     "description": "An ancient place, cited: BAtlas 67 D3 Omeros?"
+    }
+   ]
+  },
+  {
+   "item": "p16",
+   "name": "ὀλυμπία",
+   "forms": [
+    "Ὀλυμπία",
+    "Ὀλυμπίασιν"
+   ],
+   "passages": "1",
+   "examples": [
+    "36~14: οὐκ ἔσθʼ ὅτι μᾶλλον , ὦ ἄνδρες Ἀθηναῖοι , πρέπει οὕτως ὡς τὸν τοιοῦτον ἄνδρα ἐν πρυτανείῳ σιτεῖσθαι , πολύ γε μᾶλλον ἢ εἴ τις ὑμῶν ἵππῳ ἢ συνωρίδι ἢ ζεύγει νενίκηκεν Ὀλυμπίασιν · | It is not at all fitting, men of Athens, that such a man should rather be given meals in the prytaneum than, far more so, than if someone of you had won a victory at Olympia with a horse or a two-horse team or a four-horse team;"
+   ],
+   "candidates": [
+    {
+     "place": "pleiades:570531",
+     "title": "Olympia",
+     "type": "sanctuary",
+     "at": "37.63868, 21.63081",
+     "description": "Ancient sanctuary of Zeus and home of the ancient Olympic games."
+    },
+    {
+     "place": "pleiades:584889481",
+     "title": "Temple of Hera, Olympia",
+     "type": "temple-2",
+     "at": "37.63886, 21.62979",
+     "description": "The Temple of Hera at Olympia, also known as the Heraion, is a peripteral temple located in the northwest corner of the Altis precinct, dedicated to Hera. Built ca. 600-590 B.C., the Heraion is the oldest temple at Olympia and one of the earliest known examples of the Doric order in Greece."
+    }
+   ]
+  },
+  {
+   "item": "p17",
+   "name": "αἴας",
+   "forms": [
+    "Αἴας",
+    "Αἴαντι"
+   ],
+   "passages": "1",
+   "examples": [
+    "41~4: ἐπεὶ ἔμοιγε καὶ αὐτῷ θαυμαστὴ ἂν εἴη ἡ διατριβὴ αὐτόθι , ὁπότε ἐντύχοιμι Παλαμήδει καὶ Αἴαντι τῷ Τελαμῶνος καὶ εἴ τις ἄλλος τῶν παλαιῶν διὰ κρίσιν ἄδικον τέθνηκεν , ἀντιπαραβάλλοντι τὰ ἐμαυτοῦ πάθη πρὸς τὰ ἐκείνων — ὡς ἐγὼ οἶμαι , οὐκ ἂν ἀηδὲς εἴη — καὶ δὴ τὸ μέγιστον , τοὺς ἐκεῖ ἐξετάζοντα καὶ ἐρευνῶντα ὥσπερ τοὺς ἐνταῦθα διάγειν , τίς αὐτῶν σοφός ἐστιν καὶ τίς οἴεται μέν , ἔστιν δʼ οὔ . | Since, for myself too, this pastime there would be a wonderful thing, whenever I should meet Palamedes and Ajax son of Telamon, and if any other of the men of old has died because of an unjust judgment, comparing my own sufferings with theirs—and this, as I think, would not be unpleasant—and indeed the greatest thing, to spend time examining and searching out the people there just as I do [the people] here, who among them is wise and who thinks he is but is not."
+   ],
+   "candidates": [
+    {
+     "place": "pleiades:481726",
+     "title": "Aous (river)",
+     "type": "river",
+     "at": "40.23998, 20.28908",
+     "description": "A river that flows from the Pindus mountains to the Adriatic Sea; the modern Vjosë or Aoös."
+    }
+   ]
+  },
+  {
+   "item": "p18",
+   "name": "τελαμών",
+   "forms": [
+    "Τελαμών",
+    "Τελαμῶνος"
+   ],
+   "passages": "1",
+   "examples": [
+    "41~4: ἐπεὶ ἔμοιγε καὶ αὐτῷ θαυμαστὴ ἂν εἴη ἡ διατριβὴ αὐτόθι , ὁπότε ἐντύχοιμι Παλαμήδει καὶ Αἴαντι τῷ Τελαμῶνος καὶ εἴ τις ἄλλος τῶν παλαιῶν διὰ κρίσιν ἄδικον τέθνηκεν , ἀντιπαραβάλλοντι τὰ ἐμαυτοῦ πάθη πρὸς τὰ ἐκείνων — ὡς ἐγὼ οἶμαι , οὐκ ἂν ἀηδὲς εἴη — καὶ δὴ τὸ μέγιστον , τοὺς ἐκεῖ ἐξετάζοντα καὶ ἐρευνῶντα ὥσπερ τοὺς ἐνταῦθα διάγειν , τίς αὐτῶν σοφός ἐστιν καὶ τίς οἴεται μέν , ἔστιν δʼ οὔ . | Since, for myself too, this pastime there would be a wonderful thing, whenever I should meet Palamedes and Ajax son of Telamon, and if any other of the men of old has died because of an unjust judgment, comparing my own sufferings with theirs—and this, as I think, would not be unpleasant—and indeed the greatest thing, to spend time examining and searching out the people there just as I do [the people] here, who among them is wise and who thinks he is but is not."
+   ],
+   "candidates": [
+    {
+     "place": "pleiades:403280",
+     "title": "Telamon",
+     "type": "settlement",
+     "at": "42.55532, 11.13327",
+     "description": "An ancient city of coastal Etruria, Telamon was eventually razed by L. Cornelius Sulla."
+    }
+   ]
+  }
+ ],
+ "decisions": [
+  {
+   "item": "p1",
+   "place": null,
+   "lemma": "ζεύς",
+   "greek": "Ζεύς",
+   "confidence": "certain",
+   "note": "Zeus is invoked as a god in oaths (μὰ Δία, πρὸς Διός), not referenced as a place."
+  },
+  {
+   "item": "p2",
+   "place": null,
+   "lemma": "μέλητος",
+   "greek": "Μέλητος",
+   "confidence": "certain",
+   "note": "Meletus is the human accuser of Socrates, not a place."
+  },
+  {
+   "item": "p3",
+   "place": null,
+   "lemma": "κέως",
+   "greek": "Κεῖος",
+   "confidence": "certain",
+   "note": "Κεῖος is an ethnic adjective describing Prodicus ('the Cean'), not the place itself."
+  },
+  {
+   "item": "p4",
+   "place": null,
+   "lemma": "καλλίας",
+   "greek": "Καλλίας",
+   "confidence": "certain",
+   "note": "Callias is a person (son of Hipponicus), not a place."
+  },
+  {
+   "item": "p5",
+   "place": null,
+   "lemma": "εὔηνος",
+   "greek": "Εὔηνος",
+   "confidence": "certain",
+   "note": "Evenus here is the sophist/teacher, a person, not the river."
+  },
+  {
+   "item": "p6",
+   "place": "pleiades:540726",
+   "lemma": "δελφοί",
+   "greek": "Δελφοί",
+   "confidence": "certain",
+   "note": "Refers to the sanctuary of Apollo at Delphi, where the oracle was consulted."
+  },
+  {
+   "item": "p7",
+   "place": null,
+   "lemma": "μέλης",
+   "greek": "Μέλητε",
+   "confidence": "certain",
+   "note": "Vocative addressing the person Meletus, not a place."
+  },
+  {
+   "item": "p8",
+   "place": null,
+   "lemma": "ἥρα",
+   "greek": "Ἥρα",
+   "confidence": "certain",
+   "note": "Hera is invoked as a goddess in an oath, not as a place."
+  },
+  {
+   "item": "p9",
+   "place": "pleiades:550595",
+   "lemma": "τροία",
+   "greek": "Τροία",
+   "confidence": "certain",
+   "note": "Refers to the city of Troy where heroes died in the Trojan War."
+  },
+  {
+   "item": "p10",
+   "place": null,
+   "lemma": "πάτροκλος",
+   "greek": "Πάτροκλος",
+   "confidence": "certain",
+   "note": "Patroclus is a person (Achilles' companion), not a place."
+  },
+  {
+   "item": "p11",
+   "place": "pleiades:491701",
+   "lemma": "ποτειδαία",
+   "greek": "Ποτειδαία",
+   "confidence": "certain",
+   "note": "Refers to the city of Potidaea where Socrates served as a soldier."
+  },
+  {
+   "item": "p12",
+   "place": "pleiades:540725",
+   "lemma": "δήλιον",
+   "greek": "Δήλιον",
+   "confidence": "probable",
+   "note": "Refers to Delium in Boeotia, site of the battle where Socrates served, matching this candidate's Boeotian location."
+  },
+  {
+   "item": "p13",
+   "place": "pleiades:580101",
+   "lemma": "σαλαμίς",
+   "greek": "Σαλαμίς",
+   "confidence": "probable",
+   "note": "Refers to the island of Salamis near Athens, from which Leon was fetched by the Thirty."
+  },
+  {
+   "item": "p14",
+   "place": null,
+   "lemma": "λέων",
+   "greek": "Λέων",
+   "confidence": "certain",
+   "note": "Leon is a person (Leon of Salamis), not a place."
+  },
+  {
+   "item": "p15",
+   "place": null,
+   "lemma": "ὅμηρος",
+   "greek": "Ὅμηρος",
+   "confidence": "certain",
+   "note": "Homer is the poet, a person, not a place."
+  },
+  {
+   "item": "p16",
+   "place": "pleiades:570531",
+   "lemma": "ὀλυμπία",
+   "greek": "Ὀλυμπία",
+   "confidence": "certain",
+   "note": "Refers to the sanctuary/site of the Olympic games."
+  },
+  {
+   "item": "p17",
+   "place": null,
+   "lemma": "αἴας",
+   "greek": "Αἴας",
+   "confidence": "certain",
+   "note": "Ajax is a mythological person, not a place."
+  },
+  {
+   "item": "p18",
+   "place": null,
+   "lemma": "τελαμών",
+   "greek": "Τελαμών",
+   "confidence": "certain",
+   "note": "Telamon here is used as Ajax's patronymic (father's name), not the Etruscan city."
+  }
+ ]
+}

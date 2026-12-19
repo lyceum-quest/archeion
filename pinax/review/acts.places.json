@@ -1,0 +1,5810 @@
+{
+ "work": "acts",
+ "source": "openbible",
+ "decided_by": "claude-sonnet-5",
+ "note": "Candidates are pinax-import's; each decision names the place (or null), the Greek the text uses, and why. Edit a decision to correct it; a rerun with the same candidates keeps it.",
+ "items": [
+  {
+   "item": "o1",
+   "place": "Achaia (region; openbible:aef4242)",
+   "verses": "3",
+   "examples": [
+    "18.12: Γαλλίωνος δὲ ἀνθυπάτου ὄντος τῆς Ἀχαίας κατεπέστησαν οἱ Ἰουδαῖοι ὁμοθυμαδὸν τῷ Παύλῳ καὶ ἤγαγον αὐτὸν ἐπὶ τὸ βῆμα , | But while Gallio was proconsul of Achaia, the Jews rose up together against Paul and brought him before the judgment seat,",
+    "18.27: βουλομένου δὲ αὐτοῦ διελθεῖν εἰς τὴν Ἀχαίαν προτρεψάμενοι οἱ ἀδελφοὶ ἔγραψαν τοῖς μαθηταῖς ἀποδέξασθαι αὐτόν · ὃς παραγενόμενος συνεβάλετο πολὺ τοῖς πεπιστευκόσιν διὰ τῆς χάριτος · | and when he wanted to pass through into Achaia, the brothers encouraged him and wrote to the disciples to welcome him; who, when he arrived, greatly helped those who had believed, through grace;",
+    "19.21: ΩΣ ΔΕ ΕΠΛΗΡΩΘΗ ταῦτα , ἔθετο ὁ Παῦλος ἐν τῷ πνεύματι διελθὼν τὴν Μακεδονίαν καὶ Ἀχαίαν πορεύεσθαι εἰς Ἰεροσόλυμα , εἰπὼν ὅτι Μετὰ τὸ γενέσθαι με ἐκεῖ δεῖ με καὶ Ῥώμην ἰδεῖν . | Now when these things were fulfilled, Paul set it in his spirit, after passing through Macedonia and Achaia, to go to Jerusalem, saying, \"After I have been there, it is necessary for me to see Rome also.\""
+   ],
+   "names": [
+    {
+     "lemma": "ἀχαία",
+     "forms": [
+      "Ἀχαία",
+      "Ἀχαίας",
+      "Ἀχαίαν"
+     ],
+     "at": "3 of 3 verses",
+     "score": "1"
+    },
+    {
+     "lemma": "παῦλος",
+     "forms": [
+      "Παῦλος"
+     ],
+     "at": "2 of 3 verses",
+     "score": "0.33"
+    },
+    {
+     "lemma": "ἰουδαῖος",
+     "forms": [
+      "Ἰουδαῖοι"
+     ],
+     "at": "1 of 3 verses",
+     "score": "0.27"
+    },
+    {
+     "lemma": "μακεδονία",
+     "forms": [
+      "Μακεδονία",
+      "Μακεδονίαν",
+      "Μακεδονίας"
+     ],
+     "at": "1 of 3 verses",
+     "score": "0.25"
+    },
+    {
+     "lemma": "ἰεροσόλυμα",
+     "forms": [
+      "Ἰεροσόλυμα",
+      "Ἰεροσολύμων"
+     ],
+     "at": "1 of 3 verses",
+     "score": "0.17"
+    }
+   ]
+  },
+  {
+   "item": "o2",
+   "place": "Adramyttium (settlement; openbible:a184f3a)",
+   "verses": "1",
+   "examples": [
+    "27.2: ἐπιβάντες δὲ πλοίῳ Ἁδραμυντηνῷ μέλλοντι πλεῖν εἰς τοὺς κατὰ τὴν Ἀσίαν τόπους ἀνήχθημεν , ὄντος σὺν ἡμῖν Ἀριστάρχου Μακεδόνος Θεσσαλονικέως · | So having boarded a ship of Adramyttium that was about to sail to the places along the coast of Asia, we put out to sea, Aristarchus, a Macedonian of Thessalonica, being with us."
+   ],
+   "names": [
+    {
+     "lemma": "ἁδραμυντηνός",
+     "forms": [
+      "Ἁδραμυντηνός",
+      "Ἁδραμυντηνῷ"
+     ],
+     "at": "1 of 1 verses",
+     "score": "0.75"
+    },
+    {
+     "lemma": "ἀσία",
+     "forms": [
+      "Ἀσία",
+      "Ἀσίαν",
+      "Ἀσίας",
+      "Ἀσίᾳ"
+     ],
+     "at": "1 of 1 verses",
+     "score": "0.58"
+    },
+    {
+     "lemma": "μακεδών",
+     "forms": [
+      "Μακεδών",
+      "Μακεδόνας",
+      "Μακεδόνος"
+     ],
+     "at": "1 of 1 verses",
+     "score": "0.57"
+    },
+    {
+     "lemma": "θεσσαλονικεύς",
+     "forms": [
+      "Θεσσαλονικεύς",
+      "Θεσσαλονικέων",
+      "Θεσσαλονικέως"
+     ],
+     "at": "1 of 1 verses",
+     "score": "0.55"
+    },
+    {
+     "lemma": "ἀρίσταρχος",
+     "forms": [
+      "Ἀρίσταρχος",
+      "Ἀρίσταρχον",
+      "Ἀριστάρχου"
+     ],
+     "at": "1 of 1 verses",
+     "score": "0.5"
+    }
+   ]
+  },
+  {
+   "item": "o3",
+   "place": "Adriatic Sea (body of water; openbible:adc77fb)",
+   "verses": "1",
+   "examples": [
+    "27.27: Ὡς δὲ τεσσαρεσκαιδεκάτη νὺξ ἐγένετο διαφερομένων ἡμῶν ἐν τῷ Ἁδρίᾳ , κατὰ μέσον τῆς νυκτὸς ὑπενόουν οἱ ναῦται προσάγειν τινὰ αὐτοῖς χώραν . | But about midnight, as we were being driven about in the Adriatic Sea, the sailors suspected that some land was nearing them,"
+   ],
+   "names": [
+    {
+     "lemma": "ἁδρία",
+     "forms": [
+      "Ἁδρία",
+      "Ἁδρίᾳ"
+     ],
+     "at": "1 of 1 verses",
+     "score": "1"
+    }
+   ]
+  },
+  {
+   "item": "o4",
+   "place": "Akeldama (field; openbible:a040ba5)",
+   "verses": "1",
+   "examples": [
+    "1.19: καὶ γνωστὸν ἐγένετο πᾶσι τοῖς κατοικοῦσιν Ἰερουσαλήμ , ὥστε κληθῆναι τὸ χωρίον ἐκεῖνο τῇ διαλέκτῳ αὐτῶν Ἁκελδαμάχ , τοῦτʼ ἔστιν Χωρίον Αἵματος . | And it became known to all the inhabitants of Jerusalem, so that that field was called in their own language Akeldama, that is, Field of Blood."
+   ],
+   "names": [
+    {
+     "lemma": "ἁκελδαμάχ",
+     "forms": [
+      "Ἁκελδαμάχ"
+     ],
+     "at": "1 of 1 verses",
+     "score": "0.97"
+    },
+    {
+     "lemma": "αἷμα",
+     "forms": [
+      "Αἷμα",
+      "Αἵματος"
+     ],
+     "at": "1 of 1 verses",
+     "score": "0.6"
+    },
+    {
+     "lemma": "ἰερουσαλὴμ",
+     "forms": [
+      "Ἰερουσαλήμ",
+      "Ἰερουσαλὴμ"
+     ],
+     "at": "1 of 1 verses",
+     "score": "0.56"
+    },
+    {
+     "lemma": "χωρίον",
+     "forms": [
+      "Χωρίον"
+     ],
+     "at": "1 of 1 verses",
+     "score": "0.5"
+    }
+   ]
+  },
+  {
+   "item": "o5",
+   "place": "Alexandria (settlement; openbible:aee7248)",
+   "verses": "4",
+   "examples": [
+    "6.9: Ἀνέστησαν δέ τινες τῶν ἐκ τῆς συναγωγῆς τῆς λεγομένης Λιβερτίνων καὶ Κυρηναίων καὶ Ἀλεξανδρέων καὶ τῶν ἀπὸ Κιλικίας καὶ Ἀσίας συνζητοῦντες τῷ Στεφάνῳ , | But some of those from the synagogue called that of the Freedmen, and of Cyrenians, and of Alexandrians, and of those from Cilicia and Asia rose up, disputing with Stephen,",
+    "18.24: Ἰουδαῖος δέ τις Ἀπολλὼς ὀνόματι , Ἀλεξανδρεὺς τῷ γένει , ἀνὴρ λόγιος , κατήντησεν εἰς Ἔφεσον , δυνατὸς ὢν ἐν ταῖς γραφαῖς . | Now a certain Jew named Apollos, an Alexandrian by birth, an eloquent man, arrived at Ephesus, being powerful in the scriptures.",
+    "27.6: Κ ἀκεῖ εὑρὼν ὁ ἑκατοντάρχης πλοῖον Ἀλεξανδρινὸν πλέον εἰς τὴν Ἰταλίαν ἐνεβίβασεν ἡμᾶς εἰς αὐτό . | And finding there a ship of Alexandria sailing to Italy, the centurion put us aboard it."
+   ],
+   "names": [
+    {
+     "lemma": "ἀλεξανδρινός",
+     "forms": [
+      "Ἀλεξανδρινός",
+      "Ἀλεξανδρινὸν",
+      "Ἀλεξανδρινῷ"
+     ],
+     "at": "2 of 4 verses",
+     "score": "0.65"
+    },
+    {
+     "lemma": "ἀλεξανδρεύς",
+     "forms": [
+      "Ἀλεξανδρεὺς",
+      "Ἀλεξανδρέων"
+     ],
+     "at": "2 of 4 verses",
+     "score": "0.62"
+    },
+    {
+     "lemma": "ἰταλία",
+     "forms": [
+      "Ἰταλία",
+      "Ἰταλίας",
+      "Ἰταλίαν"
+     ],
+     "at": "1 of 4 verses",
+     "score": "0.27"
+    },
+    {
+     "lemma": "ἀσία",
+     "forms": [
+      "Ἀσία",
+      "Ἀσίαν",
+      "Ἀσίας",
+      "Ἀσίᾳ"
+     ],
+     "at": "1 of 4 verses",
+     "score": "0.21"
+    },
+    {
+     "lemma": "κιλικία",
+     "forms": [
+      "Κιλικία",
+      "Κιλικίας",
+      "Κιλικίαν"
+     ],
+     "at": "1 of 4 verses",
+     "score": "0.19"
+    }
+   ]
+  },
+  {
+   "item": "o6",
+   "place": "Amphipolis (settlement; openbible:a4bdea7)",
+   "verses": "1",
+   "examples": [
+    "17.1: Διοδεύσαντες δὲ τὴν Ἀμφίπολιν καὶ τὴν Ἀπολλωνίαν ἦλθον εἰς Θεσσαλονίκην , ὅπου ἦν συναγωγὴ τῶν Ἰουδαίων . | And passing through Amphipolis and Apollonia, they came to Thessalonica, where there was a synagogue of the Jews."
+   ],
+   "names": [
+    {
+     "lemma": "ἀμφίπολις",
+     "forms": [
+      "Ἀμφίπολις",
+      "Ἀμφίπολιν"
+     ],
+     "at": "1 of 1 verses",
+     "score": "1"
+    },
+    {
+     "lemma": "ἀπολλώνια",
+     "forms": [
+      "Ἀπολλώνια",
+      "Ἀπολλωνίαν"
+     ],
+     "at": "1 of 1 verses",
+     "score": "0.63"
+    },
+    {
+     "lemma": "ἰουδαῖος",
+     "forms": [
+      "Ἰουδαῖοι"
+     ],
+     "at": "1 of 1 verses",
+     "score": "0.5"
+    },
+    {
+     "lemma": "θεσσαλονίκη",
+     "forms": [
+      "Θεσσαλονίκη",
+      "Θεσσαλονίκην",
+      "Θεσσαλονίκῃ",
+      "Θεσσαλονίκης"
+     ],
+     "at": "1 of 1 verses",
+     "score": "0.5"
+    }
+   ]
+  },
+  {
+   "item": "o7",
+   "place": "Antioch (settlement; openbible:ae41ab4)",
+   "verses": "17",
+   "examples": [
+    "6.5: καὶ ἤρεσεν ὁ λόγος ἐνώπιον παντὸς τοῦ πλήθους , καὶ ἐξελέξαντο Στέφανον , ἄνδρα πλήρη πίστεως καὶ πνεύματος ἁγίου , καὶ Φίλιππον καὶ Πρόχορον καὶ Νικάνορα καὶ Τίμωνα καὶ Παρμενᾶν καὶ Νικόλαον προσήλυτον Ἀντιοχέα , | And the statement pleased the whole multitude, and they chose Stephen, a man full of faith and the Holy Spirit, and Philip and Prochorus and Nicanor and Timon and Parmenas and Nicolaus, a proselyte of Antioch,",
+    "11.19: Οἱ μὲν οὖν διασπαρέντες ἀπὸ τῆς θλίψεως τῆς γενομένης ἐπὶ Στεφάνῳ διῆλθον ἕως Φοινίκης καὶ Κύπρου καὶ Ἀντιοχείας , μηδενὶ λαλοῦντες τὸν λόγον εἰ μὴ μόνον Ἰουδαίοις . | So those who were scattered because of the persecution that occurred over Stephen traveled through as far as Phoenicia and Cyprus and Antioch, speaking the word to no one except Jews only.",
+    "11.20: Ἦσαν δέ τινες ἐξ αὐτῶν ἄνδρες Κύπριοι καὶ Κυρηναῖοι , οἵτινες ἐλθόντες εἰς Ἀντιόχειαν ἐλάλουν καὶ πρὸς τοὺς Ἑλληνιστάς , εὐαγγελιζόμενοι τὸν κύριον Ἰησοῦν . | But some of them were men of Cyprus and Cyrene, who, when they came to Antioch, spoke also to the Hellenists, preaching the Lord Jesus."
+   ],
+   "names": [
+    {
+     "lemma": "ἀντιόχεια",
+     "forms": [
+      "Ἀντιόχεια",
+      "Ἀντιοχείας",
+      "Ἀντιόχειαν"
+     ],
+     "at": "10 of 17 verses",
+     "score": "0.68"
+    },
+    {
+     "lemma": "ἀντιόχειος",
+     "forms": [
+      "Ἀντιόχειος",
+      "Ἀντιοχείᾳ"
+     ],
+     "at": "3 of 17 verses",
+     "score": "0.45"
+    },
+    {
+     "lemma": "ἀντιοχεύς",
+     "forms": [
+      "Ἀντιοχεύς",
+      "Ἀντιοχέα"
+     ],
+     "at": "1 of 17 verses",
+     "score": "0.41"
+    },
+    {
+     "lemma": "συρία",
+     "forms": [
+      "Συρία",
+      "Συρίαν"
+     ],
+     "at": "1 of 17 verses",
+     "score": "0.28"
+    },
+    {
+     "lemma": "χριστιανός",
+     "forms": [
+      "Χριστιανός",
+      "Χριστιανούς",
+      "Χριστιανὸν"
+     ],
+     "at": "1 of 17 verses",
+     "score": "0.22"
+    }
+   ]
+  },
+  {
+   "item": "o8",
+   "place": "Antioch (settlement; openbible:a6c704a)",
+   "verses": "3",
+   "examples": [
+    "13.14: Αὐτοὶ δὲ διελθόντες ἀπὸ τῆς Πέργης παρεγένοντο εἰς Ἀντιόχειαν τὴν Πισιδίαν , καὶ ἐλθόντες εἰς τὴν συναγωγὴν τῇ ἡμέρᾳ τῶν σαββάτων ἐκάθισαν . | They, passing through from Perga, arrived at Antioch of Pisidia, and having entered the synagogue on the Sabbath day, they sat down.",
+    "14.19: Ἐπῆλθαν δὲ ἀπὸ Ἀντιοχείας καὶ Ἰκονίου Ἰουδαῖοι , καὶ πείσαντες τοὺς ὄχλους καὶ λιθάσαντες τὸν Παῦλον ἔσυρον ἔξω τῆς πόλεως , νομίζοντες αὐτὸν τεθνηκέναι . | But Jews came upon them from Antioch and Iconium, and having persuaded the crowds and stoned Paul, they dragged him outside the city, supposing him to be dead.",
+    "14.21: εὐαγγελισάμενοί τε τὴν πόλιν ἐκείνην καὶ μαθητεύσαντες ἱκανοὺς ὑπέστρεψαν εἰς τὴν Λύστραν καὶ εἰς Ἰκόνιον καὶ [ εἰς ] Ἀντιόχειαν , | And after preaching the gospel in that city and making a considerable number of disciples, they returned to Lystra and Iconium and [to] Antioch,"
+   ],
+   "names": [
+    {
+     "lemma": "ἀντιόχεια",
+     "forms": [
+      "Ἀντιόχεια",
+      "Ἀντιοχείας",
+      "Ἀντιόχειαν"
+     ],
+     "at": "3 of 3 verses",
+     "score": "0.88"
+    },
+    {
+     "lemma": "ἰουδαῖος",
+     "forms": [
+      "Ἰουδαῖοι"
+     ],
+     "at": "1 of 3 verses",
+     "score": "0.26"
+    },
+    {
+     "lemma": "ἰκόνιον",
+     "forms": [
+      "Ἰκόνιον"
+     ],
+     "at": "1 of 3 verses",
+     "score": "0.26"
+    },
+    {
+     "lemma": "παμφυλία",
+     "forms": [
+      "Παμφυλία",
+      "Παμφυλίαν",
+      "Παμφυλίας",
+      "Πισιδίαν"
+     ],
+     "at": "1 of 3 verses",
+     "score": "0.21"
+    },
+    {
+     "lemma": "παῦλος",
+     "forms": [
+      "Παῦλος"
+     ],
+     "at": "1 of 3 verses",
+     "score": "0.17"
+    }
+   ]
+  },
+  {
+   "item": "o9",
+   "place": "Aphek (settlement; openbible:a7b2e63)",
+   "verses": "1",
+   "examples": [
+    "23.31: Οἱ μὲν οὖν στρατιῶται κατὰ τὸ διατεταγμένον αὐτοῖς ἀναλαβόντες τὸν Παῦλον ἤγαγον διὰ νυκτὸς εἰς τὴν Ἀντιπατρίδα · | So the soldiers, according to what had been ordered them, took Paul and brought him by night to Antipatris;"
+   ],
+   "names": [
+    {
+     "lemma": "ἀντιπατρίς",
+     "forms": [
+      "Ἀντιπατρίς",
+      "Ἀντιπατρίδα"
+     ],
+     "at": "1 of 1 verses",
+     "score": "1"
+    },
+    {
+     "lemma": "παῦλος",
+     "forms": [
+      "Παῦλος"
+     ],
+     "at": "1 of 1 verses",
+     "score": "0.57"
+    }
+   ]
+  },
+  {
+   "item": "o10",
+   "place": "Apollonia (settlement; openbible:ab20df9)",
+   "verses": "1",
+   "examples": [
+    "17.1: Διοδεύσαντες δὲ τὴν Ἀμφίπολιν καὶ τὴν Ἀπολλωνίαν ἦλθον εἰς Θεσσαλονίκην , ὅπου ἦν συναγωγὴ τῶν Ἰουδαίων . | And passing through Amphipolis and Apollonia, they came to Thessalonica, where there was a synagogue of the Jews."
+   ],
+   "names": [
+    {
+     "lemma": "ἀπολλώνια",
+     "forms": [
+      "Ἀπολλώνια",
+      "Ἀπολλωνίαν"
+     ],
+     "at": "1 of 1 verses",
+     "score": "1"
+    },
+    {
+     "lemma": "θεσσαλονίκη",
+     "forms": [
+      "Θεσσαλονίκη",
+      "Θεσσαλονίκην",
+      "Θεσσαλονίκῃ",
+      "Θεσσαλονίκης"
+     ],
+     "at": "1 of 1 verses",
+     "score": "0.69"
+    },
+    {
+     "lemma": "ἀμφίπολις",
+     "forms": [
+      "Ἀμφίπολις",
+      "Ἀμφίπολιν"
+     ],
+     "at": "1 of 1 verses",
+     "score": "0.63"
+    },
+    {
+     "lemma": "ἰουδαῖος",
+     "forms": [
+      "Ἰουδαῖοι"
+     ],
+     "at": "1 of 1 verses",
+     "score": "0.5"
+    }
+   ]
+  },
+  {
+   "item": "o11",
+   "place": "Areopagus (hill; openbible:a815d89)",
+   "verses": "3",
+   "examples": [
+    "17.19: ὅτι τὸν Ἰησοῦν καὶ τὴν ἀνάστασιν εὐηγγελίζετο . ἐπιλαβόμενοι δὲ αὐτοῦ ἐπὶ τὸν Ἄρειον Πάγον ἤγαγον , λέγοντες Δυνάμεθα γνῶναι τίς ἡ καινὴ αὕτη [ ἡ ] ὑπὸ σοῦ λαλουμένη διδαχή ; | ...because he was proclaiming [the good news of] Jesus and the resurrection. So they took hold of him and brought him to the Areopagus, saying, \"Are we able to know what this new teaching is which is spoken by you?\"",
+    "17.22: σταθεὶς δὲ Παῦλος ἐν μέσῳ τοῦ Ἀρείου Πάγου ἔφη Ἄνδρες Ἀθηναῖοι , κατὰ πάντα ὡς δεισιδαιμονεστέρους ὑμᾶς θεωρῶ · | So Paul stood in the middle of the Areopagus and said, \"Men of Athens, I observe that in every respect you are more religious than others.\"",
+    "17.33: οὕτως ὁ Παῦλος ἐξῆλθεν ἐκ μέσου αὐτῶν · | So Paul went out from their midst."
+   ],
+   "names": [
+    {
+     "lemma": "πάγος",
+     "forms": [
+      "Πάγος",
+      "Πάγον",
+      "Πάγου"
+     ],
+     "at": "2 of 3 verses",
+     "score": "0.67"
+    },
+    {
+     "lemma": "παῦλος",
+     "forms": [
+      "Παῦλος"
+     ],
+     "at": "2 of 3 verses",
+     "score": "0.49"
+    },
+    {
+     "lemma": "ἄρειος",
+     "forms": [
+      "Ἄρειος",
+      "Ἀρείου"
+     ],
+     "at": "1 of 3 verses",
+     "score": "0.4"
+    },
+    {
+     "lemma": "ἀρείων",
+     "forms": [
+      "Ἀρείων",
+      "Ἄρειον"
+     ],
+     "at": "1 of 3 verses",
+     "score": "0.32"
+    },
+    {
+     "lemma": "δύναμαι",
+     "forms": [
+      "Δύναμαι",
+      "Δυνάμεθα"
+     ],
+     "at": "1 of 3 verses",
+     "score": "0.26"
+    }
+   ]
+  },
+  {
+   "item": "o12",
+   "place": "Ashdod (settlement; openbible:a30c937)",
+   "verses": "1",
+   "examples": [
+    "8.40: Φίλιππος δὲ εὑρέθη εἰς Ἄζωτον , καὶ διερχόμενος εὐηγγελίζετο τὰς πόλεις πάσας ἕως τοῦ ἐλθεῖν αὐτὸν εἰς Καισαρίαν . | But Philip was found at Azotus, and passing through he preached the gospel to all the cities until he came to Caesarea."
+   ],
+   "names": [
+    {
+     "lemma": "ἄζωτος",
+     "forms": [
+      "Ἄζωτος",
+      "Ἄζωτον"
+     ],
+     "at": "1 of 1 verses",
+     "score": "1"
+    },
+    {
+     "lemma": "καισαρίη",
+     "forms": [
+      "Καισαρίη",
+      "Καισαρίαν"
+     ],
+     "at": "1 of 1 verses",
+     "score": "0.57"
+    }
+   ]
+  },
+  {
+   "item": "o13",
+   "place": "Asia (region; openbible:a197f19)",
+   "verses": "14",
+   "examples": [
+    "2.9: Πάρθοι καὶ Μῆδοι καὶ Ἐλαμεῖται , καὶ οἱ κατοικοῦντες τὴν Μεσοποταμίαν , Ἰουδαίαν τε καὶ Καππαδοκίαν , Πόντον καὶ τὴν Ἀσίαν , | Parthians and Medes and Elamites, and those inhabiting Mesopotamia, Judea and Cappadocia, Pontus and Asia,",
+    "6.9: Ἀνέστησαν δέ τινες τῶν ἐκ τῆς συναγωγῆς τῆς λεγομένης Λιβερτίνων καὶ Κυρηναίων καὶ Ἀλεξανδρέων καὶ τῶν ἀπὸ Κιλικίας καὶ Ἀσίας συνζητοῦντες τῷ Στεφάνῳ , | But some of those from the synagogue called that of the Freedmen, and of Cyrenians, and of Alexandrians, and of those from Cilicia and Asia rose up, disputing with Stephen,",
+    "16.6: Διῆλθον δὲ τὴν Φρυγίαν καὶ Γαλατικὴν χώραν , κωλυθέντες ὑπὸ τοῦ ἁγίου πνεύματος λαλῆσαι τὸν λόγον ἐν τῇ Ἀσίᾳ , | And they went through Phrygia and the Galatian region, having been forbidden by the Holy Spirit to speak the word in Asia,"
+   ],
+   "names": [
+    {
+     "lemma": "ἀσία",
+     "forms": [
+      "Ἀσία",
+      "Ἀσίαν",
+      "Ἀσίας",
+      "Ἀσίᾳ"
+     ],
+     "at": "11 of 14 verses",
+     "score": "0.89"
+    },
+    {
+     "lemma": "ἀσιαρχέω",
+     "forms": [
+      "Ἀσιαρχέω",
+      "Ἀσιαρχῶν"
+     ],
+     "at": "1 of 14 verses",
+     "score": "0.42"
+    },
+    {
+     "lemma": "ἰουδαία",
+     "forms": [
+      "Ἰουδαία",
+      "Ἰουδαίᾳ",
+      "Ἰουδαίαν",
+      "Ἰουδαίας"
+     ],
+     "at": "1 of 14 verses",
+     "score": "0.26"
+    },
+    {
+     "lemma": "ἀρίσταρχος",
+     "forms": [
+      "Ἀρίσταρχος",
+      "Ἀρίσταρχον",
+      "Ἀριστάρχου"
+     ],
+     "at": "2 of 14 verses",
+     "score": "0.2"
+    },
+    {
+     "lemma": "βεροιαῖος",
+     "forms": [
+      "Βεροιαῖος"
+     ],
+     "at": "1 of 14 verses",
+     "score": "0.2"
+    }
+   ]
+  },
+  {
+   "item": "o14",
+   "place": "Assos (settlement; openbible:a0a2ca7)",
+   "verses": "2",
+   "examples": [
+    "20.13: Ἡμεῖς δὲ προελθόντες ἐπὶ τὸ πλοῖον ἀνήχθημεν ἐπὶ τὴν Ἄσσον , ἐκεῖθεν μέλλοντες ἀναλαμβάνειν τὸν Παῦλον , οὕτως γὰρ διατεταγμένος ἦν μέλλων αὐτὸς πεζεύειν . | We went ahead to the ship and set sail for Assos, intending from there to take Paul aboard; for so he had arranged, intending himself to go on foot.",
+    "20.14: ὡς δὲ συνέβαλλεν ἡμῖν εἰς τὴν Ἄσσον , ἀναλαβόντες αὐτὸν ἤλθομεν εἰς Μιτυλήνην , | And when he met with us at Assos, we took him aboard and came to Mitylene,"
+   ],
+   "names": [
+    {
+     "lemma": "ἄσσον",
+     "forms": [
+      "Ἄσσον"
+     ],
+     "at": "2 of 2 verses",
+     "score": "0.83"
+    },
+    {
+     "lemma": "παῦλος",
+     "forms": [
+      "Παῦλος"
+     ],
+     "at": "1 of 2 verses",
+     "score": "0.38"
+    },
+    {
+     "lemma": "μιτυλήνη",
+     "forms": [
+      "Μιτυλήνη",
+      "Μιτυλήνην"
+     ],
+     "at": "1 of 2 verses",
+     "score": "0.25"
+    }
+   ]
+  },
+  {
+   "item": "o15",
+   "place": "Athens (settlement; openbible:a1fe6e7)",
+   "verses": "5",
+   "examples": [
+    "17.15: οἱ δὲ καθιστάνοντες τὸν Παῦλον ἤγαγον ἕως Ἀθηνῶν , καὶ λαβόντες ἐντολὴν πρὸς τὸν Σίλαν καὶ τὸν Τιμόθεον ἵνα ὡς τάχιστα ἔλθωσιν πρὸς αὐτὸν ἐξῄεσαν . | Now those conducting Paul brought him as far as Athens, and having received a commandment to Silas and Timothy that they should come to him as quickly as possible, they departed.",
+    "17.16: Ἐν δὲ ταῖς Ἀθήναις ἐκδεχομένου αὐτοὺς τοῦ Παύλου , παρωξύνετο τὸ πνεῦμα αὐτοῦ ἐν αὐτῷ θεωροῦντος κατείδωλον οὖσαν τὴν πόλιν . | Now while Paul was waiting for them at Athens, his spirit was provoked within him as he observed the city to be full of idols.",
+    "17.21: Ἀθηναῖοι δὲ πάντες καὶ οἱ ἐπιδημοῦντες ξένοι εἰς οὐδὲν ἕτερον ηὐκαίρουν ἢ λέγειν τι ἢ ἀκούειν τι καινότερον . | Now all the Athenians and the foreigners residing there spent their time in nothing else but telling or hearing something new."
+   ],
+   "names": [
+    {
+     "lemma": "ἀθῆναι",
+     "forms": [
+      "Ἀθῆναι",
+      "Ἀθηνῶν",
+      "Ἀθήναις"
+     ],
+     "at": "3 of 5 verses",
+     "score": "0.63"
+    },
+    {
+     "lemma": "ἀθηναῖος",
+     "forms": [
+      "Ἀθηναῖος",
+      "Ἀθηναῖοι"
+     ],
+     "at": "1 of 5 verses",
+     "score": "0.37"
+    },
+    {
+     "lemma": "παῦλος",
+     "forms": [
+      "Παῦλος"
+     ],
+     "at": "3 of 5 verses",
+     "score": "0.3"
+    },
+    {
+     "lemma": "ἀνήρ",
+     "forms": [
+      "Ἀνήρ",
+      "Ἄνδρες"
+     ],
+     "at": "1 of 5 verses",
+     "score": "0.2"
+    },
+    {
+     "lemma": "τιμόθεος",
+     "forms": [
+      "Τιμόθεος"
+     ],
+     "at": "1 of 5 verses",
+     "score": "0.19"
+    }
+   ]
+  },
+  {
+   "item": "o16",
+   "place": "Attalia (settlement; openbible:ac744c1)",
+   "verses": "2",
+   "examples": [
+    "14.25: καὶ λαλήσαντες ἐν Πέργῃ τὸν λόγον κατέβησαν εἰς Ἀτταλίαν , | and after speaking the word in Perga, they went down to Attalia,",
+    "14.26: κ ἀκεῖθεν ἀπέπλευσαν εἰς Ἀντιόχειαν , ὅθεν ἦσαν παραδεδομένοι τῇ χάριτι τοῦ θεοῦ εἰς τὸ ἔργον ὃ ἐπλήρωσαν . | and from there they sailed away to Antioch, from where they had been handed over to the grace of God for the work that they had fulfilled."
+   ],
+   "names": [
+    {
+     "lemma": "ἀτταλία",
+     "forms": [
+      "Ἀτταλία",
+      "Ἀτταλίαν"
+     ],
+     "at": "1 of 2 verses",
+     "score": "0.75"
+    },
+    {
+     "lemma": "ἀντιόχεια",
+     "forms": [
+      "Ἀντιόχεια",
+      "Ἀντιοχείας",
+      "Ἀντιόχειαν"
+     ],
+     "at": "1 of 2 verses",
+     "score": "0.33"
+    },
+    {
+     "lemma": "πέργη",
+     "forms": [
+      "Πέργη",
+      "Πέργην",
+      "Πέργης",
+      "Πέργῃ"
+     ],
+     "at": "1 of 2 verses",
+     "score": "0.25"
+    }
+   ]
+  },
+  {
+   "item": "o17",
+   "place": "Babylon (settlement; openbible:a217d18)",
+   "verses": "1",
+   "examples": [
+    "7.43: καὶ ἀνελάβετε τὴν σκηνὴν τοῦ Μολόχ καὶ τὸ ἄστρον τοῦ θεοῦ Ῥομφά , τοὺς τύπους οὓς ἐποιήσατε προσκυνεῖν αὐτοῖς . καὶ μετοικιῶ ὑμᾶς ἐπέκεινα Βαβυλῶνος . | And you took up the tent of Moloch and the star of the god Rompha, the images that you made in order to worship them. And I will remove you beyond Babylon."
+   ],
+   "names": [
+    {
+     "lemma": "βαβυλών",
+     "forms": [
+      "Βαβυλών",
+      "Βαβυλῶνος"
+     ],
+     "at": "1 of 1 verses",
+     "score": "1"
+    },
+    {
+     "lemma": "μολόχ",
+     "forms": [
+      "Μολόχ"
+     ],
+     "at": "1 of 1 verses",
+     "score": "0.6"
+    },
+    {
+     "lemma": "ῥομφά",
+     "forms": [
+      "Ῥομφά"
+     ],
+     "at": "1 of 1 verses",
+     "score": "0.5"
+    }
+   ]
+  },
+  {
+   "item": "o18",
+   "place": "Beautiful Gate (gate; openbible:a5c37fd)",
+   "verses": "2",
+   "examples": [
+    "3.2: καί τις ἀνὴρ χωλὸς ἐκ κοιλίας μητρὸς αὐτοῦ ὑπάρχων ἐβαστάζετο , ὃν ἐτίθουν καθʼ ἡμέραν πρὸς τὴν θύραν τοῦ ἱεροῦ τὴν λεγομένην Ὡραίαν τοῦ αἰτεῖν ἐλεημοσύνην παρὰ τῶν εἰσπορευομένων εἰς τὸ ἱερόν , | and a certain man, lame from his mother's womb, was being carried, whom they used to set down every day at the gate of the temple called Beautiful, to ask alms from those entering the temple,",
+    "3.10: ἐπεγίνωσκον δὲ αὐτὸν ὅτι οὗτος ἦν ὁ πρὸς τὴν ἐλεημοσύνην καθήμενος ἐπὶ τῇ Ὡραίᾳ Πύλῃ τοῦ ἱεροῦ , καὶ ἐπλήσθησαν θάμβους καὶ ἐκστάσεως ἐπὶ τῷ συμβεβηκότι αὐτῷ . | and they recognized him, that this was the one who used to sit for alms at the Beautiful Gate of the temple, and they were filled with amazement and astonishment at what had happened to him."
+   ],
+   "names": [
+    {
+     "lemma": "ὡραῖος",
+     "forms": [
+      "Ὡραῖος",
+      "Ὡραίαν",
+      "Ὡραίᾳ"
+     ],
+     "at": "2 of 2 verses",
+     "score": "0.5"
+    },
+    {
+     "lemma": "πύλη",
+     "forms": [
+      "Πύλη",
+      "Πύλῃ"
+     ],
+     "at": "1 of 2 verses",
+     "score": "0.35"
+    }
+   ]
+  },
+  {
+   "item": "o19",
+   "place": "Berea (settlement; openbible:a62fe31)",
+   "verses": "6",
+   "examples": [
+    "17.10: Οἱ δὲ ἀδελφοὶ εὐθέως διὰ νυκτὸς ἐξέπεμψαν τόν τε Παῦλον καὶ τὸν Σίλαν εἰς Βέροιαν , οἵτινες παραγενόμενοι εἰς τὴν συναγωγὴν τῶν Ἰουδαίων ἀπῄεσαν · | So the brothers immediately sent away Paul and Silas by night to Berea, who, upon arriving, went into the synagogue of the Jews.",
+    "17.11: οὗτοι δὲ ἦσαν εὐγενέστεροι τῶν ἐν Θεσσαλονίκῃ , οἵτινες ἐδέξαντο τὸν λόγον μετὰ πάσης προθυμίας , [ τὸ ] καθʼ ἡμέραν ἀνακρίνοντες τὰς γραφὰς εἰ ἔχοι ταῦτα οὕτως . | Now these were more noble-minded than those in Thessalonica, who received the word with all eagerness, examining the scriptures daily [to see] whether these things were so.",
+    "17.13: Ὡς δὲ ἔγνωσαν οἱ ἀπὸ τῆς Θεσσαλονίκης Ἰουδαῖοι ὅτι καὶ ἐν τῇ Βεροίᾳ κατηγγέλη ὑπὸ τοῦ Παύλου ὁ λόγος τοῦ θεοῦ , ἦλθον κ ἀκεῖ σαλεύοντες καὶ ταράσσοντες τοὺς ὄχλους . | But when the Jews from Thessalonica learned that the word of God was proclaimed by Paul in Berea also, they came there too, stirring up and agitating the crowds."
+   ],
+   "names": [
+    {
+     "lemma": "βέροια",
+     "forms": [
+      "Βέροια",
+      "Βέροιαν"
+     ],
+     "at": "1 of 6 verses",
+     "score": "0.58"
+    },
+    {
+     "lemma": "βερόη",
+     "forms": [
+      "Βερόη",
+      "Βεροίᾳ"
+     ],
+     "at": "1 of 6 verses",
+     "score": "0.53"
+    },
+    {
+     "lemma": "βεροιαῖος",
+     "forms": [
+      "Βεροιαῖος"
+     ],
+     "at": "1 of 6 verses",
+     "score": "0.47"
+    },
+    {
+     "lemma": "παῦλος",
+     "forms": [
+      "Παῦλος"
+     ],
+     "at": "4 of 6 verses",
+     "score": "0.33"
+    },
+    {
+     "lemma": "σίλας",
+     "forms": [
+      "Σίλας"
+     ],
+     "at": "3 of 6 verses",
+     "score": "0.25"
+    }
+   ]
+  },
+  {
+   "item": "o20",
+   "place": "Bithynia (region; openbible:a5c0cb0)",
+   "verses": "1",
+   "examples": [
+    "16.7: ἐλθόντες δὲ κατὰ τὴν Μυσίαν ἐπείραζον εἰς τὴν Βιθυνίαν πορευθῆναι καὶ οὐκ εἴασεν αὐτοὺς τὸ πνεῦμα Ἰησοῦ · | and when they had come down opposite Mysia, they were trying to go into Bithynia, but the Spirit of Jesus did not allow them;"
+   ],
+   "names": [
+    {
+     "lemma": "βιθυνίη",
+     "forms": [
+      "Βιθυνίη",
+      "Βιθυνίαν"
+     ],
+     "at": "1 of 1 verses",
+     "score": "0.92"
+    },
+    {
+     "lemma": "μυσία",
+     "forms": [
+      "Μυσία",
+      "Μυσίαν"
+     ],
+     "at": "1 of 1 verses",
+     "score": "0.6"
+    },
+    {
+     "lemma": "ἰησοῦς",
+     "forms": [
+      "Ἰησοῦς"
+     ],
+     "at": "1 of 1 verses",
+     "score": "0.5"
+    }
+   ]
+  },
+  {
+   "item": "o21",
+   "place": "Caesarea (settlement; openbible:a58735e)",
+   "verses": "18",
+   "examples": [
+    "8.40: Φίλιππος δὲ εὑρέθη εἰς Ἄζωτον , καὶ διερχόμενος εὐηγγελίζετο τὰς πόλεις πάσας ἕως τοῦ ἐλθεῖν αὐτὸν εἰς Καισαρίαν . | But Philip was found at Azotus, and passing through he preached the gospel to all the cities until he came to Caesarea.",
+    "9.30: ἐπιγνόντες δὲ οἱ ἀδελφοὶ κατήγαγον αὐτὸν εἰς Καισαρίαν καὶ ἐξαπέστειλαν αὐτὸν εἰς Ταρσόν . | And when the brothers learned [this], they brought him down to Caesarea and sent him away to Tarsus.",
+    "10.1: Ἀνὴρ δέ τις ἐν Καισαρίᾳ ὀνόματι Κορνήλιος , ἑκατοντάρχης ἐκ σπείρης τῆς καλουμένης Ἰταλικῆς , | Now there was a certain man in Caesarea named Cornelius, a centurion of the cohort called the Italian,"
+   ],
+   "names": [
+    {
+     "lemma": "καισαρίη",
+     "forms": [
+      "Καισαρίη",
+      "Καισαρίαν"
+     ],
+     "at": "10 of 18 verses",
+     "score": "0.63"
+    },
+    {
+     "lemma": "καισαρεία",
+     "forms": [
+      "Καισαρεία",
+      "Καισαρίᾳ",
+      "Καισαρίας"
+     ],
+     "at": "5 of 18 verses",
+     "score": "0.54"
+    },
+    {
+     "lemma": "ἰουδαία",
+     "forms": [
+      "Ἰουδαία",
+      "Ἰουδαίᾳ",
+      "Ἰουδαίαν",
+      "Ἰουδαίας"
+     ],
+     "at": "1 of 18 verses",
+     "score": "0.11"
+    },
+    {
+     "lemma": "ταρσός",
+     "forms": [
+      "Ταρσός",
+      "Ταρσόν",
+      "Ταρσὸν",
+      "Ταρσῷ"
+     ],
+     "at": "1 of 18 verses",
+     "score": "0.11"
+    },
+    {
+     "lemma": "παῦλος",
+     "forms": [
+      "Παῦλος"
+     ],
+     "at": "4 of 18 verses",
+     "score": "0.11"
+    }
+   ]
+  },
+  {
+   "item": "o22",
+   "place": "Canaan (region; openbible:a581f0c)",
+   "verses": "2",
+   "examples": [
+    "7.11: ἦλθεν δὲ λιμὸς ἐφʼ ὅλην τὴν Αἴγυπτον καὶ Χαναὰν καὶ θλίψις μεγάλη , καὶ οὐχ ηὕρισκον χορτάσματα οἱ πατέρες ἡμῶν · | but a famine came over all Egypt and Canaan, and great affliction, and our fathers found no food;",
+    "13.19: καθελὼν ἔθνη ἑπτὰ ἐν γῇ Χαναὰν κατεκληρονόμησεν τὴν γῆν αὐτῶν | having destroyed seven nations in the land of Canaan, he gave their land to them as an inheritance"
+   ],
+   "names": [
+    {
+     "lemma": "χαναάν",
+     "forms": [
+      "Χαναάν",
+      "Χαναὰν"
+     ],
+     "at": "2 of 2 verses",
+     "score": "1"
+    },
+    {
+     "lemma": "αἴγυπτος",
+     "forms": [
+      "Αἴγυπτος",
+      "Αἴγυπτον",
+      "Αἰγύπτου"
+     ],
+     "at": "1 of 2 verses",
+     "score": "0.25"
+    }
+   ]
+  },
+  {
+   "item": "o23",
+   "place": "Cappadocia (region; openbible:a33fbde)",
+   "verses": "1",
+   "examples": [
+    "2.9: Πάρθοι καὶ Μῆδοι καὶ Ἐλαμεῖται , καὶ οἱ κατοικοῦντες τὴν Μεσοποταμίαν , Ἰουδαίαν τε καὶ Καππαδοκίαν , Πόντον καὶ τὴν Ἀσίαν , | Parthians and Medes and Elamites, and those inhabiting Mesopotamia, Judea and Cappadocia, Pontus and Asia,"
+   ],
+   "names": [
+    {
+     "lemma": "καππαδοκία",
+     "forms": [
+      "Καππαδοκία",
+      "Καππαδοκίαν"
+     ],
+     "at": "1 of 1 verses",
+     "score": "1"
+    },
+    {
+     "lemma": "ἀσία",
+     "forms": [
+      "Ἀσία",
+      "Ἀσίαν",
+      "Ἀσίας",
+      "Ἀσίᾳ"
+     ],
+     "at": "1 of 1 verses",
+     "score": "0.59"
+    },
+    {
+     "lemma": "μῆδος",
+     "forms": [
+      "Μῆδοι"
+     ],
+     "at": "1 of 1 verses",
+     "score": "0.58"
+    },
+    {
+     "lemma": "ἰουδαία",
+     "forms": [
+      "Ἰουδαία",
+      "Ἰουδαίᾳ",
+      "Ἰουδαίαν",
+      "Ἰουδαίας"
+     ],
+     "at": "1 of 1 verses",
+     "score": "0.58"
+    },
+    {
+     "lemma": "μεσοποταμία",
+     "forms": [
+      "Μεσοποταμία",
+      "Μεσοποταμίαν",
+      "Μεσοποταμίᾳ"
+     ],
+     "at": "1 of 1 verses",
+     "score": "0.56"
+    }
+   ]
+  },
+  {
+   "item": "o24",
+   "place": "Cauda (island; openbible:aca2b0a)",
+   "verses": "1",
+   "examples": [
+    "27.16: νησίον δέ τι ὑποδραμόντες καλούμενον Καῦδα ἰσχύσαμεν μόλις περικρατεῖς γενέσθαι τῆς σκάφης , | Running under the shelter of a small island called Cauda, we were scarcely able to get control of the skiff,"
+   ],
+   "names": [
+    {
+     "lemma": "καῦδα",
+     "forms": [
+      "Καῦδα"
+     ],
+     "at": "1 of 1 verses",
+     "score": "1"
+    }
+   ]
+  },
+  {
+   "item": "o25",
+   "place": "Cenchreae (settlement; openbible:aa31dd3)",
+   "verses": "1",
+   "examples": [
+    "18.18: Ὁ δὲ Παῦλος ἔτι προσμείνας ἡμέρας ἱκανὰς τοῖς ἀδελφοῖς ἀποταξάμενος ἐξέπλει εἰς τὴν Συρίαν , καὶ σὺν αὐτῷ Πρίσκιλλα καὶ Ἀκύλας , κειράμενος ἐν Κενχρεαῖς τὴν κεφαλήν , εἶχεν γὰρ εὐχήν . | Paul, having stayed on for a considerable number of days with the brothers, took his leave and sailed away to Syria, and with him Priscilla and Aquila, having shaved his head in Cenchreae, for he had [made] a vow"
+   ],
+   "names": [
+    {
+     "lemma": "κενχρεός",
+     "forms": [
+      "Κενχρεός",
+      "Κενχρεαῖς"
+     ],
+     "at": "1 of 1 verses",
+     "score": "0.88"
+    },
+    {
+     "lemma": "παῦλος",
+     "forms": [
+      "Παῦλος"
+     ],
+     "at": "1 of 1 verses",
+     "score": "0.5"
+    },
+    {
+     "lemma": "συρία",
+     "forms": [
+      "Συρία",
+      "Συρίαν"
+     ],
+     "at": "1 of 1 verses",
+     "score": "0.5"
+    },
+    {
+     "lemma": "ἀκύλας",
+     "forms": [
+      "Ἀκύλας",
+      "Ἀκύλαν"
+     ],
+     "at": "1 of 1 verses",
+     "score": "0.5"
+    },
+    {
+     "lemma": "πρίσκιλλα",
+     "forms": [
+      "Πρίσκιλλα",
+      "Πρίσκιλλαν"
+     ],
+     "at": "1 of 1 verses",
+     "score": "0.5"
+    }
+   ]
+  },
+  {
+   "item": "o26",
+   "place": "Chaldea (region; openbible:a32a4f8)",
+   "verses": "1",
+   "examples": [
+    "7.4: τότε ἐξελθὼν ἐκ γῆς Χαλδαίων κατῴκησεν ἐν Χαρράν . κ ἀκεῖθεν μετὰ τὸ ἀποθανεῖν τὸν πατέρα αὐτοῦ μετῴκισεν αὐτὸν εἰς τὴν γῆν ταύτην εἰς ἣν ὑμεῖς νῦν κατοικεῖτε , | Then he departed from the land of the Chaldeans and settled in Haran, and from there, after his father died, [God] removed him into this land in which you now dwell,"
+   ],
+   "names": [
+    {
+     "lemma": "χαλδαῖος",
+     "forms": [
+      "Χαλδαῖος",
+      "Χαλδαίων"
+     ],
+     "at": "1 of 1 verses",
+     "score": "0.83"
+    },
+    {
+     "lemma": "χαρράν",
+     "forms": [
+      "Χαρράν"
+     ],
+     "at": "1 of 1 verses",
+     "score": "0.7"
+    }
+   ]
+  },
+  {
+   "item": "o27",
+   "place": "Chios (island; openbible:a4c2c75)",
+   "verses": "1",
+   "examples": [
+    "20.15: κ ἀκεῖθεν ἀποπλεύσαντες τῇ ἐπιούσῃ κατηντήσαμεν ἄντικρυς Χίου , τῇ δὲ ἑτέρᾳ παρεβάλομεν εἰς Σάμον , τῇ δὲ ἐχομένῃ ἤλθομεν εἰς Μίλητον · | and sailing from there on the next day we arrived opposite Chios, and on the following day we touched at Samos, and on the day after that we came to Miletus;"
+   ],
+   "names": [
+    {
+     "lemma": "χίος",
+     "forms": [
+      "Χίος",
+      "Χίου"
+     ],
+     "at": "1 of 1 verses",
+     "score": "1"
+    },
+    {
+     "lemma": "σάμος",
+     "forms": [
+      "Σάμος",
+      "Σάμον"
+     ],
+     "at": "1 of 1 verses",
+     "score": "0.64"
+    },
+    {
+     "lemma": "μίλητος",
+     "forms": [
+      "Μίλητος",
+      "Μίλητον",
+      "Μιλήτου"
+     ],
+     "at": "1 of 1 verses",
+     "score": "0.61"
+    }
+   ]
+  },
+  {
+   "item": "o28",
+   "place": "Cilicia (region; openbible:ad63819)",
+   "verses": "7",
+   "examples": [
+    "6.9: Ἀνέστησαν δέ τινες τῶν ἐκ τῆς συναγωγῆς τῆς λεγομένης Λιβερτίνων καὶ Κυρηναίων καὶ Ἀλεξανδρέων καὶ τῶν ἀπὸ Κιλικίας καὶ Ἀσίας συνζητοῦντες τῷ Στεφάνῳ , | But some of those from the synagogue called that of the Freedmen, and of Cyrenians, and of Alexandrians, and of those from Cilicia and Asia rose up, disputing with Stephen,",
+    "15.23: γράψαντες διὰ χειρὸς αὐτῶν Οἱ ἀπόστολοι καὶ οἱ πρεσβύτεροι ἀδελφοὶ τοῖς κατὰ τὴν Ἀντιόχειαν καὶ Συρίαν καὶ Κιλικίαν ἀδελφοῖς τοῖς ἐξ ἐθνῶν χαίρειν . | writing by their hand: The apostles and the elder brothers, to the brothers from the Gentiles throughout Antioch and Syria and Cilicia, greetings.",
+    "15.41: διήρχετο δὲ τὴν Συρίαν καὶ [ τὴν ] Κιλικίαν ἐπιστηρίζων τὰς ἐκκλησίας . | and he traveled through Syria and Cilicia, strengthening the churches"
+   ],
+   "names": [
+    {
+     "lemma": "κιλικία",
+     "forms": [
+      "Κιλικία",
+      "Κιλικίας",
+      "Κιλικίαν"
+     ],
+     "at": "7 of 7 verses",
+     "score": "1"
+    },
+    {
+     "lemma": "λυκία",
+     "forms": [
+      "Λυκία",
+      "Λυκίας"
+     ],
+     "at": "1 of 7 verses",
+     "score": "0.27"
+    },
+    {
+     "lemma": "συρία",
+     "forms": [
+      "Συρία",
+      "Συρίαν"
+     ],
+     "at": "2 of 7 verses",
+     "score": "0.24"
+    },
+    {
+     "lemma": "παμφυλία",
+     "forms": [
+      "Παμφυλία",
+      "Παμφυλίαν",
+      "Παμφυλίας",
+      "Πισιδίαν"
+     ],
+     "at": "1 of 7 verses",
+     "score": "0.23"
+    },
+    {
+     "lemma": "ἀσία",
+     "forms": [
+      "Ἀσία",
+      "Ἀσίαν",
+      "Ἀσίας",
+      "Ἀσίᾳ"
+     ],
+     "at": "1 of 7 verses",
+     "score": "0.18"
+    }
+   ]
+  },
+  {
+   "item": "o29",
+   "place": "Cnidus (settlement; openbible:ab793ce)",
+   "verses": "1",
+   "examples": [
+    "27.7: ἐν ἱκαναῖς δὲ ἡμέραις βραδυπλοοῦντες καὶ μόλις γενόμενοι κατὰ τὴν Κνίδον , μὴ προσεῶντος ἡμᾶς τοῦ ἀνέμου , ὑπεπλεύσαμεν τὴν Κρήτην κατὰ Σαλμώνην , | Since many days had passed slowly, and we had with difficulty come off Cnidus, the wind not permitting us to go on, we sailed under the lee of Crete off Salmone,"
+   ],
+   "names": [
+    {
+     "lemma": "κνίδος",
+     "forms": [
+      "Κνίδος",
+      "Κνίδον"
+     ],
+     "at": "1 of 1 verses",
+     "score": "1"
+    },
+    {
+     "lemma": "κρήτη",
+     "forms": [
+      "Κρήτη",
+      "Κρήτην",
+      "Κρήτης"
+     ],
+     "at": "1 of 1 verses",
+     "score": "0.5"
+    },
+    {
+     "lemma": "σαλμώνη",
+     "forms": [
+      "Σαλμώνη",
+      "Σαλμώνην"
+     ],
+     "at": "1 of 1 verses",
+     "score": "0.5"
+    }
+   ]
+  },
+  {
+   "item": "o30",
+   "place": "Corinth (settlement; openbible:a6f437a)",
+   "verses": "6",
+   "examples": [
+    "18.1: Μετὰ ταῦτα χωρισθεὶς ἐκ τῶν Ἀθηνῶν ἦλθεν εἰς Κόρινθον . | After this, having departed from Athens, he went to Corinth.",
+    "18.8: Κρίσπος δὲ ὁ ἀρχισυνάγωγος ἐπίστευσεν τῷ κυρίῳ σὺν ὅλῳ τῷ οἴκῳ αὐτοῦ , καὶ πολλοὶ τῶν Κορινθίων ἀκούοντες ἐπίστευον καὶ ἐβαπτίζοντο . | And Crispus, the synagogue leader, believed in the Lord together with his whole household, and many of the Corinthians, hearing, believed and were being baptized.",
+    "18.11: Ἐκάθισεν δὲ ἐνιαυτὸν καὶ μῆνας ἓξ διδάσκων ἐν αὐτοῖς τὸν λόγον τοῦ θεοῦ . | And he stayed a year and six months, teaching among them the word of God."
+   ],
+   "names": [
+    {
+     "lemma": "κόρινθος",
+     "forms": [
+      "Κόρινθος",
+      "Κόρινθον",
+      "Κορίνθῳ"
+     ],
+     "at": "2 of 6 verses",
+     "score": "0.58"
+    },
+    {
+     "lemma": "κορίνθιος",
+     "forms": [
+      "Κορίνθιος",
+      "Κορινθίων"
+     ],
+     "at": "1 of 6 verses",
+     "score": "0.47"
+    },
+    {
+     "lemma": "παῦλος",
+     "forms": [
+      "Παῦλος"
+     ],
+     "at": "3 of 6 verses",
+     "score": "0.25"
+    },
+    {
+     "lemma": "συρία",
+     "forms": [
+      "Συρία",
+      "Συρίαν"
+     ],
+     "at": "1 of 6 verses",
+     "score": "0.24"
+    },
+    {
+     "lemma": "πρίσκιλλα",
+     "forms": [
+      "Πρίσκιλλα",
+      "Πρίσκιλλαν"
+     ],
+     "at": "1 of 6 verses",
+     "score": "0.17"
+    }
+   ]
+  },
+  {
+   "item": "o31",
+   "place": "Cos (island; openbible:a398e5d)",
+   "verses": "1",
+   "examples": [
+    "21.1: Ὡς δὲ ἐγένετο ἀναχθῆναι ἡμᾶς ἀποσπασθέντας ἀπʼ αὐτῶν , εὐθυδρομήσαντες ἤλθομεν εἰς τὴν Κῶ , τῇ δὲ ἑξῆς εἰς τὴν Ῥόδον , κ ἀκεῖθεν εἰς Πάταρα . | And when it came about that we set sail, having been torn away from them, we ran a straight course and came to Cos, and on the following day to Rhodes, and from there to Patara."
+   ],
+   "names": [
+    {
+     "lemma": "κῶ",
+     "forms": [
+      "Κῶ"
+     ],
+     "at": "1 of 1 verses",
+     "score": "0.83"
+    },
+    {
+     "lemma": "ῥόδος",
+     "forms": [
+      "Ῥόδος",
+      "Ῥόδον"
+     ],
+     "at": "1 of 1 verses",
+     "score": "0.67"
+    },
+    {
+     "lemma": "πάταρα",
+     "forms": [
+      "Πάταρα"
+     ],
+     "at": "1 of 1 verses",
+     "score": "0.5"
+    }
+   ]
+  },
+  {
+   "item": "o32",
+   "place": "Crete (island; openbible:a26aa94)",
+   "verses": "6",
+   "examples": [
+    "27.7: ἐν ἱκαναῖς δὲ ἡμέραις βραδυπλοοῦντες καὶ μόλις γενόμενοι κατὰ τὴν Κνίδον , μὴ προσεῶντος ἡμᾶς τοῦ ἀνέμου , ὑπεπλεύσαμεν τὴν Κρήτην κατὰ Σαλμώνην , | Since many days had passed slowly, and we had with difficulty come off Cnidus, the wind not permitting us to go on, we sailed under the lee of Crete off Salmone,",
+    "27.8: μόλις τε παραλεγόμενοι αὐτὴν ἤλθομεν εἰς τόπον τινὰ καλούμενον Καλοὺς Λιμένας , ᾧ ἐγγὺς ἦν πόλις Λασέα . | and with difficulty coasting along it we came to a certain place called Fair Havens, near which was a city, Lasea.",
+    "27.12: ἀνευθέτου δὲ τοῦ λιμένος ὑπάρχοντος πρὸς παραχειμασίαν οἱ πλείονες ἔθεντο βουλὴν ἀναχθῆναι ἐκεῖθεν , εἴ πως δύναιντο καταντήσαντες εἰς Φοίνικα παραχειμάσαι , λιμένα τῆς Κρήτης βλέποντα κατὰ λίβα καὶ κατὰ χῶρον . | And since the harbor was unsuitable for wintering, the majority decided to put out to sea from there, if somehow they could reach Phoenix and winter there, a harbor of Crete facing both southwest and northwest."
+   ],
+   "names": [
+    {
+     "lemma": "κρήτη",
+     "forms": [
+      "Κρήτη",
+      "Κρήτην",
+      "Κρήτης"
+     ],
+     "at": "4 of 6 verses",
+     "score": "0.83"
+    },
+    {
+     "lemma": "λιμήν",
+     "forms": [
+      "Λιμήν",
+      "Λιμένας"
+     ],
+     "at": "1 of 6 verses",
+     "score": "0.16"
+    },
+    {
+     "lemma": "φοῖνιξ",
+     "forms": [
+      "Φοῖνιξ",
+      "Φοίνικα"
+     ],
+     "at": "1 of 6 verses",
+     "score": "0.15"
+    },
+    {
+     "lemma": "σαλμώνη",
+     "forms": [
+      "Σαλμώνη",
+      "Σαλμώνην"
+     ],
+     "at": "1 of 6 verses",
+     "score": "0.15"
+    },
+    {
+     "lemma": "παῦλος",
+     "forms": [
+      "Παῦλος"
+     ],
+     "at": "1 of 6 verses",
+     "score": "0.08"
+    }
+   ]
+  },
+  {
+   "item": "o33",
+   "place": "Cyprus (island; openbible:a2e7601)",
+   "verses": "8",
+   "examples": [
+    "4.36: Ἰωσὴφ δὲ ὁ ἐπικληθεὶς Βαρνάβας ἀπὸ τῶν ἀποστόλων , ὅ ἐστιν μεθερμηνευόμενον Υἱὸς Παρακλήσεως , Λευείτης , Κύπριος τῷ γένει , | And Joseph, who was called Barnabas by the apostles, which, translated, is Son of Encouragement, a Levite, a Cypriot by birth,",
+    "11.19: Οἱ μὲν οὖν διασπαρέντες ἀπὸ τῆς θλίψεως τῆς γενομένης ἐπὶ Στεφάνῳ διῆλθον ἕως Φοινίκης καὶ Κύπρου καὶ Ἀντιοχείας , μηδενὶ λαλοῦντες τὸν λόγον εἰ μὴ μόνον Ἰουδαίοις . | So those who were scattered because of the persecution that occurred over Stephen traveled through as far as Phoenicia and Cyprus and Antioch, speaking the word to no one except Jews only.",
+    "11.20: Ἦσαν δέ τινες ἐξ αὐτῶν ἄνδρες Κύπριοι καὶ Κυρηναῖοι , οἵτινες ἐλθόντες εἰς Ἀντιόχειαν ἐλάλουν καὶ πρὸς τοὺς Ἑλληνιστάς , εὐαγγελιζόμενοι τὸν κύριον Ἰησοῦν . | But some of them were men of Cyprus and Cyrene, who, when they came to Antioch, spoke also to the Hellenists, preaching the Lord Jesus."
+   ],
+   "names": [
+    {
+     "lemma": "κύπρος",
+     "forms": [
+      "Κύπρος",
+      "Κύπρου",
+      "Κύπρον"
+     ],
+     "at": "5 of 8 verses",
+     "score": "0.81"
+    },
+    {
+     "lemma": "κύπριος",
+     "forms": [
+      "Κύπριοι",
+      "Κύπριος",
+      "Κυπρίῳ"
+     ],
+     "at": "3 of 8 verses",
+     "score": "0.55"
+    },
+    {
+     "lemma": "τυρός",
+     "forms": [
+      "Τυρός",
+      "Σιδωνίοις",
+      "Τύρον",
+      "Τύρου"
+     ],
+     "at": "1 of 8 verses",
+     "score": "0.28"
+    },
+    {
+     "lemma": "ἀντιόχεια",
+     "forms": [
+      "Ἀντιόχεια",
+      "Ἀντιοχείας",
+      "Ἀντιόχειαν"
+     ],
+     "at": "2 of 8 verses",
+     "score": "0.27"
+    },
+    {
+     "lemma": "συρία",
+     "forms": [
+      "Συρία",
+      "Συρίαν"
+     ],
+     "at": "1 of 8 verses",
+     "score": "0.26"
+    }
+   ]
+  },
+  {
+   "item": "o34",
+   "place": "Cyrene (settlement; openbible:a81cdb5)",
+   "verses": "4",
+   "examples": [
+    "2.10: Φρυγίαν τε καὶ Παμφυλίαν , Αἴγυπτον καὶ τὰ μέρη τῆς Λιβύης τῆς κατὰ Κυρήνην , καὶ οἱ ἐπιδημοῦντες Ῥωμαῖοι , | Phrygia and Pamphylia, Egypt and the parts of Libya around Cyrene, and the Romans sojourning here,",
+    "6.9: Ἀνέστησαν δέ τινες τῶν ἐκ τῆς συναγωγῆς τῆς λεγομένης Λιβερτίνων καὶ Κυρηναίων καὶ Ἀλεξανδρέων καὶ τῶν ἀπὸ Κιλικίας καὶ Ἀσίας συνζητοῦντες τῷ Στεφάνῳ , | But some of those from the synagogue called that of the Freedmen, and of Cyrenians, and of Alexandrians, and of those from Cilicia and Asia rose up, disputing with Stephen,",
+    "11.20: Ἦσαν δέ τινες ἐξ αὐτῶν ἄνδρες Κύπριοι καὶ Κυρηναῖοι , οἵτινες ἐλθόντες εἰς Ἀντιόχειαν ἐλάλουν καὶ πρὸς τοὺς Ἑλληνιστάς , εὐαγγελιζόμενοι τὸν κύριον Ἰησοῦν . | But some of them were men of Cyprus and Cyrene, who, when they came to Antioch, spoke also to the Hellenists, preaching the Lord Jesus."
+   ],
+   "names": [
+    {
+     "lemma": "κυρηναῖος",
+     "forms": [
+      "Κυρηναῖος",
+      "Κυρηναῖοι",
+      "Κυρηναίων"
+     ],
+     "at": "3 of 4 verses",
+     "score": "0.68"
+    },
+    {
+     "lemma": "κυρήνη",
+     "forms": [
+      "Κυρήνη",
+      "Κυρήνην"
+     ],
+     "at": "1 of 4 verses",
+     "score": "0.63"
+    },
+    {
+     "lemma": "ἑλληνιστής",
+     "forms": [
+      "Ἑλληνιστής",
+      "Ἑλληνιστῶν",
+      "Ἑλληνιστάς"
+     ],
+     "at": "1 of 4 verses",
+     "score": "0.26"
+    },
+    {
+     "lemma": "ἀντιόχεια",
+     "forms": [
+      "Ἀντιόχεια",
+      "Ἀντιοχείας",
+      "Ἀντιόχειαν"
+     ],
+     "at": "1 of 4 verses",
+     "score": "0.26"
+    },
+    {
+     "lemma": "ἀλεξανδρεύς",
+     "forms": [
+      "Ἀλεξανδρεὺς",
+      "Ἀλεξανδρέων"
+     ],
+     "at": "1 of 4 verses",
+     "score": "0.24"
+    }
+   ]
+  },
+  {
+   "item": "o35",
+   "place": "Damascus (settlement; openbible:a69c1d4)",
+   "verses": "14",
+   "examples": [
+    "9.2: προσελθὼν τῷ ἀρχιερεῖ ᾐτήσατο παρʼ αὐτοῦ ἐπιστολὰς εἰς Δαμασκὸν πρὸς τὰς συναγωγάς , ὅπως ἐάν τινας εὕρῃ τῆς ὁδοῦ ὄντας , ἄνδρας τε καὶ γυναῖκας , δεδεμένους ἀγάγῃ εἰς Ἰερουσαλήμ . | went to the high priest and requested from him letters to Damascus to the synagogues, so that if he found any who belonged to the Way, both men and women, he might bring them bound to Jerusalem",
+    "9.3: Ἐν δὲ τῷ πορεύεσθαι ἐγένετο αὐτὸν ἐγγίζειν τῇ Δαμασκῷ , ἐξέφνης τε αὐτὸν περιήστραψεν φῶς ἐκ τοῦ οὐρανοῦ , | Now as he was journeying, it happened that he was approaching Damascus, and suddenly a light from heaven flashed around him,",
+    "9.8: ἠγέρθη δὲ Σαῦλος ἀπὸ τῆς γῆς , ἀνεῳγμένων δὲ τῶν ὀφθαλμῶν αὐτοῦ οὐδὲν ἔβλεπεν · χειραγωγοῦντες δὲ αὐτὸν εἰσήγαγον εἰς Δαμασκόν . | Then Saul got up from the ground, and though his eyes were open, he could see nothing. And leading him by the hand, they brought him into Damascus."
+   ],
+   "names": [
+    {
+     "lemma": "δαμασκός",
+     "forms": [
+      "Δαμασκός",
+      "Δαμασκὸν",
+      "Δαμασκῷ",
+      "Δαμασκόν"
+     ],
+     "at": "13 of 14 verses",
+     "score": "0.96"
+    },
+    {
+     "lemma": "ἰουδαῖος",
+     "forms": [
+      "Ἰουδαῖοι"
+     ],
+     "at": "2 of 14 verses",
+     "score": "0.23"
+    },
+    {
+     "lemma": "ἰησοῦς",
+     "forms": [
+      "Ἰησοῦς"
+     ],
+     "at": "1 of 14 verses",
+     "score": "0.17"
+    },
+    {
+     "lemma": "ἰουδαία",
+     "forms": [
+      "Ἰουδαία",
+      "Ἰουδαίᾳ",
+      "Ἰουδαίαν",
+      "Ἰουδαίας"
+     ],
+     "at": "1 of 14 verses",
+     "score": "0.15"
+    },
+    {
+     "lemma": "ἱερο σόλυμοι",
+     "forms": [
+      "Ἱερο σόλυμοι",
+      "Ἰεροσολύμοις"
+     ],
+     "at": "1 of 14 verses",
+     "score": "0.14"
+    }
+   ]
+  },
+  {
+   "item": "o36",
+   "place": "Derbe (settlement; openbible:aa401a9)",
+   "verses": "5",
+   "examples": [
+    "14.6: συνιδόντες κατέφυγον εἰς τὰς πόλεις τῆς Λυκαονίας Λύστραν καὶ Δέρβην καὶ τὴν περίχωρον , | becoming aware of it, they fled for refuge to the cities of Lycaonia, Lystra and Derbe, and the surrounding region,",
+    "14.20: κυκλωσάντων δὲ τῶν μαθητῶν αὐτὸν ἀναστὰς εἰσῆλθεν εἰς τὴν πόλιν . καὶ τῇ ἐπαύριον ἐξῆλθεν σὺν τῷ Βαρνάβᾳ εἰς Δέρβην . | But when the disciples had surrounded him, he got up and went into the city, and on the next day he went out with Barnabas to Derbe.",
+    "14.21: εὐαγγελισάμενοί τε τὴν πόλιν ἐκείνην καὶ μαθητεύσαντες ἱκανοὺς ὑπέστρεψαν εἰς τὴν Λύστραν καὶ εἰς Ἰκόνιον καὶ [ εἰς ] Ἀντιόχειαν , | And after preaching the gospel in that city and making a considerable number of disciples, they returned to Lystra and Iconium and [to] Antioch,"
+   ],
+   "names": [
+    {
+     "lemma": "δέρβη",
+     "forms": [
+      "Δέρβη",
+      "Δέρβην"
+     ],
+     "at": "3 of 5 verses",
+     "score": "0.8"
+    },
+    {
+     "lemma": "δερβαῖος",
+     "forms": [
+      "Δερβαῖος"
+     ],
+     "at": "1 of 5 verses",
+     "score": "0.37"
+    },
+    {
+     "lemma": "λύστρα",
+     "forms": [
+      "Λύστρα",
+      "Λύστραν"
+     ],
+     "at": "3 of 5 verses",
+     "score": "0.3"
+    },
+    {
+     "lemma": "βεροιαῖος",
+     "forms": [
+      "Βεροιαῖος"
+     ],
+     "at": "1 of 5 verses",
+     "score": "0.27"
+    },
+    {
+     "lemma": "τιμόθεος",
+     "forms": [
+      "Τιμόθεος"
+     ],
+     "at": "2 of 5 verses",
+     "score": "0.2"
+    }
+   ]
+  },
+  {
+   "item": "o37",
+   "place": "Egypt (region; openbible:af301ca)",
+   "verses": "15",
+   "examples": [
+    "2.10: Φρυγίαν τε καὶ Παμφυλίαν , Αἴγυπτον καὶ τὰ μέρη τῆς Λιβύης τῆς κατὰ Κυρήνην , καὶ οἱ ἐπιδημοῦντες Ῥωμαῖοι , | Phrygia and Pamphylia, Egypt and the parts of Libya around Cyrene, and the Romans sojourning here,",
+    "7.9: Καὶ οἱ πατριάρχαι ζηλώσαντες τὸν Ἰωσὴφ ἀπέδοντο εἰς Αἴγυπτον · καὶ ἦν ὁ θεὸς μετʼ αὐτοῦ , | And the patriarchs, becoming jealous, sold Joseph into Egypt; and God was with him,",
+    "7.10: καὶ ἐξείλατο αὐτὸν ἐκ πασῶν τῶν θλίψεων αὐτοῦ , καὶ ἔδωκεν αὐτῷ χάριν καὶ σοφίαν ἐναντίον Φαραὼ βασιλέως Αἰγύπτου , καὶ κατέστησεν αὐτὸν ἡγούμενον ἐπʼ Αἴγυπτον καὶ ὅλον τὸν οἶκον αὐτοῦ | and delivered him out of all his afflictions, and gave him favor and wisdom before Pharaoh king of Egypt, and he appointed him ruler over Egypt and over all his house"
+   ],
+   "names": [
+    {
+     "lemma": "αἴγυπτος",
+     "forms": [
+      "Αἴγυπτος",
+      "Αἴγυπτον",
+      "Αἰγύπτου"
+     ],
+     "at": "13 of 15 verses",
+     "score": "0.71"
+    },
+    {
+     "lemma": "ἀβραάμ",
+     "forms": [
+      "Ἰσαὰκ",
+      "Ἀβραὰμ"
+     ],
+     "at": "1 of 15 verses",
+     "score": "0.37"
+    },
+    {
+     "lemma": "φαραώ",
+     "forms": [
+      "Φαραὼ"
+     ],
+     "at": "1 of 15 verses",
+     "score": "0.2"
+    },
+    {
+     "lemma": "ἰακὼβ",
+     "forms": [
+      "Ἰακώβ",
+      "Ἰακὼβ"
+     ],
+     "at": "3 of 15 verses",
+     "score": "0.19"
+    },
+    {
+     "lemma": "ἰωσήφ",
+     "forms": [
+      "Ἰωσὴφ",
+      "Ἰωσήφ"
+     ],
+     "at": "3 of 15 verses",
+     "score": "0.18"
+    }
+   ]
+  },
+  {
+   "item": "o38",
+   "place": "Ephesus (settlement; openbible:a5feb15)",
+   "verses": "12",
+   "examples": [
+    "18.19: κατήντησαν δὲ εἰς Ἔφεσον , κ ἀκείνους κατέλιπεν αὐτοῦ , αὐτὸς δὲ εἰσελθὼν εἰς τὴν συναγωγὴν διελέξατο τοῖς Ἰουδαίοις . | And they arrived at Ephesus, and he left them there, but he himself entered the synagogue and reasoned with the Jews.",
+    "18.21: ἀλλὰ ἀποταξάμενος καὶ εἰπών Πάλιν ἀνακάμψω πρὸς ὑμᾶς τοῦ θεοῦ θέλοντος ἀνήχθη ἀπὸ τῆς Ἐφέσου , | but took leave of them, saying, \"I will return to you again, God willing,\" and he set sail from Ephesus,",
+    "18.24: Ἰουδαῖος δέ τις Ἀπολλὼς ὀνόματι , Ἀλεξανδρεὺς τῷ γένει , ἀνὴρ λόγιος , κατήντησεν εἰς Ἔφεσον , δυνατὸς ὢν ἐν ταῖς γραφαῖς . | Now a certain Jew named Apollos, an Alexandrian by birth, an eloquent man, arrived at Ephesus, being powerful in the scriptures."
+   ],
+   "names": [
+    {
+     "lemma": "ἔφεσος",
+     "forms": [
+      "Ἔφεσος",
+      "Ἔφεσον",
+      "Ἐφέσου"
+     ],
+     "at": "8 of 12 verses",
+     "score": "0.83"
+    },
+    {
+     "lemma": "ἐφέσιος",
+     "forms": [
+      "Ἐφέσιος",
+      "Ἐφεσίων",
+      "Ἐφέσιοι"
+     ],
+     "at": "2 of 12 verses",
+     "score": "0.45"
+    },
+    {
+     "lemma": "ἰησοῦς",
+     "forms": [
+      "Ἰησοῦς"
+     ],
+     "at": "1 of 12 verses",
+     "score": "0.38"
+    },
+    {
+     "lemma": "ἀσία",
+     "forms": [
+      "Ἀσία",
+      "Ἀσίαν",
+      "Ἀσίας",
+      "Ἀσίᾳ"
+     ],
+     "at": "2 of 12 verses",
+     "score": "0.31"
+    },
+    {
+     "lemma": "παῦλος",
+     "forms": [
+      "Παῦλος"
+     ],
+     "at": "4 of 12 verses",
+     "score": "0.27"
+    }
+   ]
+  },
+  {
+   "item": "o39",
+   "place": "Ethiopia (region; openbible:ab45bd3)",
+   "verses": "1",
+   "examples": [
+    "8.27: καὶ ἀναστὰς ἐπορεύθη , καὶ ἰδοὺ ἀνὴρ Αἰθίοψ εὐνοῦχος δυνάστης Κανδάκης βασιλίσσης Αἰθιόπων , ὃς ἦν ἐπὶ πάσης τῆς γάζης αὐτῆς , [ ὃς ] ἐληλύθει προσκυνήσων εἰς Ἰερουσαλήμ , | And he got up and went, and behold, an Ethiopian man, a eunuch, a court official of Candace, queen of the Ethiopians, who was over all her treasure, who had come to Jerusalem to worship,"
+   ],
+   "names": [
+    {
+     "lemma": "αἰθίοψ",
+     "forms": [
+      "Αἰθίοψ",
+      "Αἰθιόπων"
+     ],
+     "at": "1 of 1 verses",
+     "score": "0.75"
+    },
+    {
+     "lemma": "ἰερουσαλὴμ",
+     "forms": [
+      "Ἰερουσαλήμ",
+      "Ἰερουσαλὴμ"
+     ],
+     "at": "1 of 1 verses",
+     "score": "0.58"
+    },
+    {
+     "lemma": "κανδάκη",
+     "forms": [
+      "Κανδάκη",
+      "Κανδάκης"
+     ],
+     "at": "1 of 1 verses",
+     "score": "0.58"
+    }
+   ]
+  },
+  {
+   "item": "o40",
+   "place": "Fair Havens (settlement; openbible:aae626a)",
+   "verses": "2",
+   "examples": [
+    "27.8: μόλις τε παραλεγόμενοι αὐτὴν ἤλθομεν εἰς τόπον τινὰ καλούμενον Καλοὺς Λιμένας , ᾧ ἐγγὺς ἦν πόλις Λασέα . | and with difficulty coasting along it we came to a certain place called Fair Havens, near which was a city, Lasea.",
+    "27.12: ἀνευθέτου δὲ τοῦ λιμένος ὑπάρχοντος πρὸς παραχειμασίαν οἱ πλείονες ἔθεντο βουλὴν ἀναχθῆναι ἐκεῖθεν , εἴ πως δύναιντο καταντήσαντες εἰς Φοίνικα παραχειμάσαι , λιμένα τῆς Κρήτης βλέποντα κατὰ λίβα καὶ κατὰ χῶρον . | And since the harbor was unsuitable for wintering, the majority decided to put out to sea from there, if somehow they could reach Phoenix and winter there, a harbor of Crete facing both southwest and northwest."
+   ],
+   "names": [
+    {
+     "lemma": "λιμήν",
+     "forms": [
+      "Λιμήν",
+      "Λιμένας"
+     ],
+     "at": "1 of 2 verses",
+     "score": "0.33"
+    },
+    {
+     "lemma": "κρήτη",
+     "forms": [
+      "Κρήτη",
+      "Κρήτην",
+      "Κρήτης"
+     ],
+     "at": "1 of 2 verses",
+     "score": "0.32"
+    },
+    {
+     "lemma": "καλός",
+     "forms": [
+      "Καλός",
+      "Καλοὺς",
+      "Καλῶς"
+     ],
+     "at": "1 of 2 verses",
+     "score": "0.25"
+    },
+    {
+     "lemma": "λασέα",
+     "forms": [
+      "Λασέα"
+     ],
+     "at": "1 of 2 verses",
+     "score": "0.25"
+    },
+    {
+     "lemma": "φοῖνιξ",
+     "forms": [
+      "Φοῖνιξ",
+      "Φοίνικα"
+     ],
+     "at": "1 of 2 verses",
+     "score": "0.25"
+    }
+   ]
+  },
+  {
+   "item": "o41",
+   "place": "Forum of Appius (settlement; openbible:a121d5e)",
+   "verses": "1",
+   "examples": [
+    "28.15: κ ἀκεῖθεν οἱ ἀδελφοὶ ἀκούσαντες τὰ περὶ ἡμῶν ἦλθαν εἰς ἀπάντησιν ἡμῖν ἄχρι Ἀππίου Φόρου καὶ Τριῶν Ταβερνῶν , οὓς ἰδὼν ὁ Παῦλος εὐχαριστήσας τῷ θεῷ ἔλαβε θάρσος . | And from there, when the brothers heard the things concerning us, they came as far as the Forum of Appius and the Three Taverns to meet us; and when Paul saw them, he gave thanks to God and took courage."
+   ],
+   "names": [
+    {
+     "lemma": "φόρος",
+     "forms": [
+      "Φόρος",
+      "Φόρου"
+     ],
+     "at": "1 of 1 verses",
+     "score": "0.77"
+    },
+    {
+     "lemma": "ἄππιος",
+     "forms": [
+      "Ἄππιος",
+      "Ἀππίου"
+     ],
+     "at": "1 of 1 verses",
+     "score": "0.77"
+    },
+    {
+     "lemma": "παῦλος",
+     "forms": [
+      "Παῦλος"
+     ],
+     "at": "1 of 1 verses",
+     "score": "0.56"
+    },
+    {
+     "lemma": "ταβερνός",
+     "forms": [
+      "Ταβερνός",
+      "Ταβερνῶν"
+     ],
+     "at": "1 of 1 verses",
+     "score": "0.56"
+    },
+    {
+     "lemma": "τρεῖς",
+     "forms": [
+      "Τρεῖς",
+      "Τριῶν"
+     ],
+     "at": "1 of 1 verses",
+     "score": "0.5"
+    }
+   ]
+  },
+  {
+   "item": "o42",
+   "place": "Galatia (region; openbible:a0f440a)",
+   "verses": "2",
+   "examples": [
+    "16.6: Διῆλθον δὲ τὴν Φρυγίαν καὶ Γαλατικὴν χώραν , κωλυθέντες ὑπὸ τοῦ ἁγίου πνεύματος λαλῆσαι τὸν λόγον ἐν τῇ Ἀσίᾳ , | And they went through Phrygia and the Galatian region, having been forbidden by the Holy Spirit to speak the word in Asia,",
+    "18.23: διερχόμενος καθεξῆς τὴν Γαλατικὴν χώοαν καὶ Φρυγίαν , στηρίζων πάντας τοὺς μαθητάς . | passing through in order the region of Galatia and Phrygia, strengthening all the disciples."
+   ],
+   "names": [
+    {
+     "lemma": "γαλατικός",
+     "forms": [
+      "Γαλατικός",
+      "Γαλατικὴν"
+     ],
+     "at": "2 of 2 verses",
+     "score": "0.86"
+    },
+    {
+     "lemma": "φρυγία",
+     "forms": [
+      "Φρυγία",
+      "Φρυγίαν"
+     ],
+     "at": "2 of 2 verses",
+     "score": "0.59"
+    },
+    {
+     "lemma": "ἀσία",
+     "forms": [
+      "Ἀσία",
+      "Ἀσίαν",
+      "Ἀσίας",
+      "Ἀσίᾳ"
+     ],
+     "at": "1 of 2 verses",
+     "score": "0.36"
+    }
+   ]
+  },
+  {
+   "item": "o43",
+   "place": "Galilee (region; openbible:a9cf1e8)",
+   "verses": "6",
+   "examples": [
+    "1.11: οἳ καὶ εἶπαν Ἄνδρες Γαλιλαῖοι , τί ἑστήκατε βλέποντες εἰς τὸν οὐρανόν ; οὗτος ὁ Ἰησοῦς ὁ ἀναλημφθεὶς ἀφʼ ὑμῶν εἰς τὸν οὐρανὸν οὕτως ἐλεύσεται ὃν τρόπον ἐθεάσασθε αὐτὸν πορευόμενον εἰς τὸν οὐρανόν . | who also said, \"Men of Galilee, why do you stand looking into heaven? This Jesus, who was taken up from you into heaven, will come in the same way as you saw him going into heaven.\"",
+    "2.7: ἐξίσταντο δὲ καὶ ἐθαύμαζον λέγοντες Οὐχὶ ἰδοὺ πάντες οὗτοί εἰσιν οἱ λαλοῦντες Γαλιλαῖοι ; | And they were amazed and marveled, saying, \"Are not all these who are speaking Galileans?\"",
+    "5.37: μετὰ τοῦτον ἀνέστη Ἰούδας ὁ Γαλιλαῖος ἐν ταῖς ἡμέραις τῆς ἀπογραφῆς καὶ ἀπέστησε λαὸν ὀπίσω αὐτοῦ · κ ἀκεῖνος ἀπώλετο , καὶ πάντες ὅσοι ἐπείθοντο αὐτῷ διεσκορπίσθησαν . | After him rose Judas the Galilean, in the days of the census, and drew away [the] people after him; and he also perished, and all who were obeying him were scattered."
+   ],
+   "names": [
+    {
+     "lemma": "γαλιλαία",
+     "forms": [
+      "Γαλιλαία",
+      "Γαλιλαίας"
+     ],
+     "at": "3 of 6 verses",
+     "score": "0.69"
+    },
+    {
+     "lemma": "γαλιλαῖος",
+     "forms": [
+      "Γαλιλαῖος",
+      "Γαλιλαῖοι"
+     ],
+     "at": "3 of 6 verses",
+     "score": "0.6"
+    },
+    {
+     "lemma": "ἰουδαία",
+     "forms": [
+      "Ἰουδαία",
+      "Ἰουδαίᾳ",
+      "Ἰουδαίαν",
+      "Ἰουδαίας"
+     ],
+     "at": "2 of 6 verses",
+     "score": "0.31"
+    },
+    {
+     "lemma": "ἰερουσαλὴμ",
+     "forms": [
+      "Ἰερουσαλήμ",
+      "Ἰερουσαλὴμ"
+     ],
+     "at": "1 of 6 verses",
+     "score": "0.24"
+    },
+    {
+     "lemma": "ἀνήρ",
+     "forms": [
+      "Ἀνήρ",
+      "Ἄνδρες"
+     ],
+     "at": "1 of 6 verses",
+     "score": "0.18"
+    }
+   ]
+  },
+  {
+   "item": "o44",
+   "place": "Gaza (settlement; openbible:aa8edd2)",
+   "verses": "1",
+   "examples": [
+    "8.26: Ἄγγελος δὲ Κυρίου ἐλάλησεν πρὸς Φίλιππον λέγων Ἀνάστηθι καὶ πορεύου κατὰ μεσημβρίαν ἐπὶ τὴν ὁδὸν τὴν καταβαίνουσαν ἀπὸ Ἰερουσαλὴμ εἰς Γάζαν · αὕτη ἐστὶν ἔρημος . | And an angel of the Lord spoke to Philip, saying, \"Arise and go south on the road that goes down from Jerusalem to Gaza.\" This is desert."
+   ],
+   "names": [
+    {
+     "lemma": "γάζα",
+     "forms": [
+      "Γάζα",
+      "Γάζαν"
+     ],
+     "at": "1 of 1 verses",
+     "score": "1"
+    },
+    {
+     "lemma": "ἀνίστημι",
+     "forms": [
+      "Ἀναστὰς",
+      "Ἀνάστα",
+      "Ἀνάστηθι"
+     ],
+     "at": "1 of 1 verses",
+     "score": "0.58"
+    },
+    {
+     "lemma": "κύριος",
+     "forms": [
+      "Κύριοι",
+      "Κύριος"
+     ],
+     "at": "1 of 1 verses",
+     "score": "0.5"
+    },
+    {
+     "lemma": "ἰερουσαλὴμ",
+     "forms": [
+      "Ἰερουσαλήμ",
+      "Ἰερουσαλὴμ"
+     ],
+     "at": "1 of 1 verses",
+     "score": "0.5"
+    },
+    {
+     "lemma": "φίλιππος",
+     "forms": [
+      "Φίλιππος"
+     ],
+     "at": "1 of 1 verses",
+     "score": "0.5"
+    }
+   ]
+  },
+  {
+   "item": "o45",
+   "place": "Greece (region; openbible:a4492a0)",
+   "verses": "2",
+   "examples": [
+    "16.9: καὶ ὅραμα διὰ νυκτὸς τῷ Παύλῳ ὤφθη , ἀνὴρ Μακεδών τις ἦν ἑστὼς καὶ παρακαλῶν αὐτὸν καὶ λέγων Διαβὰς εἰς Μακεδονίαν βοήθησον ἡμῖν . | And a vision appeared to Paul in the night: a certain Macedonian man was standing and appealing to him and saying, \"Cross over into Macedonia and help us.\"",
+    "20.2: διελθὼν δὲ τὰ μέρη ἐκεῖνα καὶ παρακαλέσας αὐτοὺς λόγῳ πολλῷ ἢλθεν εἰς τὴν Ἑλλάδα , | And after passing through those regions and encouraging them with much speech, he came into Greece,"
+   ],
+   "names": [
+    {
+     "lemma": "μακεδών",
+     "forms": [
+      "Μακεδών",
+      "Μακεδόνας",
+      "Μακεδόνος"
+     ],
+     "at": "1 of 2 verses",
+     "score": "0.35"
+    },
+    {
+     "lemma": "διαβαίνω",
+     "forms": [
+      "Διαβὰς"
+     ],
+     "at": "1 of 2 verses",
+     "score": "0.34"
+    },
+    {
+     "lemma": "μακεδονία",
+     "forms": [
+      "Μακεδονία",
+      "Μακεδονίαν",
+      "Μακεδονίας"
+     ],
+     "at": "1 of 2 verses",
+     "score": "0.33"
+    },
+    {
+     "lemma": "παῦλος",
+     "forms": [
+      "Παῦλος"
+     ],
+     "at": "1 of 2 verses",
+     "score": "0.25"
+    },
+    {
+     "lemma": "ἑλλάς",
+     "forms": [
+      "Ἑλλάς",
+      "Ἑλλάδα"
+     ],
+     "at": "1 of 2 verses",
+     "score": "0.25"
+    }
+   ]
+  },
+  {
+   "item": "o46",
+   "place": "Haran (settlement; openbible:a6d9af3)",
+   "verses": "2",
+   "examples": [
+    "7.2: ὁ δὲ ἔφη Ἄνδρες ἀδελφοὶ καὶ πατέρες , ἀκούσατε . Ὁ θεὸς τῆς δόξης ὤφθη τῷ πατρὶ ἡμῶν Ἀβραὰμ ὄντι ἐν τῇ Μεσοποταμίᾳ πρὶν ἢ κατοικῆσαι αὐτὸν ἐν Χαρράν , | And he said, \"Men, brothers, and fathers, listen. The God of glory appeared to our father Abraham while he was in Mesopotamia, before he dwelt in Haran,",
+    "7.4: τότε ἐξελθὼν ἐκ γῆς Χαλδαίων κατῴκησεν ἐν Χαρράν . κ ἀκεῖθεν μετὰ τὸ ἀποθανεῖν τὸν πατέρα αὐτοῦ μετῴκισεν αὐτὸν εἰς τὴν γῆν ταύτην εἰς ἣν ὑμεῖς νῦν κατοικεῖτε , | Then he departed from the land of the Chaldeans and settled in Haran, and from there, after his father died, [God] removed him into this land in which you now dwell,"
+   ],
+   "names": [
+    {
+     "lemma": "χαρράν",
+     "forms": [
+      "Χαρράν"
+     ],
+     "at": "2 of 2 verses",
+     "score": "1"
+    },
+    {
+     "lemma": "ἀνήρ",
+     "forms": [
+      "Ἀνήρ",
+      "Ἄνδρες"
+     ],
+     "at": "1 of 2 verses",
+     "score": "0.42"
+    },
+    {
+     "lemma": "ἀβραάμ",
+     "forms": [
+      "Ἰσαὰκ",
+      "Ἀβραὰμ"
+     ],
+     "at": "1 of 2 verses",
+     "score": "0.39"
+    },
+    {
+     "lemma": "χαλδαῖος",
+     "forms": [
+      "Χαλδαῖος",
+      "Χαλδαίων"
+     ],
+     "at": "1 of 2 verses",
+     "score": "0.34"
+    },
+    {
+     "lemma": "μεσοποταμία",
+     "forms": [
+      "Μεσοποταμία",
+      "Μεσοποταμίαν",
+      "Μεσοποταμίᾳ"
+     ],
+     "at": "1 of 2 verses",
+     "score": "0.25"
+    }
+   ]
+  },
+  {
+   "item": "o47",
+   "place": "Iconium (settlement; openbible:ae425aa)",
+   "verses": "5",
+   "examples": [
+    "13.51: οἱ δὲ ἐκτιναξάμενοι τὸν κονιορτὸν τῶν ποδῶν ἐπʼ αὐτοὺς ἦλθον εἰς Ἰκόνιον , | So they shook off the dust of their feet against them and went to Iconium,",
+    "14.1: Ἐγένετο δὲ ἐν Ἰκονίῳ κατὰ τὸ αὐτὸ εἰσελθεῖν αὐτοὺς εἰς τὴν συναγωγὴν τῶν Ἰουδαίων καὶ λαλῆσαι οὕτως ὥστε πιστεῦσαι Ἰουδαίων τε καὶ Ἑλλήνων πολὺ πλῆθος . | Now it happened in Iconium likewise that they entered into the synagogue of the Jews and spoke in such a way that a great multitude both of Jews and of Greeks believed.",
+    "14.19: Ἐπῆλθαν δὲ ἀπὸ Ἀντιοχείας καὶ Ἰκονίου Ἰουδαῖοι , καὶ πείσαντες τοὺς ὄχλους καὶ λιθάσαντες τὸν Παῦλον ἔσυρον ἔξω τῆς πόλεως , νομίζοντες αὐτὸν τεθνηκέναι . | But Jews came upon them from Antioch and Iconium, and having persuaded the crowds and stoned Paul, they dragged him outside the city, supposing him to be dead."
+   ],
+   "names": [
+    {
+     "lemma": "ἰκόνιον",
+     "forms": [
+      "Ἰκόνιον"
+     ],
+     "at": "2 of 5 verses",
+     "score": "0.7"
+    },
+    {
+     "lemma": "ἰκονίου",
+     "forms": [
+      "Ἰκονίου",
+      "Ἰκονίῳ"
+     ],
+     "at": "3 of 5 verses",
+     "score": "0.66"
+    },
+    {
+     "lemma": "ἰουδαῖος",
+     "forms": [
+      "Ἰουδαῖοι"
+     ],
+     "at": "2 of 5 verses",
+     "score": "0.28"
+    },
+    {
+     "lemma": "ἀντιόχεια",
+     "forms": [
+      "Ἀντιόχεια",
+      "Ἀντιοχείας",
+      "Ἀντιόχειαν"
+     ],
+     "at": "2 of 5 verses",
+     "score": "0.27"
+    },
+    {
+     "lemma": "λύστρον",
+     "forms": [
+      "Λύστρον",
+      "Λύστροις"
+     ],
+     "at": "1 of 5 verses",
+     "score": "0.18"
+    }
+   ]
+  },
+  {
+   "item": "o48",
+   "place": "Italy (region; openbible:a7184a7)",
+   "verses": "3",
+   "examples": [
+    "18.2: καὶ εὑρών τινα Ἰουδαῖον ὀνόματι Ἀκύλαν , Ποντικὸν τῷ γένει , προσφάτως ἐληλυθότα ἀπὸ τῆς Ἰταλίας καὶ Πρίσκιλλαν γυναῖκα αὐτοῦ διὰ τὸ διατεταχέναι Κλαύδιον χωρίζεσθαι πάντας τοὺς Ἰουδαίους ἀπὸ τῆς Ῥώμης , προσῆλθεν αὐτοῖς , | and finding a certain Jew named Aquila, a Pontian by race, who had recently come from Italy, and his wife Priscilla, because Claudius had ordered all the Jews to leave Rome, he went to them,",
+    "27.1: Ὡς δὲ ἐκρίθη τοῦ ἀποπλεῖν ἡμᾶς εἰς τὴν Ἰταλίαν , παρεδίδουν τόν τε Παῦλον καί τινας ἑτέρους δεσμώτας ἑκατοντάρχῃ ὀνόματι Ἰουλίῳ σπείρης Σεβαστῆς . | And when it was decided that we should sail away to Italy, they handed over Paul and certain other prisoners to a centurion named Julius, of the Augustan cohort.",
+    "27.6: Κ ἀκεῖ εὑρὼν ὁ ἑκατοντάρχης πλοῖον Ἀλεξανδρινὸν πλέον εἰς τὴν Ἰταλίαν ἐνεβίβασεν ἡμᾶς εἰς αὐτό . | And finding there a ship of Alexandria sailing to Italy, the centurion put us aboard it."
+   ],
+   "names": [
+    {
+     "lemma": "ἰταλία",
+     "forms": [
+      "Ἰταλία",
+      "Ἰταλίας",
+      "Ἰταλίαν"
+     ],
+     "at": "3 of 3 verses",
+     "score": "0.83"
+    },
+    {
+     "lemma": "ἀλεξανδρινός",
+     "forms": [
+      "Ἀλεξανδρινός",
+      "Ἀλεξανδρινὸν",
+      "Ἀλεξανδρινῷ"
+     ],
+     "at": "1 of 3 verses",
+     "score": "0.23"
+    },
+    {
+     "lemma": "ἰουδαῖος",
+     "forms": [
+      "Ἰουδαῖοι"
+     ],
+     "at": "1 of 3 verses",
+     "score": "0.17"
+    },
+    {
+     "lemma": "κλαύδιος",
+     "forms": [
+      "Κλαύδιος",
+      "Κλαυδίου",
+      "Κλαύδιον"
+     ],
+     "at": "1 of 3 verses",
+     "score": "0.17"
+    },
+    {
+     "lemma": "παῦλος",
+     "forms": [
+      "Παῦλος"
+     ],
+     "at": "1 of 3 verses",
+     "score": "0.17"
+    }
+   ]
+  },
+  {
+   "item": "o49",
+   "place": "Jerusalem (settlement; openbible:a15257a)",
+   "verses": "70",
+   "examples": [
+    "1.4: καὶ συναλιζόμενος παρήγγειλεν αὐτοῖς ἀπὸ Ἰεροσολύμων μὴ χωρίζεσθαι , ἀλλὰ περιμένειν τὴν ἐπαγγελίαν τοῦ πατρὸς ἣν ἠκούσατέ μου · | and while eating with them, he commanded them not to depart from Jerusalem, but to wait for the promise of the Father, which you heard from me;",
+    "1.8: ἀλλὰ λήμψεσθε δύναμιν ἐπελθόντος τοῦ ἁγίου πνεύματος ἐφʼ ὑμᾶς , καὶ ἔσεσθέ μου μάρτυρες ἔν τε Ἰερουσαλὴμ καὶ [ ἐν ] πάσῃ τῇ Ἰουδαίᾳ καὶ Σαμαρίᾳ καὶ ἕως ἐσχάτου τῆς γῆς . | but you will receive power when the Holy Spirit has come upon you, and you will be my witnesses both in Jerusalem and [in] all Judea and Samaria, and to the end of the earth.",
+    "1.12: Τότε ὑπέστρεψαν εἰς Ἰερουσαλὴμ ἀπὸ ὄρους τοῦ καλουμένου Ἐλαιῶνος , ὅ ἐστιν ἐγγὺς Ἰερουσαλὴμ σαββάτου ἔχον ὁδόν . | Then they returned to Jerusalem from the mount called Olivet, which is near Jerusalem, a Sabbath day's journey away."
+   ],
+   "names": [
+    {
+     "lemma": "ἰερουσαλὴμ",
+     "forms": [
+      "Ἰερουσαλήμ",
+      "Ἰερουσαλὴμ"
+     ],
+     "at": "34 of 70 verses",
+     "score": "0.74"
+    },
+    {
+     "lemma": "ἰούδας",
+     "forms": [
+      "Ἰούδας",
+      "Ἰούδα"
+     ],
+     "at": "2 of 70 verses",
+     "score": "0.44"
+    },
+    {
+     "lemma": "ἰουδαῖος",
+     "forms": [
+      "Ἰουδαῖοι"
+     ],
+     "at": "12 of 70 verses",
+     "score": "0.42"
+    },
+    {
+     "lemma": "ἰουδαία",
+     "forms": [
+      "Ἰουδαία",
+      "Ἰουδαίᾳ",
+      "Ἰουδαίαν",
+      "Ἰουδαίας"
+     ],
+     "at": "3 of 70 verses",
+     "score": "0.4"
+    },
+    {
+     "lemma": "ἰησοῦς",
+     "forms": [
+      "Ἰησοῦς"
+     ],
+     "at": "1 of 70 verses",
+     "score": "0.29"
+    }
+   ]
+  },
+  {
+   "item": "o50",
+   "place": "Joppa (settlement; openbible:ae023a9)",
+   "verses": "10",
+   "examples": [
+    "9.36: Ἐν Ἰόππῃ δέ τις ἦν μαθήτρια ὀνόματι Ταβειθά , ἣ διερμηνευομένη λέγεται Δορκάς · αὕτη ἦν πλήρης ἔργων ἀγαθῶν καὶ ἐλεημοσυνῶν ὧν ἐποίει . | Now in Joppa there was a certain disciple named Tabitha, which, translated, means Dorcas. She was full of good works and acts of charity that she used to do.",
+    "9.38: ἐγγὺς δὲ οὔσης Λύδδας τῇ Ἰόππῃ οἱ μαθηταὶ ἀκούσαντες ὅτι Πέτρος ἐστὶν ἐν αὐτῇ ἀπέστειλαν δύο ἄνδρας πρὸς αὐτὸν παρακαλοῦντες Μὴ ὀκνήσῃς διελθεῖν ἕως ἡμῶν · | Since Lydda was near Joppa, the disciples, having heard that Peter was there, sent two men to him, urging him, \"Do not delay to come through to us.\"",
+    "9.42: γνωστὸν δὲ ἐγένετο καθʼ ὅλης Ἰόππης , καὶ ἐπίστευσαν πολλοὶ ἐπὶ τὸν κύριον . | And it became known throughout all Joppa, and many believed on the Lord."
+   ],
+   "names": [
+    {
+     "lemma": "ἰόππη",
+     "forms": [
+      "Ἰόππη",
+      "Ἰόππῃ",
+      "Ἰόππης"
+     ],
+     "at": "10 of 10 verses",
+     "score": "0.83"
+    },
+    {
+     "lemma": "πέτρος",
+     "forms": [
+      "Πέτρος"
+     ],
+     "at": "4 of 10 verses",
+     "score": "0.2"
+    },
+    {
+     "lemma": "σίμων",
+     "forms": [
+      "Σίμων"
+     ],
+     "at": "4 of 10 verses",
+     "score": "0.2"
+    },
+    {
+     "lemma": "μή",
+     "forms": [
+      "Μὴ"
+     ],
+     "at": "1 of 10 verses",
+     "score": "0.05"
+    },
+    {
+     "lemma": "λύδδης",
+     "forms": [
+      "Λύδδης",
+      "Λύδδα",
+      "Λύδδας"
+     ],
+     "at": "1 of 10 verses",
+     "score": "0.05"
+    }
+   ]
+  },
+  {
+   "item": "o51",
+   "place": "Judea (region; openbible:a149f13)",
+   "verses": "14",
+   "examples": [
+    "1.8: ἀλλὰ λήμψεσθε δύναμιν ἐπελθόντος τοῦ ἁγίου πνεύματος ἐφʼ ὑμᾶς , καὶ ἔσεσθέ μου μάρτυρες ἔν τε Ἰερουσαλὴμ καὶ [ ἐν ] πάσῃ τῇ Ἰουδαίᾳ καὶ Σαμαρίᾳ καὶ ἕως ἐσχάτου τῆς γῆς . | but you will receive power when the Holy Spirit has come upon you, and you will be my witnesses both in Jerusalem and [in] all Judea and Samaria, and to the end of the earth.",
+    "2.9: Πάρθοι καὶ Μῆδοι καὶ Ἐλαμεῖται , καὶ οἱ κατοικοῦντες τὴν Μεσοποταμίαν , Ἰουδαίαν τε καὶ Καππαδοκίαν , Πόντον καὶ τὴν Ἀσίαν , | Parthians and Medes and Elamites, and those inhabiting Mesopotamia, Judea and Cappadocia, Pontus and Asia,",
+    "2.14: Σταθεὶς δὲ ὁ Πέτρος σὺν τοῖς ἕνδεκα ἐπῆρεν τὴν φωνὴν αὐτοῦ καὶ ἀπεφθέγξατο αὐτοῖς Ἄνδρες Ἰουδαῖοι καὶ οἱ κατοικοῦντες Ἰερουσαλὴμ πάντες , τοῦτο ὑμῖν γνωστὸν ἔστω καὶ ἐνωτίσασθε τὰ ῥήματά μου . | But Peter, standing up with the eleven, raised his voice and declared to them, \"Men of Judea, and all you who dwell in Jerusalem, let this be known to you, and listen to my words.\""
+   ],
+   "names": [
+    {
+     "lemma": "ἰουδαία",
+     "forms": [
+      "Ἰουδαία",
+      "Ἰουδαίᾳ",
+      "Ἰουδαίαν",
+      "Ἰουδαίας"
+     ],
+     "at": "12 of 14 verses",
+     "score": "0.93"
+    },
+    {
+     "lemma": "ἰουδαῖος",
+     "forms": [
+      "Ἰουδαῖοι"
+     ],
+     "at": "2 of 14 verses",
+     "score": "0.44"
+    },
+    {
+     "lemma": "γαλιλαία",
+     "forms": [
+      "Γαλιλαία",
+      "Γαλιλαίας"
+     ],
+     "at": "2 of 14 verses",
+     "score": "0.4"
+    },
+    {
+     "lemma": "ἐάν",
+     "forms": [
+      "Ἐάν",
+      "Ἐὰν"
+     ],
+     "at": "1 of 14 verses",
+     "score": "0.32"
+    },
+    {
+     "lemma": "ἰερουσαλὴμ",
+     "forms": [
+      "Ἰερουσαλήμ",
+      "Ἰερουσαλὴμ"
+     ],
+     "at": "3 of 14 verses",
+     "score": "0.27"
+    }
+   ]
+  },
+  {
+   "item": "o52",
+   "place": "Lasea (settlement; openbible:a56788c)",
+   "verses": "1",
+   "examples": [
+    "27.8: μόλις τε παραλεγόμενοι αὐτὴν ἤλθομεν εἰς τόπον τινὰ καλούμενον Καλοὺς Λιμένας , ᾧ ἐγγὺς ἦν πόλις Λασέα . | and with difficulty coasting along it we came to a certain place called Fair Havens, near which was a city, Lasea."
+   ],
+   "names": [
+    {
+     "lemma": "λασέα",
+     "forms": [
+      "Λασέα"
+     ],
+     "at": "1 of 1 verses",
+     "score": "1"
+    },
+    {
+     "lemma": "καλός",
+     "forms": [
+      "Καλός",
+      "Καλοὺς",
+      "Καλῶς"
+     ],
+     "at": "1 of 1 verses",
+     "score": "0.5"
+    },
+    {
+     "lemma": "λιμήν",
+     "forms": [
+      "Λιμήν",
+      "Λιμένας"
+     ],
+     "at": "1 of 1 verses",
+     "score": "0.5"
+    }
+   ]
+  },
+  {
+   "item": "o53",
+   "place": "Libya (region; openbible:ac12af9)",
+   "verses": "1",
+   "examples": [
+    "2.10: Φρυγίαν τε καὶ Παμφυλίαν , Αἴγυπτον καὶ τὰ μέρη τῆς Λιβύης τῆς κατὰ Κυρήνην , καὶ οἱ ἐπιδημοῦντες Ῥωμαῖοι , | Phrygia and Pamphylia, Egypt and the parts of Libya around Cyrene, and the Romans sojourning here,"
+   ],
+   "names": [
+    {
+     "lemma": "λιβύη",
+     "forms": [
+      "Λιβύη",
+      "Λιβύης"
+     ],
+     "at": "1 of 1 verses",
+     "score": "0.88"
+    },
+    {
+     "lemma": "κυρήνη",
+     "forms": [
+      "Κυρήνη",
+      "Κυρήνην"
+     ],
+     "at": "1 of 1 verses",
+     "score": "0.64"
+    },
+    {
+     "lemma": "παμφυλία",
+     "forms": [
+      "Παμφυλία",
+      "Παμφυλίαν",
+      "Παμφυλίας",
+      "Πισιδίαν"
+     ],
+     "at": "1 of 1 verses",
+     "score": "0.59"
+    },
+    {
+     "lemma": "φρυγία",
+     "forms": [
+      "Φρυγία",
+      "Φρυγίαν"
+     ],
+     "at": "1 of 1 verses",
+     "score": "0.5"
+    },
+    {
+     "lemma": "αἴγυπτος",
+     "forms": [
+      "Αἴγυπτος",
+      "Αἴγυπτον",
+      "Αἰγύπτου"
+     ],
+     "at": "1 of 1 verses",
+     "score": "0.5"
+    }
+   ]
+  },
+  {
+   "item": "o54",
+   "place": "Lod (settlement; openbible:a2c5cc7)",
+   "verses": "3",
+   "examples": [
+    "9.32: ΕΓΕΝΕΤΟ ΔΕ ΠΕΤΡΟΝ διερχόμενον διὰ πάντων κατελθεῖν καὶ πρὸς τοὺς ἁγίους τοὺς κατοικοῦντας Λύδδα , | Now it happened that Peter, passing through all the region, came down also to the saints who were living at Lydda,",
+    "9.35: καὶ εἶδαν αὐτὸν πάντες οἱ κατοικοῦντες Λύδδα καὶ τὸν Σαρῶνα , οἵτινες ἐπέστρεψαν ἐπὶ τὸν κύριον . | And all who lived in Lydda and Sharon saw him, and they turned to the Lord.",
+    "9.38: ἐγγὺς δὲ οὔσης Λύδδας τῇ Ἰόππῃ οἱ μαθηταὶ ἀκούσαντες ὅτι Πέτρος ἐστὶν ἐν αὐτῇ ἀπέστειλαν δύο ἄνδρας πρὸς αὐτὸν παρακαλοῦντες Μὴ ὀκνήσῃς διελθεῖν ἕως ἡμῶν · | Since Lydda was near Joppa, the disciples, having heard that Peter was there, sent two men to him, urging him, \"Do not delay to come through to us.\""
+   ],
+   "names": [
+    {
+     "lemma": "λύδδης",
+     "forms": [
+      "Λύδδης",
+      "Λύδδα",
+      "Λύδδας"
+     ],
+     "at": "3 of 3 verses",
+     "score": "0.79"
+    },
+    {
+     "lemma": "πέτρος",
+     "forms": [
+      "Πέτρος"
+     ],
+     "at": "2 of 3 verses",
+     "score": "0.33"
+    },
+    {
+     "lemma": "δέ",
+     "forms": [
+      "ΔΕ"
+     ],
+     "at": "1 of 3 verses",
+     "score": "0.17"
+    },
+    {
+     "lemma": "μή",
+     "forms": [
+      "Μὴ"
+     ],
+     "at": "1 of 3 verses",
+     "score": "0.17"
+    },
+    {
+     "lemma": "σαρών",
+     "forms": [
+      "Σαρών",
+      "Σαρῶνα"
+     ],
+     "at": "1 of 3 verses",
+     "score": "0.17"
+    }
+   ]
+  },
+  {
+   "item": "o55",
+   "place": "Lycaonia (region; openbible:a3668b6)",
+   "verses": "2",
+   "examples": [
+    "14.6: συνιδόντες κατέφυγον εἰς τὰς πόλεις τῆς Λυκαονίας Λύστραν καὶ Δέρβην καὶ τὴν περίχωρον , | becoming aware of it, they fled for refuge to the cities of Lycaonia, Lystra and Derbe, and the surrounding region,",
+    "14.11: οἵ τε ὄχλοι ἰδόντες ὃ ἐποίησεν Παῦλος ἐπῆραν τὴν φωνὴν αὐτῶν Λυκαονιστὶ λέγοντες Οἱ θεοὶ ὁμοιωθέντες ἀνθρώποις κατέβησαν πρὸς ἡμᾶς , | And the crowds, when they saw what Paul had done, lifted up their voice, saying in the Lycaonian language, \"The gods have become like men and come down to us,\""
+   ],
+   "names": [
+    {
+     "lemma": "λυκαονία",
+     "forms": [
+      "Λυκαονία",
+      "Λυκαονίας"
+     ],
+     "at": "1 of 2 verses",
+     "score": "0.75"
+    },
+    {
+     "lemma": "λυκαονιστί",
+     "forms": [
+      "Λυκαονιστί",
+      "Λυκαονιστὶ"
+     ],
+     "at": "1 of 2 verses",
+     "score": "0.63"
+    },
+    {
+     "lemma": "λύστρα",
+     "forms": [
+      "Λύστρα",
+      "Λύστραν"
+     ],
+     "at": "1 of 2 verses",
+     "score": "0.33"
+    },
+    {
+     "lemma": "ὁ",
+     "forms": [
+      "Οἱ",
+      "Ὁ",
+      "Τὸ"
+     ],
+     "at": "1 of 2 verses",
+     "score": "0.25"
+    },
+    {
+     "lemma": "παῦλος",
+     "forms": [
+      "Παῦλος"
+     ],
+     "at": "1 of 2 verses",
+     "score": "0.25"
+    }
+   ]
+  },
+  {
+   "item": "o56",
+   "place": "Lycia (region; openbible:a19fd03)",
+   "verses": "1",
+   "examples": [
+    "27.5: τό τε πέλαγος τὸ κατὰ τὴν Κιλικίαν καὶ Παμφυλίαν διαπλεύσαντες κατήλθαμεν εἰς Μύρρα τῆς Λυκίας . | and crossing the open sea off Cilicia and Pamphylia, we came down to Myra in Lycia."
+   ],
+   "names": [
+    {
+     "lemma": "λυκία",
+     "forms": [
+      "Λυκία",
+      "Λυκίας"
+     ],
+     "at": "1 of 1 verses",
+     "score": "1"
+    },
+    {
+     "lemma": "κιλικία",
+     "forms": [
+      "Κιλικία",
+      "Κιλικίας",
+      "Κιλικίαν"
+     ],
+     "at": "1 of 1 verses",
+     "score": "0.7"
+    },
+    {
+     "lemma": "παμφυλία",
+     "forms": [
+      "Παμφυλία",
+      "Παμφυλίαν",
+      "Παμφυλίας",
+      "Πισιδίαν"
+     ],
+     "at": "1 of 1 verses",
+     "score": "0.59"
+    },
+    {
+     "lemma": "μύρρα",
+     "forms": [
+      "Μύρρα"
+     ],
+     "at": "1 of 1 verses",
+     "score": "0.5"
+    }
+   ]
+  },
+  {
+   "item": "o57",
+   "place": "Lystra (settlement; openbible:af0719d)",
+   "verses": "5",
+   "examples": [
+    "14.6: συνιδόντες κατέφυγον εἰς τὰς πόλεις τῆς Λυκαονίας Λύστραν καὶ Δέρβην καὶ τὴν περίχωρον , | becoming aware of it, they fled for refuge to the cities of Lycaonia, Lystra and Derbe, and the surrounding region,",
+    "14.8: Καί τις ἀνὴρ ἀδύνατος ἐν Λύστροις τοῖς ποσὶν ἐκάθητο , χωλὸς ἐκ κοιλίας μητρὸς αὐτοῦ , ὃς οὐδέποτε περιεπάτησεν . | And a certain man, crippled in his feet, sat in Lystra, lame from his mother's womb, who had never walked.",
+    "14.21: εὐαγγελισάμενοί τε τὴν πόλιν ἐκείνην καὶ μαθητεύσαντες ἱκανοὺς ὑπέστρεψαν εἰς τὴν Λύστραν καὶ εἰς Ἰκόνιον καὶ [ εἰς ] Ἀντιόχειαν , | And after preaching the gospel in that city and making a considerable number of disciples, they returned to Lystra and Iconium and [to] Antioch,"
+   ],
+   "names": [
+    {
+     "lemma": "λύστρα",
+     "forms": [
+      "Λύστρα",
+      "Λύστραν"
+     ],
+     "at": "3 of 5 verses",
+     "score": "0.8"
+    },
+    {
+     "lemma": "λύστρον",
+     "forms": [
+      "Λύστρον",
+      "Λύστροις"
+     ],
+     "at": "2 of 5 verses",
+     "score": "0.56"
+    },
+    {
+     "lemma": "δέρβη",
+     "forms": [
+      "Δέρβη",
+      "Δέρβην"
+     ],
+     "at": "2 of 5 verses",
+     "score": "0.2"
+    },
+    {
+     "lemma": "λυκαονία",
+     "forms": [
+      "Λυκαονία",
+      "Λυκαονίας"
+     ],
+     "at": "1 of 5 verses",
+     "score": "0.18"
+    },
+    {
+     "lemma": "ἰουδαία",
+     "forms": [
+      "Ἰουδαία",
+      "Ἰουδαίᾳ",
+      "Ἰουδαίαν",
+      "Ἰουδαίας"
+     ],
+     "at": "1 of 5 verses",
+     "score": "0.1"
+    }
+   ]
+  },
+  {
+   "item": "o58",
+   "place": "Macedonia (region; openbible:a69e1b8)",
+   "verses": "10",
+   "examples": [
+    "16.9: καὶ ὅραμα διὰ νυκτὸς τῷ Παύλῳ ὤφθη , ἀνὴρ Μακεδών τις ἦν ἑστὼς καὶ παρακαλῶν αὐτὸν καὶ λέγων Διαβὰς εἰς Μακεδονίαν βοήθησον ἡμῖν . | And a vision appeared to Paul in the night: a certain Macedonian man was standing and appealing to him and saying, \"Cross over into Macedonia and help us.\"",
+    "16.10: ὡς δὲ τὸ ὅραμα εἶδεν , εὐθέως ἐζητήσαμεν ἐξελθεῖν εἰς Μακεδονίαν , συνβιβάζοντες ὅτι προσκέκληται ἡμᾶς ὁ θεὸς εὐαγγελίσασθαι αὐτούς . | And when he had seen the vision, we immediately sought to go out into Macedonia, concluding that God had called us to preach the gospel to them.",
+    "16.12: κ ἀκεῖθεν εἰς Φιλίππους , ἥτις ἐστὶν πρώτη τῆς μερίδος Μακεδονίας πόλις , κολωνία . Ἦμεν δὲ ἐν ταύτῃ τῇ πόλει διατρίβοντες ἡμέρας τινάς . | and from there to Philippi, which is a leading city of that district of Macedonia, a colony. We were spending some days in that city."
+   ],
+   "names": [
+    {
+     "lemma": "μακεδονία",
+     "forms": [
+      "Μακεδονία",
+      "Μακεδονίαν",
+      "Μακεδονίας"
+     ],
+     "at": "8 of 10 verses",
+     "score": "0.9"
+    },
+    {
+     "lemma": "μακεδών",
+     "forms": [
+      "Μακεδών",
+      "Μακεδόνας",
+      "Μακεδόνος"
+     ],
+     "at": "2 of 10 verses",
+     "score": "0.53"
+    },
+    {
+     "lemma": "παῦλος",
+     "forms": [
+      "Παῦλος"
+     ],
+     "at": "5 of 10 verses",
+     "score": "0.25"
+    },
+    {
+     "lemma": "ἀσία",
+     "forms": [
+      "Ἀσία",
+      "Ἀσίαν",
+      "Ἀσίας",
+      "Ἀσίᾳ"
+     ],
+     "at": "1 of 10 verses",
+     "score": "0.14"
+    },
+    {
+     "lemma": "συρία",
+     "forms": [
+      "Συρία",
+      "Συρίαν"
+     ],
+     "at": "1 of 10 verses",
+     "score": "0.13"
+    }
+   ]
+  },
+  {
+   "item": "o59",
+   "place": "Malta (island; openbible:a57835d)",
+   "verses": "1",
+   "examples": [
+    "28.1: Καὶ διασωθέντες τότε ἐπέγνωμεν ὅτι Μελιτήνη ἡ νῆσος καλεῖται . | And when we had been brought safely through, then we learned that the island was called Malta."
+   ],
+   "names": [
+    {
+     "lemma": "μελιτήνη",
+     "forms": [
+      "Μελιτήνη"
+     ],
+     "at": "1 of 1 verses",
+     "score": "0.83"
+    }
+   ]
+  },
+  {
+   "item": "o60",
+   "place": "Mesopotamia (region; openbible:a43f60f)",
+   "verses": "2",
+   "examples": [
+    "2.9: Πάρθοι καὶ Μῆδοι καὶ Ἐλαμεῖται , καὶ οἱ κατοικοῦντες τὴν Μεσοποταμίαν , Ἰουδαίαν τε καὶ Καππαδοκίαν , Πόντον καὶ τὴν Ἀσίαν , | Parthians and Medes and Elamites, and those inhabiting Mesopotamia, Judea and Cappadocia, Pontus and Asia,",
+    "7.2: ὁ δὲ ἔφη Ἄνδρες ἀδελφοὶ καὶ πατέρες , ἀκούσατε . Ὁ θεὸς τῆς δόξης ὤφθη τῷ πατρὶ ἡμῶν Ἀβραὰμ ὄντι ἐν τῇ Μεσοποταμίᾳ πρὶν ἢ κατοικῆσαι αὐτὸν ἐν Χαρράν , | And he said, \"Men, brothers, and fathers, listen. The God of glory appeared to our father Abraham while he was in Mesopotamia, before he dwelt in Haran,"
+   ],
+   "names": [
+    {
+     "lemma": "μεσοποταμία",
+     "forms": [
+      "Μεσοποταμία",
+      "Μεσοποταμίαν",
+      "Μεσοποταμίᾳ"
+     ],
+     "at": "2 of 2 verses",
+     "score": "1"
+    },
+    {
+     "lemma": "ἀβραάμ",
+     "forms": [
+      "Ἰσαὰκ",
+      "Ἀβραὰμ"
+     ],
+     "at": "1 of 2 verses",
+     "score": "0.54"
+    },
+    {
+     "lemma": "χαρράν",
+     "forms": [
+      "Χαρράν"
+     ],
+     "at": "1 of 2 verses",
+     "score": "0.54"
+    },
+    {
+     "lemma": "ἐλαμέω",
+     "forms": [
+      "Ἐλαμεῖται"
+     ],
+     "at": "1 of 2 verses",
+     "score": "0.38"
+    },
+    {
+     "lemma": "πόντος",
+     "forms": [
+      "Πόντος",
+      "Πόντον"
+     ],
+     "at": "1 of 2 verses",
+     "score": "0.36"
+    }
+   ]
+  },
+  {
+   "item": "o61",
+   "place": "Midian (region; openbible:acc6d8e)",
+   "verses": "1",
+   "examples": [
+    "7.29: ἔφυγεν δὲ Μωυσῆς ἐν τῷ λόγῳ τούτῳ , καὶ ἐγένετο πάροικος ἐν γῇ Μαδιάμ , οὗ ἐγέννησεν υἱοὺς δύο . | And Moses fled at this word, and became a sojourner in the land of Midian, where he fathered two sons."
+   ],
+   "names": [
+    {
+     "lemma": "μαδιάμ",
+     "forms": [
+      "Μαδιάμ"
+     ],
+     "at": "1 of 1 verses",
+     "score": "0.9"
+    },
+    {
+     "lemma": "μωυσῆς",
+     "forms": [
+      "Μωυσῆς"
+     ],
+     "at": "1 of 1 verses",
+     "score": "0.58"
+    }
+   ]
+  },
+  {
+   "item": "o62",
+   "place": "Miletus (settlement; openbible:a55027d)",
+   "verses": "2",
+   "examples": [
+    "20.15: κ ἀκεῖθεν ἀποπλεύσαντες τῇ ἐπιούσῃ κατηντήσαμεν ἄντικρυς Χίου , τῇ δὲ ἑτέρᾳ παρεβάλομεν εἰς Σάμον , τῇ δὲ ἐχομένῃ ἤλθομεν εἰς Μίλητον · | and sailing from there on the next day we arrived opposite Chios, and on the following day we touched at Samos, and on the day after that we came to Miletus;",
+    "20.17: Ἀπὸ δὲ τῆς Μιλήτου πέμψας εἰς Ἔφεσον μετεκαλέσατο τοὺς πρεσβυτέρους τῆς ἐκκλησίας . | And from Miletus he sent to Ephesus and called for the elders of the church."
+   ],
+   "names": [
+    {
+     "lemma": "μίλητος",
+     "forms": [
+      "Μίλητος",
+      "Μίλητον",
+      "Μιλήτου"
+     ],
+     "at": "2 of 2 verses",
+     "score": "1"
+    },
+    {
+     "lemma": "χίος",
+     "forms": [
+      "Χίος",
+      "Χίου"
+     ],
+     "at": "1 of 2 verses",
+     "score": "0.36"
+    },
+    {
+     "lemma": "σάμος",
+     "forms": [
+      "Σάμος",
+      "Σάμον"
+     ],
+     "at": "1 of 2 verses",
+     "score": "0.35"
+    },
+    {
+     "lemma": "ἔφεσος",
+     "forms": [
+      "Ἔφεσος",
+      "Ἔφεσον",
+      "Ἐφέσου"
+     ],
+     "at": "1 of 2 verses",
+     "score": "0.34"
+    }
+   ]
+  },
+  {
+   "item": "o63",
+   "place": "Mitylene (settlement; openbible:a33910d)",
+   "verses": "1",
+   "examples": [
+    "20.14: ὡς δὲ συνέβαλλεν ἡμῖν εἰς τὴν Ἄσσον , ἀναλαβόντες αὐτὸν ἤλθομεν εἰς Μιτυλήνην , | And when he met with us at Assos, we took him aboard and came to Mitylene,"
+   ],
+   "names": [
+    {
+     "lemma": "μιτυλήνη",
+     "forms": [
+      "Μιτυλήνη",
+      "Μιτυλήνην"
+     ],
+     "at": "1 of 1 verses",
+     "score": "1"
+    },
+    {
+     "lemma": "ἄσσον",
+     "forms": [
+      "Ἄσσον"
+     ],
+     "at": "1 of 1 verses",
+     "score": "0.5"
+    }
+   ]
+  },
+  {
+   "item": "o64",
+   "place": "Mount of Olives (hill; openbible:ac2c4c5)",
+   "verses": "1",
+   "examples": [
+    "1.12: Τότε ὑπέστρεψαν εἰς Ἰερουσαλὴμ ἀπὸ ὄρους τοῦ καλουμένου Ἐλαιῶνος , ὅ ἐστιν ἐγγὺς Ἰερουσαλὴμ σαββάτου ἔχον ὁδόν . | Then they returned to Jerusalem from the mount called Olivet, which is near Jerusalem, a Sabbath day's journey away."
+   ],
+   "names": [
+    {
+     "lemma": "ἰερουσαλὴμ",
+     "forms": [
+      "Ἰερουσαλήμ",
+      "Ἰερουσαλὴμ"
+     ],
+     "at": "1 of 1 verses",
+     "score": "0.55"
+    },
+    {
+     "lemma": "ἐλαία",
+     "forms": [
+      "Ἐλαία",
+      "Ἐλαιῶνος"
+     ],
+     "at": "1 of 1 verses",
+     "score": "0.54"
+    }
+   ]
+  },
+  {
+   "item": "o65",
+   "place": "Mount Sinai (mountain; openbible:abfba2a)",
+   "verses": "2",
+   "examples": [
+    "7.30: Καὶ πληρωθέντων ἐτῶν τεσσεράκοντα ὤφθη αὐτῷ ἐν τῇ ἐρήμῳ τοῦ ὄρους Σινὰ ἄγγελος ἐν φλογὶ πυρὸς βάτου · | And when forty years had been fulfilled, an angel appeared to him in the wilderness of Mount Sinai, in the flame of a burning bush.",
+    "7.38: ὡς ἐμέ . οὗτός ἐστιν ὁ γενόμενος ἐν τῇ ἐκκλησίᾳ ἐν τῇ ἐρήμῳ μετὰ τοῦ ἀγγέλου τοῦ λαλοῦντος αὐτῷ ἐν τῷ ὄρει Σινὰ καὶ τῶν πατέρων ἡμῶν , ὃς ἐδέξατο λόγια ζῶντα δοῦναι ὑμῖν , | This is the one who was in the congregation in the wilderness with the angel who spoke to him on Mount Sinai, and with our fathers, who received living oracles to give to you,"
+   ],
+   "names": [
+    {
+     "lemma": "σινά",
+     "forms": [
+      "Σινὰ"
+     ],
+     "at": "2 of 2 verses",
+     "score": "1"
+    }
+   ]
+  },
+  {
+   "item": "o66",
+   "place": "Myra (settlement; openbible:aa4b3e2)",
+   "verses": "1",
+   "examples": [
+    "27.5: τό τε πέλαγος τὸ κατὰ τὴν Κιλικίαν καὶ Παμφυλίαν διαπλεύσαντες κατήλθαμεν εἰς Μύρρα τῆς Λυκίας . | and crossing the open sea off Cilicia and Pamphylia, we came down to Myra in Lycia."
+   ],
+   "names": [
+    {
+     "lemma": "μύρρα",
+     "forms": [
+      "Μύρρα"
+     ],
+     "at": "1 of 1 verses",
+     "score": "1"
+    },
+    {
+     "lemma": "παμφυλία",
+     "forms": [
+      "Παμφυλία",
+      "Παμφυλίαν",
+      "Παμφυλίας",
+      "Πισιδίαν"
+     ],
+     "at": "1 of 1 verses",
+     "score": "0.5"
+    },
+    {
+     "lemma": "κιλικία",
+     "forms": [
+      "Κιλικία",
+      "Κιλικίας",
+      "Κιλικίαν"
+     ],
+     "at": "1 of 1 verses",
+     "score": "0.5"
+    },
+    {
+     "lemma": "λυκία",
+     "forms": [
+      "Λυκία",
+      "Λυκίας"
+     ],
+     "at": "1 of 1 verses",
+     "score": "0.5"
+    }
+   ]
+  },
+  {
+   "item": "o67",
+   "place": "Mysia (region; openbible:a2d9bc8)",
+   "verses": "2",
+   "examples": [
+    "16.7: ἐλθόντες δὲ κατὰ τὴν Μυσίαν ἐπείραζον εἰς τὴν Βιθυνίαν πορευθῆναι καὶ οὐκ εἴασεν αὐτοὺς τὸ πνεῦμα Ἰησοῦ · | and when they had come down opposite Mysia, they were trying to go into Bithynia, but the Spirit of Jesus did not allow them;",
+    "16.8: παρελθόντες δὲ τὴν Μυσίαν κατέβησαν εἰς Τρῳάδα . | And passing by Mysia, they went down to Troas."
+   ],
+   "names": [
+    {
+     "lemma": "μυσία",
+     "forms": [
+      "Μυσία",
+      "Μυσίαν"
+     ],
+     "at": "2 of 2 verses",
+     "score": "1"
+    },
+    {
+     "lemma": "ἰησοῦς",
+     "forms": [
+      "Ἰησοῦς"
+     ],
+     "at": "1 of 2 verses",
+     "score": "0.25"
+    },
+    {
+     "lemma": "βιθυνίη",
+     "forms": [
+      "Βιθυνίη",
+      "Βιθυνίαν"
+     ],
+     "at": "1 of 2 verses",
+     "score": "0.25"
+    },
+    {
+     "lemma": "τρῳάς",
+     "forms": [
+      "Τρῳάς",
+      "Τρῳάδα",
+      "Τρῳάδος",
+      "Τρῳάδι"
+     ],
+     "at": "1 of 2 verses",
+     "score": "0.25"
+    }
+   ]
+  },
+  {
+   "item": "o68",
+   "place": "Nazareth (settlement; openbible:af5884f)",
+   "verses": "7",
+   "examples": [
+    "2.22: Ἄνδρες Ἰσραηλεῖται , ἀκούσατε τοὺς λόγους τούτους . Ἰησοῦν τὸν Ναζωραῖον , ἄνδρα ἀποδεδειγμένον ἀπὸ τοῦ θεοῦ εἰς ὑμᾶς δυνάμεσι καὶ τέρασι καὶ σημείοις οἷς ἐποίησεν διʼ αὐτοῦ ὁ θεὸς ἐν μέσῳ ὑμῶν , καθὼς αὐτοὶ οἴδατε , | Men of Israel, hear these words: Jesus the Nazarene, a man shown to be from God to you by miracles and wonders and signs, which God did through him in your midst, just as you yourselves know,",
+    "3.6: εἶπεν δὲ Πέτρος Ἀργύριον καὶ χρυσίον οὐχ ὑπάρχει μοι , ὃ δὲ ἔχω τοῦτό σοι δίδωμι · ἐν τῷ ὀνόματι Ἰησοῦ Χριστοῦ τοῦ Ναζωραίου περιπάτει . | But Peter said, \"Silver and gold I do not have, but what I have, this I give you:\" In the name of Jesus Christ the Nazarene, walk.",
+    "4.10: γνωστὸν ἔστω πᾶσιν ὑμῖν καὶ παντὶ τῷ λαῷ Ἰσραὴλ ὅτι ἐν τῷ ὀνόματι Ἰησοῦ Χριστοῦ τοῦ Ναζωραίου , ὃν ὑμεῖς ἐσταυρώσατε , ὃν ὁ θεὸς ἤγειρεν ἐκ νεκρῶν , ἐν τούτῳ οὗτος παρέστηκεν ἐνώπιον ὑμῶν ὑγιής . | let it be known to all of you and to all the people of Israel that by the name of Jesus Christ the Nazarene, whom you crucified, whom God raised from the dead, by this name this man stands before you well."
+   ],
+   "names": [
+    {
+     "lemma": "ναζωραῖος",
+     "forms": [
+      "Ναζωραῖος",
+      "Ναζωραῖον",
+      "Ναζωραίου"
+     ],
+     "at": "6 of 7 verses",
+     "score": "0.57"
+    },
+    {
+     "lemma": "ναζαρέθ",
+     "forms": [
+      "Ναζαρέθ"
+     ],
+     "at": "1 of 7 verses",
+     "score": "0.57"
+    },
+    {
+     "lemma": "ἰησοῦς",
+     "forms": [
+      "Ἰησοῦς"
+     ],
+     "at": "6 of 7 verses",
+     "score": "0.43"
+    },
+    {
+     "lemma": "πέτρος",
+     "forms": [
+      "Πέτρος"
+     ],
+     "at": "1 of 7 verses",
+     "score": "0.16"
+    },
+    {
+     "lemma": "ἀργύριον",
+     "forms": [
+      "Ἀργύριον"
+     ],
+     "at": "1 of 7 verses",
+     "score": "0.15"
+    }
+   ]
+  },
+  {
+   "item": "o69",
+   "place": "Neapolis (settlement; openbible:a6a7150)",
+   "verses": "1",
+   "examples": [
+    "16.11: Ἀναχθέντες οὖν ἀπὸ Τρῳάδος εὐθυδρομήσαμεν εἰς Σαμοθρᾴκην , τῇ δὲ ἐπιούσῃ εἰς Νέαν Πόλιν , | So setting sail from Troas, we ran a straight course to Samothrace, and on the following day to Neapolis,"
+   ],
+   "names": [
+    {
+     "lemma": "πόλις",
+     "forms": [
+      "Πόλις",
+      "Πόλιν"
+     ],
+     "at": "1 of 1 verses",
+     "score": "0.86"
+    },
+    {
+     "lemma": "νέος",
+     "forms": [
+      "Νέος",
+      "Νέαν"
+     ],
+     "at": "1 of 1 verses",
+     "score": "0.6"
+    },
+    {
+     "lemma": "τρῳάς",
+     "forms": [
+      "Τρῳάς",
+      "Τρῳάδα",
+      "Τρῳάδος",
+      "Τρῳάδι"
+     ],
+     "at": "1 of 1 verses",
+     "score": "0.5"
+    },
+    {
+     "lemma": "σαμοθρᾴκη",
+     "forms": [
+      "Σαμοθρᾴκη",
+      "Σαμοθρᾴκην"
+     ],
+     "at": "1 of 1 verses",
+     "score": "0.5"
+    }
+   ]
+  },
+  {
+   "item": "o70",
+   "place": "Nile (river; openbible:a012705)",
+   "verses": "1",
+   "examples": [
+    "7.19: οὗτος κατασοφισάμενος τὸ γένος ἡμῶν ἐκάκωσεν τοὺς πατέρας τοῦ ποιεῖν τὰ βρέφη ἔκθετα αὐτῶν εἰς τὸ μὴ ζωογονεῖσθαι . | This man dealt treacherously with our race and mistreated our fathers, making them abandon their infants, so that they would not survive."
+   ],
+   "names": []
+  },
+  {
+   "item": "o71",
+   "place": "Pamphylia (region; openbible:aa95188)",
+   "verses": "5",
+   "examples": [
+    "2.10: Φρυγίαν τε καὶ Παμφυλίαν , Αἴγυπτον καὶ τὰ μέρη τῆς Λιβύης τῆς κατὰ Κυρήνην , καὶ οἱ ἐπιδημοῦντες Ῥωμαῖοι , | Phrygia and Pamphylia, Egypt and the parts of Libya around Cyrene, and the Romans sojourning here,",
+    "13.13: Ἀναχθέντες δὲ ἀπὸ τῆς Πάφου οἱ περὶ Παῦλον ἦλθον εἰς Πέργην τῆς Παμφυλίας · Ἰωάνης δὲ ἀποχωρήσας ἀπʼ αὐτῶν ὑπέστρεψεν εἰς Ἰεροσόλυμα . | And putting out to sea from Paphos, Paul's party came to Perga in Pamphylia. But John withdrew from them and returned to Jerusalem.",
+    "14.24: καὶ διελθόντες τὴν Πισιδίαν ἦλθαν εἰς τὴν Παμ φυλίαν , | And passing through Pisidia, they came to Pamphylia,"
+   ],
+   "names": [
+    {
+     "lemma": "παμφυλία",
+     "forms": [
+      "Παμφυλία",
+      "Παμφυλίαν",
+      "Παμφυλίας",
+      "Πισιδίαν"
+     ],
+     "at": "5 of 5 verses",
+     "score": "1"
+    },
+    {
+     "lemma": "παμ",
+     "forms": [
+      "Παμ"
+     ],
+     "at": "1 of 5 verses",
+     "score": "0.32"
+    },
+    {
+     "lemma": "παῦλος",
+     "forms": [
+      "Παῦλος"
+     ],
+     "at": "1 of 5 verses",
+     "score": "0.27"
+    },
+    {
+     "lemma": "κιλικία",
+     "forms": [
+      "Κιλικία",
+      "Κιλικίας",
+      "Κιλικίαν"
+     ],
+     "at": "1 of 5 verses",
+     "score": "0.25"
+    },
+    {
+     "lemma": "λιβύη",
+     "forms": [
+      "Λιβύη",
+      "Λιβύης"
+     ],
+     "at": "1 of 5 verses",
+     "score": "0.19"
+    }
+   ]
+  },
+  {
+   "item": "o72",
+   "place": "Paphos (settlement; openbible:a314765)",
+   "verses": "2",
+   "examples": [
+    "13.6: Διελθόντες δὲ ὅλην τὴν νῆσον ἄχρι Πάφου εὗρον ἄνδρα τινὰ μάγον ψευδοπροφήτην Ἰουδαῖον ᾧ ὄνομα Βαριησοῦς , | And when they had gone through the whole island as far as Paphos, they found a certain man, a magician, a Jewish false prophet, named Bar-Jesus,",
+    "13.13: Ἀναχθέντες δὲ ἀπὸ τῆς Πάφου οἱ περὶ Παῦλον ἦλθον εἰς Πέργην τῆς Παμφυλίας · Ἰωάνης δὲ ἀποχωρήσας ἀπʼ αὐτῶν ὑπέστρεψεν εἰς Ἰεροσόλυμα . | And putting out to sea from Paphos, Paul's party came to Perga in Pamphylia. But John withdrew from them and returned to Jerusalem."
+   ],
+   "names": [
+    {
+     "lemma": "πάφος",
+     "forms": [
+      "Πάφος",
+      "Πάφου"
+     ],
+     "at": "2 of 2 verses",
+     "score": "1"
+    },
+    {
+     "lemma": "παῦλος",
+     "forms": [
+      "Παῦλος"
+     ],
+     "at": "1 of 2 verses",
+     "score": "0.47"
+    },
+    {
+     "lemma": "ἰουδαῖος",
+     "forms": [
+      "Ἰουδαῖοι"
+     ],
+     "at": "1 of 2 verses",
+     "score": "0.35"
+    },
+    {
+     "lemma": "παμφυλία",
+     "forms": [
+      "Παμφυλία",
+      "Παμφυλίαν",
+      "Παμφυλίας",
+      "Πισιδίαν"
+     ],
+     "at": "1 of 2 verses",
+     "score": "0.34"
+    },
+    {
+     "lemma": "βαριησοῦς",
+     "forms": [
+      "Βαριησοῦς"
+     ],
+     "at": "1 of 2 verses",
+     "score": "0.34"
+    }
+   ]
+  },
+  {
+   "item": "o73",
+   "place": "Patara (settlement; openbible:ade301b)",
+   "verses": "1",
+   "examples": [
+    "21.1: Ὡς δὲ ἐγένετο ἀναχθῆναι ἡμᾶς ἀποσπασθέντας ἀπʼ αὐτῶν , εὐθυδρομήσαντες ἤλθομεν εἰς τὴν Κῶ , τῇ δὲ ἑξῆς εἰς τὴν Ῥόδον , κ ἀκεῖθεν εἰς Πάταρα . | And when it came about that we set sail, having been torn away from them, we ran a straight course and came to Cos, and on the following day to Rhodes, and from there to Patara."
+   ],
+   "names": [
+    {
+     "lemma": "πάταρα",
+     "forms": [
+      "Πάταρα"
+     ],
+     "at": "1 of 1 verses",
+     "score": "1"
+    },
+    {
+     "lemma": "κῶ",
+     "forms": [
+      "Κῶ"
+     ],
+     "at": "1 of 1 verses",
+     "score": "0.5"
+    },
+    {
+     "lemma": "ῥόδος",
+     "forms": [
+      "Ῥόδος",
+      "Ῥόδον"
+     ],
+     "at": "1 of 1 verses",
+     "score": "0.5"
+    }
+   ]
+  },
+  {
+   "item": "o74",
+   "place": "Perga (settlement; openbible:aff04b8)",
+   "verses": "3",
+   "examples": [
+    "13.13: Ἀναχθέντες δὲ ἀπὸ τῆς Πάφου οἱ περὶ Παῦλον ἦλθον εἰς Πέργην τῆς Παμφυλίας · Ἰωάνης δὲ ἀποχωρήσας ἀπʼ αὐτῶν ὑπέστρεψεν εἰς Ἰεροσόλυμα . | And putting out to sea from Paphos, Paul's party came to Perga in Pamphylia. But John withdrew from them and returned to Jerusalem.",
+    "13.14: Αὐτοὶ δὲ διελθόντες ἀπὸ τῆς Πέργης παρεγένοντο εἰς Ἀντιόχειαν τὴν Πισιδίαν , καὶ ἐλθόντες εἰς τὴν συναγωγὴν τῇ ἡμέρᾳ τῶν σαββάτων ἐκάθισαν . | They, passing through from Perga, arrived at Antioch of Pisidia, and having entered the synagogue on the Sabbath day, they sat down.",
+    "14.25: καὶ λαλήσαντες ἐν Πέργῃ τὸν λόγον κατέβησαν εἰς Ἀτταλίαν , | and after speaking the word in Perga, they went down to Attalia,"
+   ],
+   "names": [
+    {
+     "lemma": "πέργη",
+     "forms": [
+      "Πέργη",
+      "Πέργην",
+      "Πέργης",
+      "Πέργῃ"
+     ],
+     "at": "3 of 3 verses",
+     "score": "0.88"
+    },
+    {
+     "lemma": "παμφυλία",
+     "forms": [
+      "Παμφυλία",
+      "Παμφυλίαν",
+      "Παμφυλίας",
+      "Πισιδίαν"
+     ],
+     "at": "2 of 3 verses",
+     "score": "0.33"
+    },
+    {
+     "lemma": "ἰεροσόλυμα",
+     "forms": [
+      "Ἰεροσόλυμα",
+      "Ἰεροσολύμων"
+     ],
+     "at": "1 of 3 verses",
+     "score": "0.24"
+    },
+    {
+     "lemma": "ἀντιόχεια",
+     "forms": [
+      "Ἀντιόχεια",
+      "Ἀντιοχείας",
+      "Ἀντιόχειαν"
+     ],
+     "at": "1 of 3 verses",
+     "score": "0.17"
+    },
+    {
+     "lemma": "πάφος",
+     "forms": [
+      "Πάφος",
+      "Πάφου"
+     ],
+     "at": "1 of 3 verses",
+     "score": "0.17"
+    }
+   ]
+  },
+  {
+   "item": "o75",
+   "place": "Philippi (settlement; openbible:a49e1d0)",
+   "verses": "2",
+   "examples": [
+    "16.12: κ ἀκεῖθεν εἰς Φιλίππους , ἥτις ἐστὶν πρώτη τῆς μερίδος Μακεδονίας πόλις , κολωνία . Ἦμεν δὲ ἐν ταύτῃ τῇ πόλει διατρίβοντες ἡμέρας τινάς . | and from there to Philippi, which is a leading city of that district of Macedonia, a colony. We were spending some days in that city.",
+    "20.6: ἡμεῖς δὲ ἐξεπλεύσαμεν μετὰ τὰς ἡμέρας τῶν ἀζύμων ἀπὸ Φιλίππων , καὶ ἤλθομεν πρὸς αὐτοὺς εἰς τὴν Τρῳάδα ἄχρι ἡμερῶν πέντε , οὗ διετρίψαμεν ἡμέρας ἑπτά . | We sailed away from Philippi after the days of unleavened bread, and came to them at Troas within five days, where we stayed seven days."
+   ],
+   "names": [
+    {
+     "lemma": "φίλιππος",
+     "forms": [
+      "Φίλιππος"
+     ],
+     "at": "2 of 2 verses",
+     "score": "0.86"
+    },
+    {
+     "lemma": "τρῳάς",
+     "forms": [
+      "Τρῳάς",
+      "Τρῳάδα",
+      "Τρῳάδος",
+      "Τρῳάδι"
+     ],
+     "at": "1 of 2 verses",
+     "score": "0.25"
+    },
+    {
+     "lemma": "μακεδονία",
+     "forms": [
+      "Μακεδονία",
+      "Μακεδονίαν",
+      "Μακεδονίας"
+     ],
+     "at": "1 of 2 verses",
+     "score": "0.25"
+    }
+   ]
+  },
+  {
+   "item": "o76",
+   "place": "Phoenicia (region; openbible:a33d53e)",
+   "verses": "3",
+   "examples": [
+    "11.19: Οἱ μὲν οὖν διασπαρέντες ἀπὸ τῆς θλίψεως τῆς γενομένης ἐπὶ Στεφάνῳ διῆλθον ἕως Φοινίκης καὶ Κύπρου καὶ Ἀντιοχείας , μηδενὶ λαλοῦντες τὸν λόγον εἰ μὴ μόνον Ἰουδαίοις . | So those who were scattered because of the persecution that occurred over Stephen traveled through as far as Phoenicia and Cyprus and Antioch, speaking the word to no one except Jews only.",
+    "15.3: Οἱ μὲν οὖν προπεμφθέντες ὑπὸ τῆς ἐκκλησίας διήρχοντο τήν τε Φοινίκην καὶ Σαμαρίαν ἐκδιηγούμενοι τὴν ἐπιστροφὴν τῶν ἐθνῶν , καὶ ἐποίουν χαρὰν μεγάλην πᾶσι τοῖς ἀδελφοῖς . | So they, having been sent on their way by the church, passed through Phoenicia and Samaria, relating in detail the conversion of the Gentiles, and they brought great joy to all the brothers.",
+    "21.2: καὶ εὑρόντες πλοῖον διαπερῶν εἰς Φοινίκην ἐπιβάντες ἀνήχθημεν . | And finding a ship crossing over to Phoenicia, we went aboard and set sail."
+   ],
+   "names": [
+    {
+     "lemma": "φοινίκη",
+     "forms": [
+      "Φοινίκη",
+      "Φοινίκης",
+      "Φοινίκην"
+     ],
+     "at": "3 of 3 verses",
+     "score": "0.88"
+    },
+    {
+     "lemma": "σαμαρία",
+     "forms": [
+      "Σαμαρία",
+      "Σαμαρίας"
+     ],
+     "at": "1 of 3 verses",
+     "score": "0.27"
+    },
+    {
+     "lemma": "ἀντιόχεια",
+     "forms": [
+      "Ἀντιόχεια",
+      "Ἀντιοχείας",
+      "Ἀντιόχειαν"
+     ],
+     "at": "1 of 3 verses",
+     "score": "0.27"
+    },
+    {
+     "lemma": "κύπρος",
+     "forms": [
+      "Κύπρος",
+      "Κύπρου",
+      "Κύπρον"
+     ],
+     "at": "1 of 3 verses",
+     "score": "0.23"
+    },
+    {
+     "lemma": "στέφανος",
+     "forms": [
+      "Στέφανος",
+      "Στέφανον",
+      "Στεφάνῳ"
+     ],
+     "at": "1 of 3 verses",
+     "score": "0.22"
+    }
+   ]
+  },
+  {
+   "item": "o77",
+   "place": "Phoenix (settlement; openbible:a9ee958)",
+   "verses": "1",
+   "examples": [
+    "27.12: ἀνευθέτου δὲ τοῦ λιμένος ὑπάρχοντος πρὸς παραχειμασίαν οἱ πλείονες ἔθεντο βουλὴν ἀναχθῆναι ἐκεῖθεν , εἴ πως δύναιντο καταντήσαντες εἰς Φοίνικα παραχειμάσαι , λιμένα τῆς Κρήτης βλέποντα κατὰ λίβα καὶ κατὰ χῶρον . | And since the harbor was unsuitable for wintering, the majority decided to put out to sea from there, if somehow they could reach Phoenix and winter there, a harbor of Crete facing both southwest and northwest."
+   ],
+   "names": [
+    {
+     "lemma": "φοῖνιξ",
+     "forms": [
+      "Φοῖνιξ",
+      "Φοίνικα"
+     ],
+     "at": "1 of 1 verses",
+     "score": "1"
+    },
+    {
+     "lemma": "κρήτη",
+     "forms": [
+      "Κρήτη",
+      "Κρήτην",
+      "Κρήτης"
+     ],
+     "at": "1 of 1 verses",
+     "score": "0.5"
+    }
+   ]
+  },
+  {
+   "item": "o78",
+   "place": "Phrygia (region; openbible:ab8ae56)",
+   "verses": "3",
+   "examples": [
+    "2.10: Φρυγίαν τε καὶ Παμφυλίαν , Αἴγυπτον καὶ τὰ μέρη τῆς Λιβύης τῆς κατὰ Κυρήνην , καὶ οἱ ἐπιδημοῦντες Ῥωμαῖοι , | Phrygia and Pamphylia, Egypt and the parts of Libya around Cyrene, and the Romans sojourning here,",
+    "16.6: Διῆλθον δὲ τὴν Φρυγίαν καὶ Γαλατικὴν χώραν , κωλυθέντες ὑπὸ τοῦ ἁγίου πνεύματος λαλῆσαι τὸν λόγον ἐν τῇ Ἀσίᾳ , | And they went through Phrygia and the Galatian region, having been forbidden by the Holy Spirit to speak the word in Asia,",
+    "18.23: διερχόμενος καθεξῆς τὴν Γαλατικὴν χώοαν καὶ Φρυγίαν , στηρίζων πάντας τοὺς μαθητάς . | passing through in order the region of Galatia and Phrygia, strengthening all the disciples."
+   ],
+   "names": [
+    {
+     "lemma": "φρυγία",
+     "forms": [
+      "Φρυγία",
+      "Φρυγίαν"
+     ],
+     "at": "3 of 3 verses",
+     "score": "1"
+    },
+    {
+     "lemma": "γαλατικός",
+     "forms": [
+      "Γαλατικός",
+      "Γαλατικὴν"
+     ],
+     "at": "2 of 3 verses",
+     "score": "0.33"
+    },
+    {
+     "lemma": "ἀσία",
+     "forms": [
+      "Ἀσία",
+      "Ἀσίαν",
+      "Ἀσίας",
+      "Ἀσίᾳ"
+     ],
+     "at": "1 of 3 verses",
+     "score": "0.29"
+    },
+    {
+     "lemma": "παμφυλία",
+     "forms": [
+      "Παμφυλία",
+      "Παμφυλίαν",
+      "Παμφυλίας",
+      "Πισιδίαν"
+     ],
+     "at": "1 of 3 verses",
+     "score": "0.25"
+    },
+    {
+     "lemma": "αἴγυπτος",
+     "forms": [
+      "Αἴγυπτος",
+      "Αἴγυπτον",
+      "Αἰγύπτου"
+     ],
+     "at": "1 of 3 verses",
+     "score": "0.17"
+    }
+   ]
+  },
+  {
+   "item": "o79",
+   "place": "Pisidia (region; openbible:a55aded)",
+   "verses": "2",
+   "examples": [
+    "13.14: Αὐτοὶ δὲ διελθόντες ἀπὸ τῆς Πέργης παρεγένοντο εἰς Ἀντιόχειαν τὴν Πισιδίαν , καὶ ἐλθόντες εἰς τὴν συναγωγὴν τῇ ἡμέρᾳ τῶν σαββάτων ἐκάθισαν . | They, passing through from Perga, arrived at Antioch of Pisidia, and having entered the synagogue on the Sabbath day, they sat down.",
+    "14.24: καὶ διελθόντες τὴν Πισιδίαν ἦλθαν εἰς τὴν Παμ φυλίαν , | And passing through Pisidia, they came to Pamphylia,"
+   ],
+   "names": [
+    {
+     "lemma": "παμφυλία",
+     "forms": [
+      "Παμφυλία",
+      "Παμφυλίαν",
+      "Παμφυλίας",
+      "Πισιδίαν"
+     ],
+     "at": "2 of 2 verses",
+     "score": "0.58"
+    },
+    {
+     "lemma": "ἀντιόχεια",
+     "forms": [
+      "Ἀντιόχεια",
+      "Ἀντιοχείας",
+      "Ἀντιόχειαν"
+     ],
+     "at": "1 of 2 verses",
+     "score": "0.38"
+    },
+    {
+     "lemma": "πέργη",
+     "forms": [
+      "Πέργη",
+      "Πέργην",
+      "Πέργης",
+      "Πέργῃ"
+     ],
+     "at": "1 of 2 verses",
+     "score": "0.25"
+    },
+    {
+     "lemma": "παμ",
+     "forms": [
+      "Παμ"
+     ],
+     "at": "1 of 2 verses",
+     "score": "0.25"
+    }
+   ]
+  },
+  {
+   "item": "o80",
+   "place": "Pontus (region; openbible:a83a43e)",
+   "verses": "2",
+   "examples": [
+    "2.9: Πάρθοι καὶ Μῆδοι καὶ Ἐλαμεῖται , καὶ οἱ κατοικοῦντες τὴν Μεσοποταμίαν , Ἰουδαίαν τε καὶ Καππαδοκίαν , Πόντον καὶ τὴν Ἀσίαν , | Parthians and Medes and Elamites, and those inhabiting Mesopotamia, Judea and Cappadocia, Pontus and Asia,",
+    "18.2: καὶ εὑρών τινα Ἰουδαῖον ὀνόματι Ἀκύλαν , Ποντικὸν τῷ γένει , προσφάτως ἐληλυθότα ἀπὸ τῆς Ἰταλίας καὶ Πρίσκιλλαν γυναῖκα αὐτοῦ διὰ τὸ διατεταχέναι Κλαύδιον χωρίζεσθαι πάντας τοὺς Ἰουδαίους ἀπὸ τῆς Ῥώμης , προσῆλθεν αὐτοῖς , | and finding a certain Jew named Aquila, a Pontian by race, who had recently come from Italy, and his wife Priscilla, because Claudius had ordered all the Jews to leave Rome, he went to them,"
+   ],
+   "names": [
+    {
+     "lemma": "πόντος",
+     "forms": [
+      "Πόντος",
+      "Πόντον"
+     ],
+     "at": "1 of 2 verses",
+     "score": "0.75"
+    },
+    {
+     "lemma": "ποντικός",
+     "forms": [
+      "Ἀσιανοὶ",
+      "Ποντικὸν"
+     ],
+     "at": "1 of 2 verses",
+     "score": "0.58"
+    },
+    {
+     "lemma": "μῆδος",
+     "forms": [
+      "Μῆδοι"
+     ],
+     "at": "1 of 2 verses",
+     "score": "0.36"
+    },
+    {
+     "lemma": "ἰουδαῖος",
+     "forms": [
+      "Ἰουδαῖοι"
+     ],
+     "at": "1 of 2 verses",
+     "score": "0.34"
+    },
+    {
+     "lemma": "κλαύδιος",
+     "forms": [
+      "Κλαύδιος",
+      "Κλαυδίου",
+      "Κλαύδιον"
+     ],
+     "at": "1 of 2 verses",
+     "score": "0.33"
+    }
+   ]
+  },
+  {
+   "item": "o81",
+   "place": "Ptolemais (settlement; openbible:abc2af0)",
+   "verses": "1",
+   "examples": [
+    "21.7: Ἡμεῖς δὲ τὸν πλοῦν διανύσαντες ἀπὸ Τύρου κατηντήσαμεν εἰς Πτολεμαΐδα , καὶ ἀσπασάμενοι τοὺς ἀδελφοὺς ἐμείναμεν ἡμέραν μίαν παρʼ αὐτοῖς . | And when we had completed the voyage from Tyre, we arrived at Ptolemais, and after greeting the brothers we stayed one day with them."
+   ],
+   "names": [
+    {
+     "lemma": "πτολεμαίς",
+     "forms": [
+      "Πτολεμαίς",
+      "Πτολεμαΐδα"
+     ],
+     "at": "1 of 1 verses",
+     "score": "1"
+    },
+    {
+     "lemma": "τυρός",
+     "forms": [
+      "Τυρός",
+      "Σιδωνίοις",
+      "Τύρον",
+      "Τύρου"
+     ],
+     "at": "1 of 1 verses",
+     "score": "0.5"
+    }
+   ]
+  },
+  {
+   "item": "o82",
+   "place": "Puteoli (settlement; openbible:a4488e9)",
+   "verses": "1",
+   "examples": [
+    "28.13: καὶ μετὰ μίαν ἡμέραν ἐπιγενομένου νότου δευτεραῖοι ἤλθομεν εἰς Ποτιόλους , | And after one day, a south wind having sprung up, on the second day we came to Puteoli,"
+   ],
+   "names": [
+    {
+     "lemma": "ποτιόλους",
+     "forms": [
+      "Ποτιόλους"
+     ],
+     "at": "1 of 1 verses",
+     "score": "0.58"
+    }
+   ]
+  },
+  {
+   "item": "o83",
+   "place": "Red Sea (body of water, river; openbible:a3d18b2)",
+   "verses": "1",
+   "examples": [
+    "7.36: οὗτος ἐξήγαγεν αὐτοὺς ποιήσας τέρατα καὶ σημεῖα ἐν τῇ Αἰγύπτῳ καὶ ἐν Ἐρυθρᾷ Θαλάσσῃ καὶ ἐν τῇ ἐρήμῳ ἔτη τεσσεράκοντα . | This man led them out, having done wonders and signs in Egypt and in the Red Sea and in the wilderness for forty years."
+   ],
+   "names": [
+    {
+     "lemma": "αἴγυπτος",
+     "forms": [
+      "Αἴγυπτος",
+      "Αἴγυπτον",
+      "Αἰγύπτου"
+     ],
+     "at": "1 of 1 verses",
+     "score": "0.5"
+    },
+    {
+     "lemma": "ἐρυθραί",
+     "forms": [
+      "Ἐρυθραί",
+      "Ἐρυθρᾷ"
+     ],
+     "at": "1 of 1 verses",
+     "score": "0.5"
+    },
+    {
+     "lemma": "θάλασσα",
+     "forms": [
+      "Θάλασσα",
+      "Θαλάσσῃ"
+     ],
+     "at": "1 of 1 verses",
+     "score": "0.5"
+    }
+   ]
+  },
+  {
+   "item": "o84",
+   "place": "Rhegium (settlement; openbible:a63bb26)",
+   "verses": "1",
+   "examples": [
+    "28.13: καὶ μετὰ μίαν ἡμέραν ἐπιγενομένου νότου δευτεραῖοι ἤλθομεν εἰς Ποτιόλους , | And after one day, a south wind having sprung up, on the second day we came to Puteoli,"
+   ],
+   "names": [
+    {
+     "lemma": "ποτιόλους",
+     "forms": [
+      "Ποτιόλους"
+     ],
+     "at": "1 of 1 verses",
+     "score": "0.58"
+    }
+   ]
+  },
+  {
+   "item": "o85",
+   "place": "Rhodes (island, settlement; openbible:a4218ee)",
+   "verses": "1",
+   "examples": [
+    "21.1: Ὡς δὲ ἐγένετο ἀναχθῆναι ἡμᾶς ἀποσπασθέντας ἀπʼ αὐτῶν , εὐθυδρομήσαντες ἤλθομεν εἰς τὴν Κῶ , τῇ δὲ ἑξῆς εἰς τὴν Ῥόδον , κ ἀκεῖθεν εἰς Πάταρα . | And when it came about that we set sail, having been torn away from them, we ran a straight course and came to Cos, and on the following day to Rhodes, and from there to Patara."
+   ],
+   "names": [
+    {
+     "lemma": "ῥόδος",
+     "forms": [
+      "Ῥόδος",
+      "Ῥόδον"
+     ],
+     "at": "1 of 1 verses",
+     "score": "0.75"
+    },
+    {
+     "lemma": "κῶ",
+     "forms": [
+      "Κῶ"
+     ],
+     "at": "1 of 1 verses",
+     "score": "0.5"
+    },
+    {
+     "lemma": "πάταρα",
+     "forms": [
+      "Πάταρα"
+     ],
+     "at": "1 of 1 verses",
+     "score": "0.5"
+    }
+   ]
+  },
+  {
+   "item": "o86",
+   "place": "Rome (settlement; openbible:afc8e7a)",
+   "verses": "11",
+   "examples": [
+    "2.10: Φρυγίαν τε καὶ Παμφυλίαν , Αἴγυπτον καὶ τὰ μέρη τῆς Λιβύης τῆς κατὰ Κυρήνην , καὶ οἱ ἐπιδημοῦντες Ῥωμαῖοι , | Phrygia and Pamphylia, Egypt and the parts of Libya around Cyrene, and the Romans sojourning here,",
+    "18.2: καὶ εὑρών τινα Ἰουδαῖον ὀνόματι Ἀκύλαν , Ποντικὸν τῷ γένει , προσφάτως ἐληλυθότα ἀπὸ τῆς Ἰταλίας καὶ Πρίσκιλλαν γυναῖκα αὐτοῦ διὰ τὸ διατεταχέναι Κλαύδιον χωρίζεσθαι πάντας τοὺς Ἰουδαίους ἀπὸ τῆς Ῥώμης , προσῆλθεν αὐτοῖς , | and finding a certain Jew named Aquila, a Pontian by race, who had recently come from Italy, and his wife Priscilla, because Claudius had ordered all the Jews to leave Rome, he went to them,",
+    "19.21: ΩΣ ΔΕ ΕΠΛΗΡΩΘΗ ταῦτα , ἔθετο ὁ Παῦλος ἐν τῷ πνεύματι διελθὼν τὴν Μακεδονίαν καὶ Ἀχαίαν πορεύεσθαι εἰς Ἰεροσόλυμα , εἰπὼν ὅτι Μετὰ τὸ γενέσθαι με ἐκεῖ δεῖ με καὶ Ῥώμην ἰδεῖν . | Now when these things were fulfilled, Paul set it in his spirit, after passing through Macedonia and Achaia, to go to Jerusalem, saying, \"After I have been there, it is necessary for me to see Rome also.\""
+   ],
+   "names": [
+    {
+     "lemma": "ῥώμη",
+     "forms": [
+      "Ῥώμη",
+      "Ῥώμης",
+      "Ῥώμην"
+     ],
+     "at": "5 of 11 verses",
+     "score": "0.73"
+    },
+    {
+     "lemma": "ῥωμαῖος",
+     "forms": [
+      "Ῥωμαῖός",
+      "Ῥωμαῖος"
+     ],
+     "at": "1 of 11 verses",
+     "score": "0.32"
+    },
+    {
+     "lemma": "μετά",
+     "forms": [
+      "Μετά",
+      "Μετὰ"
+     ],
+     "at": "1 of 11 verses",
+     "score": "0.21"
+    },
+    {
+     "lemma": "ἰεροσόλυμα",
+     "forms": [
+      "Ἰεροσόλυμα",
+      "Ἰεροσολύμων"
+     ],
+     "at": "1 of 11 verses",
+     "score": "0.19"
+    },
+    {
+     "lemma": "πληρόω",
+     "forms": [
+      "ΕΠΛΗΡΩΘΗ"
+     ],
+     "at": "1 of 11 verses",
+     "score": "0.19"
+    }
+   ]
+  },
+  {
+   "item": "o87",
+   "place": "Salamis (settlement; openbible:afa863b)",
+   "verses": "1",
+   "examples": [
+    "13.5: καὶ γενόμενοι ἐν Σαλαμῖνι κατήγγελλον τὸν λόγον τοῦ θεοῦ ἐν ταῖς συναγωγαῖς τῶν Ἰουδαίων · εἶχον δὲ καὶ Ἰωάννην ὑπηρέτην . | and when they arrived in Salamis, they proclaimed the word of God in the synagogues of the Jews; and they also had John as attendant."
+   ],
+   "names": [
+    {
+     "lemma": "σαλαμίς",
+     "forms": [
+      "Σαλαμίς",
+      "Σαλαμῖνι"
+     ],
+     "at": "1 of 1 verses",
+     "score": "1"
+    },
+    {
+     "lemma": "ἰουδαῖος",
+     "forms": [
+      "Ἰουδαῖοι"
+     ],
+     "at": "1 of 1 verses",
+     "score": "0.5"
+    },
+    {
+     "lemma": "ἰώαννης",
+     "forms": [
+      "Ἰωάννης",
+      "Ἰωάννην"
+     ],
+     "at": "1 of 1 verses",
+     "score": "0.5"
+    }
+   ]
+  },
+  {
+   "item": "o88",
+   "place": "Salmone (promontory; openbible:a1c44ea)",
+   "verses": "1",
+   "examples": [
+    "27.7: ἐν ἱκαναῖς δὲ ἡμέραις βραδυπλοοῦντες καὶ μόλις γενόμενοι κατὰ τὴν Κνίδον , μὴ προσεῶντος ἡμᾶς τοῦ ἀνέμου , ὑπεπλεύσαμεν τὴν Κρήτην κατὰ Σαλμώνην , | Since many days had passed slowly, and we had with difficulty come off Cnidus, the wind not permitting us to go on, we sailed under the lee of Crete off Salmone,"
+   ],
+   "names": [
+    {
+     "lemma": "σαλμώνη",
+     "forms": [
+      "Σαλμώνη",
+      "Σαλμώνην"
+     ],
+     "at": "1 of 1 verses",
+     "score": "1"
+    },
+    {
+     "lemma": "κνίδος",
+     "forms": [
+      "Κνίδος",
+      "Κνίδον"
+     ],
+     "at": "1 of 1 verses",
+     "score": "0.5"
+    },
+    {
+     "lemma": "κρήτη",
+     "forms": [
+      "Κρήτη",
+      "Κρήτην",
+      "Κρήτης"
+     ],
+     "at": "1 of 1 verses",
+     "score": "0.5"
+    }
+   ]
+  },
+  {
+   "item": "o89",
+   "place": "Samaria (region; openbible:a282dce)",
+   "verses": "8",
+   "examples": [
+    "1.8: ἀλλὰ λήμψεσθε δύναμιν ἐπελθόντος τοῦ ἁγίου πνεύματος ἐφʼ ὑμᾶς , καὶ ἔσεσθέ μου μάρτυρες ἔν τε Ἰερουσαλὴμ καὶ [ ἐν ] πάσῃ τῇ Ἰουδαίᾳ καὶ Σαμαρίᾳ καὶ ἕως ἐσχάτου τῆς γῆς . | but you will receive power when the Holy Spirit has come upon you, and you will be my witnesses both in Jerusalem and [in] all Judea and Samaria, and to the end of the earth.",
+    "8.1: Σαῦλος δὲ ἦν συνευδοκῶν τῇ ἀναιρέσει αὐτοῦ . Ἐγένετο δὲ ἐν ἐκείνῃ τῇ ἡμέρᾳ διωγμὸς μέγας ἐπὶ τὴν ἐκκλησίαν τὴν ἐν Ἰεροσολύμοις · πάντες [ δὲ ] διεσπάρησαν κατὰ τὰς χώρας τῆς Ἰουδαίας καὶ Σαμαρίας πλὴν τῶν ἀποστόλων . | And Saul was approving of his murder. And on that day a great persecution arose against the church that was in Jerusalem; and they were all scattered throughout the regions of Judea and Samaria, except the apostles.",
+    "8.5: Φίλιππος δὲ κατελθὼν εἰς τὴν πόλιν τῆς Σαμαρίας ἐκήρυσσεν αὐτοῖς τὸν χριστόν . | And Philip went down into the city of Samaria and preached the Christ to them."
+   ],
+   "names": [
+    {
+     "lemma": "σαμαρία",
+     "forms": [
+      "Σαμαρία",
+      "Σαμαρίας"
+     ],
+     "at": "6 of 8 verses",
+     "score": "0.88"
+    },
+    {
+     "lemma": "σαμαρίη",
+     "forms": [
+      "Σαμαρίη",
+      "Σαμαρίᾳ"
+     ],
+     "at": "1 of 8 verses",
+     "score": "0.48"
+    },
+    {
+     "lemma": "σαμαρεύς",
+     "forms": [
+      "Σαμαρεύς",
+      "Σαμαρειτῶν"
+     ],
+     "at": "1 of 8 verses",
+     "score": "0.37"
+    },
+    {
+     "lemma": "ἰουδαία",
+     "forms": [
+      "Ἰουδαία",
+      "Ἰουδαίᾳ",
+      "Ἰουδαίαν",
+      "Ἰουδαίας"
+     ],
+     "at": "3 of 8 verses",
+     "score": "0.28"
+    },
+    {
+     "lemma": "ἰωάνη",
+     "forms": [
+      "Ἰωάνης"
+     ],
+     "at": "1 of 8 verses",
+     "score": "0.15"
+    }
+   ]
+  },
+  {
+   "item": "o90",
+   "place": "Samos (island; openbible:acf6ec0)",
+   "verses": "1",
+   "examples": [
+    "20.15: κ ἀκεῖθεν ἀποπλεύσαντες τῇ ἐπιούσῃ κατηντήσαμεν ἄντικρυς Χίου , τῇ δὲ ἑτέρᾳ παρεβάλομεν εἰς Σάμον , τῇ δὲ ἐχομένῃ ἤλθομεν εἰς Μίλητον · | and sailing from there on the next day we arrived opposite Chios, and on the following day we touched at Samos, and on the day after that we came to Miletus;"
+   ],
+   "names": [
+    {
+     "lemma": "σάμος",
+     "forms": [
+      "Σάμος",
+      "Σάμον"
+     ],
+     "at": "1 of 1 verses",
+     "score": "1"
+    },
+    {
+     "lemma": "χίος",
+     "forms": [
+      "Χίος",
+      "Χίου"
+     ],
+     "at": "1 of 1 verses",
+     "score": "0.64"
+    },
+    {
+     "lemma": "μίλητος",
+     "forms": [
+      "Μίλητος",
+      "Μίλητον",
+      "Μιλήτου"
+     ],
+     "at": "1 of 1 verses",
+     "score": "0.6"
+    }
+   ]
+  },
+  {
+   "item": "o91",
+   "place": "Samothrace (island; openbible:a68750d)",
+   "verses": "1",
+   "examples": [
+    "16.11: Ἀναχθέντες οὖν ἀπὸ Τρῳάδος εὐθυδρομήσαμεν εἰς Σαμοθρᾴκην , τῇ δὲ ἐπιούσῃ εἰς Νέαν Πόλιν , | So setting sail from Troas, we ran a straight course to Samothrace, and on the following day to Neapolis,"
+   ],
+   "names": [
+    {
+     "lemma": "σαμοθρᾴκη",
+     "forms": [
+      "Σαμοθρᾴκη",
+      "Σαμοθρᾴκην"
+     ],
+     "at": "1 of 1 verses",
+     "score": "1"
+    },
+    {
+     "lemma": "τρῳάς",
+     "forms": [
+      "Τρῳάς",
+      "Τρῳάδα",
+      "Τρῳάδος",
+      "Τρῳάδι"
+     ],
+     "at": "1 of 1 verses",
+     "score": "0.58"
+    },
+    {
+     "lemma": "νέος",
+     "forms": [
+      "Νέος",
+      "Νέαν"
+     ],
+     "at": "1 of 1 verses",
+     "score": "0.5"
+    },
+    {
+     "lemma": "πόλις",
+     "forms": [
+      "Πόλις",
+      "Πόλιν"
+     ],
+     "at": "1 of 1 verses",
+     "score": "0.5"
+    }
+   ]
+  },
+  {
+   "item": "o92",
+   "place": "Seleucia (settlement; openbible:a6d306d)",
+   "verses": "1",
+   "examples": [
+    "13.4: Αὐτοὶ μὲν οὖν ἐκπεμφθέντες ὑπὸ τοῦ ἁγίου πνεύματος κατῆλθον εἰς Σελευκίαν , ἐκεῖθέν τε ἀπέπλευσαν εἰς Κύπρον , | So they, sent out by the Holy Spirit, went down to Seleucia, and from there they sailed away to Cyprus,"
+   ],
+   "names": [
+    {
+     "lemma": "σελευκία",
+     "forms": [
+      "Σελευκία",
+      "Σελευκίαν"
+     ],
+     "at": "1 of 1 verses",
+     "score": "1"
+    },
+    {
+     "lemma": "κύπρος",
+     "forms": [
+      "Κύπρος",
+      "Κύπρου",
+      "Κύπρον"
+     ],
+     "at": "1 of 1 verses",
+     "score": "0.5"
+    }
+   ]
+  },
+  {
+   "item": "o93",
+   "place": "Sharon (region; openbible:a83fd43)",
+   "verses": "1",
+   "examples": [
+    "9.35: καὶ εἶδαν αὐτὸν πάντες οἱ κατοικοῦντες Λύδδα καὶ τὸν Σαρῶνα , οἵτινες ἐπέστρεψαν ἐπὶ τὸν κύριον . | And all who lived in Lydda and Sharon saw him, and they turned to the Lord."
+   ],
+   "names": [
+    {
+     "lemma": "σαρών",
+     "forms": [
+      "Σαρών",
+      "Σαρῶνα"
+     ],
+     "at": "1 of 1 verses",
+     "score": "1"
+    },
+    {
+     "lemma": "λύδδης",
+     "forms": [
+      "Λύδδης",
+      "Λύδδα",
+      "Λύδδας"
+     ],
+     "at": "1 of 1 verses",
+     "score": "0.5"
+    }
+   ]
+  },
+  {
+   "item": "o94",
+   "place": "Shechem (settlement; openbible:adf74d4)",
+   "verses": "1",
+   "examples": [
+    "7.16: καὶ μετετέθησαν εἰς Συχὲμ καὶ ἐτέθησαν ἐν τῷ μνήματι ᾧ ὠνήσατο Ἀβραὰμ τιμῆς ἀργυρίου παρὰ τῶν υἱῶν Ἑμμὼρ ἐν Συχέμ . | and they were carried over to Shechem and laid in the tomb that Abraham bought for a price of silver from the sons of Hamor in Shechem"
+   ],
+   "names": [
+    {
+     "lemma": "συχέμ",
+     "forms": [
+      "Συχέμ",
+      "Συχὲμ"
+     ],
+     "at": "1 of 1 verses",
+     "score": "1"
+    },
+    {
+     "lemma": "ἑμμὼρ",
+     "forms": [
+      "Ἑμμὼρ"
+     ],
+     "at": "1 of 1 verses",
+     "score": "0.64"
+    },
+    {
+     "lemma": "ἀβραάμ",
+     "forms": [
+      "Ἰσαὰκ",
+      "Ἀβραὰμ"
+     ],
+     "at": "1 of 1 verses",
+     "score": "0.5"
+    }
+   ]
+  },
+  {
+   "item": "o95",
+   "place": "Sidon (settlement; openbible:a98e4d7)",
+   "verses": "2",
+   "examples": [
+    "12.20: Ἦν δὲ θυμομαχῶν Τυρίοις καὶ Σιδωνίοις · ὁμοθυμαδὸν δὲ παρῆσαν πρὸς αὐτόν , καὶ πείσαντες Βλάστον τὸν ἐπὶ τοῦ κοιτῶνος τοῦ βασιλέως ᾐτοῦντο εἰρήνην διὰ τὸ τρέφεσθαι αὐτῶν τὴν χώραν ἀπὸ τῆς βασιλικῆς . | Now he was furiously angry with the Tyrians and Sidonians; And they came to him with one accord, and having won over Blastus, the king's chamberlain, they asked for peace, because their country was fed from the royal [territory].",
+    "27.3: τῇ τε ἑτέρᾳ κατήχθημεν εἰς Σιδῶνα , φιλανθρώπως τε ὁ Ἰούλιος τῷ Παύλῳ χρησάμενος ἐπέτρεψεν πρὸς τοὺς φίλους πορευθέντι ἐπιμελείας τυχεῖν . | and on the next day we landed at Sidon; and Julius, treating Paul kindly, allowed him to go to his friends and receive care"
+   ],
+   "names": [
+    {
+     "lemma": "σιδῶν",
+     "forms": [
+      "Σιδῶν",
+      "Σιδῶνα"
+     ],
+     "at": "1 of 2 verses",
+     "score": "0.75"
+    },
+    {
+     "lemma": "βλαστάνω",
+     "forms": [
+      "Βλαστάνω",
+      "Βλάστον"
+     ],
+     "at": "1 of 2 verses",
+     "score": "0.32"
+    },
+    {
+     "lemma": "τύριος",
+     "forms": [
+      "Τύριος",
+      "Τυρίοις"
+     ],
+     "at": "1 of 2 verses",
+     "score": "0.25"
+    },
+    {
+     "lemma": "τυρός",
+     "forms": [
+      "Τυρός",
+      "Σιδωνίοις",
+      "Τύρον",
+      "Τύρου"
+     ],
+     "at": "1 of 2 verses",
+     "score": "0.25"
+    },
+    {
+     "lemma": "παῦλος",
+     "forms": [
+      "Παῦλος"
+     ],
+     "at": "1 of 2 verses",
+     "score": "0.25"
+    }
+   ]
+  },
+  {
+   "item": "o96",
+   "place": "Solomon’s Portico (structure; openbible:a47c817)",
+   "verses": "2",
+   "examples": [
+    "3.11: Κρατοῦντος δὲ αὐτοῦ τὸν Πέτρον καὶ τὸν Ἰωάνην συνέδραμεν πᾶς ὁ λαὸς πρὸς αὐτοὺς ἐπὶ τῇ στοᾷ τῇ καλουμένῃ Σολομῶντος ἔκθαμβοι . | And while he was holding onto Peter and John, all the people ran together to them at the portico called Solomon's, utterly amazed.",
+    "5.12: Διὰ δὲ τῶν χειρῶν τῶν ἀποστόλων ἐγίνετο σημεῖα καὶ τέρατα πολλὰ ἐν τῷ λαῷ · καὶ ἦσαν ὁμοθυμαδὸν πάντες ἐν τῇ Στοᾷ Σολομῶντος · | Now through the hands of the apostles many signs and wonders took place among the people; and they were all together with one accord in Solomon's Portico;"
+   ],
+   "names": [
+    {
+     "lemma": "σολομών",
+     "forms": [
+      "Σολομών",
+      "Σολομῶντος"
+     ],
+     "at": "2 of 2 verses",
+     "score": "0.85"
+    },
+    {
+     "lemma": "ἰωάνη",
+     "forms": [
+      "Ἰωάνης"
+     ],
+     "at": "1 of 2 verses",
+     "score": "0.25"
+    },
+    {
+     "lemma": "πέτρος",
+     "forms": [
+      "Πέτρος"
+     ],
+     "at": "1 of 2 verses",
+     "score": "0.25"
+    },
+    {
+     "lemma": "στοά",
+     "forms": [
+      "Στοά",
+      "Στοᾷ"
+     ],
+     "at": "1 of 2 verses",
+     "score": "0.25"
+    }
+   ]
+  },
+  {
+   "item": "o97",
+   "place": "Straight Street (road; openbible:af23dbb)",
+   "verses": "1",
+   "examples": [
+    "9.11: ὁ δὲ κύριος πρὸς αὐτόν Ἀνάστα πορεύθητι ἐπὶ τὴν ῥύμην τὴν καλουμένην Εὐθεῖαν καὶ ζήτησον ἐν οἰκίᾳ Ἰούδα Σαῦλον ὀνόματι Ταρσέα , ἰδοὺ γὰρ προσεύχεται , | And the Lord said to him, \"Get up and go to the street called Straight, and seek in the house of Judas a man named Saul of Tarsus; for behold, he is praying,\""
+   ],
+   "names": [
+    {
+     "lemma": "ἀνίστημι",
+     "forms": [
+      "Ἀναστὰς",
+      "Ἀνάστα",
+      "Ἀνάστηθι"
+     ],
+     "at": "1 of 1 verses",
+     "score": "0.58"
+    },
+    {
+     "lemma": "ἰούδας",
+     "forms": [
+      "Ἰούδας",
+      "Ἰούδα"
+     ],
+     "at": "1 of 1 verses",
+     "score": "0.5"
+    },
+    {
+     "lemma": "σάυλος",
+     "forms": [
+      "Σαῦλος"
+     ],
+     "at": "1 of 1 verses",
+     "score": "0.5"
+    },
+    {
+     "lemma": "εὐθεῖα",
+     "forms": [
+      "Εὐθεῖα",
+      "Εὐθεῖαν"
+     ],
+     "at": "1 of 1 verses",
+     "score": "0.5"
+    },
+    {
+     "lemma": "ταρσεύς",
+     "forms": [
+      "Ταρσεὺς",
+      "Ταρσέα"
+     ],
+     "at": "1 of 1 verses",
+     "score": "0.5"
+    }
+   ]
+  },
+  {
+   "item": "o98",
+   "place": "Syracuse (settlement; openbible:a1e3697)",
+   "verses": "1",
+   "examples": [
+    "28.12: καὶ καταχθέντες εἰς Συρακούσας ἐπεμείναμεν ἡμέρας τρεῖς , ὅθεν περιελόντες κατηντήσαμεν εἰς Ῥήγιον . | And having put in at Syracuse, we stayed there three days, and from there we made a circuit and arrived at Rhegium."
+   ],
+   "names": [
+    {
+     "lemma": "συρακοῦσαι",
+     "forms": [
+      "Συρακοῦσαι",
+      "Συρακούσας"
+     ],
+     "at": "1 of 1 verses",
+     "score": "0.9"
+    },
+    {
+     "lemma": "ῥήγιον",
+     "forms": [
+      "Ῥήγιον"
+     ],
+     "at": "1 of 1 verses",
+     "score": "0.5"
+    }
+   ]
+  },
+  {
+   "item": "o99",
+   "place": "Syria (region; openbible:a890adf)",
+   "verses": "5",
+   "examples": [
+    "15.23: γράψαντες διὰ χειρὸς αὐτῶν Οἱ ἀπόστολοι καὶ οἱ πρεσβύτεροι ἀδελφοὶ τοῖς κατὰ τὴν Ἀντιόχειαν καὶ Συρίαν καὶ Κιλικίαν ἀδελφοῖς τοῖς ἐξ ἐθνῶν χαίρειν . | writing by their hand: The apostles and the elder brothers, to the brothers from the Gentiles throughout Antioch and Syria and Cilicia, greetings.",
+    "15.41: διήρχετο δὲ τὴν Συρίαν καὶ [ τὴν ] Κιλικίαν ἐπιστηρίζων τὰς ἐκκλησίας . | and he traveled through Syria and Cilicia, strengthening the churches",
+    "18.18: Ὁ δὲ Παῦλος ἔτι προσμείνας ἡμέρας ἱκανὰς τοῖς ἀδελφοῖς ἀποταξάμενος ἐξέπλει εἰς τὴν Συρίαν , καὶ σὺν αὐτῷ Πρίσκιλλα καὶ Ἀκύλας , κειράμενος ἐν Κενχρεαῖς τὴν κεφαλήν , εἶχεν γὰρ εὐχήν . | Paul, having stayed on for a considerable number of days with the brothers, took his leave and sailed away to Syria, and with him Priscilla and Aquila, having shaved his head in Cenchreae, for he had [made] a vow"
+   ],
+   "names": [
+    {
+     "lemma": "συρία",
+     "forms": [
+      "Συρία",
+      "Συρίαν"
+     ],
+     "at": "5 of 5 verses",
+     "score": "1"
+    },
+    {
+     "lemma": "κιλικία",
+     "forms": [
+      "Κιλικία",
+      "Κιλικίας",
+      "Κιλικίαν"
+     ],
+     "at": "2 of 5 verses",
+     "score": "0.3"
+    },
+    {
+     "lemma": "τυρός",
+     "forms": [
+      "Τυρός",
+      "Σιδωνίοις",
+      "Τύρον",
+      "Τύρου"
+     ],
+     "at": "1 of 5 verses",
+     "score": "0.23"
+    },
+    {
+     "lemma": "πρίσκιλλα",
+     "forms": [
+      "Πρίσκιλλα",
+      "Πρίσκιλλαν"
+     ],
+     "at": "1 of 5 verses",
+     "score": "0.19"
+    },
+    {
+     "lemma": "ἀντιόχεια",
+     "forms": [
+      "Ἀντιόχεια",
+      "Ἀντιοχείας",
+      "Ἀντιόχειαν"
+     ],
+     "at": "1 of 5 verses",
+     "score": "0.18"
+    }
+   ]
+  },
+  {
+   "item": "o100",
+   "place": "Syrtis (body of water; openbible:ad36371)",
+   "verses": "1",
+   "examples": [
+    "27.17: ἣν ἄραντες βοηθείαις ἐχρῶντο ὑποζωννύντες τὸ πλοῖον · φοβούμενοί τε μὴ εἰς τὴν Σύρτιν ἐκπέσωσιν , χαλάσαντες τὸ σκεῦος , οὕτως ἐφέροντο . | which, having hoisted up, they used helps, binding ropes under the ship; and fearing that they might run aground on the Syrtis, they lowered the gear, and so were driven along."
+   ],
+   "names": [
+    {
+     "lemma": "σύρτις",
+     "forms": [
+      "Σύρτις",
+      "Σύρτιν"
+     ],
+     "at": "1 of 1 verses",
+     "score": "1"
+    }
+   ]
+  },
+  {
+   "item": "o101",
+   "place": "Tarsus (settlement; openbible:a666ea0)",
+   "verses": "5",
+   "examples": [
+    "9.11: ὁ δὲ κύριος πρὸς αὐτόν Ἀνάστα πορεύθητι ἐπὶ τὴν ῥύμην τὴν καλουμένην Εὐθεῖαν καὶ ζήτησον ἐν οἰκίᾳ Ἰούδα Σαῦλον ὀνόματι Ταρσέα , ἰδοὺ γὰρ προσεύχεται , | And the Lord said to him, \"Get up and go to the street called Straight, and seek in the house of Judas a man named Saul of Tarsus; for behold, he is praying,\"",
+    "9.30: ἐπιγνόντες δὲ οἱ ἀδελφοὶ κατήγαγον αὐτὸν εἰς Καισαρίαν καὶ ἐξαπέστειλαν αὐτὸν εἰς Ταρσόν . | And when the brothers learned [this], they brought him down to Caesarea and sent him away to Tarsus.",
+    "11.25: ἐξῆλθεν δὲ εἰς Ταρσὸν ἀναζητῆσαι Σαῦλον , | So he went out to Tarsus to look for Saul,"
+   ],
+   "names": [
+    {
+     "lemma": "ταρσός",
+     "forms": [
+      "Ταρσός",
+      "Ταρσόν",
+      "Ταρσὸν",
+      "Ταρσῷ"
+     ],
+     "at": "3 of 5 verses",
+     "score": "0.8"
+    },
+    {
+     "lemma": "ταρσεύς",
+     "forms": [
+      "Ταρσεὺς",
+      "Ταρσέα"
+     ],
+     "at": "2 of 5 verses",
+     "score": "0.56"
+    },
+    {
+     "lemma": "σάυλος",
+     "forms": [
+      "Σαῦλος"
+     ],
+     "at": "2 of 5 verses",
+     "score": "0.3"
+    },
+    {
+     "lemma": "ἰουδαῖος",
+     "forms": [
+      "Ἰουδαῖοι"
+     ],
+     "at": "2 of 5 verses",
+     "score": "0.29"
+    },
+    {
+     "lemma": "κιλικία",
+     "forms": [
+      "Κιλικία",
+      "Κιλικίας",
+      "Κιλικίαν"
+     ],
+     "at": "2 of 5 verses",
+     "score": "0.2"
+    }
+   ]
+  },
+  {
+   "item": "o102",
+   "place": "Thessalonica (settlement; openbible:afa9d8e)",
+   "verses": "5",
+   "examples": [
+    "17.1: Διοδεύσαντες δὲ τὴν Ἀμφίπολιν καὶ τὴν Ἀπολλωνίαν ἦλθον εἰς Θεσσαλονίκην , ὅπου ἦν συναγωγὴ τῶν Ἰουδαίων . | And passing through Amphipolis and Apollonia, they came to Thessalonica, where there was a synagogue of the Jews.",
+    "17.11: οὗτοι δὲ ἦσαν εὐγενέστεροι τῶν ἐν Θεσσαλονίκῃ , οἵτινες ἐδέξαντο τὸν λόγον μετὰ πάσης προθυμίας , [ τὸ ] καθʼ ἡμέραν ἀνακρίνοντες τὰς γραφὰς εἰ ἔχοι ταῦτα οὕτως . | Now these were more noble-minded than those in Thessalonica, who received the word with all eagerness, examining the scriptures daily [to see] whether these things were so.",
+    "17.13: Ὡς δὲ ἔγνωσαν οἱ ἀπὸ τῆς Θεσσαλονίκης Ἰουδαῖοι ὅτι καὶ ἐν τῇ Βεροίᾳ κατηγγέλη ὑπὸ τοῦ Παύλου ὁ λόγος τοῦ θεοῦ , ἦλθον κ ἀκεῖ σαλεύοντες καὶ ταράσσοντες τοὺς ὄχλους . | But when the Jews from Thessalonica learned that the word of God was proclaimed by Paul in Berea also, they came there too, stirring up and agitating the crowds."
+   ],
+   "names": [
+    {
+     "lemma": "θεσσαλονίκη",
+     "forms": [
+      "Θεσσαλονίκη",
+      "Θεσσαλονίκην",
+      "Θεσσαλονίκῃ",
+      "Θεσσαλονίκης"
+     ],
+     "at": "3 of 5 verses",
+     "score": "0.74"
+    },
+    {
+     "lemma": "θεσσαλονικεύς",
+     "forms": [
+      "Θεσσαλονικεύς",
+      "Θεσσαλονικέων",
+      "Θεσσαλονικέως"
+     ],
+     "at": "2 of 5 verses",
+     "score": "0.6"
+    },
+    {
+     "lemma": "ἀπολλώνια",
+     "forms": [
+      "Ἀπολλώνια",
+      "Ἀπολλωνίαν"
+     ],
+     "at": "1 of 5 verses",
+     "score": "0.34"
+    },
+    {
+     "lemma": "ποντικός",
+     "forms": [
+      "Ἀσιανοὶ",
+      "Ποντικὸν"
+     ],
+     "at": "1 of 5 verses",
+     "score": "0.23"
+    },
+    {
+     "lemma": "ἰουδαῖος",
+     "forms": [
+      "Ἰουδαῖοι"
+     ],
+     "at": "2 of 5 verses",
+     "score": "0.2"
+    }
+   ]
+  },
+  {
+   "item": "o103",
+   "place": "Three Taverns (settlement; openbible:afef438)",
+   "verses": "1",
+   "examples": [
+    "28.15: κ ἀκεῖθεν οἱ ἀδελφοὶ ἀκούσαντες τὰ περὶ ἡμῶν ἦλθαν εἰς ἀπάντησιν ἡμῖν ἄχρι Ἀππίου Φόρου καὶ Τριῶν Ταβερνῶν , οὓς ἰδὼν ὁ Παῦλος εὐχαριστήσας τῷ θεῷ ἔλαβε θάρσος . | And from there, when the brothers heard the things concerning us, they came as far as the Forum of Appius and the Three Taverns to meet us; and when Paul saw them, he gave thanks to God and took courage."
+   ],
+   "names": [
+    {
+     "lemma": "τρεῖς",
+     "forms": [
+      "Τρεῖς",
+      "Τριῶν"
+     ],
+     "at": "1 of 1 verses",
+     "score": "0.83"
+    },
+    {
+     "lemma": "ταβερνός",
+     "forms": [
+      "Ταβερνός",
+      "Ταβερνῶν"
+     ],
+     "at": "1 of 1 verses",
+     "score": "0.69"
+    },
+    {
+     "lemma": "παῦλος",
+     "forms": [
+      "Παῦλος"
+     ],
+     "at": "1 of 1 verses",
+     "score": "0.5"
+    },
+    {
+     "lemma": "ἄππιος",
+     "forms": [
+      "Ἄππιος",
+      "Ἀππίου"
+     ],
+     "at": "1 of 1 verses",
+     "score": "0.5"
+    },
+    {
+     "lemma": "φόρος",
+     "forms": [
+      "Φόρος",
+      "Φόρου"
+     ],
+     "at": "1 of 1 verses",
+     "score": "0.5"
+    }
+   ]
+  },
+  {
+   "item": "o104",
+   "place": "Thyatira (settlement; openbible:a94b661)",
+   "verses": "1",
+   "examples": [
+    "16.14: καί τις γυνὴ ὀνόματι Λυδία , πορφυρόπωλις πόλεως Θυατείρων σεβομένη τὸν θεόν , ἤκουεν , ἧς ὁ κύριος διήνοιξεν τὴν καρδίαν προσέχειν τοῖς λαλουμένοις ὑπὸ Παύλου . | And a certain woman named Lydia, a seller of purple from the city of Thyatira, who worshiped God, was listening, whose heart the Lord opened to pay attention to the things spoken by Paul."
+   ],
+   "names": [
+    {
+     "lemma": "θυατείρω",
+     "forms": [
+      "Θυατείρων"
+     ],
+     "at": "1 of 1 verses",
+     "score": "0.81"
+    },
+    {
+     "lemma": "παῦλος",
+     "forms": [
+      "Παῦλος"
+     ],
+     "at": "1 of 1 verses",
+     "score": "0.5"
+    },
+    {
+     "lemma": "λυδία",
+     "forms": [
+      "Λυδία",
+      "Λυδίαν"
+     ],
+     "at": "1 of 1 verses",
+     "score": "0.5"
+    }
+   ]
+  },
+  {
+   "item": "o105",
+   "place": "Troas (settlement; openbible:a91c509)",
+   "verses": "4",
+   "examples": [
+    "16.8: παρελθόντες δὲ τὴν Μυσίαν κατέβησαν εἰς Τρῳάδα . | And passing by Mysia, they went down to Troas.",
+    "16.11: Ἀναχθέντες οὖν ἀπὸ Τρῳάδος εὐθυδρομήσαμεν εἰς Σαμοθρᾴκην , τῇ δὲ ἐπιούσῃ εἰς Νέαν Πόλιν , | So setting sail from Troas, we ran a straight course to Samothrace, and on the following day to Neapolis,",
+    "20.5: οὗτοι δὲ προσελθόντες ἔμενον ἡμᾶς ἐν Τρῳάδι · | These went ahead and were waiting for us at Troas."
+   ],
+   "names": [
+    {
+     "lemma": "τρῳάς",
+     "forms": [
+      "Τρῳάς",
+      "Τρῳάδα",
+      "Τρῳάδος",
+      "Τρῳάδι"
+     ],
+     "at": "4 of 4 verses",
+     "score": "1"
+    },
+    {
+     "lemma": "σαμοθρᾴκη",
+     "forms": [
+      "Σαμοθρᾴκη",
+      "Σαμοθρᾴκην"
+     ],
+     "at": "1 of 4 verses",
+     "score": "0.21"
+    },
+    {
+     "lemma": "φίλιππος",
+     "forms": [
+      "Φίλιππος"
+     ],
+     "at": "1 of 4 verses",
+     "score": "0.13"
+    },
+    {
+     "lemma": "μυσία",
+     "forms": [
+      "Μυσία",
+      "Μυσίαν"
+     ],
+     "at": "1 of 4 verses",
+     "score": "0.13"
+    },
+    {
+     "lemma": "νέος",
+     "forms": [
+      "Νέος",
+      "Νέαν"
+     ],
+     "at": "1 of 4 verses",
+     "score": "0.13"
+    }
+   ]
+  },
+  {
+   "item": "o106",
+   "place": "Trogyllium (promontory; openbible:a6f61d3)",
+   "verses": "1",
+   "examples": [
+    "20.15: κ ἀκεῖθεν ἀποπλεύσαντες τῇ ἐπιούσῃ κατηντήσαμεν ἄντικρυς Χίου , τῇ δὲ ἑτέρᾳ παρεβάλομεν εἰς Σάμον , τῇ δὲ ἐχομένῃ ἤλθομεν εἰς Μίλητον · | and sailing from there on the next day we arrived opposite Chios, and on the following day we touched at Samos, and on the day after that we came to Miletus;"
+   ],
+   "names": [
+    {
+     "lemma": "χίος",
+     "forms": [
+      "Χίος",
+      "Χίου"
+     ],
+     "at": "1 of 1 verses",
+     "score": "0.59"
+    },
+    {
+     "lemma": "σάμος",
+     "forms": [
+      "Σάμος",
+      "Σάμον"
+     ],
+     "at": "1 of 1 verses",
+     "score": "0.5"
+    },
+    {
+     "lemma": "μίλητος",
+     "forms": [
+      "Μίλητος",
+      "Μίλητον",
+      "Μιλήτου"
+     ],
+     "at": "1 of 1 verses",
+     "score": "0.5"
+    }
+   ]
+  },
+  {
+   "item": "o107",
+   "place": "Tyre (settlement; openbible:a160272)",
+   "verses": "3",
+   "examples": [
+    "12.20: Ἦν δὲ θυμομαχῶν Τυρίοις καὶ Σιδωνίοις · ὁμοθυμαδὸν δὲ παρῆσαν πρὸς αὐτόν , καὶ πείσαντες Βλάστον τὸν ἐπὶ τοῦ κοιτῶνος τοῦ βασιλέως ᾐτοῦντο εἰρήνην διὰ τὸ τρέφεσθαι αὐτῶν τὴν χώραν ἀπὸ τῆς βασιλικῆς . | Now he was furiously angry with the Tyrians and Sidonians; And they came to him with one accord, and having won over Blastus, the king's chamberlain, they asked for peace, because their country was fed from the royal [territory].",
+    "21.3: ἀναφάναντες δὲ τὴν Κύπρον καὶ καταλιπόντες αὐτὴν εὐώνυμον ἐπλέομεν εἰς Συρίαν , καὶ κατήλθομεν εἰς Τύρον , ἐκεῖσε γὰρ τὸ πλοῖον ἦν ἀποφορτιζόμενον τὸν γόμον . | Having sighted Cyprus and left it on our left, we sailed to Syria, and we came down to Tyre, for there the ship was unloading its cargo.",
+    "21.7: Ἡμεῖς δὲ τὸν πλοῦν διανύσαντες ἀπὸ Τύρου κατηντήσαμεν εἰς Πτολεμαΐδα , καὶ ἀσπασάμενοι τοὺς ἀδελφοὺς ἐμείναμεν ἡμέραν μίαν παρʼ αὐτοῖς . | And when we had completed the voyage from Tyre, we arrived at Ptolemais, and after greeting the brothers we stayed one day with them."
+   ],
+   "names": [
+    {
+     "lemma": "τυρός",
+     "forms": [
+      "Τυρός",
+      "Σιδωνίοις",
+      "Τύρον",
+      "Τύρου"
+     ],
+     "at": "3 of 3 verses",
+     "score": "1"
+    },
+    {
+     "lemma": "τύριος",
+     "forms": [
+      "Τύριος",
+      "Τυρίοις"
+     ],
+     "at": "1 of 3 verses",
+     "score": "0.5"
+    },
+    {
+     "lemma": "συρία",
+     "forms": [
+      "Συρία",
+      "Συρίαν"
+     ],
+     "at": "1 of 3 verses",
+     "score": "0.5"
+    },
+    {
+     "lemma": "κύπρος",
+     "forms": [
+      "Κύπρος",
+      "Κύπρου",
+      "Κύπρον"
+     ],
+     "at": "1 of 3 verses",
+     "score": "0.39"
+    },
+    {
+     "lemma": "βλαστάνω",
+     "forms": [
+      "Βλαστάνω",
+      "Βλάστον"
+     ],
+     "at": "1 of 3 verses",
+     "score": "0.25"
+    }
+   ]
+  }
+ ],
+ "decisions": [
+  {
+   "item": "o1",
+   "place": "Achaia (region; openbible:aef4242)",
+   "lemma": "ἀχαία",
+   "greek": "Ἀχαία",
+   "confidence": "certain",
+   "note": "Ἀχαία is the standard name for this Roman province, directly named in all three verses."
+  },
+  {
+   "item": "o2",
+   "place": "Adramyttium (settlement; openbible:a184f3a)",
+   "lemma": "ἁδραμυντηνός",
+   "greek": "Ἁδραμυντηνός",
+   "confidence": "probable",
+   "note": "The ship is called 'Adramyttian', the normal Greek idiom for naming a ship's home port."
+  },
+  {
+   "item": "o3",
+   "place": "Adriatic Sea (body of water; openbible:adc77fb)",
+   "lemma": "ἁδρία",
+   "greek": "Ἁδρία",
+   "confidence": "certain",
+   "note": "Ἁδρίᾳ directly names the Adriatic Sea where the ship drifted."
+  },
+  {
+   "item": "o4",
+   "place": "Akeldama (field; openbible:a040ba5)",
+   "lemma": "ἁκελδαμάχ",
+   "greek": "Ἁκελδαμάχ",
+   "confidence": "certain",
+   "note": "The field is explicitly named Ἁκελδαμάχ in the text."
+  },
+  {
+   "item": "o5",
+   "place": "Alexandria (settlement; openbible:aee7248)",
+   "lemma": "ἀλεξανδρινός",
+   "greek": "Ἀλεξανδρινός",
+   "confidence": "probable",
+   "note": "The ship is called 'Alexandrian', indicating its home port of Alexandria; the other candidate (Ἀλεξανδρεύς) describes a person's ethnicity, not the place."
+  },
+  {
+   "item": "o6",
+   "place": "Amphipolis (settlement; openbible:a4bdea7)",
+   "lemma": "ἀμφίπολις",
+   "greek": "Ἀμφίπολις",
+   "confidence": "certain",
+   "note": "Ἀμφίπολιν directly names the city they passed through."
+  },
+  {
+   "item": "o7",
+   "place": "Antioch (settlement; openbible:ae41ab4)",
+   "lemma": "ἀντιόχεια",
+   "greek": "Ἀντιόχεια",
+   "confidence": "certain",
+   "note": "Ἀντιόχεια/Ἀντιόχειαν directly names the Syrian Antioch in most of these verses."
+  },
+  {
+   "item": "o8",
+   "place": "Antioch (settlement; openbible:a6c704a)",
+   "lemma": "ἀντιόχεια",
+   "greek": "Ἀντιόχεια ἡ Πισιδία",
+   "confidence": "certain",
+   "note": "Ἀντιόχειαν τὴν Πισιδίαν names this distinct Antioch of Pisidia."
+  },
+  {
+   "item": "o9",
+   "place": "Aphek (settlement; openbible:a7b2e63)",
+   "lemma": "ἀντιπατρίς",
+   "greek": "Ἀντιπατρίς",
+   "confidence": "probable",
+   "note": "Antipatris, the city named in the verse, was built on/identified with the older site of Aphek."
+  },
+  {
+   "item": "o10",
+   "place": "Apollonia (settlement; openbible:ab20df9)",
+   "lemma": "ἀπολλώνια",
+   "greek": "Ἀπολλωνία",
+   "confidence": "certain",
+   "note": "Ἀπολλωνίαν directly names the city."
+  },
+  {
+   "item": "o11",
+   "place": "Areopagus (hill; openbible:a815d89)",
+   "lemma": "πάγος",
+   "greek": "Ἄρειος Πάγος",
+   "confidence": "certain",
+   "note": "The two-word proper name Ἄρειος Πάγος (Areopagus) is used three times for this site in Athens."
+  },
+  {
+   "item": "o12",
+   "place": "Ashdod (settlement; openbible:a30c937)",
+   "lemma": "ἄζωτος",
+   "greek": "Ἄζωτος",
+   "confidence": "certain",
+   "note": "Ἄζωτον directly names the city of Azotus/Ashdod."
+  },
+  {
+   "item": "o13",
+   "place": "Asia (region; openbible:a197f19)",
+   "lemma": "ἀσία",
+   "greek": "Ἀσία",
+   "confidence": "certain",
+   "note": "Ἀσία/Ἀσίαν/Ἀσίας directly names the Roman province of Asia throughout."
+  },
+  {
+   "item": "o14",
+   "place": "Assos (settlement; openbible:a0a2ca7)",
+   "lemma": "ἄσσον",
+   "greek": "Ἄσσος",
+   "confidence": "certain",
+   "note": "Ἄσσον directly names the port city of Assos."
+  },
+  {
+   "item": "o15",
+   "place": "Athens (settlement; openbible:a1fe6e7)",
+   "lemma": "ἀθῆναι",
+   "greek": "Ἀθῆναι",
+   "confidence": "certain",
+   "note": "Ἀθηνῶν/Ἀθήναις directly names the city of Athens."
+  },
+  {
+   "item": "o16",
+   "place": "Attalia (settlement; openbible:ac744c1)",
+   "lemma": "ἀτταλία",
+   "greek": "Ἀτταλία",
+   "confidence": "certain",
+   "note": "Ἀτταλίαν directly names the port city of Attalia."
+  },
+  {
+   "item": "o17",
+   "place": "Babylon (settlement; openbible:a217d18)",
+   "lemma": "βαβυλών",
+   "greek": "Βαβυλών",
+   "confidence": "certain",
+   "note": "Βαβυλῶνος directly names Babylon."
+  },
+  {
+   "item": "o18",
+   "place": "Beautiful Gate (gate; openbible:a5c37fd)",
+   "lemma": "πύλη",
+   "greek": "Ὡραία Πύλη",
+   "confidence": "certain",
+   "note": "The gate is explicitly called ἡ Ὡραία Πύλη, 'the Beautiful Gate', in both verses."
+  },
+  {
+   "item": "o19",
+   "place": "Berea (settlement; openbible:a62fe31)",
+   "lemma": "βέροια",
+   "greek": "Βέροια",
+   "confidence": "certain",
+   "note": "Βέροιαν/Βεροίᾳ directly names the city of Berea."
+  },
+  {
+   "item": "o20",
+   "place": "Bithynia (region; openbible:a5c0cb0)",
+   "lemma": "βιθυνίη",
+   "greek": "Βιθυνία",
+   "confidence": "certain",
+   "note": "Βιθυνίαν directly names the region of Bithynia."
+  },
+  {
+   "item": "o21",
+   "place": "Caesarea (settlement; openbible:a58735e)",
+   "lemma": "καισαρίη",
+   "greek": "Καισαρία",
+   "confidence": "probable",
+   "note": "Higher-frequency spelling variant (10/18 verses) of the same place name, split from καισαρεία by the lemmatizer."
+  },
+  {
+   "item": "o22",
+   "place": "Canaan (region; openbible:a581f0c)",
+   "lemma": "χαναάν",
+   "greek": "Χαναάν",
+   "confidence": "certain",
+   "note": "Indeclinable place name matching all verses."
+  },
+  {
+   "item": "o23",
+   "place": "Cappadocia (region; openbible:a33fbde)",
+   "lemma": "καππαδοκία",
+   "greek": "Καππαδοκία",
+   "confidence": "certain",
+   "note": "Unambiguous region name in the list of nations."
+  },
+  {
+   "item": "o24",
+   "place": "Cauda (island; openbible:aca2b0a)",
+   "lemma": "καῦδα",
+   "greek": "Καῦδα",
+   "confidence": "certain",
+   "note": "Explicitly named small island."
+  },
+  {
+   "item": "o25",
+   "place": "Cenchreae (settlement; openbible:aa31dd3)",
+   "lemma": "κενχρεός",
+   "greek": "Κενχρεαί",
+   "confidence": "probable",
+   "note": "Place name attested as dative plural Κενχρεαῖς; other candidates are persons/other places."
+  },
+  {
+   "item": "o26",
+   "place": "Chaldea (region; openbible:a32a4f8)",
+   "lemma": "χαλδαῖος",
+   "greek": "γῆ Χαλδαίων",
+   "confidence": "probable",
+   "note": "Region named periphrastically as 'land of the Chaldeans'."
+  },
+  {
+   "item": "o27",
+   "place": "Chios (island; openbible:a4c2c75)",
+   "lemma": "χίος",
+   "greek": "Χίος",
+   "confidence": "certain",
+   "note": "Clearly the island named in the sailing itinerary."
+  },
+  {
+   "item": "o28",
+   "place": "Cilicia (region; openbible:ad63819)",
+   "lemma": "κιλικία",
+   "greek": "Κιλικία",
+   "confidence": "certain",
+   "note": "Unambiguous region name attested in all 7 verses."
+  },
+  {
+   "item": "o29",
+   "place": "Cnidus (settlement; openbible:ab793ce)",
+   "lemma": "κνίδος",
+   "greek": "Κνίδος",
+   "confidence": "certain",
+   "note": "Named port city on Paul's voyage."
+  },
+  {
+   "item": "o30",
+   "place": "Corinth (settlement; openbible:a6f437a)",
+   "lemma": "κόρινθος",
+   "greek": "Κόρινθος",
+   "confidence": "certain",
+   "note": "City name chosen over ethnic κορίνθιος (the Corinthians, a people)."
+  },
+  {
+   "item": "o31",
+   "place": "Cos (island; openbible:a398e5d)",
+   "lemma": "κῶ",
+   "greek": "Κῶς",
+   "confidence": "probable",
+   "note": "Island in itinerary list; nominative Κῶς reconstructed from attested accusative Κῶ."
+  },
+  {
+   "item": "o32",
+   "place": "Crete (island; openbible:a26aa94)",
+   "lemma": "κρήτη",
+   "greek": "Κρήτη",
+   "confidence": "certain",
+   "note": "Island clearly named in the voyage narrative."
+  },
+  {
+   "item": "o33",
+   "place": "Cyprus (island; openbible:a2e7601)",
+   "lemma": "κύπρος",
+   "greek": "Κύπρος",
+   "confidence": "certain",
+   "note": "Island name chosen over ethnic κύπριος (a Cypriot, a people)."
+  },
+  {
+   "item": "o34",
+   "place": "Cyrene (settlement; openbible:a81cdb5)",
+   "lemma": "κυρήνη",
+   "greek": "Κυρήνη",
+   "confidence": "certain",
+   "note": "City name chosen over ethnic κυρηναῖος (a Cyrenian, a people)."
+  },
+  {
+   "item": "o35",
+   "place": "Damascus (settlement; openbible:a69c1d4)",
+   "lemma": "δαμασκός",
+   "greek": "Δαμασκός",
+   "confidence": "certain",
+   "note": "Clearly and repeatedly named city."
+  },
+  {
+   "item": "o36",
+   "place": "Derbe (settlement; openbible:aa401a9)",
+   "lemma": "δέρβη",
+   "greek": "Δέρβη",
+   "confidence": "certain",
+   "note": "City name chosen over ethnic δερβαῖος (a Derbean, a person)."
+  },
+  {
+   "item": "o37",
+   "place": "Egypt (region; openbible:af301ca)",
+   "lemma": "αἴγυπτος",
+   "greek": "Αἴγυπτος",
+   "confidence": "certain",
+   "note": "Unambiguous region/country name."
+  },
+  {
+   "item": "o38",
+   "place": "Ephesus (settlement; openbible:a5feb15)",
+   "lemma": "ἔφεσος",
+   "greek": "Ἔφεσος",
+   "confidence": "certain",
+   "note": "City name chosen over ethnic ἐφέσιος (the Ephesians, a people)."
+  },
+  {
+   "item": "o39",
+   "place": null,
+   "lemma": null,
+   "greek": null,
+   "confidence": "certain",
+   "note": "Only the ethnonym Αἰθίοψ/Αἰθιόπων (a people/person) occurs; no toponym for the region itself is used."
+  },
+  {
+   "item": "o40",
+   "place": "Fair Havens (settlement; openbible:aae626a)",
+   "lemma": "λιμήν",
+   "greek": "Καλοὶ Λιμένες",
+   "confidence": "probable",
+   "note": "Proper name is the adjective+noun phrase 'Fair Havens' (Καλοὺς Λιμένας); headword λιμήν distinguishes it from the generic harbor of Crete and from Phoenix/Lasea."
+  },
+  {
+   "item": "o41",
+   "place": "Forum of Appius (settlement; openbible:a121d5e)",
+   "lemma": "φόρος",
+   "greek": "Ἄππιος Φόρος",
+   "confidence": "certain",
+   "note": "The phrase Ἀππίου Φόρου names the Forum of Appius itself."
+  },
+  {
+   "item": "o42",
+   "place": "Galatia (region; openbible:a0f440a)",
+   "lemma": "γαλατικός",
+   "greek": "Γαλατικὴ χώρα",
+   "confidence": "certain",
+   "note": "Γαλατικὴν χώραν is the region of Galatia, named via its adjective with χώρα."
+  },
+  {
+   "item": "o43",
+   "place": "Galilee (region; openbible:a9cf1e8)",
+   "lemma": "γαλιλαία",
+   "greek": "Γαλιλαία",
+   "confidence": "certain",
+   "note": "Γαλιλαία names the region of Galilee, distinct from the demonym Γαλιλαῖος."
+  },
+  {
+   "item": "o44",
+   "place": "Gaza (settlement; openbible:aa8edd2)",
+   "lemma": "γάζα",
+   "greek": "Γάζα",
+   "confidence": "certain",
+   "note": "Γάζαν directly names the city of Gaza."
+  },
+  {
+   "item": "o45",
+   "place": "Greece (region; openbible:a4492a0)",
+   "lemma": "ἑλλάς",
+   "greek": "Ἑλλάς",
+   "confidence": "certain",
+   "note": "Ἑλλάδα in 20.2 names Greece; the Macedonia-related words refer to a different place."
+  },
+  {
+   "item": "o46",
+   "place": "Haran (settlement; openbible:a6d9af3)",
+   "lemma": "χαρράν",
+   "greek": "Χαρράν",
+   "confidence": "certain",
+   "note": "Χαρράν directly names Haran."
+  },
+  {
+   "item": "o47",
+   "place": "Iconium (settlement; openbible:ae425aa)",
+   "lemma": "ἰκόνιον",
+   "greek": "Ἰκόνιον",
+   "confidence": "certain",
+   "note": "Ἰκόνιον/Ἰκονίου/Ἰκονίῳ are inflected forms of the same city name Iconium."
+  },
+  {
+   "item": "o48",
+   "place": "Italy (region; openbible:a7184a7)",
+   "lemma": "ἰταλία",
+   "greek": "Ἰταλία",
+   "confidence": "certain",
+   "note": "Ἰταλίαν/Ἰταλίας directly name Italy."
+  },
+  {
+   "item": "o49",
+   "place": "Jerusalem (settlement; openbible:a15257a)",
+   "lemma": "ἰερουσαλὴμ",
+   "greek": "Ἰερουσαλήμ",
+   "confidence": "certain",
+   "note": "Ἰερουσαλήμ directly names Jerusalem."
+  },
+  {
+   "item": "o50",
+   "place": "Joppa (settlement; openbible:ae023a9)",
+   "lemma": "ἰόππη",
+   "greek": "Ἰόππη",
+   "confidence": "certain",
+   "note": "Ἰόππῃ/Ἰόππης directly name Joppa."
+  },
+  {
+   "item": "o51",
+   "place": "Judea (region; openbible:a149f13)",
+   "lemma": "ἰουδαία",
+   "greek": "Ἰουδαία",
+   "confidence": "certain",
+   "note": "Ἰουδαία/Ἰουδαίᾳ directly name the region of Judea."
+  },
+  {
+   "item": "o52",
+   "place": "Lasea (settlement; openbible:a56788c)",
+   "lemma": "λασέα",
+   "greek": "Λασέα",
+   "confidence": "certain",
+   "note": "Λασέα directly names the city of Lasea."
+  },
+  {
+   "item": "o53",
+   "place": "Libya (region; openbible:ac12af9)",
+   "lemma": "λιβύη",
+   "greek": "Λιβύη",
+   "confidence": "certain",
+   "note": "Λιβύης directly names Libya; Κυρήνη is a different place."
+  },
+  {
+   "item": "o54",
+   "place": "Lod (settlement; openbible:a2c5cc7)",
+   "lemma": "λύδδης",
+   "greek": "Λύδδα",
+   "confidence": "certain",
+   "note": "Λύδδα/Λύδδας directly name Lydda (Lod)."
+  },
+  {
+   "item": "o55",
+   "place": "Lycaonia (region; openbible:a3668b6)",
+   "lemma": "λυκαονία",
+   "greek": "Λυκαονία",
+   "confidence": "certain",
+   "note": "Λυκαονίας names the region Lycaonia; the adverb and Λύστρα refer to language/a different city."
+  },
+  {
+   "item": "o56",
+   "place": "Lycia (region; openbible:a19fd03)",
+   "lemma": "λυκία",
+   "greek": "Λυκία",
+   "confidence": "certain",
+   "note": "Λυκίας directly names Lycia."
+  },
+  {
+   "item": "o57",
+   "place": "Lystra (settlement; openbible:af0719d)",
+   "lemma": "λύστρα",
+   "greek": "Λύστρα",
+   "confidence": "certain",
+   "note": "Λύστρα/Λύστραν/Λύστροις are inflected forms of the same city name Lystra."
+  },
+  {
+   "item": "o58",
+   "place": "Macedonia (region; openbible:a69e1b8)",
+   "lemma": "μακεδονία",
+   "greek": "Μακεδονία",
+   "confidence": "certain",
+   "note": "Μακεδονίαν/Μακεδονίας directly name the region; Μακεδών is the demonym for its people."
+  },
+  {
+   "item": "o59",
+   "place": "Malta (island; openbible:a57835d)",
+   "lemma": "μελιτήνη",
+   "greek": "Μελιτήνη",
+   "confidence": "certain",
+   "note": "Μελιτήνη directly names the island of Malta."
+  },
+  {
+   "item": "o60",
+   "place": "Mesopotamia (region; openbible:a43f60f)",
+   "lemma": "μεσοποταμία",
+   "greek": "Μεσοποταμία",
+   "confidence": "certain",
+   "note": "Μεσοποταμίαν/Μεσοποταμίᾳ directly name Mesopotamia."
+  },
+  {
+   "item": "o61",
+   "place": "Midian (region; openbible:acc6d8e)",
+   "lemma": "μαδιάμ",
+   "greek": "Μαδιάμ",
+   "confidence": "certain",
+   "note": "γῆ Μαδιάμ names Midian directly; Μωυσῆς is the person Moses."
+  },
+  {
+   "item": "o62",
+   "place": "Miletus (settlement; openbible:a55027d)",
+   "lemma": "μίλητος",
+   "greek": "Μίλητος",
+   "confidence": "certain",
+   "note": "Μίλητος/Μίλητον/Μιλήτου directly name Miletus in both verses."
+  },
+  {
+   "item": "o63",
+   "place": "Mitylene (settlement; openbible:a33910d)",
+   "lemma": "μιτυλήνη",
+   "greek": "Μιτυλήνη",
+   "confidence": "certain",
+   "note": "Μιτυλήνην directly names Mitylene."
+  },
+  {
+   "item": "o64",
+   "place": "Mount of Olives (hill; openbible:ac2c4c5)",
+   "lemma": "ἐλαία",
+   "greek": "ὄρος Ἐλαιῶνος",
+   "confidence": "certain",
+   "note": "ὄρος τοῦ Ἐλαιῶνος names the Mount of Olives; Ἰερουσαλήμ is a different place."
+  },
+  {
+   "item": "o65",
+   "place": "Mount Sinai (mountain; openbible:abfba2a)",
+   "lemma": "σινά",
+   "greek": "ὄρος Σινά",
+   "confidence": "certain",
+   "note": "ὄρος/ὄρει Σινά directly names Mount Sinai in both verses."
+  },
+  {
+   "item": "o66",
+   "place": "Myra (settlement; openbible:aa4b3e2)",
+   "lemma": "μύρρα",
+   "greek": "Μύρρα",
+   "confidence": "certain",
+   "note": "Μύρρα directly names Myra; Lycia, Cilicia, Pamphylia are other regions mentioned."
+  },
+  {
+   "item": "o67",
+   "place": "Mysia (region; openbible:a2d9bc8)",
+   "lemma": "μυσία",
+   "greek": "Μυσία",
+   "confidence": "certain",
+   "note": "Μυσίαν directly names Mysia in both verses."
+  },
+  {
+   "item": "o68",
+   "place": "Nazareth (settlement; openbible:af5884f)",
+   "lemma": "ναζαρέθ",
+   "greek": "Ναζαρέθ",
+   "confidence": "certain",
+   "note": "Ναζαρέθ is the only literal place-name form; Ναζωραῖος is an adjective describing Jesus."
+  },
+  {
+   "item": "o69",
+   "place": "Neapolis (settlement; openbible:a6a7150)",
+   "lemma": "πόλις",
+   "greek": "Νέα Πόλις",
+   "confidence": "certain",
+   "note": "Νέαν Πόλιν is the two-word proper name Neapolis; πόλις is the headword."
+  },
+  {
+   "item": "o70",
+   "place": "Nile (river; openbible:a012705)",
+   "place": null,
+   "lemma": null,
+   "greek": null,
+   "confidence": "certain",
+   "note": "No candidate name list and the verse (infants exposed) does not mention the Nile."
+  },
+  {
+   "item": "o71",
+   "place": "Pamphylia (region; openbible:aa95188)",
+   "lemma": "παμφυλία",
+   "greek": "Παμφυλία",
+   "confidence": "certain",
+   "note": "Παμφυλίαν/Παμφυλίας directly name Pamphylia."
+  },
+  {
+   "item": "o72",
+   "place": "Paphos (settlement; openbible:a314765)",
+   "lemma": "πάφος",
+   "greek": "Πάφος",
+   "confidence": "certain",
+   "note": "Πάφου directly names Paphos in both verses."
+  },
+  {
+   "item": "o73",
+   "place": "Patara (settlement; openbible:ade301b)",
+   "lemma": "πάταρα",
+   "greek": "Πάταρα",
+   "confidence": "certain",
+   "note": "Πάταρα directly names Patara."
+  },
+  {
+   "item": "o74",
+   "place": "Perga (settlement; openbible:aff04b8)",
+   "lemma": "πέργη",
+   "greek": "Πέργη",
+   "confidence": "certain",
+   "note": "Πέργην/Πέργης/Πέργῃ directly name Perga in all three verses."
+  },
+  {
+   "item": "o75",
+   "place": "Philippi (settlement; openbible:a49e1d0)",
+   "lemma": "φίλιππος",
+   "greek": "Φίλιπποι",
+   "confidence": "certain",
+   "note": "Φιλίππους/Φιλίππων is the city name Philippi (plural of Philip)."
+  },
+  {
+   "item": "o76",
+   "place": "Phoenicia (region; openbible:a33d53e)",
+   "lemma": "φοινίκη",
+   "greek": "Φοινίκη",
+   "confidence": "certain",
+   "note": "Φοινίκης/Φοινίκην directly name Phoenicia in all three verses."
+  },
+  {
+   "item": "o77",
+   "place": "Phoenix (settlement; openbible:a9ee958)",
+   "lemma": "φοῖνιξ",
+   "greek": "Φοῖνιξ",
+   "confidence": "certain",
+   "note": "Φοίνικα directly names the harbor Phoenix."
+  },
+  {
+   "item": "o78",
+   "place": "Phrygia (region; openbible:ab8ae56)",
+   "lemma": "φρυγία",
+   "greek": "Φρυγία",
+   "confidence": "certain",
+   "note": "Φρυγίαν directly names Phrygia in all three verses."
+  },
+  {
+   "item": "o79",
+   "place": "Pisidia (region; openbible:a55aded)",
+   "lemma": "παμφυλία",
+   "greek": "Πισιδία",
+   "confidence": "probable",
+   "note": "The region-name token Πισιδίαν (14.24) is mislabeled under the shared lemma entry, but it is the only direct reference to the region Pisidia (13.14's Πισιδίαν is an adjective modifying Antioch)."
+  },
+  {
+   "item": "o80",
+   "place": "Pontus (region; openbible:a83a43e)",
+   "lemma": "πόντος",
+   "greek": "Πόντος",
+   "confidence": "certain",
+   "note": "Πόντον (2.9) directly names the region; Ποντικόν (18.2) is an adjective describing the person Aquila."
+  },
+  {
+   "item": "o81",
+   "place": "Ptolemais (settlement; openbible:abc2af0)",
+   "lemma": "πτολεμαίς",
+   "greek": "Πτολεμαΐς",
+   "confidence": "certain",
+   "note": "Named directly as the destination city."
+  },
+  {
+   "item": "o82",
+   "place": "Puteoli (settlement; openbible:a4488e9)",
+   "lemma": "ποτιόλους",
+   "greek": "Ποτίολοι",
+   "confidence": "certain",
+   "note": "Named directly as the port where they landed."
+  },
+  {
+   "item": "o83",
+   "place": "Red Sea (body of water, river; openbible:a3d18b2)",
+   "lemma": "θάλασσα",
+   "greek": "Ἐρυθρὰ Θάλασσα",
+   "confidence": "certain",
+   "note": "The phrase Ἐρυθρᾷ Θαλάσσῃ names the Red Sea, distinct from Egypt (a region, not this body of water)."
+  },
+  {
+   "item": "o84",
+   "place": null,
+   "lemma": null,
+   "greek": null,
+   "confidence": "certain",
+   "note": "None of the listed candidates (only Ποτιόλους) actually names Rhegium in this verse; Ῥήγιον itself is not among the options."
+  },
+  {
+   "item": "o85",
+   "place": "Rhodes (island, settlement; openbible:a4218ee)",
+   "lemma": "ῥόδος",
+   "greek": "Ῥόδος",
+   "confidence": "certain",
+   "note": "Named directly as a stop on the voyage."
+  },
+  {
+   "item": "o86",
+   "place": "Rome (settlement; openbible:afc8e7a)",
+   "lemma": "ῥώμη",
+   "greek": "Ῥώμη",
+   "confidence": "certain",
+   "note": "Ῥώμη is the city name itself, unlike the ethnic adjective Ῥωμαῖος."
+  },
+  {
+   "item": "o87",
+   "place": "Salamis (settlement; openbible:afa863b)",
+   "lemma": "σαλαμίς",
+   "greek": "Σαλαμίς",
+   "confidence": "certain",
+   "note": "Named directly as the city on Cyprus."
+  },
+  {
+   "item": "o88",
+   "place": "Salmone (promontory; openbible:a1c44ea)",
+   "lemma": "σαλμώνη",
+   "greek": "Σαλμώνη",
+   "confidence": "certain",
+   "note": "Named directly as the cape off Crete."
+  },
+  {
+   "item": "o89",
+   "place": "Samaria (region; openbible:a282dce)",
+   "lemma": "σαμαρία",
+   "greek": "Σαμαρία",
+   "confidence": "certain",
+   "note": "Named directly as the region, distinct from Judea which is a separate region here."
+  },
+  {
+   "item": "o90",
+   "place": "Samos (island; openbible:acf6ec0)",
+   "lemma": "σάμος",
+   "greek": "Σάμος",
+   "confidence": "certain",
+   "note": "Named directly as a stop on the voyage."
+  },
+  {
+   "item": "o91",
+   "place": "Samothrace (island; openbible:a68750d)",
+   "lemma": "σαμοθρᾴκη",
+   "greek": "Σαμοθρᾴκη",
+   "confidence": "certain",
+   "note": "Named directly as the island reached from Troas."
+  },
+  {
+   "item": "o92",
+   "place": "Seleucia (settlement; openbible:a6d306d)",
+   "lemma": "σελευκία",
+   "greek": "Σελευκία",
+   "confidence": "certain",
+   "note": "Named directly as the port they departed from."
+  },
+  {
+   "item": "o93",
+   "place": "Sharon (region; openbible:a83fd43)",
+   "lemma": "σαρών",
+   "greek": "Σαρών",
+   "confidence": "certain",
+   "note": "Named directly as the plain alongside Lydda."
+  },
+  {
+   "item": "o94",
+   "place": "Shechem (settlement; openbible:adf74d4)",
+   "lemma": "συχέμ",
+   "greek": "Συχέμ",
+   "confidence": "certain",
+   "note": "Named directly as the burial place, not the person Abraham or Hamor."
+  },
+  {
+   "item": "o95",
+   "place": "Sidon (settlement; openbible:a98e4d7)",
+   "lemma": "σιδῶν",
+   "greek": "Σιδῶν",
+   "confidence": "certain",
+   "note": "Σιδῶν in 27.3 names the city; Σιδωνίοις in 12.20 is the people, not chosen as the place-form."
+  },
+  {
+   "item": "o96",
+   "place": "Solomon’s Portico (structure; openbible:a47c817)",
+   "lemma": "στοά",
+   "greek": "στοὰ Σολομῶντος",
+   "confidence": "certain",
+   "note": "The structure is named by the phrase 'portico (στοά) of Solomon', not Solomon himself."
+  },
+  {
+   "item": "o97",
+   "place": "Straight Street (road; openbible:af23dbb)",
+   "lemma": "εὐθεῖα",
+   "greek": "ῥύμη Εὐθεῖα",
+   "confidence": "certain",
+   "note": "The street called 'Straight' (Εὐθεῖα) is the named road, not the persons Judas or Saul."
+  },
+  {
+   "item": "o98",
+   "place": "Syracuse (settlement; openbible:a1e3697)",
+   "lemma": "συρακοῦσαι",
+   "greek": "Συρακοῦσαι",
+   "confidence": "certain",
+   "note": "Named directly as the port where they stayed three days."
+  },
+  {
+   "item": "o99",
+   "place": "Syria (region; openbible:a890adf)",
+   "lemma": "συρία",
+   "greek": "Συρία",
+   "confidence": "certain",
+   "note": "Named directly as the region, consistently across verses."
+  },
+  {
+   "item": "o100",
+   "place": "Syrtis (body of water; openbible:ad36371)",
+   "lemma": "σύρτις",
+   "greek": "Σύρτις",
+   "confidence": "certain",
+   "note": "Named directly as the shoal they feared running aground on."
+  },
+  {
+   "item": "o101",
+   "place": "Tarsus (settlement; openbible:a666ea0)",
+   "lemma": "ταρσός",
+   "greek": "Ταρσός",
+   "confidence": "certain",
+   "note": "Ταρσόν in 9.30 and 11.25 is the city name itself; Ταρσέα in 9.11 is an adjective describing Saul, not the place."
+  },
+  {
+   "item": "o102",
+   "place": "Thessalonica (settlement; openbible:afa9d8e)",
+   "lemma": "θεσσαλονίκη",
+   "greek": "Θεσσαλονίκη",
+   "confidence": "certain",
+   "note": "Θεσσαλονίκη/Θεσσαλονίκην/Θεσσαλονίκῃ are the direct place-name forms across the verses."
+  },
+  {
+   "item": "o103",
+   "place": "Three Taverns (settlement; openbible:afef438)",
+   "lemma": "ταβερνός",
+   "greek": "Τρεῖς Ταβέρναι",
+   "confidence": "certain",
+   "note": "Τριῶν Ταβερνῶν is the genitive of the two-word settlement name Τρεῖς Ταβέρναι; ταβερνός chosen as the head noun."
+  },
+  {
+   "item": "o104",
+   "place": "Thyatira (settlement; openbible:a94b661)",
+   "lemma": "θυατείρω",
+   "greek": "Θυάτειρα",
+   "confidence": "certain",
+   "note": "Θυατείρων (genitive) refers to the city of Thyatira, home of Lydia."
+  },
+  {
+   "item": "o105",
+   "place": "Troas (settlement; openbible:a91c509)",
+   "lemma": "τρῳάς",
+   "greek": "Τρῳάς",
+   "confidence": "certain",
+   "note": "Τρῳάδα/Τρῳάδος/Τρῳάδι are oblique forms of the city name Τρῳάς in all four verses."
+  },
+  {
+   "item": "o106",
+   "place": null,
+   "lemma": null,
+   "greek": null,
+   "confidence": "certain",
+   "note": "The listed names in 20.15 are Chios, Samos, and Miletus; Trogyllium is not mentioned in this text."
+  },
+  {
+   "item": "o107",
+   "place": "Tyre (settlement; openbible:a160272)",
+   "lemma": "τυρός",
+   "greek": "Τύρος",
+   "confidence": "certain",
+   "note": "Τύρον/Τύρου are oblique forms of the city name Τύρος in 21.3 and 21.7; Τύριος in 12.20 is the people name (Tyrians), not chosen."
+  }
+ ]
+}

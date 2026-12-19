@@ -1,0 +1,175 @@
+{
+  "archeion": "jonah",
+  "places": {
+    "source": "openbible",
+    "book": "Jonah"
+  },
+  "wikidata": "Q178819",
+  "greek": "Ἰωνᾶς",
+  "description": "The Greek version of the story of the prophet Jonah, who flees God's call to preach against Nineveh, is swallowed by a great sea creature, prays from its belly, and then sees the city repent and God spare it, to his anger.",
+  "composed": {
+    "from": -250,
+    "to": -150,
+    "label": "Greek translation c. 250–150 BCE",
+    "confidence": "probable",
+    "source": "wikipedia-en",
+    "url": "https://en.wikipedia.org/wiki/Septuagint",
+    "note": "This is the date of the Septuagint translation of the Twelve Prophets, made after the Torah, probably in Alexandria. The Hebrew book itself was written in the Persian or early Hellenistic period, long after the eighth-century prophet it describes."
+  },
+  "composed_at": {
+    "place": "pleiades:727070",
+    "confidence": "possible",
+    "note": "The Septuagint was made by Greek-speaking Jews of Ptolemaic Egypt, probably in or around Alexandria; where the Twelve Prophets in particular were translated is not known.",
+    "source": "wikipedia-en",
+    "url": "https://en.wikipedia.org/wiki/Septuagint"
+  },
+  "timeline": [
+    {
+      "wikidata": "Q313232",
+      "kind": "person",
+      "note": "2 Kings 14.25 places a prophet Jonah son of Amittai in the reign of Jeroboam II of Israel, the story's dramatic setting."
+    },
+    {
+      "wikidata": "Q207140",
+      "kind": "person",
+      "note": "Sennacherib made Nineveh the capital of Assyria and rebuilt it as the 'great city' of the story."
+    },
+    {
+      "wikidata": "Q612286",
+      "kind": "event",
+      "note": "Nineveh's destruction by the Babylonians and Medes in 612 BCE; by the time Jonah was written the city was a ruin remembered for its power."
+    },
+    {
+      "wikidata": "Q39576",
+      "kind": "person",
+      "note": "Ptolemy II, under whom the Letter of Aristeas sets the Greek translation of the Law in Alexandria; the Prophets were translated after it."
+    },
+    {
+      "id": "pinax:jerome-commentary-on-jonah",
+      "kind": "event",
+      "label": "Jerome's commentary on Jonah",
+      "when": {
+        "from": 396,
+        "to": 396,
+        "label": "c. 396"
+      },
+      "source": "wikipedia-en",
+      "url": "https://en.wikipedia.org/wiki/Book_of_Jonah",
+      "note": "Jerome compared the Greek and Hebrew texts and made his rendering of Jonah's plant a famous dispute with Augustine; his commentary shaped medieval reading of the book."
+    },
+    {
+      "id": "pinax:greek-minor-prophets-scroll-surfaces",
+      "kind": "event",
+      "label": "The Greek Minor Prophets scroll surfaces",
+      "when": {
+        "from": 1952,
+        "to": 1952,
+        "label": "1952"
+      },
+      "source": "wikipedia-en",
+      "url": "https://en.wikipedia.org/wiki/Greek_Minor_Prophets_Scroll_from_Nahal_Hever",
+      "note": "Bedouin brought fragments of a first-century BCE Greek scroll of the Twelve Prophets to Jerusalem, revealing an early Jewish revision of the Septuagint; more pieces were found at Nahal Hever in 1961."
+    }
+  ],
+  "art": [
+    {
+      "museum": "cma",
+      "object": "1965.237",
+      "caption": "A late-Roman marble from Asia Minor, part of the same group as the app's Good Shepherd, showing the sea creature swallowing Jonah head first (2.1)."
+    },
+    {
+      "museum": "met",
+      "object": "453683",
+      "caption": "A Persian manuscript painting of about 1400 showing Jonah and the great fish with an angel, as the prophet is brought back to land (2.11)."
+    },
+    {
+      "museum": "cma",
+      "object": "2024.28",
+      "caption": "Maarten van Heemskerck's 1566 drawing of Jonah flung from the fish's mouth onto the shore before Nineveh (2.11–3.3)."
+    }
+  ],
+  "manuscripts": [
+    {
+      "id": "ms:rockefeller-museum:8hevxiigr",
+      "label": "Greek Minor Prophets Scroll from Nahal Hever (8HevXIIgr, Rahlfs 943)",
+      "holder": "Rockefeller Archaeological Museum, Jerusalem",
+      "shelfmark": "8HevXIIgr",
+      "wikidata": "Q245239",
+      "date": {
+        "from": -50,
+        "to": 50,
+        "label": "c. 50 BCE–50 CE"
+      },
+      "material": "parchment",
+      "note": "The oldest Greek copy of the Twelve Prophets, with fragments of Jonah; a Jewish revision of the Septuagint toward the Hebrew (the kaige recension)."
+    },
+    {
+      "id": "ms:freer-gallery:freer-ms-v",
+      "label": "Washington Manuscript of the Minor Prophets (Freer MS V, Rahlfs W)",
+      "holder": "Freer Gallery of Art, Washington",
+      "shelfmark": "Freer MS V",
+      "date": {
+        "from": 225,
+        "to": 275,
+        "label": "mid-3rd century"
+      },
+      "material": "papyrus",
+      "note": "The earliest papyrus codex of the Twelve Prophets, bought in Egypt by Charles Freer, and an early Christian-era witness to Greek Jonah."
+    },
+    {
+      "id": "ga:03",
+      "label": "Codex Vaticanus",
+      "holder": "Vatican Library",
+      "shelfmark": "Vat. gr. 1209",
+      "wikidata": "Q209285",
+      "date": {
+        "from": 300,
+        "to": 350,
+        "label": "c. 300–350"
+      },
+      "material": "parchment",
+      "note": "The oldest complete Greek Bible, the main basis of the Rahlfs and Göttingen texts of Jonah."
+    },
+    {
+      "id": "ga:01",
+      "label": "Codex Sinaiticus",
+      "holder": "British Library",
+      "shelfmark": "Add MS 43725",
+      "wikidata": "Q152962",
+      "date": {
+        "from": 330,
+        "to": 360,
+        "label": "c. 330–360"
+      },
+      "material": "parchment",
+      "note": "A fourth-century complete text of the Twelve Prophets, Jonah included."
+    },
+    {
+      "id": "ga:02",
+      "label": "Codex Alexandrinus",
+      "holder": "British Library",
+      "shelfmark": "Royal MS 1 D VI",
+      "wikidata": "Q318233",
+      "date": {
+        "from": 400,
+        "to": 450,
+        "label": "5th century"
+      },
+      "material": "parchment",
+      "note": "A fifth-century complete Greek Bible whose text of the Prophets often differs from Vaticanus."
+    }
+  ],
+  "review": [
+    "wikidata: Q178819 is the Book of Jonah in general (Hebrew Bible book); I found no separate Wikidata item for the Septuagint Jonah. Its P50 is the prophet Jonah (Q2468262), which I did not use: the book is anonymous and the prophet is its subject, not its author.",
+    "No author: the Hebrew book is anonymous and the Greek translator is unknown.",
+    "composed: dates the Greek translation (matches the app's 3rd–2nd century BCE). The Hebrew original is usually dated 5th–3rd century BCE. If 'composed' should mean the Hebrew book, change it and composed_at.",
+    "Prophet Jonah (Q2468262) has Wikidata years -823/-720, which are not reliable; I used Jeroboam II for the dramatic setting instead. Jeroboam II has only a death year at year precision (-753); birth is century precision.",
+    "The 1952 date for the scroll's appearance is when the Seiyal fragments were acquired (1952–54); Barthélemy published in 1953 and Hebrew University found more in Nahal Hever cave 8 in 1961.",
+    "No free images of Jonah in any Greek manuscript were found on Commons: the 8HevXIIgr images there show Zechariah, Codex Marchalianus images show Ezekiel and Daniel, and File:Washington Manuscript V - The Minor Prophets (Codex Washingtonensis).jpg (PD-Art) shows a page I could not identify; it may include Jonah 1 but I could not confirm it.",
+    "Washington MS V: no Wikidata item; the Freer accession is probably F1916.768 but I could not verify it (Smithsonian site unavailable), so the shelfmark is given as 'Freer MS V'.",
+    "Codex Alexandrinus volume: I believe the Twelve Prophets are in Royal MS 1 D VI (vol. II); please verify against the British Library catalogue.",
+    "Sinaiticus: the Twelve Prophets leaves are believed to be in the British Library portion (Add MS 43725); verify.",
+    "8HevXIIgr Jonah coverage (roughly parts of 1.14–2.7, 3.2–5, 3.7–4.2, 4.5) is from memory and not used in data.",
+    "Art: CMA 1965.239 (Jonah Under the Gourd Vine) is already used, as is 1965.241; CMA 1965.238 (Jonah Cast Up) and 1965.240 (Jonah Praying) from the same set are free alternatives. AIC 82451 (Tintoretto, Jonah Cast Up) and AIC 26709 (Holbein, Jonah outside Nineveh) are further options."
+  ]
+}

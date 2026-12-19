@@ -1,0 +1,137 @@
+{
+  "archeion": "truehistory",
+  "places": {
+    "source": "pleiades"
+  },
+  "wikidata": "Q783244",
+  "greek": "Ἀληθῆ διηγήματα",
+  "description": "Lucian's comic first-person tale of a voyage past the Pillars of Heracles, up to a war on the Moon and into the belly of a giant whale, told as a parody of travellers' tall tales.",
+  "composed": {
+    "from": 166,
+    "to": 166,
+    "label": "c. 166 CE",
+    "confidence": "possible",
+    "source": "wikidata",
+    "url": "https://www.wikidata.org/wiki/Q783244",
+    "note": "Wikidata P571 gives 166, citing Renault's catalogue of Lucian's works (UCL Louvain). The work is otherwise dated only to Lucian's productive years in the second century CE."
+  },
+  "authors": [
+    {
+      "wikidata": "Q177847",
+      "confidence": "certain",
+      "note": "Transmitted among Lucian's works and characteristic of his satire; the narrator calls himself Lucian later in the work."
+    }
+  ],
+  "composed_at": {
+    "place": "pleiades:579885",
+    "confidence": "possible",
+    "note": "Lucian settled in Athens around 165 and wrote most of his best-known works there over about a decade.",
+    "source": "wikipedia-en",
+    "url": "https://en.wikipedia.org/wiki/Lucian"
+  },
+  "timeline": [
+    {
+      "wikidata": "Q177847",
+      "kind": "person",
+      "note": "The author, a Greek-writing satirist from Samosata on the Euphrates."
+    },
+    {
+      "wikidata": "Q1430",
+      "kind": "person",
+      "note": "Emperor during Lucian's most productive years."
+    },
+    {
+      "wikidata": "Q1790268",
+      "kind": "event",
+      "note": "The war that set off the flood of flattering, fanciful histories Lucian mocked in How to Write History, a near-contemporary of the True History."
+    },
+    {
+      "wikidata": "Q599141",
+      "kind": "event",
+      "note": "The epidemic that spread through the Empire after the Parthian war, in Lucian's lifetime."
+    },
+    {
+      "id": "pinax:lucian-editio-princeps",
+      "kind": "event",
+      "label": "First printed edition of Lucian",
+      "when": {
+        "from": 1496,
+        "to": 1496,
+        "label": "Florence, 1496"
+      },
+      "source": "wikipedia-en",
+      "url": "https://en.wikipedia.org/wiki/Editio_princeps",
+      "note": "The Greek text of Lucian's works, the True History among them, was first printed in Florence in 1496."
+    },
+    {
+      "id": "pinax:utopia-1516",
+      "kind": "event",
+      "label": "Thomas More's Utopia published",
+      "when": {
+        "from": 1516,
+        "to": 1516,
+        "label": "1516"
+      },
+      "source": "wikipedia-en",
+      "url": "https://en.wikipedia.org/wiki/Lucian",
+      "note": "One of the imaginary voyages modelled on the True History, which also inspired Gulliver's Travels."
+    }
+  ],
+  "art": [
+    {
+      "museum": "cma",
+      "object": "1950.465",
+      "caption": "Hercules carrying the columns of Gades: the Pillars of Heracles, from which the narrator sails out into the western ocean (1.5)."
+    },
+    {
+      "museum": "aic",
+      "object": "12876",
+      "caption": "The Moon goddess with Endymion, whom Lucian makes king of the Moon and leader in its war against the Sun (1.11-20)."
+    },
+    {
+      "museum": "cma",
+      "object": "2023.19.9",
+      "caption": "An eighteenth-century etching of a moon voyage with a boat sailing on a giant bird's wings, from a series in the tradition Lucian began with his ship carried to the Moon (1.9-10)."
+    },
+    {
+      "museum": "aic",
+      "object": "83773",
+      "caption": "Whalers beside a whale: Lucian's ship is swallowed by a whale some 1,500 stades long, and the crew live inside it (1.30-42)."
+    }
+  ],
+  "manuscripts": [
+    {
+      "id": "ms:vaticana:vat-gr-90",
+      "label": "Vaticanus graecus 90",
+      "holder": "Biblioteca Apostolica Vaticana",
+      "shelfmark": "Vat. gr. 90",
+      "date": {
+        "from": 900,
+        "to": 1000,
+        "label": "10th century"
+      },
+      "material": "parchment",
+      "note": "Lead manuscript (siglum Γ) of one of the two main branches of Lucian's text."
+    },
+    {
+      "id": "ms:british-library:harley-ms-5694",
+      "label": "Harley Lucian",
+      "holder": "British Library, London",
+      "shelfmark": "Harley MS 5694",
+      "date": {
+        "from": 913,
+        "to": 914,
+        "label": "c. 914"
+      },
+      "material": "parchment",
+      "note": "Copied for Arethas of Caesarea, with his scholia; lead manuscript (siglum E) of the other main branch."
+    }
+  ],
+  "review": [
+    "Composition date: I followed Wikidata's referenced year (166), but a range such as 160–180 CE (Lucian's Athens years, c. 165–175) would be more cautious.",
+    "Manuscripts: I am not certain both codices contain the True History, and I did not verify the sigla or dates against a critical edition (e.g. Macleod's OCT); check them. The only free Commons image of Harley 5694 shows Pro imaginibus, not the True History, so no image. I found no free image of Vat. gr. 90.",
+    "The whale is in Book 1 (1.30-42), so aic:83773 fits; cma:1965.237 (Cleveland 'Jonah Swallowed' marble, c. 280–90 CE) is a period alternative but belongs to the Jonah group the app already draws on (cma:1965.239 and .241 are used).",
+    "Endymion alternatives: cma:1942.51 (Cornacchini, Sleeping Endymion), cma:1923.1054 (LeSueur, Diana and Endymion), aic:68319 (Wedgwood plaque, Selene and Endymion).",
+    "The Utopia item cites the Lucian article's statement of influence; a Wikidata item for Utopia could replace it if its publication date has year precision."
+  ]
+}

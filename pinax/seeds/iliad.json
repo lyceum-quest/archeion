@@ -1,0 +1,160 @@
+{
+  "archeion": "iliad",
+  "places": {
+    "source": "pleiades"
+  },
+  "wikidata": "Q8275",
+  "greek": "Ἰλιάς",
+  "description": "The Greek epic of the wrath of Achilles in the tenth year of the Trojan War; Book 1 tells how Agamemnon's insult to Apollo's priest and then to Achilles starts the quarrel.",
+  "composed": {
+    "from": -750,
+    "to": -630,
+    "label": "late 8th or 7th century BCE (before c. 630 BCE)",
+    "confidence": "probable",
+    "source": "wikipedia-en",
+    "url": "https://en.wikipedia.org/wiki/Iliad",
+    "note": "Most scholars place it in the late 8th century BCE, some in the 7th; echoes in art and literature set a latest date of about 630 BCE. Wikidata P571 gives only the 8th century BCE."
+  },
+  "authors": [
+    {
+      "wikidata": "Q6691",
+      "confidence": "traditional",
+      "note": "Antiquity attributed the poem to Homer; who he was and how the poem took shape from oral tradition is the Homeric Question."
+    }
+  ],
+  "composed_at": {
+    "place": "pleiades:550597",
+    "confidence": "possible",
+    "note": "The poem's Ionic-based dialect and the ancient traditions about Homer point to Ionia, but nobody knows where it was composed.",
+    "source": "wikipedia-en",
+    "url": "https://en.wikipedia.org/wiki/Iliad"
+  },
+  "timeline": [
+    {
+      "id": "pinax:trojan-war",
+      "kind": "event",
+      "label": "Trojan War, by the traditional Greek reckoning",
+      "when": {
+        "from": -1194,
+        "to": -1184,
+        "label": "traditionally 1194–1184 BCE"
+      },
+      "source": "wikipedia-en",
+      "url": "https://en.wikipedia.org/wiki/Trojan_War",
+      "note": "The legendary war in whose tenth year the poem is set; ancient chronographers dated the fall of Troy to about 1184 BCE."
+    },
+    {
+      "id": "pinax:homer",
+      "kind": "person",
+      "label": "Homer, as the poem's composer is placed",
+      "when": {
+        "from": -800,
+        "to": -700,
+        "label": "8th century BCE"
+      },
+      "source": "wikipedia-en",
+      "url": "https://en.wikipedia.org/wiki/Homer",
+      "note": "Wikidata gives Homer only century-precision dates, so he is a pinax item here."
+    },
+    {
+      "wikidata": "Q242172",
+      "kind": "person",
+      "note": "Tradition credits Peisistratos with fixing the Homeric text for recitation at the Panathenaia in Athens."
+    },
+    {
+      "wikidata": "Q189718",
+      "kind": "person",
+      "note": "First librarian at Alexandria and the first known critical editor of Homer."
+    },
+    {
+      "wikidata": "Q312114",
+      "kind": "person",
+      "note": "The Alexandrian scholar whose edition and critical signs lie behind the scholia of the Venetus A."
+    },
+    {
+      "wikidata": "Q983661",
+      "kind": "person",
+      "note": "Demetrios Chalkokondyles edited the first printed Homer (Florence, 1488)."
+    },
+    {
+      "wikidata": "Q57106",
+      "kind": "person",
+      "note": "His excavations at Hisarlik from 1870 identified the site of Troy."
+    }
+  ],
+  "art": [
+    {
+      "museum": "aic",
+      "object": "241156",
+      "caption": "Chryses, the priest whom Agamemnon has driven off, prays to Apollo to avenge him, the prayer that brings the plague (1.33-42)."
+    },
+    {
+      "museum": "met",
+      "object": "337355",
+      "caption": "Flaxman's outline engraving 'Minerva repressing the fury of Achilles': Athena stops Achilles from drawing his sword on Agamemnon (1.188-222)."
+    }
+  ],
+  "manuscripts": [
+    {
+      "id": "ms:marciana:gr-z-454-822",
+      "label": "Venetus A",
+      "holder": "Biblioteca Nazionale Marciana, Venice",
+      "shelfmark": "Marc. gr. Z. 454 (= 822)",
+      "wikidata": "Q2512863",
+      "date": {
+        "from": 900,
+        "to": 1000,
+        "label": "10th century"
+      },
+      "material": "parchment",
+      "note": "The oldest complete manuscript of the Iliad, with the A scholia that preserve Alexandrian scholarship on the text.",
+      "image": {
+        "commons": "File:VA024RN-0025.jpg",
+        "shows": [
+          "1.601-1.611"
+        ]
+      }
+    },
+    {
+      "id": "ms:british-library:burney-ms-86",
+      "label": "Townley Homer",
+      "holder": "British Library, London",
+      "shelfmark": "Burney MS 86",
+      "date": {
+        "from": 1059,
+        "to": 1059,
+        "label": "1059 CE"
+      },
+      "material": "parchment",
+      "note": "A dated Iliad with its own body of scholia (the T scholia), second only to the Venetus A for ancient commentary.",
+      "image": {
+        "commons": "File:Townley Homer f 1r.png",
+        "shows": [
+          "1.1-1.22"
+        ]
+      }
+    },
+    {
+      "id": "ms:ambrosiana:f-205-inf",
+      "label": "Ambrosian Iliad",
+      "holder": "Biblioteca Ambrosiana, Milan",
+      "shelfmark": "Cod. F 205 inf.",
+      "wikidata": "Q1075702",
+      "date": {
+        "from": 475,
+        "to": 525,
+        "label": "c. 500"
+      },
+      "material": "parchment",
+      "note": "Cut-out miniatures from an illustrated late antique Iliad with fragments of text on their backs; the oldest illustrated Homer."
+    }
+  ],
+  "review": [
+    "Venetus A image (Commons 'VA024RN-0025.jpg', folio 24r, public domain): I read it as Iliad 1.602-611 followed by the opening of Book 2; 1.601 (covering 601-604) begins on the previous page, so the range starts at a partly visible ref. The folio with 1.1 (12r) is not on Commons; Homer Multitext images (CC BY) exist but would need uploading.",
+    "Townley Homer f. 1r: low-resolution image (516×658). It opens with 1.1 and shows about 25 lines; I gave 1.1-1.22 conservatively. Check against a better image. No Wikidata item found for the manuscript.",
+    "Ambrosian Iliad: Commons images exist but I could not confirm any shows a Book 1 scene, so no image.",
+    "Papyri: many Iliad papyri are on Commons (e.g. P.Oxy. 20, 21, 551, Bankes, Hawara), but none I found covers Book 1, so none is listed.",
+    "Art: only two strong Book 1 pieces. aic:241157 (Sergel, 'Achilles restrained by Athena', 1765/66) is a good alternative or third item, but it shows the same scene as the Flaxman. I found nothing free for Thetis before Zeus, Briseis led away, or the plague; aic:159802 (Tischbein, 'Thetis and Achilles', 1757) is ambiguous as to book.",
+    "The Trojan War and Homer are pinax items because Wikidata has no year-precision dates for them; the Trojan War dates are the ancient traditional reckoning, not history."
+  ]
+}

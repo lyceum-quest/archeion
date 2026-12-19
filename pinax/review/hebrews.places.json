@@ -1,0 +1,395 @@
+{
+ "work": "hebrews",
+ "source": "openbible",
+ "decided_by": "claude-sonnet-5",
+ "note": "Candidates are pinax-import's; each decision names the place (or null), the Greek the text uses, and why. Edit a decision to correct it; a rerun with the same candidates keeps it.",
+ "items": [
+  {
+   "item": "o1",
+   "place": "Egypt (region; openbible:af301ca)",
+   "verses": "5",
+   "examples": [
+    "3.16: τίνες γὰρ ἀκούσαντες παρεπίκραναν ; ἀλλʼ οὐ πάντες οἱ ἐξελθόντες ἐξ Αἰγύπτου διὰ Μωυσέως ; | For who were they that, having heard, provoked [him] to anger? But [was it] not all who came out of Egypt through Moses?",
+    "8.9: οὐ κατὰ τὴν διαθήκην ἣν ἐποίησα τοῖς πατράσιν αὐτῶν ἐν ἡμέρᾳ ἐπιλαβομένου μου τῆς χειρὸς αὐτῶν ἐξαγαγεῖν αὐτοὺς ἐκ γῆς Αἰγύπτου , ὅτι αὐτοὶ οὐκ ἐνέμειναν ἐν τῇ διαθήκῃ μου , κ ἀγὼ ἠμέλησα αὐτῶν , λέγει Κύριος . | not according to the covenant that I made with their fathers in the day when I took them by the hand to lead them out of the land of Egypt, because they did not continue in my covenant, and I disregarded them, says the Lord.",
+    "11.22: Πίστει Ἰωσὴφ τελευτῶν περὶ τῆς ἐξόδου τῶν υἱῶν Ἰσραὴλ ἐμνημόνευσεν , καὶ περὶ τῶν ὀστέων αὐτοῦ ἐνετείλατο . | By faith Joseph, when dying, made mention of the exodus of the sons of Israel, and gave command concerning his bones."
+   ],
+   "names": [
+    {
+     "lemma": "αἴγυπτος",
+     "forms": [
+      "Αἴγυπτος",
+      "Αἰγύπτου"
+     ],
+     "at": "4 of 5 verses",
+     "score": "0.67"
+    },
+    {
+     "lemma": "ἰσραήλ",
+     "forms": [
+      "Ἰσραὴλ",
+      "Ἰσραήλ"
+     ],
+     "at": "1 of 5 verses",
+     "score": "0.24"
+    },
+    {
+     "lemma": "μωυσῆς",
+     "forms": [
+      "Μωυσῆς"
+     ],
+     "at": "1 of 5 verses",
+     "score": "0.18"
+    },
+    {
+     "lemma": "ἰωσήφ",
+     "forms": [
+      "Ἰωσὴφ"
+     ],
+     "at": "1 of 5 verses",
+     "score": "0.18"
+    },
+    {
+     "lemma": "κύριος",
+     "forms": [
+      "Κύριος"
+     ],
+     "at": "1 of 5 verses",
+     "score": "0.17"
+    }
+   ]
+  },
+  {
+   "item": "o2",
+   "place": "Holy Place (room; openbible:ab60a74)",
+   "verses": "5",
+   "examples": [
+    "9.2: σκηνὴ γὰρ κατεσκευάσθη · ἡ πρώτη ἐν ᾗ ἥ τε λυχνία καὶ ἡ τράπεζα καὶ ἡ πρόθεσις τῶν ἄρτων , ἥτις λέγεται Ἅγια · | for a tabernacle was constructed; For there was a tabernacle prepared, the first, in which were the lampstand and the table and the setting out of the loaves, which is called the Holy Place;",
+    "9.8: τοῦτο δηλοῦντος τοῦ πνεύματος τοῦ ἁγίου , μήπω πεφανερῶσθαι τὴν τῶν ἁγίων ὁδὸν ἔτι τῆς πρώτης σκηνῆς ἐχούσης στάσιν , | the Holy Spirit signifying this, that the way into the holy places had not yet been made manifest while the first tabernacle still had standing",
+    "9.12: οὐ δὲ διʼ αἵματος τράγων καὶ μόσχων διὰ δὲ τοῦ ἰδίου αἵματος , εἰσῆλθεν ἐφάπαξ εἰς τὰ ἅγια , αἰωνίαν λύτρωσιν εὑράμενος . | and not through the blood of goats and calves, but through his own blood, he entered once for all into the holy places, having obtained eternal redemption."
+   ],
+   "names": [
+    {
+     "lemma": "ἅγιος",
+     "forms": [
+      "Ἁγίων",
+      "Ἅγια"
+     ],
+     "at": "1 of 5 verses",
+     "score": "0.1"
+    }
+   ]
+  },
+  {
+   "item": "o3",
+   "place": "Italy (region; openbible:a7184a7)",
+   "verses": "1",
+   "examples": [
+    "13.24: Ἀσπάσασθε πάντας τοὺς ἡγουμένους ὑμῶν καὶ πάντας τοὺς ἁγίους . Ἀσπάζονται ὑμᾶς οἱ ἀπὸ τῆς Ἰταλίας . | Greet all your leaders and all the saints. Those from Italy greet you."
+   ],
+   "names": [
+    {
+     "lemma": "ἰταλία",
+     "forms": [
+      "Ἰταλία",
+      "Ἰταλίας"
+     ],
+     "at": "1 of 1 verses",
+     "score": "0.83"
+    }
+   ]
+  },
+  {
+   "item": "o4",
+   "place": "Jericho (settlement; openbible:a231f80)",
+   "verses": "1",
+   "examples": [
+    "11.30: Πίστει τὰ τείχη Ἰερειχὼ ἔπεσαν κυκλωθέντα ἐπὶ ἑπτὰ ἡμέρας . | By faith the walls of Jericho fell, after being encircled for seven days."
+   ],
+   "names": [
+    {
+     "lemma": "ἰερειχώ",
+     "forms": [
+      "Ἰερειχώ",
+      "Ἰερειχὼ"
+     ],
+     "at": "1 of 1 verses",
+     "score": "0.86"
+    }
+   ]
+  },
+  {
+   "item": "o5",
+   "place": "Jerusalem (settlement; openbible:a15257a)",
+   "verses": "1",
+   "examples": [
+    "12.22: ἀλλὰ προσεληλύθατε Σιὼν ὄρει καὶ πόλει θεοῦ ζῶντος , Ἰερουσαλὴμ ἐπουρανίῳ , καὶ μυριάσιν ἀγγέλων , πανηγύρει | but you have come to Mount Zion and to the city of the living God, heavenly Jerusalem, and to myriads of angels, to the festal gathering"
+   ],
+   "names": [
+    {
+     "lemma": "ἰερουσαλὴμ",
+     "forms": [
+      "Ἰερουσαλὴμ"
+     ],
+     "at": "1 of 1 verses",
+     "score": "1"
+    },
+    {
+     "lemma": "σιών",
+     "forms": [
+      "Σιὼν"
+     ],
+     "at": "1 of 1 verses",
+     "score": "0.83"
+    }
+   ]
+  },
+  {
+   "item": "o6",
+   "place": "Most Holy Place (altar; openbible:a9acaaf)",
+   "verses": "4",
+   "examples": [
+    "9.3: μετὰ δὲ τὸ δεύτερον καταπέτασμα σκηνὴ ἡ λεγομένη Ἅγια Ἁγίων , | And behind the second curtain, a tabernacle called the Holy of Holies, having a golden censer",
+    "9.7: εἰς δὲ τὴν δευτέραν ἅπαξ τοῦ ἐνιαυτοῦ μόνος ὁ ἀρχιερεύς , οὐ χωρὶς αἵματος , ὃ προσφέρει ὑπὲρ ἑαυτοῦ καὶ τῶν τοῦ λαοῦ ἀγνοημάτων , | but into the second only the high priest [enters], once a year, not without blood, which he offers for himself and for the sins of ignorance of the people",
+    "10.19: Ἔχοντες οὖν , αδελφοί , παρρησίαν εἰς τὴν εἴσοδον τῶν ἁγίων ἐν τῷ αἵματι Ἰησοῦ , | Having therefore, brothers, boldness for the entrance of the holy places by the blood of Jesus"
+   ],
+   "names": [
+    {
+     "lemma": "ἰησοῦς",
+     "forms": [
+      "Ἰησοῦς",
+      "Ἰησοῦν"
+     ],
+     "at": "1 of 4 verses",
+     "score": "0.35"
+    },
+    {
+     "lemma": "ἅγιος",
+     "forms": [
+      "Ἁγίων",
+      "Ἅγια"
+     ],
+     "at": "1 of 4 verses",
+     "score": "0.23"
+    }
+   ]
+  },
+  {
+   "item": "o7",
+   "place": "Mount Sinai (mountain; openbible:abfba2a)",
+   "verses": "2",
+   "examples": [
+    "12.18: Οὐ γὰρ προσεληλύθατε ψηλαφωμένῳ καὶ κεκαυμένῳ πυρὶ καὶ γνόφῳ καὶ ζόφῳ καὶ θυέλλῃ | For you have not come to [something] that can be touched and has been set ablaze with fire, and to darkness and gloom and whirlwind",
+    "12.26: οὗ ἡ φωνὴ τὴν γῆν ἐσάλευσεν τότε , νῦν δὲ ἐπήγγελται λέγων Ἔτι ἅπαξ ἐγὼ σείσω οὐ μόνον τὴν γῆν ἀλλὰ καὶ τὸν οὐρανόν . | whose voice then shook the earth, but now he has promised, saying, \"Yet once more I will shake not only the earth but also the heaven.\""
+   ],
+   "names": [
+    {
+     "lemma": "ἔτι",
+     "forms": [
+      "Ἔτι"
+     ],
+     "at": "1 of 2 verses",
+     "score": "0.25"
+    }
+   ]
+  },
+  {
+   "item": "o8",
+   "place": "Mount Zion (hill; openbible:abd9596)",
+   "verses": "1",
+   "examples": [
+    "12.22: ἀλλὰ προσεληλύθατε Σιὼν ὄρει καὶ πόλει θεοῦ ζῶντος , Ἰερουσαλὴμ ἐπουρανίῳ , καὶ μυριάσιν ἀγγέλων , πανηγύρει | but you have come to Mount Zion and to the city of the living God, heavenly Jerusalem, and to myriads of angels, to the festal gathering"
+   ],
+   "names": [
+    {
+     "lemma": "σιών",
+     "forms": [
+      "Σιὼν"
+     ],
+     "at": "1 of 1 verses",
+     "score": "1"
+    },
+    {
+     "lemma": "ἰερουσαλὴμ",
+     "forms": [
+      "Ἰερουσαλὴμ"
+     ],
+     "at": "1 of 1 verses",
+     "score": "1"
+    }
+   ]
+  },
+  {
+   "item": "o9",
+   "place": "Red Sea (body of water, river; openbible:a3d18b2)",
+   "verses": "1",
+   "examples": [
+    "11.29: Πίστει διέβησαν τὴν Ἐρυθρὰν Θάλασσαν ὡς διὰ ξηρᾶς γῆς , ἧς πεῖραν λαβόντες οἱ Αἰγύπτιοι κατεπόθησαν . | By faith they crossed the Red Sea as through dry land, which, when the Egyptians attempted [to do], they were swallowed up."
+   ],
+   "names": [
+    {
+     "lemma": "ἐρυθραί",
+     "forms": [
+      "Ἐρυθραί",
+      "Ἐρυθρὰν"
+     ],
+     "at": "1 of 1 verses",
+     "score": "0.5"
+    },
+    {
+     "lemma": "θάλασσα",
+     "forms": [
+      "Θάλασσα",
+      "Θάλασσαν"
+     ],
+     "at": "1 of 1 verses",
+     "score": "0.5"
+    },
+    {
+     "lemma": "αἰγύπτιος",
+     "forms": [
+      "Αἰγύπτιοι"
+     ],
+     "at": "1 of 1 verses",
+     "score": "0.5"
+    }
+   ]
+  },
+  {
+   "item": "o10",
+   "place": "Salem (settlement; openbible:aad7e4e)",
+   "verses": "2",
+   "examples": [
+    "7.1: Οὗτος γὰρ ὁ Μελχισεδέκ , βασιλεὺς Σαλήμ , ἱερεὺς τοῦ θεοῦ τοῦ ὑψίστου , † ὁ † συναντήσας Ἀβραὰμ ὑποστρέφοντι ἀπὸ τῆς κοπῆς τῶν βασιλέων καὶ εὐλογήσας αὐτόν , | For this Melchizedek, king of Salem, priest of the Most High God, who met Abraham as he was returning from the slaughter of the kings and blessed him,",
+    "7.2: ᾧ καὶ δεκάτην ἀπὸ πάντων ἐμέρισεν Ἀβραάμ , πρῶτον μὲν ἑρμηνευόμενος Βασιλεὺς Δικαιοσύνης ἔπειτα δὲ καὶ βασιλεὺς Σαλήμ , ὅ ἐστιν βασιλεὺς Εἰρήνης , | to whom also Abraham apportioned a tenth of everything — being first, by interpretation, king of righteousness, and then also king of Salem, which is king of peace,"
+   ],
+   "names": [
+    {
+     "lemma": "σαλήμ",
+     "forms": [
+      "Σαλήμ"
+     ],
+     "at": "2 of 2 verses",
+     "score": "1"
+    },
+    {
+     "lemma": "ἀβραάμ",
+     "forms": [
+      "Ἰσαὰκ",
+      "Ἀβραὰμ",
+      "Ἀβραάμ"
+     ],
+     "at": "2 of 2 verses",
+     "score": "0.5"
+    },
+    {
+     "lemma": "βασιλεύς",
+     "forms": [
+      "Βασιλεὺς"
+     ],
+     "at": "1 of 2 verses",
+     "score": "0.34"
+    },
+    {
+     "lemma": "μελχισεδὲκ",
+     "forms": [
+      "Μελχισεδέκ",
+      "Μελχισεδὲκ"
+     ],
+     "at": "1 of 2 verses",
+     "score": "0.25"
+    },
+    {
+     "lemma": "δικαιοσύνη",
+     "forms": [
+      "Δικαιοσύνη",
+      "Δικαιοσύνης"
+     ],
+     "at": "1 of 2 verses",
+     "score": "0.25"
+    }
+   ]
+  }
+ ],
+ "decisions": [
+  {
+   "item": "o1",
+   "place": "Egypt (region; openbible:af301ca)",
+   "lemma": "αἴγυπτος",
+   "greek": "Αἴγυπτος",
+   "confidence": "certain",
+   "note": "Αἰγύπτου/Αἴγυπτος is the standard name for Egypt, clearly the geographic place meant."
+  },
+  {
+   "item": "o2",
+   "place": "Holy Place (room; openbible:ab60a74)",
+   "lemma": "ἅγιος",
+   "greek": "Ἅγια",
+   "confidence": "probable",
+   "note": "9.2 explicitly says the tabernacle room 'is called Ἅγια' (the Holy Place), a substantive use naming the location."
+  },
+  {
+   "item": "o3",
+   "place": "Italy (region; openbible:a7184a7)",
+   "lemma": "ἰταλία",
+   "greek": "Ἰταλία",
+   "confidence": "certain",
+   "note": "Ἰταλίας clearly names Italy, the region those greeting the readers come from."
+  },
+  {
+   "item": "o4",
+   "place": "Jericho (settlement; openbible:a231f80)",
+   "lemma": "ἰερειχώ",
+   "greek": "Ἰερειχώ",
+   "confidence": "certain",
+   "note": "Ἰερειχὼ is the city of Jericho whose walls fell."
+  },
+  {
+   "item": "o5",
+   "place": "Jerusalem (settlement; openbible:a15257a)",
+   "lemma": "ἰερουσαλὴμ",
+   "greek": "Ἰερουσαλὴμ",
+   "confidence": "certain",
+   "note": "Ἰερουσαλὴμ ἐπουρανίῳ names the (heavenly) city of Jerusalem."
+  },
+  {
+   "item": "o6",
+   "place": "Most Holy Place (altar; openbible:a9acaaf)",
+   "lemma": "ἅγιος",
+   "greek": "Ἅγια Ἁγίων",
+   "confidence": "probable",
+   "note": "9.3 names the inner tabernacle room 'Ἅγια Ἁγίων' (Holy of Holies), the substantive place-designation rather than Ἰησοῦς."
+  },
+  {
+   "item": "o7",
+   "place": null,
+   "lemma": null,
+   "greek": null,
+   "confidence": "certain",
+   "note": "These verses only allude to Sinai's phenomena (fire, darkness, whirlwind) without naming it; no candidate word is the place name."
+  },
+  {
+   "item": "o8",
+   "place": "Mount Zion (hill; openbible:abd9596)",
+   "lemma": "σιών",
+   "greek": "Σιὼν ὄρος",
+   "confidence": "certain",
+   "note": "Σιὼν ὄρει explicitly names Mount Zion, distinct from the separately named Jerusalem in the same verse."
+  },
+  {
+   "item": "o9",
+   "place": "Red Sea (body of water, river; openbible:a3d18b2)",
+   "lemma": "θάλασσα",
+   "greek": "Ἐρυθρὰ Θάλασσα",
+   "confidence": "certain",
+   "note": "Ἐρυθρὰν Θάλασσαν is the standard Greek name for the Red Sea, crossed by the Israelites; Αἰγύπτιοι refers to a people, not the place."
+  },
+  {
+   "item": "o10",
+   "place": "Salem (settlement; openbible:aad7e4e)",
+   "lemma": "σαλήμ",
+   "greek": "Σαλήμ",
+   "confidence": "certain",
+   "note": "Σαλήμ is named directly as the city/kingdom of Melchizedek."
+  }
+ ]
+}

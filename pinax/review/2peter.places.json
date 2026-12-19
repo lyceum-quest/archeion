@@ -1,0 +1,91 @@
+{
+ "work": "2peter",
+ "source": "openbible",
+ "decided_by": "claude-sonnet-5",
+ "note": "Candidates are pinax-import's; each decision names the place (or null), the Greek the text uses, and why. Edit a decision to correct it; a rerun with the same candidates keeps it.",
+ "items": [
+  {
+   "item": "o1",
+   "place": "Gomorrah (settlement; openbible:aa572e2)",
+   "verses": "1",
+   "examples": [
+    "2.6: καὶ πόλεις Σοδόμων καὶ Γομόρρας τεφρώσας κατέκρινεν , ὑπόδειγμα μελλόντων ἀσεβέσιν τεθεικώς , | and turning to ashes the cities of Sodom and Gomorrah, he condemned them to destruction, having made them an example of what is coming to the ungodly,"
+   ],
+   "names": [
+    {
+     "lemma": "γομόρρα",
+     "forms": [
+      "Γομόρρα",
+      "Γομόρρας"
+     ],
+     "at": "1 of 1 verses",
+     "score": "1"
+    },
+    {
+     "lemma": "σόδομα",
+     "forms": [
+      "Σόδομα",
+      "Σοδόμων"
+     ],
+     "at": "1 of 1 verses",
+     "score": "0.6"
+    }
+   ]
+  },
+  {
+   "item": "o2",
+   "place": "Sodom (settlement; openbible:a0aa664)",
+   "verses": "2",
+   "examples": [
+    "2.6: καὶ πόλεις Σοδόμων καὶ Γομόρρας τεφρώσας κατέκρινεν , ὑπόδειγμα μελλόντων ἀσεβέσιν τεθεικώς , | and turning to ashes the cities of Sodom and Gomorrah, he condemned them to destruction, having made them an example of what is coming to the ungodly,",
+    "2.7: καὶ δίκαιον Λὼτ καταπονούμενον ὑπὸ τῆς τῶν ἀθέσμων ἐν ἀσελγείᾳ ἀναστροφῆς ἐρύσατο , — | and rescued righteous Lot, worn down by the licentious conduct of the lawless —"
+   ],
+   "names": [
+    {
+     "lemma": "σόδομα",
+     "forms": [
+      "Σόδομα",
+      "Σοδόμων"
+     ],
+     "at": "1 of 2 verses",
+     "score": "0.75"
+    },
+    {
+     "lemma": "γομόρρα",
+     "forms": [
+      "Γομόρρα",
+      "Γομόρρας"
+     ],
+     "at": "1 of 2 verses",
+     "score": "0.36"
+    },
+    {
+     "lemma": "λὼτ",
+     "forms": [
+      "Λὼτ"
+     ],
+     "at": "1 of 2 verses",
+     "score": "0.25"
+    }
+   ]
+  }
+ ],
+ "decisions": [
+  {
+   "item": "o1",
+   "place": "Gomorrah (settlement; openbible:aa572e2)",
+   "lemma": "γομόρρα",
+   "greek": "Γομόρρα",
+   "confidence": "certain",
+   "note": "Γομόρρας is the Greek name for Gomorrah in this verse."
+  },
+  {
+   "item": "o2",
+   "place": "Sodom (settlement; openbible:a0aa664)",
+   "lemma": "σόδομα",
+   "greek": "Σόδομα",
+   "confidence": "certain",
+   "note": "Σοδόμων is the Greek name for Sodom, referenced again in context of Lot's rescue."
+  }
+ ]
+}

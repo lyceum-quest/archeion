@@ -1,0 +1,569 @@
+{
+ "work": "romans",
+ "source": "openbible",
+ "decided_by": "claude-sonnet-5",
+ "note": "Candidates are pinax-import's; each decision names the place (or null), the Greek the text uses, and why. Edit a decision to correct it; a rerun with the same candidates keeps it.",
+ "items": [
+  {
+   "item": "o1",
+   "place": "Achaia (region; openbible:aef4242)",
+   "verses": "1",
+   "examples": [
+    "15.26: ηὐδόκησαν γὰρ Μακεδονία καὶ Ἀχαία κοινωνίαν τινὰ ποιήσασθαι εἰς τοὺς πτωχοὺς τῶν ἁγίων τῶν ἐν Ἰερουσαλήμ . | For Macedonia and Achaia were pleased to make some contribution for the poor among the saints who are in Jerusalem."
+   ],
+   "names": [
+    {
+     "lemma": "ἀχαία",
+     "forms": [
+      "Ἀχαία"
+     ],
+     "at": "1 of 1 verses",
+     "score": "1"
+    },
+    {
+     "lemma": "μακεδονία",
+     "forms": [
+      "Μακεδονία"
+     ],
+     "at": "1 of 1 verses",
+     "score": "0.58"
+    },
+    {
+     "lemma": "ἰερουσαλὴμ",
+     "forms": [
+      "Ἰερουσαλὴμ",
+      "Ἰερουσαλήμ"
+     ],
+     "at": "1 of 1 verses",
+     "score": "0.5"
+    }
+   ]
+  },
+  {
+   "item": "o2",
+   "place": "Asia (region; openbible:a197f19)",
+   "verses": "1",
+   "examples": [
+    "16.5: καὶ τὴν κατʼ οἶκον αὐτῶν ἐκκλησίαν . ἀσπάσασθε Ἐπαίνετον τὸν ἀγαπητόν μου , ὅς ἐστιν ἀπαρχὴ τῆς Ἀσίας εἰς Χριστόν . | Greet my beloved Epaenetus, who is the firstfruit of Asia for Christ; and greet the church in their house."
+   ],
+   "names": [
+    {
+     "lemma": "ἀσία",
+     "forms": [
+      "Ἀσία",
+      "Ἀσίας"
+     ],
+     "at": "1 of 1 verses",
+     "score": "1"
+    },
+    {
+     "lemma": "ἐπαίνετος",
+     "forms": [
+      "Ἐπαίνετος",
+      "Ἐπαίνετον"
+     ],
+     "at": "1 of 1 verses",
+     "score": "0.58"
+    },
+    {
+     "lemma": "χριστός",
+     "forms": [
+      "Χριστός",
+      "Χριστὸς"
+     ],
+     "at": "1 of 1 verses",
+     "score": "0.5"
+    }
+   ]
+  },
+  {
+   "item": "o3",
+   "place": "Cenchreae (settlement; openbible:aa31dd3)",
+   "verses": "1",
+   "examples": [
+    "16.1: Συνίστημι δὲ ὑμῖν Φοίβην τὴν ἀδελφὴν ἡμῶν , οὖσαν [ καὶ ] διάκονον τῆς ἐκκλησίας τῆς ἐν Κενχρεαῖς , | I commend to you Phoebe our sister, who is also a servant of the church that is in Cenchreae,"
+   ],
+   "names": [
+    {
+     "lemma": "κενχρεός",
+     "forms": [
+      "Κενχρεός",
+      "Κενχρεαῖς"
+     ],
+     "at": "1 of 1 verses",
+     "score": "0.88"
+    },
+    {
+     "lemma": "φοίβη",
+     "forms": [
+      "Φοίβη",
+      "Φοίβην"
+     ],
+     "at": "1 of 1 verses",
+     "score": "0.5"
+    }
+   ]
+  },
+  {
+   "item": "o4",
+   "place": "Gomorrah (settlement; openbible:aa572e2)",
+   "verses": "1",
+   "examples": [
+    "9.29: καὶ καθὼς προείρηκεν Ἠσαίας Εἰ μὴ Κύριος Σαβαὼθ ἐγκατέλιπεν ἡμῖν σπέρμα , ὡς Σόδομα ἂν ἐγενήθημεν καὶ ὡς Γόμορρα ἂν ὡμοιώθημεν . | And just as Isaiah had foretold: Unless the Lord of Sabaoth had left us a seed, we would have become like Sodom, and would have been made like Gomorrah."
+   ],
+   "names": [
+    {
+     "lemma": "γόμορρα",
+     "forms": [
+      "Γόμορρα"
+     ],
+     "at": "1 of 1 verses",
+     "score": "1"
+    },
+    {
+     "lemma": "σόδομα",
+     "forms": [
+      "Σόδομα"
+     ],
+     "at": "1 of 1 verses",
+     "score": "0.6"
+    },
+    {
+     "lemma": "κύριος",
+     "forms": [
+      "Κύριος",
+      "Κύριε",
+      "ΚΥΡΙΟΣ"
+     ],
+     "at": "1 of 1 verses",
+     "score": "0.5"
+    },
+    {
+     "lemma": "ἠσαίας",
+     "forms": [
+      "Ἠσαίας"
+     ],
+     "at": "1 of 1 verses",
+     "score": "0.5"
+    },
+    {
+     "lemma": "εἰ",
+     "forms": [
+      "Εἰ"
+     ],
+     "at": "1 of 1 verses",
+     "score": "0.5"
+    }
+   ]
+  },
+  {
+   "item": "o5",
+   "place": "Illyricum (region; openbible:ac405c0)",
+   "verses": "1",
+   "examples": [
+    "15.19: ἐν δυνάμει σημείων καὶ τεράτων , ἐν δυνάμει πνεύματος [ ἁγίου ] · ὥστε με ἀπὸ Ἰερουσαλὴμ καὶ κύκλῳ μέχρι τοῦ Ἰλλυρικοῦ πεπληρωκέναι τὸ εὐαγγέλιον τοῦ χριστοῦ , | by the power of signs and wonders, by the power of the [Holy] Spirit; so that from Jerusalem and round about as far as Illyricum I have fully preached the gospel of Christ,"
+   ],
+   "names": [
+    {
+     "lemma": "ἰλλυρικός",
+     "forms": [
+      "Ἰλλυρικός",
+      "Ἰλλυρικοῦ"
+     ],
+     "at": "1 of 1 verses",
+     "score": "0.93"
+    },
+    {
+     "lemma": "ἰερουσαλὴμ",
+     "forms": [
+      "Ἰερουσαλὴμ",
+      "Ἰερουσαλήμ"
+     ],
+     "at": "1 of 1 verses",
+     "score": "0.5"
+    }
+   ]
+  },
+  {
+   "item": "o6",
+   "place": "Jerusalem (settlement; openbible:a15257a)",
+   "verses": "5",
+   "examples": [
+    "15.19: ἐν δυνάμει σημείων καὶ τεράτων , ἐν δυνάμει πνεύματος [ ἁγίου ] · ὥστε με ἀπὸ Ἰερουσαλὴμ καὶ κύκλῳ μέχρι τοῦ Ἰλλυρικοῦ πεπληρωκέναι τὸ εὐαγγέλιον τοῦ χριστοῦ , | by the power of signs and wonders, by the power of the [Holy] Spirit; so that from Jerusalem and round about as far as Illyricum I have fully preached the gospel of Christ,",
+    "15.25: νυνὶ δὲ πορεύομαι εἰς Ἰερουσαλὴμ διακονῶν τοῖς ἁγίοις . | But now I am going to Jerusalem, ministering to the saints.",
+    "15.26: ηὐδόκησαν γὰρ Μακεδονία καὶ Ἀχαία κοινωνίαν τινὰ ποιήσασθαι εἰς τοὺς πτωχοὺς τῶν ἁγίων τῶν ἐν Ἰερουσαλήμ . | For Macedonia and Achaia were pleased to make some contribution for the poor among the saints who are in Jerusalem."
+   ],
+   "names": [
+    {
+     "lemma": "ἰερουσαλὴμ",
+     "forms": [
+      "Ἰερουσαλὴμ",
+      "Ἰερουσαλήμ"
+     ],
+     "at": "4 of 5 verses",
+     "score": "0.9"
+    },
+    {
+     "lemma": "ἰουδαία",
+     "forms": [
+      "Ἰουδαία",
+      "Ἰουδαίᾳ"
+     ],
+     "at": "1 of 5 verses",
+     "score": "0.48"
+    },
+    {
+     "lemma": "ἰλλυρικός",
+     "forms": [
+      "Ἰλλυρικός",
+      "Ἰλλυρικοῦ"
+     ],
+     "at": "1 of 5 verses",
+     "score": "0.2"
+    },
+    {
+     "lemma": "μακεδονία",
+     "forms": [
+      "Μακεδονία"
+     ],
+     "at": "1 of 5 verses",
+     "score": "0.19"
+    },
+    {
+     "lemma": "ἀχαία",
+     "forms": [
+      "Ἀχαία"
+     ],
+     "at": "1 of 5 verses",
+     "score": "0.1"
+    }
+   ]
+  },
+  {
+   "item": "o7",
+   "place": "Judea (region; openbible:a149f13)",
+   "verses": "1",
+   "examples": [
+    "15.31: ἵνα ῥυσθῶ ἀπὸ τῶν ἀπειθούντων ἐν τῇ Ἰουδαίᾳ καὶ ἡ διακονία μου ἡ εἰς Ἰερουσαλὴμ εὐπρόσδεκτος τοῖς ἁγίοις γένηται , | that I may be rescued from those who are disobedient in Judea, and that my service for Jerusalem may become acceptable to the saints,"
+   ],
+   "names": [
+    {
+     "lemma": "ἰουδαία",
+     "forms": [
+      "Ἰουδαία",
+      "Ἰουδαίᾳ"
+     ],
+     "at": "1 of 1 verses",
+     "score": "1"
+    },
+    {
+     "lemma": "ἰερουσαλὴμ",
+     "forms": [
+      "Ἰερουσαλὴμ",
+      "Ἰερουσαλήμ"
+     ],
+     "at": "1 of 1 verses",
+     "score": "0.67"
+    }
+   ]
+  },
+  {
+   "item": "o8",
+   "place": "Macedonia (region; openbible:a69e1b8)",
+   "verses": "1",
+   "examples": [
+    "15.26: ηὐδόκησαν γὰρ Μακεδονία καὶ Ἀχαία κοινωνίαν τινὰ ποιήσασθαι εἰς τοὺς πτωχοὺς τῶν ἁγίων τῶν ἐν Ἰερουσαλήμ . | For Macedonia and Achaia were pleased to make some contribution for the poor among the saints who are in Jerusalem."
+   ],
+   "names": [
+    {
+     "lemma": "μακεδονία",
+     "forms": [
+      "Μακεδονία"
+     ],
+     "at": "1 of 1 verses",
+     "score": "1"
+    },
+    {
+     "lemma": "ἀχαία",
+     "forms": [
+      "Ἀχαία"
+     ],
+     "at": "1 of 1 verses",
+     "score": "0.58"
+    },
+    {
+     "lemma": "ἰερουσαλὴμ",
+     "forms": [
+      "Ἰερουσαλὴμ",
+      "Ἰερουσαλήμ"
+     ],
+     "at": "1 of 1 verses",
+     "score": "0.5"
+    }
+   ]
+  },
+  {
+   "item": "o9",
+   "place": "Rome (settlement; openbible:afc8e7a)",
+   "verses": "3",
+   "examples": [
+    "1.7: πᾶσιν τοῖς οὖσιν ἐν Ῥώμῃ ἀγαπητοῖς θεοῦ , κλητοῖς ἁγίοις · χάρις ὑμῖν καὶ εἰρήνη ἀπὸ θεοῦ πατρὸς ἡμῶν καὶ κυρίου Ἰησοῦ Χριστοῦ . | To all who are in Rome, beloved of God, called saints: grace to you and peace from God our Father and the Lord Jesus Christ.",
+    "1.15: οὕτω τὸ κατʼ ἐμὲ πρόθυμον καὶ ὑμῖν τοῖς ἐν Ῥώμῃ εὐαγγελίσασθαι . | So, as far as I am concerned, I am eager to preach the gospel to you also who are in Rome.",
+    "15.24: ὡς ἂν πορεύωμαι εἰς τὴν Σπανίαν , ἐλπίζω γὰρ διαπορευόμενος θεάσασθαι ὑμᾶς καὶ ὑφʼ ὑμῶν προπεμφθῆναι ἐκεῖ ἐὰν ὑμῶν πρῶτον ἀπὸ μέρους ἐμπλησθῶ , — | whenever I journey to Spain—for I hope to see you as I pass through, and to be sent on my way there by you, if first I may be somewhat filled with your company—"
+   ],
+   "names": [
+    {
+     "lemma": "ῥώμη",
+     "forms": [
+      "Ῥώμη",
+      "Ῥώμῃ"
+     ],
+     "at": "2 of 3 verses",
+     "score": "0.83"
+    },
+    {
+     "lemma": "σπάνιος",
+     "forms": [
+      "Σπάνιος",
+      "Σπανίαν"
+     ],
+     "at": "1 of 3 verses",
+     "score": "0.26"
+    },
+    {
+     "lemma": "ἰησοῦς",
+     "forms": [
+      "ΙΗΣΟΥΣ",
+      "Ἰησοῦ"
+     ],
+     "at": "1 of 3 verses",
+     "score": "0.17"
+    },
+    {
+     "lemma": "χριστός",
+     "forms": [
+      "Χριστός",
+      "Χριστὸς"
+     ],
+     "at": "1 of 3 verses",
+     "score": "0.17"
+    }
+   ]
+  },
+  {
+   "item": "o10",
+   "place": "Sodom (settlement; openbible:a0aa664)",
+   "verses": "1",
+   "examples": [
+    "9.29: καὶ καθὼς προείρηκεν Ἠσαίας Εἰ μὴ Κύριος Σαβαὼθ ἐγκατέλιπεν ἡμῖν σπέρμα , ὡς Σόδομα ἂν ἐγενήθημεν καὶ ὡς Γόμορρα ἂν ὡμοιώθημεν . | And just as Isaiah had foretold: Unless the Lord of Sabaoth had left us a seed, we would have become like Sodom, and would have been made like Gomorrah."
+   ],
+   "names": [
+    {
+     "lemma": "σόδομα",
+     "forms": [
+      "Σόδομα"
+     ],
+     "at": "1 of 1 verses",
+     "score": "1"
+    },
+    {
+     "lemma": "γόμορρα",
+     "forms": [
+      "Γόμορρα"
+     ],
+     "at": "1 of 1 verses",
+     "score": "0.61"
+    },
+    {
+     "lemma": "κύριος",
+     "forms": [
+      "Κύριος",
+      "Κύριε",
+      "ΚΥΡΙΟΣ"
+     ],
+     "at": "1 of 1 verses",
+     "score": "0.5"
+    },
+    {
+     "lemma": "ἠσαίας",
+     "forms": [
+      "Ἠσαίας"
+     ],
+     "at": "1 of 1 verses",
+     "score": "0.5"
+    },
+    {
+     "lemma": "εἰ",
+     "forms": [
+      "Εἰ"
+     ],
+     "at": "1 of 1 verses",
+     "score": "0.5"
+    }
+   ]
+  },
+  {
+   "item": "o11",
+   "place": "Spain (region; openbible:a3f0f69)",
+   "verses": "2",
+   "examples": [
+    "15.24: ὡς ἂν πορεύωμαι εἰς τὴν Σπανίαν , ἐλπίζω γὰρ διαπορευόμενος θεάσασθαι ὑμᾶς καὶ ὑφʼ ὑμῶν προπεμφθῆναι ἐκεῖ ἐὰν ὑμῶν πρῶτον ἀπὸ μέρους ἐμπλησθῶ , — | whenever I journey to Spain—for I hope to see you as I pass through, and to be sent on my way there by you, if first I may be somewhat filled with your company—",
+    "15.28: τοῦτο οὖν ἐπιτελέσας , καὶ σφραγισάμενος αὐτοῖς τὸν καρπὸν τοῦτον , ἀπελεύσομαι διʼ ὑμῶν εἰς Σπανίαν · | So when I have completed this and have sealed to them this fruit, I will go on through you into Spain."
+   ],
+   "names": [
+    {
+     "lemma": "σπάνιος",
+     "forms": [
+      "Σπάνιος",
+      "Σπανίαν"
+     ],
+     "at": "2 of 2 verses",
+     "score": "0.7"
+    }
+   ]
+  },
+  {
+   "item": "o12",
+   "place": "Zion (settlement; openbible:af20c46)",
+   "verses": "2",
+   "examples": [
+    "9.33: καθὼς γέγραπται Ἰδοὺ τίθημι ἐν Σιὼν λίθον προσκόμματος καὶ πέτραν σκανδάλου , καὶ ὁ πιστεύων ἐπʼ αὐτῷ οὐ καταισχυνθήσεται . | as it is written: 'Behold, I lay in Zion a stone of stumbling and a rock of offense,' and 'the one who believes on him will not be put to shame.'",
+    "11.26: καθὼς γέγραπται Ἥξει ἐκ Σιὼν ὁ ῥυόμενος , ἀποστρέψει ἀσεβείας ἀπὸ Ἰακώβ . | As it is written: 'The Deliverer will come from Zion; he will turn away ungodliness from Jacob.'"
+   ],
+   "names": [
+    {
+     "lemma": "σιών",
+     "forms": [
+      "Σιὼν"
+     ],
+     "at": "2 of 2 verses",
+     "score": "1"
+    },
+    {
+     "lemma": "ἰακὼβ",
+     "forms": [
+      "Ἰακὼβ",
+      "Ἰακώβ"
+     ],
+     "at": "1 of 2 verses",
+     "score": "0.25"
+    },
+    {
+     "lemma": "ἰδού",
+     "forms": [
+      "Ἰδοὺ"
+     ],
+     "at": "1 of 2 verses",
+     "score": "0.25"
+    },
+    {
+     "lemma": "ἥκω",
+     "forms": [
+      "Ἥκω",
+      "Ἥξει"
+     ],
+     "at": "1 of 2 verses",
+     "score": "0.25"
+    }
+   ]
+  }
+ ],
+ "decisions": [
+  {
+   "item": "o1",
+   "place": "Achaia (region; openbible:aef4242)",
+   "lemma": "ἀχαία",
+   "greek": "Ἀχαία",
+   "confidence": "certain",
+   "note": "Ἀχαία names the Roman province Achaia alongside Macedonia."
+  },
+  {
+   "item": "o2",
+   "place": "Asia (region; openbible:a197f19)",
+   "lemma": "ἀσία",
+   "greek": "Ἀσία",
+   "confidence": "certain",
+   "note": "Ἀσίας names the province of Asia."
+  },
+  {
+   "item": "o3",
+   "place": "Cenchreae (settlement; openbible:aa31dd3)",
+   "lemma": "κενχρεός",
+   "greek": "Κενχρεαί",
+   "confidence": "certain",
+   "note": "Κενχρεαῖς names the port town Cenchreae."
+  },
+  {
+   "item": "o4",
+   "place": "Gomorrah (settlement; openbible:aa572e2)",
+   "lemma": "γόμορρα",
+   "greek": "Γόμορρα",
+   "confidence": "certain",
+   "note": "Γόμορρα names the city Gomorrah in the Isaiah quotation."
+  },
+  {
+   "item": "o5",
+   "place": "Illyricum (region; openbible:ac405c0)",
+   "lemma": "ἰλλυρικός",
+   "greek": "Ἰλλυρικόν",
+   "confidence": "certain",
+   "note": "Ἰλλυρικοῦ names the region Illyricum as the limit of Paul's travels."
+  },
+  {
+   "item": "o6",
+   "place": "Jerusalem (settlement; openbible:a15257a)",
+   "lemma": "ἰερουσαλὴμ",
+   "greek": "Ἰερουσαλήμ",
+   "confidence": "certain",
+   "note": "Ἰερουσαλήμ names the city Jerusalem across the cited verses."
+  },
+  {
+   "item": "o7",
+   "place": "Judea (region; openbible:a149f13)",
+   "lemma": "ἰουδαία",
+   "greek": "Ἰουδαία",
+   "confidence": "certain",
+   "note": "Ἰουδαίᾳ names the region Judea where disobedient ones are."
+  },
+  {
+   "item": "o8",
+   "place": "Macedonia (region; openbible:a69e1b8)",
+   "lemma": "μακεδονία",
+   "greek": "Μακεδονία",
+   "confidence": "certain",
+   "note": "Μακεδονία names the province Macedonia alongside Achaia."
+  },
+  {
+   "item": "o9",
+   "place": "Rome (settlement; openbible:afc8e7a)",
+   "lemma": "ῥώμη",
+   "greek": "Ῥώμη",
+   "confidence": "certain",
+   "note": "Ῥώμῃ names the city Rome where the recipients live."
+  },
+  {
+   "item": "o10",
+   "place": "Sodom (settlement; openbible:a0aa664)",
+   "lemma": "σόδομα",
+   "greek": "Σόδομα",
+   "confidence": "certain",
+   "note": "Σόδομα names the city Sodom in the Isaiah quotation."
+  },
+  {
+   "item": "o11",
+   "place": "Spain (region; openbible:a3f0f69)",
+   "lemma": "σπάνιος",
+   "greek": "Σπανία",
+   "confidence": "certain",
+   "note": "Σπανίαν names the region Spain as Paul's intended destination."
+  },
+  {
+   "item": "o12",
+   "place": "Zion (settlement; openbible:af20c46)",
+   "lemma": "σιών",
+   "greek": "Σιών",
+   "confidence": "certain",
+   "note": "Σιών names Zion in both scriptural quotations."
+  }
+ ]
+}

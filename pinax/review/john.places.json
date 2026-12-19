@@ -1,0 +1,1509 @@
+{
+ "work": "john",
+ "source": "openbible",
+ "decided_by": "claude-sonnet-5",
+ "note": "Candidates are pinax-import's; each decision names the place (or null), the Greek the text uses, and why. Edit a decision to correct it; a rerun with the same candidates keeps it.",
+ "items": [
+  {
+   "item": "o1",
+   "place": "Aenon (settlement; openbible:a112fe3)",
+   "verses": "1",
+   "examples": [
+    "3.23: ἦν δὲ καὶ [ ὁ ] Ἰωάνης βαπτίζων ἐν Αἰνὼν ἐγγὺς τοῦ Σαλείμ , ὅτι ὕδατα πολλὰ ἦν ἐκεῖ , καὶ παρεγίνοντο καὶ ἐβαπτίζοντο · | And John also was baptizing at Aenon near Salim, because there was much water there, and people were coming and being baptized."
+   ],
+   "names": [
+    {
+     "lemma": "αἰνών",
+     "forms": [
+      "Αἰνών",
+      "Αἰνὼν"
+     ],
+     "at": "1 of 1 verses",
+     "score": "1"
+    },
+    {
+     "lemma": "ἰωάνη",
+     "forms": [
+      "Ἰωάνης"
+     ],
+     "at": "1 of 1 verses",
+     "score": "0.5"
+    },
+    {
+     "lemma": "σαλείμ",
+     "forms": [
+      "Σαλείμ"
+     ],
+     "at": "1 of 1 verses",
+     "score": "0.5"
+    }
+   ]
+  },
+  {
+   "item": "o2",
+   "place": "Arimathea (settlement; openbible:af3d9fc)",
+   "verses": "1",
+   "examples": [
+    "19.38: Μετὰ δὲ ταῦτα ἠρώτησεν τὸν Πειλᾶτον Ἰωσὴφ ἀπὸ Ἁριμαθαίας , ὢν μαθητὴς [ τοῦ ] Ἰησοῦ κεκρυμμένος δὲ διὰ τὸν φόβον τῶν Ἰουδαίων , ἵνα ἄρῃ τὸ σῶμα τοῦ Ἰησοῦ · καὶ ἐπέτρεψεν ὁ Πειλᾶτος . ἦλθεν οὖν καὶ ἦρεν τὸ σῶμα αὐτοῦ . | And after this Joseph of Arimathea, being a disciple of Jesus but a secret one for fear of the Jews, asked Pilate that he might take away the body of Jesus; And Pilate gave permission. So he came and took away his body."
+   ],
+   "names": [
+    {
+     "lemma": "ἁριμαθία",
+     "forms": [
+      "Ἁριμαθία",
+      "Ἁριμαθαίας"
+     ],
+     "at": "1 of 1 verses",
+     "score": "0.9"
+    },
+    {
+     "lemma": "ἰουδαῖος",
+     "forms": [
+      "Ἰουδαῖοι",
+      "Ἰουδαῖός"
+     ],
+     "at": "1 of 1 verses",
+     "score": "0.57"
+    },
+    {
+     "lemma": "πειλᾶτος",
+     "forms": [
+      "Πειλᾶτος"
+     ],
+     "at": "1 of 1 verses",
+     "score": "0.57"
+    },
+    {
+     "lemma": "ἰησοῦς",
+     "forms": [
+      "Ἰησοῦς"
+     ],
+     "at": "1 of 1 verses",
+     "score": "0.5"
+    },
+    {
+     "lemma": "ἰωσήφ",
+     "forms": [
+      "Ἰωσὴφ",
+      "Ἰωσήφ"
+     ],
+     "at": "1 of 1 verses",
+     "score": "0.5"
+    }
+   ]
+  },
+  {
+   "item": "o3",
+   "place": "Bethany (settlement; openbible:a4f35bc)",
+   "verses": "4",
+   "examples": [
+    "11.1: Ἦν δέ τις ἀσθενῶν , Λάζαρος ἀπὸ Βηθανίας ἐκ τῆς κώμης Μαρίας καὶ Μάρθας τῆς ἀδελφῆς αὐτῆς . | Now a certain man was sick, Lazarus from Bethany, from the village of Mary and her sister Martha.",
+    "11.17: Ἐλθὼν οὖν ὁ Ἰησοῦς εὗρεν αὐτὸν τέσσαρας ἤδη ἡμέρας ἔχοντα ἐν τῷ μνημείῳ . | So when Jesus came, he found that he had already been in the tomb four days.",
+    "11.18: ἦν δὲ Βηθανία ἐγγὺς τῶν Ἰεροσολύμων ὡς ἀπὸ σταδίων δεκαπέντε . | Now Bethany was near Jerusalem, about fifteen stadia away."
+   ],
+   "names": [
+    {
+     "lemma": "βηθανία",
+     "forms": [
+      "Βηθανία",
+      "Βηθανίᾳ",
+      "Βηθανίας",
+      "Βηθανίαν"
+     ],
+     "at": "3 of 4 verses",
+     "score": "0.74"
+    },
+    {
+     "lemma": "ἰησοῦς",
+     "forms": [
+      "Ἰησοῦς"
+     ],
+     "at": "2 of 4 verses",
+     "score": "0.25"
+    },
+    {
+     "lemma": "λάζαρος",
+     "forms": [
+      "Λάζαρος"
+     ],
+     "at": "2 of 4 verses",
+     "score": "0.25"
+    },
+    {
+     "lemma": "μάρθα",
+     "forms": [
+      "Μάρθα"
+     ],
+     "at": "1 of 4 verses",
+     "score": "0.24"
+    },
+    {
+     "lemma": "ἰεροσόλυμα",
+     "forms": [
+      "Ἰεροσόλυμα",
+      "Ἰεροσολύμων"
+     ],
+     "at": "1 of 4 verses",
+     "score": "0.13"
+    }
+   ]
+  },
+  {
+   "item": "o4",
+   "place": "Bethany (ford, region, settlement, special, wadi; openbible:a6e060d)",
+   "verses": "1",
+   "examples": [
+    "1.28: Ταῦτα ἐν Βηθανίᾳ ἐγένετο πέραν τοῦ Ἰορδάνου , ὅπου ἦν ὁ Ἰωάνης βαπτίζων . | These things happened in Bethany beyond the Jordan, where John was baptizing."
+   ],
+   "names": [
+    {
+     "lemma": "βηθανία",
+     "forms": [
+      "Βηθανία",
+      "Βηθανίᾳ",
+      "Βηθανίας",
+      "Βηθανίαν"
+     ],
+     "at": "1 of 1 verses",
+     "score": "0.86"
+    },
+    {
+     "lemma": "ἰωάνη",
+     "forms": [
+      "Ἰωάνης"
+     ],
+     "at": "1 of 1 verses",
+     "score": "0.61"
+    },
+    {
+     "lemma": "ἰορδάνης",
+     "forms": [
+      "Ἰορδάνης",
+      "Ἰορδάνου"
+     ],
+     "at": "1 of 1 verses",
+     "score": "0.58"
+    }
+   ]
+  },
+  {
+   "item": "o5",
+   "place": "Bethesda (pool; openbible:a0aa8cf)",
+   "verses": "1",
+   "examples": [
+    "5.2: Ἔστιν δὲ ἐν τοῖς Ἰεροσολύμοις ἐπὶ τῇ προβατικῇ κολυμβήθρα ἡ ἐπιλεγομένη Ἐβραϊστὶ Βηθζαθά , πέντε στοὰς ἔχουσα · | Now there is in Jerusalem, by the Sheep Gate, a pool called in Hebrew Bethzatha, having five porticoes;"
+   ],
+   "names": [
+    {
+     "lemma": "βηθζαθά",
+     "forms": [
+      "Βηθζαθά"
+     ],
+     "at": "1 of 1 verses",
+     "score": "1"
+    },
+    {
+     "lemma": "ἱερο σόλυμοι",
+     "forms": [
+      "Ἱερο σόλυμοι",
+      "Ἰεροσολύμοις"
+     ],
+     "at": "1 of 1 verses",
+     "score": "0.5"
+    },
+    {
+     "lemma": "ἑλληνιστί",
+     "forms": [
+      "Ἑλληνιστί",
+      "Ἐβραϊστὶ"
+     ],
+     "at": "1 of 1 verses",
+     "score": "0.5"
+    }
+   ]
+  },
+  {
+   "item": "o6",
+   "place": "Bethlehem (settlement; openbible:a112427)",
+   "verses": "1",
+   "examples": [
+    "7.42: οὐχ ἡ γραφὴ εἶπεν ὅτι ἐκ τοῦ σπέρματος Δαυείδ , καὶ ἀπὸ Βηθλεὲμ τῆς κώμης ὅπου ἦν Δαυείδ , ἔρχεται ὁ χριστός ; | Did not the scripture say that the Christ comes from the seed of David, and from Bethlehem, the village where David was?"
+   ],
+   "names": [
+    {
+     "lemma": "βηθλεέμ",
+     "forms": [
+      "Βηθλεέμ",
+      "Βηθλεὲμ"
+     ],
+     "at": "1 of 1 verses",
+     "score": "1"
+    },
+    {
+     "lemma": "δαυείδ",
+     "forms": [
+      "Δαυείδ"
+     ],
+     "at": "1 of 1 verses",
+     "score": "0.57"
+    }
+   ]
+  },
+  {
+   "item": "o7",
+   "place": "Bethsaida (settlement; openbible:a91b732)",
+   "verses": "2",
+   "examples": [
+    "1.44: ἦν δὲ ὁ Φίλιππος ἀπὸ Βηθσαιδά , ἐκ τῆς πόλεως Ἀνδρέου καὶ Πέτρου . | Now Philip was from Bethsaida, the city of Andrew and Peter.",
+    "12.21: οὗτοι οὖν προσῆλθαν Φιλίππῳ τῷ ἀπὸ Βηθσαιδὰ τῆς Γαλιλαίας , καὶ ἠρώτων αὐτὸν λέγοντες Κύριε , θέλομεν τὸν Ἰησοῦν ἰδεῖν . | These then came to Philip, who was from Bethsaida in Galilee, and asked him, saying, \"Sir, we wish to see Jesus.\""
+   ],
+   "names": [
+    {
+     "lemma": "βηθσαιδά",
+     "forms": [
+      "Βηθσαιδά",
+      "Βηθσαιδὰ"
+     ],
+     "at": "2 of 2 verses",
+     "score": "1"
+    },
+    {
+     "lemma": "φίλιππος",
+     "forms": [
+      "Φίλιππος"
+     ],
+     "at": "2 of 2 verses",
+     "score": "0.5"
+    },
+    {
+     "lemma": "πέτρος",
+     "forms": [
+      "Πέτρος"
+     ],
+     "at": "1 of 2 verses",
+     "score": "0.33"
+    },
+    {
+     "lemma": "γαλιλαία",
+     "forms": [
+      "Γαλιλαία",
+      "Γαλιλαίαν",
+      "Γαλιλαίας"
+     ],
+     "at": "1 of 2 verses",
+     "score": "0.32"
+    },
+    {
+     "lemma": "ἰησοῦς",
+     "forms": [
+      "Ἰησοῦς"
+     ],
+     "at": "1 of 2 verses",
+     "score": "0.25"
+    }
+   ]
+  },
+  {
+   "item": "o8",
+   "place": "Cana (settlement; openbible:a031bda)",
+   "verses": "4",
+   "examples": [
+    "2.1: Καὶ τῇ ἡμέρᾳ τῇ τρίτῃ γάμος ἐγένετο ἐν Κανὰ τῆς Γαλιλαίας , καὶ ἦν ἡ μήτηρ τοῦ Ἰησοῦ ἐκεῖ · | And on the third day there was a wedding in Cana of Galilee, and the mother of Jesus was there;",
+    "2.11: Ταύτην ἐποίησεν ἀρχὴν τῶν σημείων ὁ Ἰησοῦς ἐν Κανὰ τῆς Γαλιλαίας καὶ ἐφανέρωσεν τὴν δόξαν αὐτοῦ , καὶ ἐπίστευσαν εἰς αὐτὸν οἱ μαθηταὶ αὐτοῦ . | Jesus did this, the first of his signs, in Cana of Galilee, and revealed his glory, and his disciples believed in him.",
+    "4.46: Ἦλθεν οὖν πάλιν εἰς τὴν Κανὰ τῆς Γαλιλαίας , ὅπου ἐποίησεν τὸ ὕδωρ οἶνον . Καὶ ἦν τις βασιλικὸς οὗ ὁ υἱὸς ἠσθένει ἐν Καφαρναούμ · | So he came again to Cana of Galilee, where he had made the water wine. And there was a certain royal official whose son was ill at Capernaum."
+   ],
+   "names": [
+    {
+     "lemma": "κανὰ",
+     "forms": [
+      "Κανὰ"
+     ],
+     "at": "4 of 4 verses",
+     "score": "1"
+    },
+    {
+     "lemma": "γαλιλαία",
+     "forms": [
+      "Γαλιλαία",
+      "Γαλιλαίαν",
+      "Γαλιλαίας"
+     ],
+     "at": "4 of 4 verses",
+     "score": "0.5"
+    },
+    {
+     "lemma": "ναθαναὴλ",
+     "forms": [
+      "Ναθαναὴλ",
+      "Ναθαναήλ"
+     ],
+     "at": "1 of 4 verses",
+     "score": "0.33"
+    },
+    {
+     "lemma": "καφαρναοὺμ",
+     "forms": [
+      "Καφαρναοὺμ",
+      "Καφαρναούμ"
+     ],
+     "at": "1 of 4 verses",
+     "score": "0.31"
+    },
+    {
+     "lemma": "ἰησοῦς",
+     "forms": [
+      "Ἰησοῦς"
+     ],
+     "at": "2 of 4 verses",
+     "score": "0.25"
+    }
+   ]
+  },
+  {
+   "item": "o9",
+   "place": "Capernaum (settlement; openbible:af2161c)",
+   "verses": "6",
+   "examples": [
+    "2.12: ΜΕΤΑ ΤΟΥΤΟ κατέβη εἰς Καφαρναοὺμ αὐτὸς καὶ ἡ μήτηρ αὐτοῦ καὶ οἱ ἀδελφοὶ καὶ οἱ μαθηταὶ αὐτοῦ , καὶ ἐκεῖ ἔμειναν οὐ πολλὰς ἡμέρας . | After this he went down to Capernaum, he and his mother and his brothers and his disciples, and they stayed there not many days.",
+    "4.46: Ἦλθεν οὖν πάλιν εἰς τὴν Κανὰ τῆς Γαλιλαίας , ὅπου ἐποίησεν τὸ ὕδωρ οἶνον . Καὶ ἦν τις βασιλικὸς οὗ ὁ υἱὸς ἠσθένει ἐν Καφαρναούμ · | So he came again to Cana of Galilee, where he had made the water wine. And there was a certain royal official whose son was ill at Capernaum.",
+    "4.47: οὗτος ἀκούσας ὅτι Ἰησοῦς ἥκει ἐκ τῆς Ἰουδαίας εἰς τὴν Γαλιλαίαν ἀπῆλθεν πρὸς αὐτὸν καὶ ἠρώτα ἵνα καταβῇ καὶ ἰάσηται αὐτοῦ τὸν υἱόν , ἤμελλεν γὰρ ἀποθνήσκειν . | When this man heard that Jesus had come from Judea into Galilee, he went to him and asked him to come down and heal his son, for he was about to die."
+   ],
+   "names": [
+    {
+     "lemma": "καφαρναοὺμ",
+     "forms": [
+      "Καφαρναοὺμ",
+      "Καφαρναούμ"
+     ],
+     "at": "5 of 6 verses",
+     "score": "0.73"
+    },
+    {
+     "lemma": "κανὰ",
+     "forms": [
+      "Κανὰ"
+     ],
+     "at": "1 of 6 verses",
+     "score": "0.27"
+    },
+    {
+     "lemma": "ἰησοῦς",
+     "forms": [
+      "Ἰησοῦς"
+     ],
+     "at": "2 of 6 verses",
+     "score": "0.17"
+    },
+    {
+     "lemma": "γαλιλαία",
+     "forms": [
+      "Γαλιλαία",
+      "Γαλιλαίαν",
+      "Γαλιλαίας"
+     ],
+     "at": "2 of 6 verses",
+     "score": "0.17"
+    },
+    {
+     "lemma": "τουτ",
+     "forms": [
+      "Τουτ",
+      "ΤΟΥΤΟ"
+     ],
+     "at": "1 of 6 verses",
+     "score": "0.08"
+    }
+   ]
+  },
+  {
+   "item": "o10",
+   "place": "Ephraim (settlement; openbible:ad14500)",
+   "verses": "1",
+   "examples": [
+    "11.54: Ὁ οὖν Ἰησοῦς οὐκέτι παρρησίᾳ περιεπάτει ἐν τοῖς Ἰουδαίοις , ἀλλὰ ἀπῆλθεν ἐκεῖθεν εἰς τὴν χώραν ἐγγὺς τῆς ἐρήμου , εἰς Ἐφραὶμ λεγομένην πόλιν , κ ἀκεῖ ἔμεινεν μετὰ τῶν μαθητῶν . | Jesus therefore no longer walked about openly among the Jews, but went away from there into the region near the wilderness, to a town called Ephraim, and there he stayed with his disciples."
+   ],
+   "names": [
+    {
+     "lemma": "ἐφραίμ",
+     "forms": [
+      "Ἐφραίμ",
+      "Ἐφραὶμ"
+     ],
+     "at": "1 of 1 verses",
+     "score": "1"
+    },
+    {
+     "lemma": "ἰουδαῖος",
+     "forms": [
+      "Ἰουδαῖοι",
+      "Ἰουδαῖός"
+     ],
+     "at": "1 of 1 verses",
+     "score": "0.59"
+    },
+    {
+     "lemma": "ἰησοῦς",
+     "forms": [
+      "Ἰησοῦς"
+     ],
+     "at": "1 of 1 verses",
+     "score": "0.5"
+    }
+   ]
+  },
+  {
+   "item": "o11",
+   "place": "Gabbatha (structure; openbible:aec23b1)",
+   "verses": "1",
+   "examples": [
+    "19.13: Ὁ οὖν Πειλᾶτος ἀκούσας τῶν λόγων τούτων ἤγαγεν ἔξω τὸν Ἰησοῦν , καὶ ἐκάθισεν ἐπὶ βήματος εἰς τόπον λεγόμενον Λιθόστρωτον , Ἐβραϊστὶ δὲ Γαββαθά . | So Pilate, when he heard these words, brought Jesus outside, and sat down on the judgment seat in a place called the Stone Pavement, but in Hebrew, Gabbatha."
+   ],
+   "names": [
+    {
+     "lemma": "γαββαθά",
+     "forms": [
+      "Γαββαθά"
+     ],
+     "at": "1 of 1 verses",
+     "score": "1"
+    },
+    {
+     "lemma": "ἑλληνιστί",
+     "forms": [
+      "Ἑλληνιστί",
+      "Ἐβραϊστὶ"
+     ],
+     "at": "1 of 1 verses",
+     "score": "0.6"
+    },
+    {
+     "lemma": "πειλᾶτος",
+     "forms": [
+      "Πειλᾶτος"
+     ],
+     "at": "1 of 1 verses",
+     "score": "0.58"
+    },
+    {
+     "lemma": "λιθόστρωτος",
+     "forms": [
+      "Λιθόστρωτος",
+      "Λιθόστρωτον"
+     ],
+     "at": "1 of 1 verses",
+     "score": "0.58"
+    },
+    {
+     "lemma": "ἰησοῦς",
+     "forms": [
+      "Ἰησοῦς"
+     ],
+     "at": "1 of 1 verses",
+     "score": "0.56"
+    }
+   ]
+  },
+  {
+   "item": "o12",
+   "place": "Galilee (region; openbible:a9cf1e8)",
+   "verses": "16",
+   "examples": [
+    "1.43: Τῇ ἐπαύριον ἠθέλησεν ἐξελθεῖν εἰς τὴν Γαλιλαίαν . καὶ εὑρίσκει Φίλιππον καὶ λέγει αὐτῷ ὁ Ἰησοῦς Ἀκολούθει μοι . | On the next day he wanted to go out into Galilee. And he found Philip, and Jesus said to him, \"Follow me.\"",
+    "2.1: Καὶ τῇ ἡμέρᾳ τῇ τρίτῃ γάμος ἐγένετο ἐν Κανὰ τῆς Γαλιλαίας , καὶ ἦν ἡ μήτηρ τοῦ Ἰησοῦ ἐκεῖ · | And on the third day there was a wedding in Cana of Galilee, and the mother of Jesus was there;",
+    "2.11: Ταύτην ἐποίησεν ἀρχὴν τῶν σημείων ὁ Ἰησοῦς ἐν Κανὰ τῆς Γαλιλαίας καὶ ἐφανέρωσεν τὴν δόξαν αὐτοῦ , καὶ ἐπίστευσαν εἰς αὐτὸν οἱ μαθηταὶ αὐτοῦ . | Jesus did this, the first of his signs, in Cana of Galilee, and revealed his glory, and his disciples believed in him."
+   ],
+   "names": [
+    {
+     "lemma": "γαλιλαία",
+     "forms": [
+      "Γαλιλαία",
+      "Γαλιλαίαν",
+      "Γαλιλαίας"
+     ],
+     "at": "15 of 16 verses",
+     "score": "0.91"
+    },
+    {
+     "lemma": "γαλιλαῖος",
+     "forms": [
+      "Γαλιλαῖοι"
+     ],
+     "at": "1 of 16 verses",
+     "score": "0.38"
+    },
+    {
+     "lemma": "ἰουδαία",
+     "forms": [
+      "Ἰουδαία",
+      "Ἰουδαίαν",
+      "Ἰουδαίας"
+     ],
+     "at": "5 of 16 verses",
+     "score": "0.3"
+    },
+    {
+     "lemma": "φίλιππος",
+     "forms": [
+      "Φίλιππος"
+     ],
+     "at": "2 of 16 verses",
+     "score": "0.24"
+    },
+    {
+     "lemma": "κανὰ",
+     "forms": [
+      "Κανὰ"
+     ],
+     "at": "4 of 16 verses",
+     "score": "0.23"
+    }
+   ]
+  },
+  {
+   "item": "o13",
+   "place": "Golgotha (hill; openbible:a631d35)",
+   "verses": "1",
+   "examples": [
+    "19.17: Παρέλαβον οὖν τὸν Ἰησοῦν · καὶ βαστάζων αὑτῷ τὸν σταυρὸν ἐξῆλθεν εἰς τὸν λεγόμενον Κρανίου Τόπον , ὃ λέγεται Ἐβραϊστὶ Γολγοθά , | So they took Jesus; and carrying the cross by himself, he went out to the place called Place of a Skull, which is called in Hebrew Golgotha,"
+   ],
+   "names": [
+    {
+     "lemma": "γολγοθά",
+     "forms": [
+      "Γολγοθά"
+     ],
+     "at": "1 of 1 verses",
+     "score": "1"
+    },
+    {
+     "lemma": "ἰησοῦς",
+     "forms": [
+      "Ἰησοῦς"
+     ],
+     "at": "1 of 1 verses",
+     "score": "0.61"
+    },
+    {
+     "lemma": "ἑλληνιστί",
+     "forms": [
+      "Ἑλληνιστί",
+      "Ἐβραϊστὶ"
+     ],
+     "at": "1 of 1 verses",
+     "score": "0.5"
+    },
+    {
+     "lemma": "κρανίον",
+     "forms": [
+      "Κρανίον",
+      "Κρανίου"
+     ],
+     "at": "1 of 1 verses",
+     "score": "0.5"
+    },
+    {
+     "lemma": "τόπος",
+     "forms": [
+      "Τόπος",
+      "Τόπον"
+     ],
+     "at": "1 of 1 verses",
+     "score": "0.5"
+    }
+   ]
+  },
+  {
+   "item": "o14",
+   "place": "Jerusalem (settlement; openbible:a15257a)",
+   "verses": "18",
+   "examples": [
+    "1.19: Καὶ αὕτη ἐστὶν ἡ μαρτυρία τοῦ Ἰωάνου ὅτε ἀπέστειλαν πρὸς αὐτὸν οἱ Ἰουδαῖοι ἐξ Ἰεροσολύμων ἱερεῖς καὶ Λευείτας ἵνα ἐρωτήσωσιν αὐτόν Σὺ τίς εἶ ; | And this is the testimony of John, when the Jews from Jerusalem sent priests and Levites to him to ask him, \"Who are you?\"",
+    "2.13: Καὶ ἐγγὺς ἦν τὸ πάσχα τῶν Ἰουδαίων , καὶ ἀνέβη εἰς Ἰεροσόλυμα ὁ Ἰησοῦς . | Now the Passover of the Jews was near, and Jesus went up to Jerusalem.",
+    "2.23: Ὡς δὲ ἦν ἐν τοῖς Ἰεροσολύμοις ἐν τῷ πάσχα ἐν τῇ ἑορτῇ , πολλοὶ ἐπίστευσαν εἰς τὸ ὄνομα αὐτοῦ , θεωροῦντες αὐτοῦ τὰ σημεῖα ἃ ἐποίει · | Now as he was in Jerusalem at the feast of the Passover, many believed in his name, seeing the signs that he was doing."
+   ],
+   "names": [
+    {
+     "lemma": "ἰουδαῖος",
+     "forms": [
+      "Ἰουδαῖοι",
+      "Ἰουδαῖός"
+     ],
+     "at": "7 of 18 verses",
+     "score": "0.53"
+    },
+    {
+     "lemma": "ἰησοῦς",
+     "forms": [
+      "Ἰησοῦς"
+     ],
+     "at": "8 of 18 verses",
+     "score": "0.51"
+    },
+    {
+     "lemma": "ἰουδαία",
+     "forms": [
+      "Ἰουδαία",
+      "Ἰουδαίαν",
+      "Ἰουδαίας"
+     ],
+     "at": "1 of 18 verses",
+     "score": "0.4"
+    },
+    {
+     "lemma": "ἰεροσόλυμα",
+     "forms": [
+      "Ἰεροσόλυμα",
+      "Ἰεροσολύμων"
+     ],
+     "at": "6 of 18 verses",
+     "score": "0.33"
+    },
+    {
+     "lemma": "ἱερο σόλυμοι",
+     "forms": [
+      "Ἱερο σόλυμοι",
+      "Ἰεροσολύμοις"
+     ],
+     "at": "6 of 18 verses",
+     "score": "0.32"
+    }
+   ]
+  },
+  {
+   "item": "o15",
+   "place": "Jordan (river; openbible:ae686c9)",
+   "verses": "3",
+   "examples": [
+    "1.28: Ταῦτα ἐν Βηθανίᾳ ἐγένετο πέραν τοῦ Ἰορδάνου , ὅπου ἦν ὁ Ἰωάνης βαπτίζων . | These things happened in Bethany beyond the Jordan, where John was baptizing.",
+    "3.26: καὶ ἦλθαν πρὸς τὸν Ἰωάνην καὶ εἶπαν αὐτῷ Ῥαββεί , ὃς ἦν μετὰ σοῦ πέραν τοῦ Ἰορδάνου , ᾧ σὺ μεμαρτύρηκας , ἴδε οὗτος βαπτίζει καὶ πάντες ἔρχονται πρὸς αὐτόν . | And they came to John and said to him, \"Rabbi, he who was with you beyond the Jordan, to whom you have testified, look, he is baptizing, and everyone is coming to him.\"",
+    "10.40: Καὶ ἀπῆλθεν πάλιν πέραν τοῦ Ἰορδάνου εἰς τὸν τόπον ὅπου ἦν Ἰωάνης τὸ πρῶτον βαπτίζων , καὶ ἔμενεν ἐκεῖ . | And he went away again across the Jordan to the place where John was first baptizing, and he remained there."
+   ],
+   "names": [
+    {
+     "lemma": "ἰορδάνης",
+     "forms": [
+      "Ἰορδάνης",
+      "Ἰορδάνου"
+     ],
+     "at": "3 of 3 verses",
+     "score": "0.92"
+    },
+    {
+     "lemma": "ἰωάνη",
+     "forms": [
+      "Ἰωάνης"
+     ],
+     "at": "3 of 3 verses",
+     "score": "0.72"
+    },
+    {
+     "lemma": "βηθανία",
+     "forms": [
+      "Βηθανία",
+      "Βηθανίᾳ",
+      "Βηθανίας",
+      "Βηθανίαν"
+     ],
+     "at": "1 of 3 verses",
+     "score": "0.32"
+    },
+    {
+     "lemma": "ῥαββεί",
+     "forms": [
+      "Ῥαββεί"
+     ],
+     "at": "1 of 3 verses",
+     "score": "0.24"
+    }
+   ]
+  },
+  {
+   "item": "o16",
+   "place": "Judea (region; openbible:a149f13)",
+   "verses": "9",
+   "examples": [
+    "3.22: Μετὰ ταῦτα ἦλθεν ὁ Ἰησοῦς καὶ οἱ μαθηταὶ αὐτοῦ εἰς τὴν Ἰουδαίαν γῆν , καὶ ἐκεῖ διέτριβεν μετʼ αὐτῶν καὶ ἐβάπτιζεν . | After this Jesus and his disciples went into the land of Judea, and he stayed there with them and was baptizing.",
+    "4.3: — ἀφῆκεν τὴν Ἰουδαίαν καὶ ἀπῆλθεν πάλιν εἰς τὴν Γαλιλαίαν . | he left Judea and went away again into Galilee.",
+    "4.47: οὗτος ἀκούσας ὅτι Ἰησοῦς ἥκει ἐκ τῆς Ἰουδαίας εἰς τὴν Γαλιλαίαν ἀπῆλθεν πρὸς αὐτὸν καὶ ἠρώτα ἵνα καταβῇ καὶ ἰάσηται αὐτοῦ τὸν υἱόν , ἤμελλεν γὰρ ἀποθνήσκειν . | When this man heard that Jesus had come from Judea into Galilee, he went to him and asked him to come down and heal his son, for he was about to die."
+   ],
+   "names": [
+    {
+     "lemma": "ἰουδαία",
+     "forms": [
+      "Ἰουδαία",
+      "Ἰουδαίαν",
+      "Ἰουδαίας"
+     ],
+     "at": "7 of 9 verses",
+     "score": "0.89"
+    },
+    {
+     "lemma": "ἰησοῦς",
+     "forms": [
+      "Ἰησοῦς"
+     ],
+     "at": "5 of 9 verses",
+     "score": "0.56"
+    },
+    {
+     "lemma": "γαλιλαία",
+     "forms": [
+      "Γαλιλαία",
+      "Γαλιλαίαν",
+      "Γαλιλαίας"
+     ],
+     "at": "4 of 9 verses",
+     "score": "0.56"
+    },
+    {
+     "lemma": "ἰουδαῖος",
+     "forms": [
+      "Ἰουδαῖοι",
+      "Ἰουδαῖός"
+     ],
+     "at": "3 of 9 verses",
+     "score": "0.53"
+    },
+    {
+     "lemma": "οὗτος",
+     "forms": [
+      "Αὕτη",
+      "Ταῦτα",
+      "Οὗτός"
+     ],
+     "at": "1 of 9 verses",
+     "score": "0.22"
+    }
+   ]
+  },
+  {
+   "item": "o17",
+   "place": "Kidron (river; openbible:a553110)",
+   "verses": "1",
+   "examples": [
+    "18.1: Ταῦτα εἰπὼν Ἰησοῦς ἐξῆλθεν σὺν τοῖς μαθηταῖς αὐτοῦ πέραν τοῦ Χειμάρρου τῶν Κέδρων ὅπου ἦν κῆπος , εἰς ὃν εἰσῆλθεν αὐτὸς καὶ οἱ μαθηταὶ αὐτοῦ . | When Jesus had said these things, he went out with his disciples across the Kidron valley, where there was a garden, which he and his disciples entered."
+   ],
+   "names": [
+    {
+     "lemma": "κέδρος",
+     "forms": [
+      "Κέδρος",
+      "Κέδρων"
+     ],
+     "at": "1 of 1 verses",
+     "score": "0.9"
+    },
+    {
+     "lemma": "χειμάρρους",
+     "forms": [
+      "Χειμάρρους",
+      "Χειμάρρου"
+     ],
+     "at": "1 of 1 verses",
+     "score": "0.58"
+    },
+    {
+     "lemma": "ἰησοῦς",
+     "forms": [
+      "Ἰησοῦς"
+     ],
+     "at": "1 of 1 verses",
+     "score": "0.5"
+    }
+   ]
+  },
+  {
+   "item": "o18",
+   "place": "Mount Gerizim (mountain; openbible:a30e967)",
+   "verses": "1",
+   "examples": [
+    "4.20: οἱ πατέρες ἡμῶν ἐν τῷ ὄρει τούτῳ προσεκύνησαν · καὶ ὑμεῖς λέγετε ὅτι ἐν Ἰεροσολύμοις ἐστὶν ὁ τόπος ὅπου προσκυνεῖν δεῖ . | Our fathers worshiped on this mountain; And you say that in Jerusalem is the place where one must worship."
+   ],
+   "names": [
+    {
+     "lemma": "ἱερο σόλυμοι",
+     "forms": [
+      "Ἱερο σόλυμοι",
+      "Ἰεροσολύμοις"
+     ],
+     "at": "1 of 1 verses",
+     "score": "0.56"
+    }
+   ]
+  },
+  {
+   "item": "o19",
+   "place": "Mount of Olives (hill; openbible:ac2c4c5)",
+   "verses": "1",
+   "examples": [
+    "8.1: Ἰησοῦς δὲ ἐπορεύθη εἰς τὸ Ὄρος τῶν Ἐλαιῶν . | But Jesus went to the Mount of Olives."
+   ],
+   "names": [
+    {
+     "lemma": "ὄρος",
+     "forms": [
+      "Ὄρος"
+     ],
+     "at": "1 of 1 verses",
+     "score": "0.58"
+    },
+    {
+     "lemma": "ἰησοῦς",
+     "forms": [
+      "Ἰησοῦς"
+     ],
+     "at": "1 of 1 verses",
+     "score": "0.57"
+    },
+    {
+     "lemma": "ἐλαία",
+     "forms": [
+      "Ἐλαία",
+      "Ἐλαιῶν"
+     ],
+     "at": "1 of 1 verses",
+     "score": "0.54"
+    }
+   ]
+  },
+  {
+   "item": "o20",
+   "place": "Nazareth (settlement; openbible:af5884f)",
+   "verses": "5",
+   "examples": [
+    "1.45: εὑρίσκει Φίλιππος τὸν Ναθαναὴλ καὶ λέγει αὐτῷ Ὃν ἔγραψεν Μωυσῆς ἐν τῷ νόμῳ καὶ οἱ προφῆται εὑρήκαμεν , Ἰησοῦν υἱὸν τοῦ Ἰωσὴφ τὸν ἀπὸ Ναζαρέτ . | Philip found Nathanael and said to him, \"We have found him about whom Moses wrote in the law, and the prophets also wrote, Jesus son of Joseph, from Nazareth.\"",
+    "1.46: καὶ εἶπεν αὐτῷ Ναθαναήλ Ἐκ Ναζαρὲτ δύναταί τι ἀγαθὸν εἶναι ; λέγει αὐτῷ ὁ Φίλιππος Ἔρχου καὶ ἴδε . | And Nathanael said to him, \"Can anything good be from Nazareth?\" Philip said to him, \"Come and see.\"",
+    "18.5: ἀπεκρίθησαν αὐτῷ Ἰησοῦν τὸν Ναζωραῖον . λέγει αὐτοῖς Ἐγώ εἰμι . ἱστήκει δὲ καὶ Ἰούδας ὁ παραδιδοὺς αὐτὸν μετʼ αὐτῶν . | They answered him, \"Jesus the Nazarene.\" He says to them, \"I am he.\" And Judas, who betrayed him, was standing with them."
+   ],
+   "names": [
+    {
+     "lemma": "ναζαρέτ",
+     "forms": [
+      "Ναζαρέτ",
+      "Ναζαρὲτ"
+     ],
+     "at": "2 of 5 verses",
+     "score": "0.7"
+    },
+    {
+     "lemma": "ναζωραῖος",
+     "forms": [
+      "ΝΑΖΩΡΑΙΟΣ",
+      "Ναζωραῖον"
+     ],
+     "at": "3 of 5 verses",
+     "score": "0.44"
+    },
+    {
+     "lemma": "ἰησοῦς",
+     "forms": [
+      "Ἰησοῦς"
+     ],
+     "at": "4 of 5 verses",
+     "score": "0.4"
+    },
+    {
+     "lemma": "ναθαναὴλ",
+     "forms": [
+      "Ναθαναὴλ",
+      "Ναθαναήλ"
+     ],
+     "at": "2 of 5 verses",
+     "score": "0.28"
+    },
+    {
+     "lemma": "φίλιππος",
+     "forms": [
+      "Φίλιππος"
+     ],
+     "at": "2 of 5 verses",
+     "score": "0.2"
+    }
+   ]
+  },
+  {
+   "item": "o21",
+   "place": "Salim (settlement, wadi; openbible:a86e0b0)",
+   "verses": "1",
+   "examples": [
+    "3.23: ἦν δὲ καὶ [ ὁ ] Ἰωάνης βαπτίζων ἐν Αἰνὼν ἐγγὺς τοῦ Σαλείμ , ὅτι ὕδατα πολλὰ ἦν ἐκεῖ , καὶ παρεγίνοντο καὶ ἐβαπτίζοντο · | And John also was baptizing at Aenon near Salim, because there was much water there, and people were coming and being baptized."
+   ],
+   "names": [
+    {
+     "lemma": "σαλείμ",
+     "forms": [
+      "Σαλείμ"
+     ],
+     "at": "1 of 1 verses",
+     "score": "0.83"
+    },
+    {
+     "lemma": "ἰωάνη",
+     "forms": [
+      "Ἰωάνης"
+     ],
+     "at": "1 of 1 verses",
+     "score": "0.5"
+    },
+    {
+     "lemma": "αἰνών",
+     "forms": [
+      "Αἰνών",
+      "Αἰνὼν"
+     ],
+     "at": "1 of 1 verses",
+     "score": "0.5"
+    }
+   ]
+  },
+  {
+   "item": "o22",
+   "place": "Samaria (region; openbible:a282dce)",
+   "verses": "4",
+   "examples": [
+    "4.4: Ἔδει δὲ αὐτὸν διέρχεσθαι διὰ τῆς Σαμαρίας . | Now he had to pass through Samaria.",
+    "4.5: ἔρχεται οὖν εἰς πόλιν τῆς Σαμαρίας λεγομένην Συχὰρ πλησίον τοῦ χωρίου ὃ ἔδωκεν Ἰακὼβ [ τῷ ] Ἰωσὴφ τῷ υἱῷ αὐτοῦ · | So he came to a city of Samaria called Sychar, near the plot of ground that Jacob gave to [his] son Joseph;",
+    "4.7: ἔρχεται γυνὴ ἐκ τῆς Σαμαρίας ἀντλῆσαι ὕδωρ . | A woman from Samaria comes to draw water."
+   ],
+   "names": [
+    {
+     "lemma": "σαμαρία",
+     "forms": [
+      "Σαμαρία",
+      "Σαμαρίας"
+     ],
+     "at": "3 of 4 verses",
+     "score": "0.88"
+    },
+    {
+     "lemma": "σαμαρίς",
+     "forms": [
+      "Σαμαρεῖτις",
+      "Σαμαρείτιδος"
+     ],
+     "at": "1 of 4 verses",
+     "score": "0.54"
+    },
+    {
+     "lemma": "σαμαρεύς",
+     "forms": [
+      "Σαμαρεῖται",
+      "Σαμαρείταις",
+      "Σαμαρειτῶν"
+     ],
+     "at": "1 of 4 verses",
+     "score": "0.43"
+    },
+    {
+     "lemma": "συχὰρ",
+     "forms": [
+      "Συχὰρ"
+     ],
+     "at": "1 of 4 verses",
+     "score": "0.23"
+    },
+    {
+     "lemma": "ἰακὼβ",
+     "forms": [
+      "Ἰακὼβ",
+      "Ἰακώβ"
+     ],
+     "at": "1 of 4 verses",
+     "score": "0.23"
+    }
+   ]
+  },
+  {
+   "item": "o23",
+   "place": "Sea of Galilee (body of water; openbible:a562fcc)",
+   "verses": "2",
+   "examples": [
+    "6.1: Μετὰ ταῦτα ἀπῆλθεν ὁ Ἰησοῦς πέραν τῆς θαλάσσης τῆς Γαλιλαίας τῆς Τιβεριάδος . | After this Jesus went away to the other side of the Sea of Galilee, that is, of Tiberias.",
+    "21.1: ΜΕΤΑ ΤΑΥΤΑ ἐφανέρωσεν ἑαυτὸν πάλιν Ἰησοῦς τοῖς μαθηταῖς ἐπὶ τῆς θαλάσσης τῆς Τιβεριάδος · ἐφανέρωσεν δὲ οὕτως . | After these things Jesus revealed himself again to the disciples at the Sea of Tiberias; And he revealed [it] in this way."
+   ],
+   "names": [
+    {
+     "lemma": "θαλάτεια",
+     "forms": [
+      "Θαλάτεια",
+      "Τιβεριάδος"
+     ],
+     "at": "2 of 2 verses",
+     "score": "0.57"
+    },
+    {
+     "lemma": "ἰησοῦς",
+     "forms": [
+      "Ἰησοῦς"
+     ],
+     "at": "2 of 2 verses",
+     "score": "0.5"
+    },
+    {
+     "lemma": "γαλιλαία",
+     "forms": [
+      "Γαλιλαία",
+      "Γαλιλαίαν",
+      "Γαλιλαίας"
+     ],
+     "at": "1 of 2 verses",
+     "score": "0.49"
+    },
+    {
+     "lemma": "οὗτος",
+     "forms": [
+      "Αὕτη",
+      "Ταῦτα",
+      "Οὗτός"
+     ],
+     "at": "1 of 2 verses",
+     "score": "0.25"
+    }
+   ]
+  },
+  {
+   "item": "o24",
+   "place": "Sheep Gate (gate; openbible:aa3d425)",
+   "verses": "1",
+   "examples": [
+    "5.2: Ἔστιν δὲ ἐν τοῖς Ἰεροσολύμοις ἐπὶ τῇ προβατικῇ κολυμβήθρα ἡ ἐπιλεγομένη Ἐβραϊστὶ Βηθζαθά , πέντε στοὰς ἔχουσα · | Now there is in Jerusalem, by the Sheep Gate, a pool called in Hebrew Bethzatha, having five porticoes;"
+   ],
+   "names": [
+    {
+     "lemma": "βηθζαθά",
+     "forms": [
+      "Βηθζαθά"
+     ],
+     "at": "1 of 1 verses",
+     "score": "0.58"
+    },
+    {
+     "lemma": "ἱερο σόλυμοι",
+     "forms": [
+      "Ἱερο σόλυμοι",
+      "Ἰεροσολύμοις"
+     ],
+     "at": "1 of 1 verses",
+     "score": "0.5"
+    },
+    {
+     "lemma": "ἑλληνιστί",
+     "forms": [
+      "Ἑλληνιστί",
+      "Ἐβραϊστὶ"
+     ],
+     "at": "1 of 1 verses",
+     "score": "0.5"
+    }
+   ]
+  },
+  {
+   "item": "o25",
+   "place": "Siloam (pool; openbible:a294859)",
+   "verses": "2",
+   "examples": [
+    "9.7: καὶ εἶπεν αὐτῷ Ὕπαγε νίψαι εἰς τὴν κολυμβήθραν τοῦ Σιλωάμ ( ὃ ἑρμηνεύεται Ἀπεσταλμένος ) . ἀπῆλθεν οὖν καὶ ἐνίψατο , καὶ ἦλθεν βλέπων . | and said to him, \"Go, wash in the pool of Siloam\" (which means \"Sent\"). So he went away and washed, and came back seeing.",
+    "9.11: ἀπεκρίθη ἐκεῖνος Ὁ ἄνθρωπος ὁ λεγόμενος Ἰησοῦς πηλὸν ἐποίησεν καὶ ἐπέχρισέν μου τοὺς ὀφθαλμοὺς καὶ εἶπέν μοι ὅτι Ὕπαγε εἰς τὸν Σιλωὰμ καὶ νίψαι · ἀπελθὼν οὖν καὶ νιψάμενος ἀνέβλεψα . | That man answered, \"The man called Jesus made mud and anointed my eyes and said to me, 'Go to Siloam and wash';\" So I went and washed, and I received my sight."
+   ],
+   "names": [
+    {
+     "lemma": "σιλωάμ",
+     "forms": [
+      "Σιλωάμ",
+      "Σιλωὰμ"
+     ],
+     "at": "2 of 2 verses",
+     "score": "1"
+    },
+    {
+     "lemma": "ὑπάγω",
+     "forms": [
+      "Ὑπάγω",
+      "Ὕπαγε"
+     ],
+     "at": "2 of 2 verses",
+     "score": "0.5"
+    },
+    {
+     "lemma": "ἀποστέλλω",
+     "forms": [
+      "Ἀπεσταλμένος"
+     ],
+     "at": "1 of 2 verses",
+     "score": "0.45"
+    },
+    {
+     "lemma": "ἰησοῦς",
+     "forms": [
+      "Ἰησοῦς"
+     ],
+     "at": "1 of 2 verses",
+     "score": "0.25"
+    },
+    {
+     "lemma": "ὁ",
+     "forms": [
+      "Ὁ",
+      "ΤΩΝ"
+     ],
+     "at": "1 of 2 verses",
+     "score": "0.25"
+    }
+   ]
+  },
+  {
+   "item": "o26",
+   "place": "Solomon’s Portico (structure; openbible:a47c817)",
+   "verses": "1",
+   "examples": [
+    "10.23: καὶ περιεπάτει [ ὁ ] Ἰησοῦς ἐν τῷ ἱερῷ ἐν τῇ στοᾷ τοῦ Σολομῶνος . | and Jesus was walking in the temple, in the portico of Solomon."
+   ],
+   "names": [
+    {
+     "lemma": "σολομῶν",
+     "forms": [
+      "Σολομῶν",
+      "Σολομῶνος"
+     ],
+     "at": "1 of 1 verses",
+     "score": "0.85"
+    },
+    {
+     "lemma": "ἰησοῦς",
+     "forms": [
+      "Ἰησοῦς"
+     ],
+     "at": "1 of 1 verses",
+     "score": "0.57"
+    }
+   ]
+  },
+  {
+   "item": "o27",
+   "place": "Sychar (settlement; openbible:a27b472)",
+   "verses": "1",
+   "examples": [
+    "4.5: ἔρχεται οὖν εἰς πόλιν τῆς Σαμαρίας λεγομένην Συχὰρ πλησίον τοῦ χωρίου ὃ ἔδωκεν Ἰακὼβ [ τῷ ] Ἰωσὴφ τῷ υἱῷ αὐτοῦ · | So he came to a city of Samaria called Sychar, near the plot of ground that Jacob gave to [his] son Joseph;"
+   ],
+   "names": [
+    {
+     "lemma": "συχὰρ",
+     "forms": [
+      "Συχὰρ"
+     ],
+     "at": "1 of 1 verses",
+     "score": "1"
+    },
+    {
+     "lemma": "σαμαρία",
+     "forms": [
+      "Σαμαρία",
+      "Σαμαρίας"
+     ],
+     "at": "1 of 1 verses",
+     "score": "0.6"
+    },
+    {
+     "lemma": "ἰωσήφ",
+     "forms": [
+      "Ἰωσὴφ",
+      "Ἰωσήφ"
+     ],
+     "at": "1 of 1 verses",
+     "score": "0.5"
+    },
+    {
+     "lemma": "ἰακὼβ",
+     "forms": [
+      "Ἰακὼβ",
+      "Ἰακώβ"
+     ],
+     "at": "1 of 1 verses",
+     "score": "0.5"
+    }
+   ]
+  },
+  {
+   "item": "o28",
+   "place": "Tiberias (settlement; openbible:ac9adc9)",
+   "verses": "1",
+   "examples": [
+    "6.23: ἀλλὰ ἦλθεν πλοῖα ἐκ Τιβεριάδος ἐγγὺς τοῦ τόπου ὅπου ἔφαγον τὸν ἄρτον εὐχαριστήσαντος τοῦ κυρίου . | but other boats came from Tiberias, near the place where they ate the bread after the Lord had given thanks"
+   ],
+   "names": [
+    {
+     "lemma": "θαλάτεια",
+     "forms": [
+      "Θαλάτεια",
+      "Τιβεριάδος"
+     ],
+     "at": "1 of 1 verses",
+     "score": "0.57"
+    }
+   ]
+  },
+  {
+   "item": "o29",
+   "place": "Zion (settlement; openbible:af20c46)",
+   "verses": "1",
+   "examples": [
+    "12.15: Μὴ φοβοῦ , θυγάτηρ Σιών · ἰδοὺ ὁ βασιλεύς σου ἔρχεται , καθήμενος ἐπὶ πῶλον ὄνου . | Do not fear, daughter of Zion: behold, your king is coming, sitting on a colt, the foal of a donkey."
+   ],
+   "names": [
+    {
+     "lemma": "σιών",
+     "forms": [
+      "Σιών"
+     ],
+     "at": "1 of 1 verses",
+     "score": "1"
+    },
+    {
+     "lemma": "μή",
+     "forms": [
+      "Μή",
+      "Μὴ"
+     ],
+     "at": "1 of 1 verses",
+     "score": "0.5"
+    }
+   ]
+  }
+ ],
+ "decisions": [
+  {
+   "item": "o1",
+   "place": "Aenon (settlement; openbible:a112fe3)",
+   "lemma": "αἰνών",
+   "greek": "Αἰνών",
+   "confidence": "certain",
+   "note": "Αἰνών is explicitly named as the place where John was baptizing."
+  },
+  {
+   "item": "o2",
+   "place": "Arimathea (settlement; openbible:af3d9fc)",
+   "lemma": "ἁριμαθία",
+   "greek": "Ἁριμαθία",
+   "confidence": "certain",
+   "note": "Ἁριμαθαίας is the toponym Joseph is said to be 'from'."
+  },
+  {
+   "item": "o3",
+   "place": "Bethany (settlement; openbible:a4f35bc)",
+   "lemma": "βηθανία",
+   "greek": "Βηθανία",
+   "confidence": "certain",
+   "note": "Βηθανία is named as the village of Mary, Martha and Lazarus near Jerusalem."
+  },
+  {
+   "item": "o4",
+   "place": "Bethany (ford, region, settlement, special, wadi; openbible:a6e060d)",
+   "lemma": "βηθανία",
+   "greek": "Βηθανία",
+   "confidence": "certain",
+   "note": "Βηθανία here is distinguished as 'beyond the Jordan', the baptism site distinct from the village near Jerusalem."
+  },
+  {
+   "item": "o5",
+   "place": "Bethesda (pool; openbible:a0aa8cf)",
+   "lemma": "βηθζαθά",
+   "greek": "Βηθζαθά",
+   "confidence": "certain",
+   "note": "The pool is explicitly named Βηθζαθά in Hebrew."
+  },
+  {
+   "item": "o6",
+   "place": "Bethlehem (settlement; openbible:a112427)",
+   "lemma": "βηθλεέμ",
+   "greek": "Βηθλεέμ",
+   "confidence": "certain",
+   "note": "Βηθλεέμ is named as the village of David, the Messiah's prophesied origin."
+  },
+  {
+   "item": "o7",
+   "place": "Bethsaida (settlement; openbible:a91b732)",
+   "lemma": "βηθσαιδά",
+   "greek": "Βηθσαιδά",
+   "confidence": "certain",
+   "note": "Βηθσαιδά is named as the town of Philip, Andrew and Peter."
+  },
+  {
+   "item": "o8",
+   "place": "Cana (settlement; openbible:a031bda)",
+   "lemma": "κανὰ",
+   "greek": "Κανά",
+   "confidence": "certain",
+   "note": "Κανά τῆς Γαλιλαίας is named repeatedly as the site of the wedding and signs."
+  },
+  {
+   "item": "o9",
+   "place": "Capernaum (settlement; openbible:af2161c)",
+   "lemma": "καφαρναοὺμ",
+   "greek": "Καφαρναούμ",
+   "confidence": "certain",
+   "note": "Καφαρναούμ is repeatedly named as the town Jesus went down to."
+  },
+  {
+   "item": "o10",
+   "place": "Ephraim (settlement; openbible:ad14500)",
+   "lemma": "ἐφραίμ",
+   "greek": "Ἐφραίμ",
+   "confidence": "certain",
+   "note": "Ἐφραίμ is named explicitly as the town Jesus withdrew to."
+  },
+  {
+   "item": "o11",
+   "place": "Gabbatha (structure; openbible:aec23b1)",
+   "lemma": "γαββαθά",
+   "greek": "Γαββαθά",
+   "confidence": "certain",
+   "note": "Γαββαθά is the Hebrew name given for the Stone Pavement/judgment seat location."
+  },
+  {
+   "item": "o12",
+   "place": "Galilee (region; openbible:a9cf1e8)",
+   "lemma": "γαλιλαία",
+   "greek": "Γαλιλαία",
+   "confidence": "certain",
+   "note": "Γαλιλαία is the region repeatedly named as Jesus' destination/origin."
+  },
+  {
+   "item": "o13",
+   "place": "Golgotha (hill; openbible:a631d35)",
+   "lemma": "γολγοθά",
+   "greek": "Γολγοθά",
+   "confidence": "certain",
+   "note": "Γολγοθά is explicitly given as the Hebrew name of the Place of a Skull."
+  },
+  {
+   "item": "o14",
+   "place": "Jerusalem (settlement; openbible:a15257a)",
+   "lemma": "ἰεροσόλυμα",
+   "greek": "Ἱεροσόλυμα",
+   "confidence": "certain",
+   "note": "Ἱεροσόλυμα/Ἰεροσολύμων and the equivalent dative form both name Jerusalem, the city repeatedly visited."
+  },
+  {
+   "item": "o15",
+   "place": "Jordan (river; openbible:ae686c9)",
+   "lemma": "ἰορδάνης",
+   "greek": "Ἰορδάνης",
+   "confidence": "certain",
+   "note": "Ἰορδάνης is the river John baptized beside and Jesus crossed."
+  },
+  {
+   "item": "o16",
+   "place": "Judea (region; openbible:a149f13)",
+   "lemma": "ἰουδαία",
+   "greek": "Ἰουδαία",
+   "confidence": "certain",
+   "note": "Ἰουδαία is the region named in contrast to Galilee."
+  },
+  {
+   "item": "o17",
+   "place": "Kidron (river; openbible:a553110)",
+   "lemma": "κέδρος",
+   "greek": "Κέδρος",
+   "confidence": "probable",
+   "note": "The 'winter-torrent of the Cedars' (Κέδρων) is the Greek rendering of the Kidron valley/wadi."
+  },
+  {
+   "item": "o18",
+   "place": "Mount Gerizim (mountain; openbible:a30e967)",
+   "place": null,
+   "lemma": "ἱερο σόλυμοι",
+   "greek": "Ἱεροσόλυμα",
+   "confidence": "certain",
+   "note": "The verse only says 'this mountain' without naming it; the only listed candidate (Ἱεροσόλυμα) names Jerusalem, not Gerizim."
+  },
+  {
+   "item": "o19",
+   "place": "Mount of Olives (hill; openbible:ac2c4c5)",
+   "lemma": "ἐλαία",
+   "greek": "Ὄρος Ἐλαιῶν",
+   "confidence": "certain",
+   "note": "Ὄρος τῶν Ἐλαιῶν, the Mount of Olives, is named as Jesus' destination."
+  },
+  {
+   "item": "o20",
+   "place": "Nazareth (settlement; openbible:af5884f)",
+   "lemma": "ναζαρέτ",
+   "greek": "Ναζαρέτ",
+   "confidence": "certain",
+   "note": "Ναζαρέτ is named as Jesus' hometown."
+  },
+  {
+   "item": "o21",
+   "place": "Salim (settlement, wadi; openbible:a86e0b0)",
+   "lemma": "σαλείμ",
+   "greek": "Σαλείμ",
+   "confidence": "certain",
+   "note": "Σαλείμ is named as the place near Aenon."
+  },
+  {
+   "item": "o22",
+   "place": "Samaria (region; openbible:a282dce)",
+   "lemma": "σαμαρία",
+   "greek": "Σαμαρία",
+   "confidence": "certain",
+   "note": "Σαμαρία is the region Jesus passes through."
+  },
+  {
+   "item": "o23",
+   "place": "Sea of Galilee (body of water; openbible:a562fcc)",
+   "lemma": "γαλιλαία",
+   "greek": "θάλασσα τῆς Γαλιλαίας",
+   "confidence": "certain",
+   "note": "θάλασσα τῆς Γαλιλαίας names the Sea of Galilee, also called Tiberias in the same/adjoining verses."
+  },
+  {
+   "item": "o24",
+   "place": "Sheep Gate (gate; openbible:aa3d425)",
+   "place": null,
+   "lemma": "βηθζαθά",
+   "greek": "Βηθζαθά",
+   "confidence": "certain",
+   "note": "προβατικῇ ('sheep') is merely an adjective with no noun supplied in the Greek; no candidate names a Sheep Gate, only the Bethzatha pool."
+  },
+  {
+   "item": "o25",
+   "place": "Siloam (pool; openbible:a294859)",
+   "lemma": "σιλωάμ",
+   "greek": "Σιλωάμ",
+   "confidence": "certain",
+   "note": "Σιλωάμ is explicitly named as the pool."
+  },
+  {
+   "item": "o26",
+   "place": "Solomon’s Portico (structure; openbible:a47c817)",
+   "lemma": "σολομῶν",
+   "greek": "στοά Σολομῶνος",
+   "confidence": "certain",
+   "note": "ἡ στοά τοῦ Σολομῶνος is the standard name for this portico in the temple."
+  },
+  {
+   "item": "o27",
+   "place": "Sychar (settlement; openbible:a27b472)",
+   "lemma": "συχὰρ",
+   "greek": "Συχάρ",
+   "confidence": "certain",
+   "note": "Συχάρ is named as the city of Samaria Jesus comes to."
+  },
+  {
+   "item": "o28",
+   "place": "Tiberias (settlement; openbible:ac9adc9)",
+   "lemma": "θαλάτεια",
+   "greek": "Τιβεριάς",
+   "confidence": "probable",
+   "note": "Τιβεριάδος (genitive) names the city of Tiberias as the boats' origin."
+  },
+  {
+   "item": "o29",
+   "place": "Zion (settlement; openbible:af20c46)",
+   "lemma": "σιών",
+   "greek": "Σιών",
+   "confidence": "certain",
+   "note": "Σιών, 'daughter of Zion', names Jerusalem/Zion in the quoted prophecy."
+  }
+ ]
+}

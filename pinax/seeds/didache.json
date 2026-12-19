@@ -1,0 +1,159 @@
+{
+  "archeion": "didache",
+  "places": {
+    "source": "pleiades"
+  },
+  "wikidata": "Q210752",
+  "greek": "Διδαχὴ τῶν δώδεκα ἀποστόλων",
+  "description": "A short anonymous church manual that sets out the Two Ways of life and death, then gives rules for baptism, fasting, prayer and the Eucharist, receiving travelling prophets and choosing leaders, and ends with a warning of the last days.",
+  "composed": {
+    "from": 50,
+    "to": 150,
+    "label": "c. 50–150 CE, most likely late 1st century",
+    "confidence": "probable",
+    "source": "wikipedia-en",
+    "url": "https://en.wikipedia.org/wiki/Didache",
+    "note": "A composite work built up in stages, which makes it hard to date; most scholars now put it in the first century, though its final form may be as late as 150. Wikidata gives only '1st century' (century precision)."
+  },
+  "composed_at": {
+    "place": "pleiades:981550",
+    "confidence": "possible",
+    "note": "Many scholars place the community behind it in Syria, partly because of its closeness to the Gospel of Matthew; Egypt has also been proposed.",
+    "source": "wikipedia-en",
+    "url": "https://en.wikipedia.org/wiki/Didache"
+  },
+  "timeline": [
+    {
+      "wikidata": "Q142999",
+      "kind": "person",
+      "note": "Eusebius lists 'the so-called Teachings of the Apostles' among the disputed books outside the New Testament, showing it was still known in the fourth century."
+    },
+    {
+      "id": "pinax:athanasius-39th-festal-letter",
+      "kind": "event",
+      "label": "Athanasius' 39th Festal Letter",
+      "when": {
+        "from": 367,
+        "to": 367,
+        "label": "367"
+      },
+      "source": "wikipedia-en",
+      "url": "https://en.wikipedia.org/wiki/Didache",
+      "note": "Athanasius of Alexandria names the Teaching of the Apostles among books outside the canon, useful for those being instructed in the faith."
+    },
+    {
+      "id": "pinax:leo-copies-codex-hierosolymitanus",
+      "kind": "event",
+      "label": "Leo the notary copies Codex Hierosolymitanus",
+      "when": {
+        "from": 1056,
+        "to": 1056,
+        "label": "1056"
+      },
+      "source": "wikipedia-en",
+      "url": "https://en.wikipedia.org/wiki/Codex_Hierosolymitanus",
+      "note": "A scribe named Leo finished the only manuscript with the full Greek Didache in the Byzantine year 6564, and signed and dated it."
+    },
+    {
+      "wikidata": "Q71740",
+      "kind": "person",
+      "note": "Philotheos Bryennios, the Orthodox scholar and metropolitan who found and first published the Didache."
+    },
+    {
+      "id": "pinax:bryennios-finds-the-didache",
+      "kind": "event",
+      "label": "Bryennios finds the Jerusalem codex",
+      "when": {
+        "from": 1873,
+        "to": 1873,
+        "label": "1873"
+      },
+      "source": "wikipedia-en",
+      "url": "https://en.wikipedia.org/wiki/Didache",
+      "note": "Cataloguing the library of the Jerusalem patriarchate's house in Constantinople, Bryennios came upon the 1056 codex holding the lost text."
+    },
+    {
+      "id": "pinax:bryennios-publishes-the-didache",
+      "kind": "event",
+      "label": "First edition of the Didache",
+      "when": {
+        "from": 1883,
+        "to": 1883,
+        "label": "1883"
+      },
+      "source": "wikipedia-en",
+      "url": "https://en.wikipedia.org/wiki/Didache",
+      "note": "Bryennios' edition caused a sensation, and English and German translations followed within a year."
+    }
+  ],
+  "art": [
+    {
+      "museum": "met",
+      "object": "472765",
+      "caption": "A Byzantine clay stamp for marking bread, the kind of loaf the Didache's thanksgiving prayer gives thanks for when it is broken (9.3–4)."
+    },
+    {
+      "museum": "met",
+      "object": "464317",
+      "caption": "A sixth-century ivory box carved with Christ multiplying the loaves, echoing the Didache's prayer over bread once scattered on the hills and gathered into one (9.4)."
+    },
+    {
+      "museum": "cma",
+      "object": "1951.400",
+      "caption": "A painted Egyptian hanging of the 500s with what may be Christ's baptism and the feeding of the multitude, the two rites the Didache regulates (7; 9–10)."
+    }
+  ],
+  "manuscripts": [
+    {
+      "id": "ms:jerusalem-greek-patriarchate:hierosolymitanus-54",
+      "label": "Codex Hierosolymitanus (H, the Bryennios manuscript)",
+      "holder": "Library of the Greek Orthodox Patriarchate of Jerusalem",
+      "shelfmark": "Hierosolymitanus 54",
+      "wikidata": "Q2724904",
+      "date": {
+        "from": 1056,
+        "to": 1056,
+        "label": "1056"
+      },
+      "material": "parchment",
+      "note": "The only complete Greek text of the Didache, copied with 1 and 2 Clement, Barnabas and the Ignatian letters; found in Constantinople in 1873 and since moved to Jerusalem.",
+      "image": {
+        "commons": "File:Didtitle.jpg",
+        "shows": [
+          "1.1-1.2"
+        ]
+      }
+    },
+    {
+      "id": "ms:bodleian-aaaw:p-oxy-xv-1782",
+      "label": "Papyrus Oxyrhynchus 1782",
+      "holder": "Bodleian Art, Archaeology and Ancient World Library (Sackler), Oxford",
+      "shelfmark": "P.Oxy. XV 1782",
+      "wikidata": "Q11802899",
+      "date": {
+        "from": 300,
+        "to": 400,
+        "label": "4th century"
+      },
+      "material": "parchment",
+      "note": "Two small leaves of a miniature codex from Oxyrhynchus, a thousand years older than H, with parts of chapters 1–3.",
+      "image": {
+        "commons": "File:POxy 1782 b.jpg",
+        "shows": [
+          "1.3-1.4",
+          "2.7-3.2"
+        ]
+      }
+    }
+  ],
+  "review": [
+    "No author: the work is anonymous; its title attributes the teaching to the twelve apostles, which no scholar takes as authorship.",
+    "composed: the app currently shows 50–120; I widened to 50–150 because Wikipedia says the final form may be as late as 150. Narrow if you prefer the app's range.",
+    "composed_at: Syria (Roman province, pleiades:981550) rather than a city; Antioch (pleiades:658381) is sometimes named but is more specific than the evidence. Egypt is the main alternative.",
+    "Didache image: File:Didtitle.jpg is a line-drawn facsimile (Bryennios/Harris style) of the opening lines in H, not a photograph; File:Didache Titulos.jpg is the same facsimile with a printed transcription below. No photograph of the Didache pages in H is on Commons.",
+    "File:Didache Colofon.jpg is described on Commons as the 'last page of the Didache' but it actually shows the end of the codex (Ignatian letters), Leo's 1056 colophon and the following genealogy text; it does not show the Didache, so it is not used.",
+    "Codex H shelfmark: usually cited as 'Hierosolymitanus 54' (Jerusalem Patriarchal Library 54). I could not reach Pinakes to get a Diktyon number; the Wikidata holder value (Church of the Holy Sepulchre) is a loose approximation.",
+    "P.Oxy. 1782: Wikidata gives the Bodleian AAAW Library as holder. It is a vellum (parchment) miniature codex, not papyrus. On side b the left page has 1.3–1.4 ('σαρκικῶν') and the right page 2.7–3.2 (with a red section mark before 3.1); the 'shows' ranges are the standard contents of the whole fragment and side b is a partial view of each. A Trismegistos number was not checked.",
+    "Not reused: Met 468346 (Antioch chalice) already belongs to the app. The Attarouthi chalices (Met 466139 etc.) and the Met paten 466152 are good Eucharistic alternatives. CMA 1951.400 also shows Jonah swallowed, but is used only here."
+  ]
+}
