@@ -1,0 +1,10 @@
+# Corrections for conllu/generated/meditations-claude-sonnet-5 (kai run fix-tokens); see scripts/generate/fix-tokens.roc.
+token	form	lemma	upos	xpos	feats	head	deprel	gloss	note
+lemma:μη	=	μή	=	=	=	=	=	=	unaccented duplicate of the lemma μή
+t_382	=	=	v	=	=	=	=	=	participle
+t_605	=	παρυπόμνησις	=	=	=	=	=	=	unaccented lemma
+t_1079	=	=	=	v3saia---	Mood=i|Number=s|Person=3|Tense=a|Voice=a	=	=	=	aorist indicative
+t_1156	=	=	a	a-s---nn-	=	=	=	=	adjective δεισιδαίμων
+t_1436	=	ἐπιτέλεσις	=	=	=	=	=	=	the noun ἐπιτέλεσις
+t_1466	=	λουστής	n	n-s---mn-	=	=	=	=	noun λουστής
+t_1475	=	=	n	n-s---mn-	=	=	=	=	noun ἐπινοητής

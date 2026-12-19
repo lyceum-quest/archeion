@@ -1,0 +1,4 @@
+# Corrections for conllu/generated/iliad-claude-sonnet-5 (kai run fix-tokens); see scripts/generate/fix-tokens.roc.
+token	form	lemma	upos	xpos	feats	head	deprel	gloss	note
+lemma:μη	=	μή	=	=	=	=	=	=	unaccented duplicate of the lemma μή
+t_1383	=	πολυάϊξ	a	a-s---mg-	=	=	=	=	lemma was the prefix πολυ

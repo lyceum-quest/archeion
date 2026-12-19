@@ -1,0 +1,19 @@
+# Corrections for conllu/generated/iliad6-claude-sonnet-5 (kai run fix-tokens); see scripts/generate/fix-tokens.roc.
+token	form	lemma	upos	xpos	feats	head	deprel	gloss	note
+lemma:μη	=	μή	=	=	=	=	=	=	unaccented duplicate of the lemma μή
+t_27650	=	=	=	v3siia---	Mood=i|Number=s|Person=3|Tense=i|Voice=a	=	=	=	imperfect of συλάω
+t_28987	=	=	=	=	=	t_28991	=	=	re-hung on the verb τάμον
+t_28988	=	=	=	=	=	t_28991	=	=	re-hung on the verb τάμον
+t_28989	=	=	=	=	=	t_28991	=	=	re-hung on the verb τάμον
+t_28990	=	=	=	=	=	t_28991	=	=	re-hung on the verb τάμον
+t_28991	=	=	v	v3paia---	Mood=i|Number=p|Person=3|Tense=a|Voice=a	0	PRED	=	τάμον is the verb (aorist of τέμνω)
+t_28992	=	=	a	a-s---na-	Case=a|Gender=n|Number=s	t_28990	ATR	=	adjective with τέμενος
+t_28994	=	=	=	=	=	t_28990	ATR	=	adjective with τέμενος
+t_28999	=	=	=	=	=	t_28991	=	=	re-hung on the verb τάμον
+t_29001	=	=	=	=	=	t_28991	=	=	re-hung on the verb τάμον
+t_30236	=	=	n	n-p---na-	Case=a|Gender=n|Number=p	=	=	=	noun αἶσχος
+t_30497	=	=	=	=	=	t_30508	=	=	re-hung on ἐξοίχεται
+t_30498	=	=	=	=	=	t_30508	=	=	re-hung on ἐξοίχεται
+t_30500	=	=	=	=	=	t_30508	=	=	re-hung on ἐξοίχεται
+t_30502	=	εἰνάτηρ	n	n-p---fg-	Case=g|Gender=f|Number=p	t_30498	OBJ	=	noun εἰνάτηρ, after ἐς like γαλόων
+t_30503	=	=	a	a-p---fg-	Case=g|Gender=f|Number=p	t_30502	ATR	=	adjective, not a verb

@@ -1,0 +1,20 @@
+# Corrections for conllu/generated/enchiridion-claude-sonnet-5 (kai run fix-tokens); see scripts/generate/fix-tokens.roc.
+token	form	lemma	upos	xpos	feats	head	deprel	gloss	note
+lemma:μη	=	μή	=	=	=	=	=	=	unaccented duplicate of the lemma μή
+t_42	=	δόξα	=	=	=	=	=	=	the noun δόξα, not δοκέω
+t_909	=	=	v	v-sppamn-	Case=n|Gender=m|Mood=p|Number=s|Tense=p|Voice=a	t_908	ADV	=	participle with μέμνησο
+t_1150	=	=	v	v2spme---	Mood=m|Number=s|Person=2|Tense=p|Voice=e	=	=	=	imperative
+t_2726	=	=	v	v2spme---	Mood=m|Number=s|Person=2|Tense=p|Voice=e	=	=	=	imperative (ἅπτου)
+t_3824	=	=	v	v-sppamn-	Case=n|Gender=m|Mood=p|Number=s|Tense=p|Voice=a	=	ADV	=	participle, like ψέγων
+t_3826	=	=	=	=	Case=n|Gender=m|Mood=p|Number=s|Tense=p|Voice=a	=	=	=	participle features
+t_3852	=	=	v	v2saoa---	Mood=o|Number=s|Person=2|Tense=a|Voice=a	=	=	=	aorist optative
+t_3944	=	=	=	v2spma---	Mood=m|Number=s|Person=2|Tense=p|Voice=a	=	=	=	imperative παραλάμβανε
+t_3947	=	=	=	n-p---fa-	Case=a|Gender=f|Number=p	=	OBJ	=	listed object, accusative plural
+t_3949	=	=	=	n-s---na-	Case=a|Gender=n|Number=s	=	OBJ	=	listed object
+t_3951	=	=	=	=	=	=	OBJ	=	listed object
+t_3955	=	=	=	=	=	=	OBJ	=	listed object
+t_4055	=	φαίνω	=	v2spme---	Mood=m|Number=s|Person=2|Tense=p|Voice=e	=	=	=	imperative of φαίνομαι
+t_4337	=	=	v	v2spme---	Mood=m|Number=s|Person=2|Tense=p|Voice=e	=	=	=	imperative γίνου
+t_5542	=	ἐπαναγιγνώσκω	=	v2sama---	Mood=m|Number=s|Person=2|Tense=a|Voice=a	=	=	=	aorist imperative
+t_3607	θαῤῥῶν	θαρρέω	v	v-sppamn-	Case=n|Gender=m|Mood=p|Number=s|Tense=p|Voice=a	t_3612	ADV	with-confidence	θ + αῤῥῶν: θαῤῥῶν split by the source
+t_3606	DELETE	=	=	=	=	=	=	=	the θ of θαῤῥῶν

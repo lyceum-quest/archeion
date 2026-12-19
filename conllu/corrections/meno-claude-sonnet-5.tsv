@@ -1,0 +1,28 @@
+# Corrections for conllu/generated/meno-claude-sonnet-5 (kai run fix-tokens); see scripts/generate/fix-tokens.roc.
+token	form	lemma	upos	xpos	feats	head	deprel	gloss	note
+lemma:μη	=	μή	=	=	=	=	=	=	unaccented duplicate of the lemma μή
+t_4057	=	=	v	v2spme---	Mood=m|Number=s|Person=2|Tense=p|Voice=e	=	=	=	imperative οἴου
+t_4604	DELETE	=	=	=	=	=	=	=	speaker label ΜΕΝ left at the end of the previous sentence
+t_5215	=	=	a	a-d---mg-	Case=g|Gender=m|Number=d	=	=	=	dual numeral with ποδοῖν
+t_6072	Προὔργου	προὔργου	d	d--------	_	=	ADV	useful	πρ οὔργου is one word
+t_6073	DELETE	=	=	=	=	=	=	=	second half of προὔργου
+t_6217	=	δόξα	=	=	=	=	=	=	the noun δόξα
+t_6581	=	δόξα	=	=	=	=	=	=	the noun δόξα
+t_6626	=	δόξα	=	=	=	=	=	=	the noun δόξα
+t_6807	=	δόξα	=	=	=	=	=	=	the noun δόξα
+t_6886	=	δόξα	=	=	=	=	=	=	the noun δόξα
+t_11741	=	δόξα	=	=	=	=	=	=	the noun δόξα
+t_11748	=	δόξα	=	=	=	=	=	=	the noun δόξα
+t_7300	προὔργου	προὔργου	d	d--------	_	=	ADV	useful	πρ οὔργου is one word
+t_7301	DELETE	=	=	=	=	=	=	=	second half of προὔργου
+t_7627	ὑποπτεύοιμεν	=	=	v1ppoa---	Mood=o|Number=p|Person=1|Tense=p|Voice=a	=	=	=	capitals inside the word (ΜΕΝ); 1st plural optative
+t_8905	πέμπωμεν	=	=	=	=	=	=	=	capitals inside the word
+t_9005	πέμποιμεν	=	=	v1ppoa---	Mood=o|Number=p|Person=1|Tense=p|Voice=a	=	=	=	capitals inside the word; 1st plural optative
+t_9111	συγγιγνομένων	=	v	v-pppemg-	Case=g|Gender=m|Mood=p|Number=p|Tense=p|Voice=e	=	=	=	capital inside the word; participle
+t_9125	ἀντιποιουμένων	=	v	v-pppemg-	Case=g|Gender=m|Mood=p|Number=p|Tense=p|Voice=e	=	=	=	capital inside the word; participle
+t_9280	DELETE	=	=	=	=	=	=	=	stray speaker label ΣΩ inside Socrates' own speech
+t_9819	σκοποῦμεν	=	v	v1ppia---	Mood=i|Number=p|Person=1|Tense=p|Voice=a	=	=	=	capitals inside the word; 1st plural indicative
+t_10717	ὑπισχνουμένων	=	v	v-pppemg-	Case=g|Gender=m|Mood=p|Number=p|Tense=p|Voice=e	=	=	=	capital inside the word; participle
+t_11105	ὡμολογήκαμεν	=	=	v1pria---	Mood=i|Number=p|Person=1|Tense=r|Voice=a	=	=	=	capitals inside the word; 1st plural perfect
+t_11181	γιγνομένων	=	v	v-pppemg-	Case=g|Gender=m|Mood=p|Number=p|Tense=p|Voice=e	=	=	=	capital inside the word; participle
+t_12053	=	ὁποτεροσοῦν	a	a-s---nn-	=	=	=	=	indefinite ὁποτεροσοῦν, not a verb

@@ -1,0 +1,27 @@
+# Hebrews: Westcott-Hort's capitals at 1:1, words split by hyphens (7:17, 10:7) or a crasis (12:20), and OGA's tagging slips that check-tokens finds.
+token	form	lemma	upos	xpos	feats	head	deprel	gloss	note
+t_1	Πολυμερῶς	πολυμερῶς	=	=	=	=	=	=	capitals: WH prints the opening in capitals
+t_2	καὶ	=	=	=	=	=	=	=	capitals
+t_3	πολυτρόπως	πολυτρόπως	=	=	=	=	=	=	capitals; adverb, lemma not the adjective
+t_667	=	=	=	=	=	t_674	ExD	=	vocative, with κατανοήσατε (was on a comma)
+t_672	=	=	=	=	=	t_667	ATR	=	μέτοχοι, in apposition to ἀδελφοί (was on a comma)
+t_669	=	=	=	=	=	t_674	AuxX	=	comma
+t_1438	Μελχισεδέκ	μελχισεδὲκ	n	n-s---mg-	Case=g|Gender=m|Number=s	t_1437	ATR	Melchizedek	one name, split by the source at a line-break hyphen (Μελ - χισεδέκ)
+t_1439	DELETE	=	=	=	=	=	=	=	the line-break hyphen
+t_1440	DELETE	=	=	=	=	=	=	=	second half of Μελχισεδέκ
+t_2549	=	=	=	v3srie---	Mood=i|Number=s|Person=3|Tense=r|Voice=e	=	=	=	perfect passive indicative (feats had a case)
+t_2550	=	=	=	=	Case=n|Gender=m|Number=s	=	=	=	Μωυσῆς is singular
+t_2731	=	=	v	v2sama---	Mood=m|Number=s|Person=2|Tense=a|Voice=a	=	=	=	aorist imperative of γιγνώσκω (was a noun)
+t_2733	=	=	=	=	=	t_2731	OBJ	=	object of γνῶθι
+t_2918	=	ἀγνόημα	=	=	=	=	=	=	noun ἀγνόημα, not ἀγνοέω
+t_3453	γέγραπται	γράφω	v	v3srie---	Mood=i|Number=s|Person=3|Tense=r|Voice=e	t_3448	ADV	it-is-written	one word, split by the source at a line-break hyphen (γέ - γραπται)
+t_3454	DELETE	=	=	=	=	=	=	=	the line-break hyphen
+t_3455	DELETE	=	=	=	=	=	=	=	second half of γέγραπται
+t_3450	=	=	=	=	=	t_3453	=	=	ἐν κεφαλίδι goes with γέγραπται
+t_3456	=	=	=	=	=	t_3453	=	=	περὶ ἐμοῦ goes with γέγραπται
+t_5099	κἂν	κἄν	c	c--------	_	t_5106	AuxC	even-if	crasis κἂν (καὶ ἐάν), split by the source into Κ + ἂν
+t_5100	DELETE	=	=	=	=	=	=	=	second half of κἂν
+t_5101	=	=	n	n-s---nn-	Case=n|Gender=n|Number=s	t_5102	SBJ	=	subject of θίγῃ
+t_5102	=	=	v	v3sasa---	Mood=s|Number=s|Person=3|Tense=a|Voice=a	t_5099	ADV	=	aorist subjunctive of θιγγάνω (was a noun)
+t_5213	=	=	v	=	=	=	=	=	verb (part of speech was a pronoun)
+lemma:μη	=	μή	=	=	=	=	=	=	μή, accented like its other tokens

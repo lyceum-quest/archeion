@@ -1,0 +1,9 @@
+# Corrections for conllu/generated/apology-claude-sonnet-5 (kai run fix-tokens); see scripts/generate/fix-tokens.roc.
+token	form	lemma	upos	xpos	feats	head	deprel	gloss	note
+lemma:μη	=	μή	=	=	=	=	=	=	unaccented duplicate of the lemma μή
+t_1107	=	=	=	v3dpia---	Mood=i|Number=d|Person=3|Tense=p|Voice=a	=	=	=	ἐστόν: 3rd dual present
+t_3031	=	=	v	v-sppann-	=	=	=	=	participle of μέλω
+t_8175	=	σίτησις	=	=	=	=	=	=	unaccented lemma
+t_9152	=	=	=	v3ppia---	Mood=i|Number=p|Person=3|Tense=p|Voice=a	=	=	=	3rd plural indicative (ἄνθρωποι χρησμῳδοῦσιν)
+t_9564	=	=	a	=	=	=	=	=	part of speech to match its tag a-d---ng-
+t_7916	DELETE	=	=	=	=	=	=	=	stray τ before τί (36b τί ἄξιός εἰμι)

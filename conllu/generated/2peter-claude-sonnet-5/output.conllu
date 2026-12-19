@@ -2,8 +2,8 @@
 # translation_lang = en
 # prose_translation = Simon Peter, a servant and apostle of Jesus Christ, to those who have obtained a faith equal in honor to ours through the righteousness of our God and Savior Jesus Christ:
 # literal_translation = Simon Peter, servant and apostle of Jesus Christ, to those who obtained, in the righteousness of our God and Savior Jesus Christ, a faith equal in honor to us [we supply: (is) [addressed]]:
-1	ΣΙΜΩΝ	σιμων	n	n-s---mn-	Case=n|Gender=m|Number=s	22	SBJ	_	t_1|gloss=Simon
-2	ΠΕΤΡΟΣ	πετροσ	n	n-s---mn-	Case=n|Gender=m|Number=s	1	ATR	_	t_2|gloss=Peter
+1	Σίμων	σίμων	n	n-s---mn-	Case=n|Gender=m|Number=s	22	SBJ	_	t_1|gloss=Simon
+2	Πέτρος	πέτρος	n	n-s---mn-	Case=n|Gender=m|Number=s	1	ATR	_	t_2|gloss=Peter
 3	δοῦλος	δοῦλος	n	n-s---mn-	Case=n|Gender=m|Number=s	4	PNOM	_	t_3|gloss=servant
 4	καὶ	καί	c	c--------	_	22	COORD	_	t_4|gloss=and
 5	ἀπόστολος	ἀπόστολος	n	n-s---mn-	Case=n|Gender=m|Number=s	4	PNOM	_	t_5|gloss=apostle
@@ -37,7 +37,7 @@
 4	εἰρήνη	εἰρήνη	n	n-s---fn-	Case=n|Gender=f|Number=s	3	SBJ	_	t_26|gloss=peace
 5	πληθυνθείη	πληθύνω	v	v3saop---	Mood=o|Number=s|Person=3|Tense=a|Voice=p	0	PRED	_	t_27|gloss=may-it-be-multiplied
 6	ἐν	ἐν	r	r--------	_	5	AuxP	_	t_28|gloss=in
-7	ἐπιγνώσει	γιγνώσκω	n	n-s---fd-	Case=d|Gender=f|Number=s	6	ADV	_	t_29|gloss=knowledge
+7	ἐπιγνώσει	ἐπίγνωσις	n	n-s---fd-	Case=d|Gender=f|Number=s	6	ADV	_	t_29|gloss=knowledge
 8	τοῦ	ὁ	l	l-s---mg-	Case=g|Gender=m|Number=s	9	ATR	_	t_30|gloss=the
 9	θεοῦ	θεός	n	n-s---mg-	Case=g|Gender=m|Number=s	10	ATR	_	t_31|gloss=of-God
 10	καὶ	καί	c	c--------	_	7	COORD	_	t_32|gloss=and
@@ -128,7 +128,7 @@
 23	ἐν	ἐν	r	r--------	_	57	AuxP	_	t_111|gloss=in
 24	δὲ	δέ	d	d--------	_	52	AuxY	_	t_112|gloss=and
 25	τῇ	ὁ	l	l-s---fd-	Case=d|Gender=f|Number=s	26	ATR	_	t_113|gloss=the
-26	γνώσει	γιγνώσκω	n	n-s---fd-	Case=d|Gender=f|Number=s	23	ADV	_	t_114|gloss=knowledge
+26	γνώσει	γνῶσις	n	n-s---fd-	Case=d|Gender=f|Number=s	23	ADV	_	t_114|gloss=knowledge
 27	τὴν	ὁ	l	l-s---fa-	Case=a|Gender=f|Number=s	28	ATR	_	t_115|gloss=the
 28	ἐγκράτειαν	ἐγκράτεια	n	n-s---fa-	Case=a|Gender=f|Number=s	57	OBJ	_	t_116|gloss=self-control
 29	,	,	u	u--------	_	8	AuxX	_	t_117|gloss=,
@@ -735,7 +735,7 @@
 2	,	,	u	u--------	_	7	AuxX	_	t_607|gloss=,
 3	αὐθάδεις	αὐθάδης	n	n-p---mn-	Case=n|Gender=m|Number=p	7	ExD	_	t_608|gloss=self-willed-[ones]
 4	,	,	u	u--------	_	7	AuxX	_	t_609|gloss=,
-5	δόξας	δοκέω	n	n-p---fa-	Case=a|Gender=f|Number=p	7	OBJ	_	t_610|gloss=glorious-ones
+5	δόξας	δόξα	n	n-p---fa-	Case=a|Gender=f|Number=p	7	OBJ	_	t_610|gloss=glorious-ones
 6	οὐ	οὐ	d	d--------	_	7	AuxZ	_	t_611|gloss=not
 7	τρέμουσιν	τρέμω	v	v3ppia---	Mood=i|Number=p|Person=3|Tense=p|Voice=a	0	PRED	_	t_612|gloss=they-tremble
 8	,	,	u	u--------	_	7	AuxX	_	t_613|gloss=,
@@ -963,7 +963,7 @@
 6	τοῦ	ὁ	l	l-s---mg-	Case=g|Gender=m|Number=s	7	ATR	_	t_792|gloss=the
 7	κόσμου	κόσμος	n	n-s---mg-	Case=g|Gender=m|Number=s	5	ATR	_	t_793|gloss=world's
 8	ἐν	ἐν	r	r--------	_	3	AuxP	_	t_794|gloss=in
-9	ἐπιγνώσει	γιγνώσκω	n	n-s---fd-	Case=d|Gender=f|Number=s	8	ADV	_	t_795|gloss=knowledge
+9	ἐπιγνώσει	ἐπίγνωσις	n	n-s---fd-	Case=d|Gender=f|Number=s	8	ADV	_	t_795|gloss=knowledge
 10	τοῦ	ὁ	l	l-s---mg-	Case=g|Gender=m|Number=s	11	ATR	_	t_796|gloss=the
 11	κυρίου	κύριος	n	n-s---mg-	Case=g|Gender=m|Number=s	12	ATR	_	t_797|gloss=Lord's
 12	καὶ	καί	c	c--------	_	9	COORD	_	t_798|gloss=and
@@ -1469,7 +1469,7 @@
 22	ἐν	ἐν	r	r--------	_	20	AuxP	_	t_1216|gloss=in
 23	χάριτι	χάρις	n	n-s---fd-	Case=d|Gender=f|Number=s	24	ADV	_	t_1217|gloss=grace
 24	καὶ	καί	c	c--------	_	22	COORD	_	t_1218|gloss=and
-25	γνώσει	γιγνώσκω	n	n-s---fd-	Case=d|Gender=f|Number=s	24	ADV	_	t_1219|gloss=knowledge
+25	γνώσει	γνῶσις	n	n-s---fd-	Case=d|Gender=f|Number=s	24	ADV	_	t_1219|gloss=knowledge
 26	τοῦ	ὁ	l	l-s---mg-	Case=g|Gender=m|Number=s	27	ATR	_	t_1220|gloss=the
 27	κυρίου	κύριος	n	n-s---mg-	Case=g|Gender=m|Number=s	29	ATR	_	t_1221|gloss=Lord
 28	ἡμῶν	ἐγώ	p	p1p---cg-	Case=g|Gender=c|Number=p|Person=1	27	ATR	_	t_1222|gloss=our

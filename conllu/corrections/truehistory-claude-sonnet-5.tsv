@@ -1,0 +1,8 @@
+# Corrections for conllu/generated/truehistory-claude-sonnet-5 (kai run fix-tokens); see scripts/generate/fix-tokens.roc.
+token	form	lemma	upos	xpos	feats	head	deprel	gloss	note
+t_1	DELETE	=	=	=	=	=	=	=	the work's title (Ἀληθῶν διηγημάτων), not text
+t_2	DELETE	=	=	=	=	=	=	=	the work's title, not text
+t_998	=	=	n	n-p---md-	Case=d|Gender=m|Number=p	=	ADV	=	noun βότρυς
+t_2497	=	σκοπός	=	=	=	=	=	=	the noun σκοπός, scouts
+t_4178	=	ἔπειμι	=	=	Case=d|Gender=f|Mood=p|Number=s|Tense=p|Voice=a	=	=	=	τῇ ἐπιούσῃ, participle of ἔπειμι
+t_5870	=	ἄνοιξις	n	n-p---fa-	=	=	=	=	the noun ἄνοιξις

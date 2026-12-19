@@ -1,0 +1,115 @@
+# Acts: Westcott-Hort's capitals (section openings and the inscription at 17:23), words split by the source, crases, and OGA's tagging slips that check-tokens finds.
+token	form	lemma	upos	xpos	feats	head	deprel	gloss	note
+t_318	Καὶ	καί	=	=	=	=	=	=	capitals: WH opens the section in capitals
+t_319	ἐν	ἐν	=	=	=	t_329	=	=	capitals; ἐν ταῖς ἡμέραις ταύταις goes with εἶπεν
+t_320	ταῖς	ὁ	l	l-p---fd-	Case=d|Gender=f|Number=p	t_321	ATR	=	capitals; dative article
+t_321	ἡμέραις	ἡμέρα	n	n-p---fd-	Case=d|Gender=f|Number=p	t_319	ADV	=	capitals; dative after ἐν
+t_322	=	=	a	a-p---fd-	=	t_321	ATR	=	ταύταις describes ἡμέραις
+t_433	=	=	v	v3samp---	Mood=m|Number=s|Person=3|Tense=a|Voice=p	=	=	=	aorist imperative of γίγνομαι (was an adjective)
+t_435	=	=	=	=	=	t_433	SBJ	=	subject of γενηθήτω
+t_849	=	=	a	=	=	=	=	=	adjective (part of speech was m)
+t_1363	=	=	v	v2pamp---	Mood=m|Number=p|Person=2|Tense=a|Voice=p	t_1362	OBJ	=	aorist passive imperative of σῴζω, what λέγων says (was a noun)
+t_1364	=	=	=	=	=	t_1363	=	=	ἀπὸ τῆς γενεᾶς goes with σώθητε
+t_1441	=	ὕπαρξις	=	=	=	=	=	=	noun ὕπαρξις (goods), not ὑπάρχω
+t_1571	=	=	v	v2sama---	Mood=m|Number=s|Person=2|Tense=a|Voice=a	=	=	=	aorist imperative of βλέπω (was a noun)
+t_1572	=	=	=	=	=	t_1571	=	=	εἰς ἡμᾶς goes with βλέψον
+t_1868	=	=	n	n-p---mg-	Case=g|Gender=m|Number=p	=	=	=	noun προφήτης (was a participle)
+t_1924	=	=	n	n-p---mg-	Case=g|Gender=m|Number=p	=	=	=	noun προφήτης (was a participle)
+t_3158	=	τήρησις	=	=	=	=	=	=	noun τήρησις (custody), not τηρέω
+t_3175	=	=	=	v2ppme---	Mood=m|Number=p|Person=2|Tense=p|Voice=e	=	=	=	present imperative (feats had a case)
+t_3387	=	=	v	=	=	=	=	=	infinitive (part of speech was a noun)
+t_3668	Ἐν	ἐν	r	r--------	_	t_3676	AuxP	=	capitals: WH opens the section in capitals
+t_3669	δὲ	δέ	d	d--------	_	t_3676	AuxY	=	capitals; the particle (was an imperative)
+t_3670	ταῖς	ὁ	l	l-p---fd-	Case=d|Gender=f|Number=p	t_3671	ATR	=	capitals; dative article
+t_3671	ἡμέραις	ἡμέρα	n	n-p---fd-	Case=d|Gender=f|Number=p	t_3668	ADV	=	capitals; dative after ἐν
+t_3672	=	=	a	a-p---fd-	=	t_3671	ATR	=	ταύταις describes ἡμέραις
+t_3879	=	=	v	v1pria---	Mood=i|Number=p|Person=1|Tense=r|Voice=a	t_3878	ADV	=	perfect of ἀκούω, the ὅτι clause (was a noun)
+t_3880	=	=	=	=	=	t_3879	OBJ	=	genitive object of ἀκηκόαμεν
+t_3881	=	=	=	=	=	t_3880	ATR	=	αὐτοῦ λαλοῦντος, him speaking
+t_4625	=	=	v	v2sama---	Mood=m|Number=s|Person=2|Tense=a|Voice=a	t_4620	OBJ	=	aorist imperative of λύω, what the Lord says (was a noun)
+t_4627	=	=	=	=	=	t_4625	OBJ	=	object of λῦσον
+t_4800	=	=	v	v2sama---	Mood=m|Number=s|Person=2|Tense=a|Voice=a	=	=	=	aorist imperative of ποιέω (was a noun)
+t_4801	=	=	=	=	=	t_4800	=	=	ἡμῖν goes with ποίησον
+t_4802	=	=	=	=	=	t_4800	=	=	object of ποίησον
+t_5534	=	=	v	v2pama---	Mood=m|Number=p|Person=2|Tense=a|Voice=a	t_5533	OBJ	=	aorist imperative of δίδωμι, what λέγων says (was a noun)
+t_5535	κἀμοὶ	κἀγώ	p	p1s---cd-	Case=d|Gender=c|Number=s|Person=1	t_5534	OBJ	to-me-also	crasis κἀμοί (καὶ ἐμοί), split by the source into κ + ἀμοὶ
+t_5536	DELETE	=	=	=	=	=	=	=	second half of κἀμοί
+t_5545	χεῖρας	χείρ	n	n-p---fa-	Case=a|Gender=f|Number=p	t_5543	OBJ	hands	one word, split by the source into χεῖ + ρας
+t_5546	DELETE	=	=	=	=	=	=	=	second half of χεῖρας
+t_5702	=	=	=	=	=	t_5727	=	=	ἰδού goes with ἦν (was on a comma)
+t_5729	=	=	v	v-sppamn-	=	=	=	=	participle (part of speech was an adjective)
+t_5747	=	=	=	=	=	t_5742	OBJ	=	dative with εἶπεν
+t_5748	=	=	v	v2sama---	Mood=m|Number=s|Person=2|Tense=a|Voice=a	t_5749	PRED	=	aorist imperative of προσέρχομαι, coordinated with κολλήθητι (was a noun)
+t_5749	=	=	=	=	=	t_5742	OBJ	=	the two imperatives are what the Spirit says
+t_5750	=	=	v	v2samp---	Mood=m|Number=s|Person=2|Tense=a|Voice=p	t_5749	PRED	=	aorist passive imperative of κολλάω (was an adjective)
+t_5752	=	=	=	=	=	t_5750	OBJ	=	dative with κολλήθητι
+t_5823	τὸ	ὁ	=	=	=	=	=	=	τὸ unaccented in the source; lemma ὁ
+t_5857	=	δέομαι	v	v1spie---	Mood=i|Number=s|Person=1|Tense=p|Voice=e	=	=	=	δέομαι, present indicative (was a vocative noun)
+t_5858	=	=	=	=	=	t_5857	OBJ	=	genitive with δέομαι
+t_6269	=	=	v	v2spme---	Mood=m|Number=s|Person=2|Tense=p|Voice=e	t_6263	OBJ	=	present imperative of πορεύομαι, what the Lord says (was a noun)
+t_6271	=	=	=	=	=	t_6269	=	=	the ὅτι clause gives the reason for πορεύου
+t_6625	Ἐγένετο	γίγνομαι	v	v3saim---	Mood=i|Number=s|Person=3|Tense=a|Voice=m	t_6641	PRED	=	capitals: WH opens the section in capitals; the verb (was a noun)
+t_6626	δὲ	δέ	d	d--------	_	t_6625	AuxY	=	capitals; the particle (was a noun)
+t_6627	Πέτρον	πέτρος	n	n-s---ma-	Case=a|Gender=m|Number=s	t_6631	SBJ	=	capitals; subject of κατελθεῖν
+t_6628	=	=	=	=	=	t_6627	ATR	=	διερχόμενον describes Πέτρον
+t_6631	=	=	=	=	=	t_6625	SBJ	=	κατελθεῖν is what ἐγένετο
+t_7948	=	κοινόω	v	v2spma---	Mood=m|Number=s|Person=2|Tense=p|Voice=a	=	=	=	present imperative of κοινόω (lemma was κοῖος, feats a case)
+t_8025	=	=	v	v2sama---	Mood=m|Number=s|Person=2|Tense=a|Voice=a	t_8024	OBJ	=	aorist imperative of ἀποστέλλω (was a noun)
+t_8308	Ἐν	ἐν	=	=	=	t_8313	=	=	capitals: WH opens the section in capitals
+t_8309	ταύταις	οὗτος	a	a-p---fd-	Case=d|Gender=f|Number=p	t_8312	ATR	=	capitals; ταύταις describes ἡμέραις
+t_8310	δὲ	δέ	d	d--------	_	t_8313	AuxY	=	capitals; the particle (was a pronoun)
+t_8311	ταῖς	ὁ	l	l-p---fd-	Case=d|Gender=f|Number=p	t_8312	ATR	=	capitals; dative article
+t_8312	ἡμέραις	ἡμέρα	n	n-p---fd-	Case=d|Gender=f|Number=p	t_8308	ADV	=	capitals; dative after ἐν
+t_9358	=	κίς	n	n-s---mg-	Case=g|Gender=m|Number=s	t_9357	ATR	=	Kish, genitive with υἱόν (lemma was κεῖμαι)
+t_9382	=	=	v	v1saia---	Mood=i|Number=s|Person=1|Tense=a|Voice=a	=	=	=	aorist of εὑρίσκω (was a noun)
+t_9864	=	τίθημι	v	v1sria---	Mood=i|Number=s|Person=1|Tense=r|Voice=a	t_9860	OBJ	=	perfect of τίθημι, the commandment's words (was a noun, lemma καθίστημι)
+t_9865	=	=	=	=	=	t_9864	OBJ	=	object of τέθεικα
+t_9866	=	=	=	=	=	t_9864	=	=	εἰς φῶς goes with τέθεικα
+t_10425	Παμφυλίαν	παμφυλία	n	n-s---fa-	Case=a|Gender=f|Number=s	t_10423	OBJ	Pamphylia	one name, split by the source into Παμ + φυλίαν
+t_10426	DELETE	=	=	=	=	=	=	=	second half of Παμφυλίαν
+t_10487	Καί	καί	=	=	=	=	=	=	capitals: WH opens the section in capitals
+t_10488	τινες	τις	p	p-p---mn-	Case=n|Gender=m|Number=p	t_10493	SBJ	=	capitals; enclitic τινες, subject of ἐδίδασκον
+t_10489	κατελθόντες	κατέρχομαι	v	v-papamn-	Case=n|Gender=m|Mood=p|Number=p|Tense=a|Voice=a	t_10488	ATR	=	capitals; aorist participle (was an accusative noun)
+t_10490	=	=	=	=	=	t_10489	=	=	ἀπὸ τῆς Ἰουδαίας goes with κατελθόντες
+t_11871	=	=	v	v2sama---	Mood=m|Number=s|Person=2|Tense=a|Voice=a	=	=	=	aorist imperative of πιστεύω (was a noun)
+t_11964	=	=	v	v3pria---	Mood=i|Number=p|Person=3|Tense=r|Voice=a	t_11963	ADV	=	perfect of ἀποστέλλω, the ὅτι clause (was a noun)
+t_11966	=	=	=	=	=	t_11964	SBJ	=	subject of ἀπέσταλκαν
+t_12572	Ἀγνώστῳ	ἄγνωστος	a	a-s---md-	Case=d|Gender=m|Number=s	t_12573	ATR	=	capitals: WH prints the inscription in capitals; dative singular (was a dual noun)
+t_12573	θεῷ	θεός	n	n-s---md-	Case=d|Gender=m|Number=s	t_12571	SBJ	=	capitals; the inscription is ἐπεγέγραπτο's subject
+t_12772	=	=	v	v1pfim---	Mood=i|Number=p|Person=1|Tense=f|Voice=m	=	=	=	future of ἀκούω (was a noun)
+t_12773	=	=	=	=	=	t_12772	OBJ	=	genitive object of ἀκουσόμεθα
+t_13640	=	=	=	v1spia---	Mood=i|Number=s|Person=1|Tense=p|Voice=a	=	=	=	present indicative (feats had a case)
+t_13641	=	=	=	=	=	t_13640	OBJ	=	object of ὁρκίζω
+t_13788	Ὡς	ὡς	c	c--------	_	t_13793	AuxC	=	capitals: WH opens the section in capitals; the temporal clause
+t_13789	δὲ	δέ	d	d--------	_	t_13793	AuxY	=	capitals; the particle (was a verb)
+t_13790	ἐπληρώθη	πληρόω	v	v3saip---	Mood=i|Number=s|Person=3|Tense=a|Voice=p	t_13788	ADV	=	capitals; aorist passive (was a noun)
+t_13791	=	=	=	=	=	t_13790	SBJ	=	subject of ἐπληρώθη
+t_13792	=	=	=	=	=	t_13793	=	=	comma after the ὡς clause
+lemma:δημ́ητριος	=	δημήτριος	=	=	=	=	=	=	stray combining accent on μ
+t_15005	=	=	=	v-sppana-	Case=a|Gender=n|Mood=p|Number=s|Tense=p|Voice=a	=	=	=	participle agreeing with πλοῖον
+t_15365	=	=	v	v2spia---	Mood=i|Number=s|Person=2|Tense=p|Voice=a	t_15362	OBJ	=	present of θεωρέω, what they said (was a noun)
+t_15367	=	=	=	=	=	t_15365	ExD	=	vocative, with θεωρεῖς
+t_15757	=	=	v	v-sppamn-	Case=n|Gender=m|Mood=p|Number=s|Tense=p|Voice=a	t_15765	ADV	=	participle of μέλλω (was a noun)
+t_16281	=	=	v	v2spme---	Mood=m|Number=s|Person=2|Tense=p|Voice=e	=	=	=	present imperative of πορεύομαι (was a noun)
+t_16538	=	τοῖχος	n	n-s---mv-	Case=v|Gender=m|Number=s	t_16534	ExD	=	vocative of τοῖχος (was a verb, lemma τόδε)
+t_16539	=	κονιάω	v	v-srpemv-	Case=v|Gender=m|Mood=p|Number=s|Tense=r|Voice=e	t_16538	ATR	=	perfect participle, vocative (was a finite verb)
+t_17896	=	=	v	v2spia---	Mood=i|Number=s|Person=2|Tense=p|Voice=a	t_17895	OBJ	=	present of ἐθέλω, Festus's question (was a noun)
+t_17903	=	=	=	=	=	t_17896	OBJ	=	κριθῆναι depends on θέλεις
+t_18098	=	=	a	a-p---ng-	Case=g|Gender=n|Number=p	=	=	=	adjective πονηρός (was a participle)
+t_18168	=	=	v	v1siie---	Mood=i|Number=s|Person=1|Tense=i|Voice=e	0	PRED	=	imperfect of βούλομαι, Agrippa's words (was a noun)
+t_18173	=	=	=	=	=	t_18168	OBJ	=	ἀκοῦσαι depends on ἐβουλόμην
+t_18174	=	=	=	=	=	t_18168	=	=	final punctuation to the root
+t_18163	=	=	=	=	=	t_18168	ExD	=	Ἀγρίππας … πρὸς τὸν Φῆστον: the elided verb of saying
+t_18164	=	=	=	=	=	t_18168	=	=	δέ of the sentence
+t_18165	=	=	=	=	=	t_18168	=	=	πρὸς τὸν Φῆστον: the elided verb of saying
+t_18307	=	=	=	v-sppama-	Case=a|Gender=m|Mood=p|Number=s|Tense=p|Voice=a	=	=	=	participle: Mood, Tense and Voice were missing
+t_18356	=	γνώστης	=	=	=	=	=	=	noun γνώστης (expert), not γιγνώσκω
+t_19072	κἀκεῖ	κἀκεῖ	d	d--------	_	t_19074	ADV	and-there	crasis κἀκεῖ, split by the source into Κ + ἀκεῖ
+t_19073	DELETE	=	=	=	=	=	=	=	second half of κἀκεῖ
+t_19427	=	=	=	=	=	t_19428	=	=	ἰδού goes with κεχάρισται (was on a comma)
+t_19781	=	=	v	v--pna---	Mood=n|Tense=p|Voice=a	t_19780	OBJ	=	present infinitive (was a participle)
+t_20360	=	=	v	v2samp---	Mood=m|Number=s|Person=2|Tense=a|Voice=p	t_20359	OBJ	=	aorist passive imperative of πορεύομαι (was a noun)
+t_20361	=	=	=	=	=	t_20360	=	=	πρὸς τὸν λαόν goes with πορεύθητι
+lemma:μη	=	μή	=	=	=	=	=	=	μή, accented like its other tokens
+t_9604	σήμερον	σήμερον	d	d--------	_	t_9606	ADV	today	σήμ + ν: σήμερον split by the source (Ps 2:7)
+t_9605	DELETE	=	=	=	=	=	=	=	the rest of σήμερον

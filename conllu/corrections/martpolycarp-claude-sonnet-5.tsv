@@ -1,0 +1,24 @@
+# Martyrdom of Polycarp: OGA's tagging slips that check-tokens finds.
+token	form	lemma	upos	xpos	feats	head	deprel	gloss	note
+t_452	=	παραβιάζομαι	=	=	=	=	=	=	lemma accented
+t_1063	=	αἰδέομαι	=	v2samp---	Mood=m|Number=s|Person=2|Tense=a|Voice=p	=	=	=	aorist passive imperative of αἰδέομαι (lemma was the form, feats a case)
+t_1094	=	=	a	a-s---nd-	Case=d|Gender=n|Number=s	=	=	=	adjective ἐμβριθής (was a participle)
+t_1297	=	=	v	v2spma---	Mood=m|Number=s|Person=2|Tense=p|Voice=a	0	PRED	=	imperative of καλέω, a clause of its own (was a vocative noun)
+t_1298	=	=	=	=	=	t_1297	=	=	comma after κάλει
+t_2145	=	νικήτης	=	=	=	=	=	=	the name Nicetes, not νικάω
+t_2221	=	=	a	a-p---mg-	Case=g|Gender=m|Number=p	=	=	=	adjective ἁμαρτωλός (was a participle)
+t_2572	=	καλάνδαι	=	n-p---fg-	Case=g|Gender=f|Number=p	=	=	=	noun καλάνδαι (calends), not καλέω
+t_2602	=	=	p	p-s---md-	Case=d|Gender=m|Number=s	e_28	ADV	=	relative ᾧ, dative (to whom)
+t_2603	=	=	=	l-s---fn-	Case=n|Gender=f|Number=s	=	=	=	article, nominative
+t_2607	=	=	=	=	=	e_28	COORD	=	the comma coordinating the doxology's subjects
+t_2605	=	=	=	=	=	t_2607	AuxX	=	comma inside the coordination
+t_2609	=	=	=	=	=	t_2607	AuxX	=	comma inside the coordination
+t_2604	=	=	=	n-s---fn-	Case=n|Gender=f|Number=s	t_2607	SBJ	=	δόξα, nominative subject of the doxology (was vocative ExD)
+t_2606	=	=	=	n-s---fn-	Case=n|Gender=f|Number=s	t_2607	SBJ	=	τιμή, nominative subject
+t_2608	=	=	=	n-s---fn-	Case=n|Gender=f|Number=s	t_2607	SBJ	=	μεγαλωσύνη, nominative subject
+t_2610	=	=	=	=	=	t_2607	SBJ	=	θρόνος, nominative subject
+lemma:μη	=	μή	=	=	=	=	=	=	μή, accented like its other tokens
+t_2270	=	=	v	v-sapamn-	Case=n|Gender=m|Mood=p|Number=s|Tense=a|Voice=a	=	ADV	=	aorist participle (was a noun)
+t_2273	=	κεντυρίων	=	=	Case=n|Gender=m|Number=s	t_2289	SBJ	=	the centurion, subject of ἔκαυσεν (feats had verb features)
+t_2272	=	=	=	=	=	t_2273	=	=	article of κεντυρίων
+e_10	=	=	=	=	=	t_1297	ADV	=	the γάρ clause hangs on the imperative Κάλει, the root

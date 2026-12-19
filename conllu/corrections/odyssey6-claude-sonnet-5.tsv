@@ -1,0 +1,5 @@
+# Corrections for conllu/generated/odyssey6-claude-sonnet-5 (kai run fix-tokens); see scripts/generate/fix-tokens.roc.
+token	form	lemma	upos	xpos	feats	head	deprel	gloss	note
+t_24349	DELETE	=	=	=	=	=	=	=	first half of προὐχούσας
+t_24350	προὐχούσας	προέχω	v	v-pppafa-	Case=a|Gender=f|Mood=p|Number=p|Tense=p|Voice=a	=	ATR	jutting-out	πρ οὐχούσας is one word
+t_24716	=	σπεῖρον	=	=	=	=	=	=	the noun σπεῖρον, cloth

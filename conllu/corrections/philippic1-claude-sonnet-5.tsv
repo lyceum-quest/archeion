@@ -1,0 +1,9 @@
+# Corrections for conllu/generated/philippic1-claude-sonnet-5 (kai run fix-tokens); see scripts/generate/fix-tokens.roc.
+token	form	lemma	upos	xpos	feats	head	deprel	gloss	note
+lemma:μη	=	μή	=	=	=	=	=	=	unaccented duplicate of the lemma μή
+t_81	=	=	v	v-pppana-	Case=a|Gender=n|Mood=p|Number=p|Tense=p|Voice=a	=	=	=	participle τὰ δέοντα
+t_2156	Πόρου	=	=	=	=	=	=	=	rubric in capitals
+t_2157	ἀπόδειξις	ἀπόδειξις	=	=	=	=	=	=	rubric in capitals; the noun ἀπόδειξις
+t_2812	Ἐπιστολῆς	=	=	n-s---fg-	Case=g|Gender=f|Number=s	t_2813	ATR	of-the-letter	rubric in capitals; genitive
+t_2813	ἀνάγνωσις	ἀνάγνωσις	=	=	=	e_54	SBJ	=	rubric in capitals
+t_509	=	=	=	=	=	t_517	=	=	vocative hung on a comma: to the verb ἐθελήσητε

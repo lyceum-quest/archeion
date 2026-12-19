@@ -1,0 +1,18 @@
+# Corrections for conllu/generated/aesop-claude-sonnet-5 (kai run fix-tokens); see scripts/generate/fix-tokens.roc.
+token	form	lemma	upos	xpos	feats	head	deprel	gloss	note
+t_6723	DELETE	=	=	=	=	=	=	=	first half of ἐγκέ-φαλον, split at a line break; merged into t_6725
+t_6724	DELETE	=	=	=	=	=	=	=	line-break hyphen
+t_6725	ἐγκέφαλον	ἐγκέφαλος	n	n-s---ma-	Case=a|Gender=m|Number=s	t_6727	OBJ	brain	ἐγκέ-φαλον joined
+t_6737	DELETE	=	=	=	=	=	=	=	first half of σώ-ματι; merged into t_6739
+t_6738	DELETE	=	=	=	=	=	=	=	line-break hyphen
+t_6739	σώματι	σῶμα	n	n-s---nd-	Case=d|Gender=n|Number=s	=	ADV	in-body	σώ-ματι joined
+t_25120	=	=	n	=	=	=	=	=	a noun (part of speech v disagreed with its tag)
+t_29087	=	=	v	v-sapamn-	=	=	ADV	=	aorist passive participle of σῴζω, not a noun
+t_32105	107	107	x	x--------	_	=	=	=	apparatus number with an omicron for 0
+t_32136	ᾔδειμεν	οἶδα	v	v1plia---	Mood=i|Number=p|Person=1|Tense=l|Voice=a	=	=	=	stray ι before ᾔδειμεν
+t_32488	371	371	x	x--------	_	=	=	=	apparatus number with an iota for 1
+t_44167	Ἄλλως	ἄλλως	=	=	=	=	=	=	unaccented heading word
+t_48975	DELETE	=	=	=	=	=	=	=	first half of ὀξύ-νας; merged into t_48976
+t_48976	ὀξύνας	ὀξύνω	v	v-sapamn-	Case=n|Gender=m|Mood=p|Number=s|Tense=a|Voice=a	=	ADV	having-sharpened	ὀξυ νας joined
+t_48993	=	=	=	=	Mood=i|Number=s|Person=2|Tense=p|Voice=a	=	=	=	finite verb, not cased
+t_57924	Ὅτι	ὅτι	=	=	=	=	=	=	unaccented moral's opening word

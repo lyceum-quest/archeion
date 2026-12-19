@@ -1,0 +1,13 @@
+# 2 John: Westcott-Hort's capitals at 1:1, and OGA's tagging slips that check-tokens finds.
+token	form	lemma	upos	xpos	feats	head	deprel	gloss	note
+t_1	Ὁ	ὁ	=	=	=	=	=	=	capitals: WH prints the opening in capitals
+t_2	πρεσβύτερος	πρεσβύτερος	=	=	=	t_16	ExD	=	capitals; subject of the elided verb of the salutation
+t_3	=	=	a	a-s---fd-	Case=d|Gender=f|Number=s	t_4	ATR	=	adjective describing κυρίᾳ (was a verb)
+t_4	=	=	=	=	=	t_5	OBJ	=	first of the two addressees joined by καί
+t_5	=	=	=	=	=	t_16	ExD	=	the addressees, of the elided verb
+t_68	=	=	v	v1saip---	Mood=i|Number=s|Person=1|Tense=a|Voice=p	0	PRED	=	aorist passive of χαίρω, the main verb (was a noun)
+t_69	=	=	=	=	=	t_68	=	=	λίαν goes with ἐχάρην
+t_70	=	=	=	=	=	t_68	=	=	ὅτι clause depends on ἐχάρην
+t_71	=	=	=	=	=	t_70	ADV	=	verb of the ὅτι clause
+t_79	=	=	=	=	=	t_68	=	=	punctuation to the root
+t_86	=	=	=	=	=	t_68	=	=	punctuation to the root

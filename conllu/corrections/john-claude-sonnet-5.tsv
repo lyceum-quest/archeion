@@ -1,0 +1,165 @@
+# Corrections to conllu/generated/john-claude-sonnet-5 (OGA v0.2.0 annotation of the Perseus text), applied by
+# kai run fix-tokens. Found by kai run check-tokens; see scripts/generate/fix-tokens.roc for the format.
+token	form	lemma	upos	xpos	feats	head	deprel	gloss	note
+t_1	Ἐν	=	r	r--------	_	t_3	AuxP	=	Westcott-Hort's opening capitals ΕΝ: preposition, governs ἀρχῇ
+t_2	ἀρχῇ	ἀρχή	n	n-s---fd-	Case=d|Gender=f|Number=s	t_1	ADV	=	ΑΡΧΗ: dative after ἐν, lemma ἀρχή (was αρχη, nominative)
+t_113	=	=	=	v3siia---	Mood=i|Number=s|Person=3|Tense=i|Voice=a	=	=	=	ἦν imperfect indicative, not a case form
+t_321	=	τίς	p	p-s---mn-	=	=	=	=	interrogative τίς: pronoun tag, accented lemma
+t_844	=	=	v	v2spme---	Mood=m|Number=s|Person=2|Tense=p|Voice=e	=	OBJ	=	quoted imperative ἔρχου, was a genitive noun
+t_1162	Μετὰ	μετά	=	=	=	=	=	=	ΜΕΤΑ capitals
+t_1163	τοῦτο	οὗτος	=	=	=	=	=	=	ΤΟΥΤΟ capitals, lemma οὗτος
+t_1191	=	=	n	n-s---nn-	=	=	=	=	πάσχα is a noun
+t_1585	=	=	v	v3spia---	Mood=i|Number=s|Person=3|Tense=p|Voice=a	=	OBJ	=	δεῖ impersonal verb
+t_2012	=	=	v	=	=	=	=	=	participle: part of speech v
+t_2287	=	=	v	v2sama---	Mood=m|Number=s|Person=2|Tense=a|Voice=a	=	OBJ	=	quoted aorist imperative δός
+t_2336	=	εἰ	c	c--------	_	=	AuxC	=	εἰ conjunction (was a nominative noun)
+t_2337	=	=	v	v2slia---	Mood=i|Number=s|Person=2|Tense=l|Voice=a	t_2336	ADV	=	ᾔδεις pluperfect of οἶδα
+t_2348	=	=	v	v2sama---	Mood=m|Number=s|Person=2|Tense=a|Voice=a	=	OBJ	=	quoted aorist imperative δός
+t_2488	=	=	v	v2sama---	Mood=m|Number=s|Person=2|Tense=a|Voice=a	=	OBJ	=	aorist imperative φώνησον
+t_2575	=	=	v	v2spma---	Mood=m|Number=s|Person=2|Tense=p|Voice=a	=	OBJ	=	quoted imperative πίστευε
+t_3132	=	=	v	v2spme---	Mood=m|Number=s|Person=2|Tense=p|Voice=e	=	OBJ	=	quoted imperative πορεύου
+t_3237	Μετὰ	μετά	=	=	=	=	=	=	ΜΕΤΑ capitals
+t_3238	ταῦτα	=	=	=	=	=	=	=	ΤΑΥΤΑ capitals
+t_3314	=	=	v	v2spia---	Mood=i|Number=s|Person=2|Tense=p|Voice=a	=	OBJ	=	quoted θέλεις
+t_3352	=	=	v	v2spma---	Mood=m|Number=s|Person=2|Tense=p|Voice=a	=	OBJ	=	quoted imperative ἔγειρε
+t_3411	=	=	=	=	Mood=m|Number=s|Person=2|Tense=a|Voice=a	=	=	=	aorist imperative ἆρον had case features
+t_5514	Καὶ	=	=	=	=	=	=	=	ΚΑΙ capitals
+t_5515	μετὰ	μετά	=	=	=	=	=	=	ΜΕΤΑ capitals
+t_5516	ταῦτα	=	=	=	=	=	=	=	ΤΑΥΤΑ capitals
+t_6489	Καὶ	=	=	=	=	=	AuxY	=	ΚΑΙ capitals (WH opening of the bracketed pericope)
+t_6490	ἐπορεύθησαν	=	=	v3paip---	Mood=i|Number=p|Person=3|Tense=a|Voice=p	t_6479	PRED	=	ΕΠΟΡΕΥΘΗΣΑΝ capitals, aorist passive; a new clause, not the object of ἐγείρεται
+t_6694	=	⟧	u	u--------	_	=	AuxG	=	closing bracket of the pericope, punctuation
+t_9234	=	=	v	v2spia---	Mood=i|Number=s|Person=2|Tense=p|Voice=a	t_9233	ADV	=	quoted βλασφημεῖς under ὅτι
+t_9284	=	=	v	v3piia---	Mood=i|Number=p|Person=3|Tense=i|Voice=a	0	PRED	=	ἐζήτουν main verb, was a noun
+t_9729	=	=	v	=	=	=	=	=	finite verb: part of speech v
+t_10348	=	=	n	n-s---nn-	=	=	=	=	πάσχα is a noun
+t_10684	=	=	v	v2spme---	Mood=m|Number=s|Person=2|Tense=p|Voice=e	t_10682	OBJ	=	μὴ φοβοῦ, quoted prohibition
+t_10683	=	=	d	d--------	_	t_10684	AuxZ	=	μή negates φοβοῦ
+t_10768	=	=	v	v2ppia---	Mood=i|Number=p|Person=2|Tense=p|Voice=a	=	OBJ	=	quoted θεωρεῖτε
+t_10838	=	=	v	v3sria---	Mood=i|Number=s|Person=3|Tense=r|Voice=a	=	OBJ	=	quoted ἐλήλυθεν perfect
+t_11416	Πρὸ	=	r	r--------	_	=	AuxP	=	ΠΡΟ capitals: preposition
+t_11417	δὲ	=	d	d--------	_	=	AuxY	=	ΔΕ capitals: particle
+t_11418	τῆς	ὁ	l	l-s---fg-	=	t_11419	ATR	=	ΤΗΣ capitals: article
+t_11419	ἑορτῆς	ἑορτή	n	n-s---fg-	Case=g|Gender=f|Number=s	t_11416	ADV	=	ΕΟΡΤΗΣ capitals: genitive after πρό
+t_11670	=	=	v	v2ppia---	Mood=i|Number=p|Person=2|Tense=p|Voice=a	=	OBJ	=	quoted γινώσκετε
+t_11880	=	=	v	v2sama---	Mood=m|Number=s|Person=2|Tense=a|Voice=a	=	OBJ	=	quoted imperative εἰπέ
+t_12341	=	=	v	v2sama---	Mood=m|Number=s|Person=2|Tense=a|Voice=a	=	OBJ	=	quoted imperative δεῖξον
+t_13366	=	=	v	v3paia---	Mood=i|Number=p|Person=3|Tense=a|Voice=a	t_13365	ADV	=	ἐμίσησαν under ὅτι
+t_13367	=	=	=	=	=	t_13366	OBJ	=	με object of ἐμίσησαν
+t_13368	=	δωρεάν	d	d--------	_	t_13366	ADV	=	adverb δωρεάν (was a verb of δωρεά)
+t_14863	=	=	v	v2sama---	Mood=m|Number=s|Person=2|Tense=a|Voice=a	=	OBJ	=	quoted imperative βάλε
+t_15287	=	=	v	v2pama---	Mood=m|Number=p|Person=2|Tense=a|Voice=a	=	OBJ	=	quoted imperative λάβετε
+t_15288	=	=	=	=	=	t_15287	OBJ	=	αὐτόν object of λάβετε
+t_15289	=	=	=	=	=	t_15287	SBJ	=	ὑμεῖς subject of λάβετε
+t_15576	=	=	v	v2spma---	Mood=m|Number=s|Person=2|Tense=p|Voice=a	=	OBJ	=	χαῖρε imperative
+t_15653	=	=	=	=	Mood=m|Number=p|Person=2|Tense=a|Voice=a	=	=	=	aorist imperative had case features
+t_15938	Ἰησοῦς	ἰησοῦς	=	=	=	=	=	=	inscription in WH capitals
+t_15939	ὁ	ὁ	=	=	=	=	=	=	inscription in WH capitals
+t_15940	Ναζωραῖος	ναζωραῖος	=	=	=	=	=	=	inscription in WH capitals
+t_15941	ὁ	ὁ	=	=	=	t_15942	=	=	inscription in WH capitals: article of βασιλεύς
+t_15942	βασιλεὺς	βασιλεύς	=	=	=	t_15938	APOS	=	inscription in WH capitals: lemma βασιλεύς (was βασιλεύω)
+t_15943	τῶν	ὁ	l	l-p---mg-	Case=g|Gender=m|Number=p	t_15944	ATR	=	inscription: genitive plural article
+t_15944	Ἰουδαίων	ἰουδαῖος	n	n-p---mg-	Case=g|Gender=m|Number=p	t_15942	ATR	=	inscription: ΙΟΥΔΛΙΩΝ is a misprint of ΙΟΥΔΑΙΩΝ in the Perseus text
+t_16195	=	=	v	v3srie---	Mood=i|Number=s|Person=3|Tense=r|Voice=e	t_16194	OBJ	=	quoted τετέλεσται, object of εἶπεν
+t_16807	=	=	v	v2spme---	Mood=m|Number=s|Person=2|Tense=p|Voice=e	t_16802	OBJ	=	μή μου ἅπτου prohibition
+t_16805	=	=	d	d--------	_	t_16807	AuxZ	=	μή negates ἅπτου
+t_16806	=	=	=	=	=	t_16807	OBJ	=	μου object of ἅπτου
+t_16825	=	=	=	=	Mood=i|Number=s|Person=1|Tense=p|Voice=a	=	=	=	ἀναβαίνω had case features
+t_16848	=	=	v	v1sria---	Mood=i|Number=s|Person=1|Tense=r|Voice=a	=	OBJ	=	quoted ἑώρακα
+t_16944	=	=	v	v2pama---	Mood=m|Number=p|Person=2|Tense=a|Voice=a	=	OBJ	=	quoted imperative λάβετε
+t_16986	=	=	v	v1pria---	Mood=i|Number=p|Person=1|Tense=r|Voice=a	=	OBJ	=	quoted ἑωράκαμεν
+t_17065	=	=	v	v2spma---	Mood=m|Number=s|Person=2|Tense=p|Voice=a	=	OBJ	=	quoted imperative φέρε
+t_17173	Μετὰ	μετά	=	=	=	=	=	=	ΜΕΤΑ capitals
+t_17174	ταῦτα	=	p	p-p---na-	=	=	=	=	ΤΑΥΤΑ capitals, pronoun
+t_17223	=	=	v	v1spia---	Mood=i|Number=s|Person=1|Tense=p|Voice=a	t_17219	OBJ	=	quoted ὑπάγω
+t_17224	=	=	=	=	=	t_17223	OBJ	=	ἁλιεύειν depends on ὑπάγω
+t_17402	=	=	v	v2pama---	Mood=m|Number=p|Person=2|Tense=a|Voice=a	=	OBJ	=	quoted imperative ἐνέγκατε
+t_17570	=	=	v	v2spia---	Mood=i|Number=s|Person=2|Tense=p|Voice=a	=	OBJ	=	quoted φιλεῖς
+lemma:μη	=	μή	=	=	=	=	=	=	μη (before δέ, from μηδέ split) is μή
+t_9290	=	=	v	v--ana---	Mood=n|Tense=a|Voice=a	t_9284	OBJ	=	πιάσαι infinitive (was an imperative and the root)
+t_9286	=	=	=	=	=	t_9284	=	=	οὖν goes with ἐζήτουν
+t_526	κἀγὼ	=	=	=	=	=	=	and-I	crasis split at the lost coronis: κ + ἀγὼ is one word
+t_525	DELETE	=	=	=	=	=	=	=	the κ of the crasis κἀγὼ, merged into t_526
+t_564	κἀγὼ	=	=	=	=	=	=	and-I	crasis split at the lost coronis: κ + ἀγὼ is one word
+t_563	DELETE	=	=	=	=	=	=	=	the κ of the crasis κἀγὼ, merged into t_564
+t_600	κἀγὼ	=	=	=	=	=	=	and-I	crasis split at the lost coronis: κ + ἀγὼ is one word
+t_599	DELETE	=	=	=	=	=	=	=	the κ of the crasis κἀγὼ, merged into t_600
+t_3518	κἀγὼ	=	=	=	=	=	=	and-I	crasis split at the lost coronis: κ + ἀγὼ is one word
+t_3517	DELETE	=	=	=	=	=	=	=	the κ of the crasis κἀγὼ, merged into t_3518
+t_4990	κἀγὼ	=	=	=	=	=	=	and-I	crasis split at the lost coronis: κ + ἀγὼ is one word
+t_4989	DELETE	=	=	=	=	=	=	=	the κ of the crasis κἀγὼ, merged into t_4990
+t_5199	κἀγὼ	=	=	=	=	=	=	and-i	crasis split at the lost coronis: κ + ἀγὼ is one word
+t_5198	DELETE	=	=	=	=	=	=	=	the κ of the crasis κἀγὼ, merged into t_5199
+t_5236	κἀγὼ	=	=	=	=	=	=	and-I	crasis split at the lost coronis: κ + ἀγὼ is one word
+t_5235	DELETE	=	=	=	=	=	=	=	the κ of the crasis κἀγὼ, merged into t_5236
+t_5247	κἀγὼ	=	=	=	=	=	=	and-I	crasis split at the lost coronis: κ + ἀγὼ is one word
+t_5246	DELETE	=	=	=	=	=	=	=	the κ of the crasis κἀγὼ, merged into t_5247
+t_5258	κἀκεῖνος	=	=	=	=	=	=	also-that-one	crasis split at the lost coronis: κ + ἀκεῖνος is one word
+t_5257	DELETE	=	=	=	=	=	=	=	the κ of the crasis κἀκεῖνος, merged into t_5258
+t_6028	Κἀμὲ	=	=	=	=	=	=	and-me	crasis split at the lost coronis: κ + ἀμὲ is one word
+t_6027	DELETE	=	=	=	=	=	=	=	the κ of the crasis Κἀμὲ, merged into t_6028
+t_6062	κἀκεῖνός	=	=	=	=	=	=	and-that-one	crasis split at the lost coronis: κ + ἀκεῖνός is one word
+t_6061	DELETE	=	=	=	=	=	=	=	the κ of the crasis κἀκεῖνός, merged into t_6062
+t_6754	Κἂν	κἄν	=	=	=	=	=	even-if	crasis split at the lost coronis: κ + ἂν is one word
+t_6753	DELETE	=	=	=	=	=	=	=	the κ of the crasis Κἂν, merged into t_6754
+t_7041	κἀγὼ	=	=	=	=	=	=	and-i	crasis split at the lost coronis: κ + ἀγὼ is one word
+t_7040	DELETE	=	=	=	=	=	=	=	the κ of the crasis κἀγὼ, merged into t_7041
+t_7665	κἂν	κἄν	=	=	=	=	=	and-if	crasis split at the lost coronis: κ + ἂν is one word
+t_7664	DELETE	=	=	=	=	=	=	=	the κ of the crasis κἂν, merged into t_7665
+t_8830	κἀγὼ	=	=	=	=	=	=	and-I	crasis split at the lost coronis: κ + ἀγὼ is one word
+t_8829	DELETE	=	=	=	=	=	=	=	the κ of the crasis κἀγὼ, merged into t_8830
+t_8857	κἀκεῖνα	=	=	=	=	=	=	and-those	crasis split at the lost coronis: κ + ἀκεῖνα is one word
+t_8856	DELETE	=	=	=	=	=	=	=	the κ of the crasis κἀκεῖνα, merged into t_8857
+t_9072	κἀγὼ	=	=	=	=	=	=	and-i	crasis split at the lost coronis: κ + ἀγὼ is one word
+t_9071	DELETE	=	=	=	=	=	=	=	the κ of the crasis κἀγὼ, merged into t_9072
+t_9081	κἀγὼ	=	=	=	=	=	=	and-i	crasis split at the lost coronis: κ + ἀγὼ is one word
+t_9080	DELETE	=	=	=	=	=	=	=	the κ of the crasis κἀγὼ, merged into t_9081
+t_9261	κἂν	κἄν	=	=	=	=	=	even-if	crasis split at the lost coronis: κ + ἂν is one word
+t_9260	DELETE	=	=	=	=	=	=	=	the κ of the crasis κἂν, merged into t_9261
+t_9279	κἀγὼ	=	=	=	=	=	=	and-i	crasis split at the lost coronis: κ + ἀγὼ is one word
+t_9278	DELETE	=	=	=	=	=	=	=	the κ of the crasis κἀγὼ, merged into t_9279
+t_9766	κἂν	κἄν	=	=	=	=	=	and-if	crasis split at the lost coronis: κ + ἂν is one word
+t_9765	DELETE	=	=	=	=	=	=	=	the κ of the crasis κἂν, merged into t_9766
+t_10338	κἀκεῖ	=	=	=	=	=	=	and-there	crasis split at the lost coronis: κ + ἀκεῖ is one word
+t_10337	DELETE	=	=	=	=	=	=	=	the κ of the crasis κἀκεῖ, merged into t_10338
+t_11027	κἀγὼ	=	=	=	=	=	=	and-I	crasis split at the lost coronis: κ + ἀγὼ is one word
+t_11026	DELETE	=	=	=	=	=	=	=	the κ of the crasis κἀγὼ, merged into t_11027
+t_12420	κἀκεῖνος	=	=	=	=	=	=	also-he	crasis split at the lost coronis: κ + ἀκεῖνος is one word
+t_12419	DELETE	=	=	=	=	=	=	=	the κ of the crasis κἀκεῖνος, merged into t_12420
+t_12478	κἀγὼ	=	=	=	=	=	=	and-I	crasis split at the lost coronis: κ + ἀγὼ is one word
+t_12477	DELETE	=	=	=	=	=	=	=	the κ of the crasis κἀγὼ, merged into t_12478
+t_12575	κἀγὼ	=	=	=	=	=	=	and-I	crasis split at the lost coronis: κ + ἀγὼ is one word
+t_12574	DELETE	=	=	=	=	=	=	=	the κ of the crasis κἀγὼ, merged into t_12575
+t_12604	κἀγὼ	=	=	=	=	=	=	and-I	crasis split at the lost coronis: κ + ἀγὼ is one word
+t_12603	DELETE	=	=	=	=	=	=	=	the κ of the crasis κἀγὼ, merged into t_12604
+t_12894	κἀγὼ	=	=	=	=	=	=	and-I	crasis split at the lost coronis: κ + ἀγὼ is one word
+t_12893	DELETE	=	=	=	=	=	=	=	the κ of the crasis κἀγὼ, merged into t_12894
+t_12938	κἀγὼ	=	=	=	=	=	=	and-I	crasis split at the lost coronis: κ + ἀγὼ is one word
+t_12937	DELETE	=	=	=	=	=	=	=	the κ of the crasis κἀγὼ, merged into t_12938
+t_13022	κἀγὼ	=	=	=	=	=	=	also-I	crasis split at the lost coronis: κ + ἀγὼ is one word
+t_13021	DELETE	=	=	=	=	=	=	=	the κ of the crasis κἀγὼ, merged into t_13022
+t_14039	κἀμὲ	=	=	=	=	=	=	and-me	crasis split at the lost coronis: κ + ἀμὲ is one word
+t_14038	DELETE	=	=	=	=	=	=	=	the κ of the crasis κἀμὲ, merged into t_14039
+t_14199	κἀμοὶ	=	=	=	=	=	=	and-to-me	crasis split at the lost coronis: κ + ἀμοὶ is one word
+t_14198	DELETE	=	=	=	=	=	=	=	the κ of the crasis κἀμοὶ, merged into t_14199
+t_14298	κἀγὼ	=	=	=	=	=	=	and-i	crasis split at the lost coronis: κ + ἀγὼ is one word
+t_14297	DELETE	=	=	=	=	=	=	=	the κ of the crasis κἀγὼ, merged into t_14298
+t_14456	κἀγὼ	=	=	=	=	=	=	and-I	crasis split at the lost coronis: κ + ἀγὼ is one word
+t_14455	DELETE	=	=	=	=	=	=	=	the κ of the crasis κἀγὼ, merged into t_14456
+t_14512	κἀγὼ	=	=	=	=	=	=	and-i	crasis split at the lost coronis: κ + ἀγὼ is one word
+t_14511	DELETE	=	=	=	=	=	=	=	the κ of the crasis κἀγὼ, merged into t_14512
+t_14533	κἀγὼ	=	=	=	=	=	=	and-I	crasis split at the lost coronis: κ + ἀγὼ is one word
+t_14532	DELETE	=	=	=	=	=	=	=	the κ of the crasis κἀγὼ, merged into t_14533
+t_14590	κἀκεῖνοι	=	=	=	=	=	=	also-those	crasis split at the lost coronis: κ + ἀκεῖνοι is one word
+t_14589	DELETE	=	=	=	=	=	=	=	the κ of the crasis κἀκεῖνοι, merged into t_14590
+t_14654	κἀγὼ	=	=	=	=	=	=	and-i	crasis split at the lost coronis: κ + ἀγὼ is one word
+t_14653	DELETE	=	=	=	=	=	=	=	the κ of the crasis κἀγὼ, merged into t_14654
+t_16781	κἀγὼ	=	=	=	=	=	=	and-i	crasis split at the lost coronis: κ + ἀγὼ is one word
+t_16780	DELETE	=	=	=	=	=	=	=	the κ of the crasis κἀγὼ, merged into t_16781
+t_16933	κἀγὼ	=	=	=	=	=	=	also-i	crasis split at the lost coronis: κ + ἀγὼ is one word
+t_16932	DELETE	=	=	=	=	=	=	=	the κ of the crasis κἀγὼ, merged into t_16933
+t_7584	=	=	n	n-p---mn-	Case=n|Gender=m|Number=p	=	=	=	προφῆται is a noun (had verb tags)
+t_7862	=	=	v	=	=	=	=	=	participle: part of speech v
+t_8226	=	=	v	v2sama---	Mood=m|Number=s|Person=2|Tense=a|Voice=a	=	OBJ	=	quoted imperative δός
+t_8470	=	=	v	v1spia---	Mood=i|Number=s|Person=1|Tense=p|Voice=a	=	OBJ	=	quoted πιστεύω
+t_9026	=	=	v	v1saia---	Mood=i|Number=s|Person=1|Tense=a|Voice=a	=	OBJ	=	quoted εἶπον (I told)

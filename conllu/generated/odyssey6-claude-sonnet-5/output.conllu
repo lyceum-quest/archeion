@@ -1617,7 +1617,7 @@
 4	.	.	u	u--------	_	3	AuxK	_	t_24335|gloss=.
 
 
-# text = σμερδαλέος δʼ αὐτῇσι φάνη κεκακωμένος ἅλμῃ , τρέσσαν δʼ ἄλλυδις ἄλλη ἐπʼ ἠιόνας πρ οὐχούσας ·
+# text = σμερδαλέος δʼ αὐτῇσι φάνη κεκακωμένος ἅλμῃ , τρέσσαν δʼ ἄλλυδις ἄλλη ἐπʼ ἠιόνας προὐχούσας ·
 # sentence_id = 77
 # translation_lang = en
 # prose_translation = He appeared terrible to them, befouled with brine, and they fled in fear, one this way, another that, along the jutting shores.
@@ -1634,9 +1634,8 @@
 11	ἄλλη	ἄλλος	a	a-s---fn-	Case=n|Gender=f|Number=s	8	SBJ	_	t_24346|gloss=another
 12	ἐπʼ	ἐπί	r	r--------	_	8	AuxP	_	t_24347|gloss=along
 13	ἠιόνας	ἠιών	n	n-p---fa-	Case=a|Gender=f|Number=p	12	OBJ	_	t_24348|gloss=shores
-14	πρ	πρ	r	r--------	_	15	AuxP	_	t_24349|gloss=jutting
-15	οὐχούσας	οὐσίω	v	v-pppafa-	Case=a|Gender=f|Mood=p|Number=p|Tense=p|Voice=a	13	ATR	_	t_24350|gloss=jutting-out
-16	·	·	u	u--------	_	9	AuxK	_	t_24351|gloss=·
+14	προὐχούσας	προέχω	v	v-pppafa-	Case=a|Gender=f|Mood=p|Number=p|Tense=p|Voice=a	13	ATR	_	t_24350|gloss=jutting-out
+15	·	·	u	u--------	_	9	AuxK	_	t_24351|gloss=·
 
 
 # text = οἴη δʼ Ἀλκινόου θυγάτηρ μένε ·
@@ -2155,7 +2154,7 @@
 12	τί	τίς	p	p-s---na-	Case=a|Gender=n|Number=s	14	ATR	_	t_24713|gloss=any
 13	που	πού	d	d--------	_	16	AuxY	_	t_24714|gloss=perhaps
 14	εἴλυμα	εἴλυμα	n	n-s---na-	Case=a|Gender=n|Number=s	16	OBJ	_	t_24715|gloss=wrapping
-15	σπείρων	σπείρω	n	n-p---ng-	Case=g|Gender=n|Number=p	14	ATR	_	t_24716|gloss=of-clothes
+15	σπείρων	σπεῖρον	n	n-p---ng-	Case=g|Gender=n|Number=p	14	ATR	_	t_24716|gloss=of-clothes
 16	ἔχες	ἔχω	v	v2siia---	Mood=i|Number=s|Person=2|Tense=i|Voice=a	11	ADV	_	t_24717|gloss=you-had
 17	ἐνθάδʼ	ἐνθάδε	d	d--------	_	18	OBJ	_	t_24718|gloss=here
 18	ἰοῦσα	εἶμι	v	v-sppafn-	Case=n|Gender=f|Mood=p|Number=s|Tense=p|Voice=a	16	ADV	_	t_24719|gloss=coming
@@ -3441,22 +3440,21 @@
 16	.	.	u	u--------	_	12	AuxK	_	t_25618|gloss=.
 
 
-# text = βέλτερον , εἰ κ αὐτή περ ἐποιχομένη πόσιν εὗρεν ἄλλοθεν [0] ·
+# text = βέλτερον , εἰ καὐτή περ ἐποιχομένη πόσιν εὗρεν ἄλλοθεν [0] ·
 # sentence_id = 165
 # translation_lang = en
 # prose_translation = [it would be] better, if she herself, going to seek a husband, should find [one] from elsewhere
-1	βέλτερον	βέλτερος	a	a-s---nnc	Case=n|Degree=c|Gender=n|Number=s	11	PNOM	_	t_25619|gloss=better
+1	βέλτερον	βέλτερος	a	a-s---nnc	Case=n|Degree=c|Gender=n|Number=s	10	PNOM	_	t_25619|gloss=better
 2	,	,	u	u--------	_	3	AuxX	_	t_25620|gloss=,
-3	εἰ	εἰ	c	c--------	_	11	AuxC	_	t_25621|gloss=if
-4	κ	καί	d	d--------	_	5	AuxZ	_	t_25622|gloss=indeed
-5	αὐτή	αὐτός	a	a-s---fn-	Case=n|Gender=f|Number=s	9	AtvV	_	t_25623|gloss=she-herself
-6	περ	πέρ	g	g--------	_	5	AuxZ	_	t_25624|gloss=indeed
-7	ἐποιχομένη	ἐποίχομαι	v	v-sppefn-	Case=n|Gender=f|Mood=p|Number=s|Tense=p|Voice=e	9	ADV	_	t_25625|gloss=going-to-seek
-8	πόσιν	πόσις	n	n-s---ma-	Case=a|Gender=m|Number=s	9	OBJ	_	t_25626|gloss=husband
-9	εὗρεν	εὑρίσκω	v	v3saia---	Mood=i|Number=s|Person=3|Tense=a|Voice=a	3	ADV	_	t_25627|gloss=should-find
-10	ἄλλοθεν	ἄλλοθεν	d	d--------	_	9	ADV	_	t_25628|gloss=from-elsewhere
-11	[0]	[0]	-	---------	_	0	PRED	_	e_204
-12	·	·	u	u--------	_	11	AuxK	_	t_25629|gloss=·
+3	εἰ	εἰ	c	c--------	_	10	AuxC	_	t_25621|gloss=if
+4	καὐτή	αὐτός	a	a-s---fn-	Case=n|Gender=f|Number=s	8	AtvV	_	t_25623|gloss=she-herself
+5	περ	πέρ	g	g--------	_	4	AuxZ	_	t_25624|gloss=indeed
+6	ἐποιχομένη	ἐποίχομαι	v	v-sppefn-	Case=n|Gender=f|Mood=p|Number=s|Tense=p|Voice=e	8	ADV	_	t_25625|gloss=going-to-seek
+7	πόσιν	πόσις	n	n-s---ma-	Case=a|Gender=m|Number=s	8	OBJ	_	t_25626|gloss=husband
+8	εὗρεν	εὑρίσκω	v	v3saia---	Mood=i|Number=s|Person=3|Tense=a|Voice=a	3	ADV	_	t_25627|gloss=should-find
+9	ἄλλοθεν	ἄλλοθεν	d	d--------	_	8	ADV	_	t_25628|gloss=from-elsewhere
+10	[0]	[0]	-	---------	_	0	PRED	_	e_204
+11	·	·	u	u--------	_	10	AuxK	_	t_25629|gloss=·
 
 
 # text = ἦ γὰρ τούσδε γʼ ἀτιμάζει κατὰ δῆμον Φαίηκας , τοί μιν μνῶνται πολέες τε καὶ ἐσθλοί .

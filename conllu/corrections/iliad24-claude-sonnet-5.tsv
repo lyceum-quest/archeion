@@ -1,0 +1,7 @@
+# Corrections for conllu/generated/iliad24-claude-sonnet-5 (kai run fix-tokens); see scripts/generate/fix-tokens.roc.
+token	form	lemma	upos	xpos	feats	head	deprel	gloss	note
+t_123878	=	ζεύς	=	=	=	=	=	=	Ζῆν is Zeus, not ζάω
+t_124659	=	τύπτω	=	v3saip---	Mood=i|Number=s|Person=3|Tense=a|Voice=p	=	=	=	aorist passive of τύπτω
+t_126090	=	ἄχνυμαι	=	v-sppefd-	Case=d|Gender=f|Mood=p|Number=s|Tense=p|Voice=e	=	=	=	participle of ἄχνυμαι
+t_126635	=	=	v	=	=	=	=	=	participle
+t_126717	=	=	=	v1spsa---	Mood=s|Number=s|Person=1|Tense=p|Voice=a	=	=	=	present subjunctive

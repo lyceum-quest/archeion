@@ -1,0 +1,30 @@
+# Corrections to conllu/generated/mark-claude-sonnet-5 (OGA v0.2.0 annotation of the Perseus text), applied by
+# kai run fix-tokens. Found by kai run check-tokens; see scripts/generate/fix-tokens.roc for the format.
+token	form	lemma	upos	xpos	feats	head	deprel	gloss	note
+t_1	Ἀρχὴ	=	=	=	=	=	=	=	WH opening capitals ΑΡΧΗ
+t_143	Καὶ	=	=	=	=	=	=	=	WH capitals ΚΑΙ
+t_144	ἐγένετο	=	=	=	=	=	=	=	WH capitals ΕΓΕΝΕΤΟ
+t_10268	Ἦν	=	=	=	=	=	=	=	WH capitals ΗΝ
+t_10269	δὲ	=	=	=	=	=	=	=	WH capitals ΔΕ
+t_10270	τὸ	=	=	=	=	=	=	=	WH capitals ΤΟ
+t_10271	πάσχα	=	=	=	=	=	=	=	WH capitals ΠΑΣΧΑ
+t_11996	Ὁ	=	=	=	=	=	=	=	inscription in WH capitals
+t_11997	βασιλεὺς	=	=	=	=	=	=	=	inscription in WH capitals
+t_11998	τῶν	=	=	=	=	=	=	=	inscription in WH capitals
+t_11999	Ἰουδαίων	=	=	=	=	=	=	=	inscription in WH capitals
+t_631	κἀκεῖ	=	=	=	=	=	=	and-there	crasis split at the lost coronis: κ + ἀκεῖ is one word
+t_630	DELETE	=	=	=	=	=	=	=	the κ of the crasis κἀκεῖ, merged into t_631
+t_3312	κἂν	κἄν	=	=	=	=	=	even-ever	crasis split at the lost coronis: κ + ἂν is one word
+t_3311	DELETE	=	=	=	=	=	=	=	the κ of the crasis κἂν, merged into t_3312
+t_4687	κἂν	κἄν	=	=	=	=	=	even-ever	crasis split at the lost coronis: κ + ἂν is one word
+t_4686	DELETE	=	=	=	=	=	=	=	the κ of the crasis κἂν, merged into t_4687
+t_8760	κἀκεῖνον	=	=	=	=	=	=	and-that-one	crasis split at the lost coronis: κ + ἀκεῖνον is one word
+t_8759	DELETE	=	=	=	=	=	=	=	the κ of the crasis κἀκεῖνον, merged into t_8760
+t_8770	κἀκεῖνον	=	=	=	=	=	=	and-that-one	crasis split at the lost coronis: κ + ἀκεῖνον is one word
+t_8769	DELETE	=	=	=	=	=	=	=	the κ of the crasis κἀκεῖνον, merged into t_8770
+t_12558	κἀκεῖνοι	=	=	=	=	=	=	and-those-men	crasis split at the lost coronis: κ + ἀκεῖνοι is one word
+t_12557	DELETE	=	=	=	=	=	=	=	the κ of the crasis κἀκεῖνοι, merged into t_12558
+t_12584	κἀκεῖνοι	=	=	=	=	=	=	and-those	crasis split at the lost coronis: κ + ἀκεῖνοι is one word
+t_12583	DELETE	=	=	=	=	=	=	=	the κ of the crasis κἀκεῖνοι, merged into t_12584
+t_12676	κἂν	κἄν	=	=	=	=	=	and-if	crasis split at the lost coronis: κ + ἂν is one word
+t_12675	DELETE	=	=	=	=	=	=	=	the κ of the crasis κἂν, merged into t_12676

@@ -2,11 +2,11 @@
 # translation_lang = en
 # prose_translation = The elder, to the elect lady and her children, whom I love in truth—and not I only, but also all who have come to know the truth—because of the truth that abides in us and will be with us forever:
 # literal_translation = The elder to [the] elect lady and to the children of her, whom I love in truth, and not I alone but also all the [ones] having known the truth, because of the truth [that] abides in us, and [it] will be with us into the age;
-1	Ο	ο	l	l-s---mn-	Case=n|Gender=m|Number=s	2	ATR	_	t_1|gloss=the
-2	ΠΡΕΣΒΥΤΕΡΟΣ	πρεσβυτεροσ	n	n-s---mn-	Case=n|Gender=m|Number=s	3	SBJ	_	t_2|gloss=elder
-3	ἐκλεκτῇ	ἐκλεκτός	v	v3spia---	Mood=i|Number=s|Person=3|Tense=p|Voice=a	16	PRED	_	t_3|gloss=elect
-4	κυρίᾳ	κυρία	n	n-s---fd-	Case=d|Gender=f|Number=s	5	ADV	_	t_4|gloss=lady
-5	καὶ	καί	c	c--------	_	3	COORD	_	t_5|gloss=and
+1	Ὁ	ὁ	l	l-s---mn-	Case=n|Gender=m|Number=s	2	ATR	_	t_1|gloss=the
+2	πρεσβύτερος	πρεσβύτερος	n	n-s---mn-	Case=n|Gender=m|Number=s	16	ExD	_	t_2|gloss=elder
+3	ἐκλεκτῇ	ἐκλεκτός	a	a-s---fd-	Case=d|Gender=f|Number=s	4	ATR	_	t_3|gloss=elect
+4	κυρίᾳ	κυρία	n	n-s---fd-	Case=d|Gender=f|Number=s	5	OBJ	_	t_4|gloss=lady
+5	καὶ	καί	c	c--------	_	16	ExD	_	t_5|gloss=and
 6	τοῖς	ὁ	l	l-p---nd-	Case=d|Gender=m|Number=p	7	ATR	_	t_6|gloss=the
 7	τέκνοις	τέκνον	n	n-p---nd-	Case=d|Gender=n|Number=p	5	OBJ	_	t_7|gloss=children
 8	αὐτῆς	αὐτός	p	p-s---fg-	Case=g|Gender=f|Number=s	4	ATR	_	t_8|gloss=her
@@ -82,10 +82,10 @@
 # translation_lang = en
 # prose_translation = I rejoiced greatly that I have found some of your children walking in truth, just as we received a commandment from the Father.
 # literal_translation = I rejoiced greatly that I have found [some] of your children walking in truth, just as we received a commandment from the Father.
-1	Ἐχάρην	χαίρω	n	n-s---fa-	Case=a|Gender=f|Number=s	9	SBJ	_	t_68|gloss=I-rejoiced
-2	λίαν	λίαν	d	d--------	_	4	ADV	_	t_69|gloss=greatly
-3	ὅτι	ὅτι	c	c--------	_	4	AuxC	_	t_70|gloss=that
-4	εὕρηκα	εὑρίσκω	v	v1sria---	Mood=i|Number=s|Person=1|Tense=r|Voice=a	0	PRED	_	t_71|gloss=I-have-found
+1	Ἐχάρην	χαίρω	v	v1saip---	Mood=i|Number=s|Person=1|Tense=a|Voice=p	0	PRED	_	t_68|gloss=I-rejoiced
+2	λίαν	λίαν	d	d--------	_	1	ADV	_	t_69|gloss=greatly
+3	ὅτι	ὅτι	c	c--------	_	1	AuxC	_	t_70|gloss=that
+4	εὕρηκα	εὑρίσκω	v	v1sria---	Mood=i|Number=s|Person=1|Tense=r|Voice=a	3	ADV	_	t_71|gloss=I-have-found
 5	ἐκ	ἐκ	r	r--------	_	9	AuxP	_	t_72|gloss=from
 6	τῶν	ὁ	l	l-p---ng-	Case=g|Gender=n|Number=p	7	ATR	_	t_73|gloss=the
 7	τέκνων	τέκνον	n	n-p---ng-	Case=g|Gender=n|Number=p	5	ADV	_	t_74|gloss=children
@@ -93,14 +93,14 @@
 9	περιπατοῦντας	περιπατέω	v	v-pppama-	Case=a|Gender=m|Mood=p|Number=p|Tense=p|Voice=a	4	OBJ	_	t_76|gloss=walking
 10	ἐν	ἐν	r	r--------	_	9	AuxP	_	t_77|gloss=in
 11	ἀληθείᾳ	ἀλήθεια	n	n-s---fd-	Case=d|Gender=f|Number=s	10	ADV	_	t_78|gloss=truth
-12	,	,	u	u--------	_	4	AuxX	_	t_79|gloss=,
+12	,	,	u	u--------	_	1	AuxX	_	t_79|gloss=,
 13	καθὼς	καθώς	c	c--------	_	9	AuxC	_	t_80|gloss=just-as
 14	ἐντολὴν	ἐντολή	n	n-s---fa-	Case=a|Gender=f|Number=s	15	OBJ	_	t_81|gloss=commandment
 15	ἐλάβομεν	λαμβάνω	v	v1paia---	Mood=i|Number=p|Person=1|Tense=a|Voice=a	13	ADV	_	t_82|gloss=we-received
 16	παρὰ	παρά	r	r--------	_	15	AuxP	_	t_83|gloss=from
 17	τοῦ	ὁ	l	l-s---mg-	Case=g|Gender=m|Number=s	18	ATR	_	t_84|gloss=the
 18	πατρός	πατήρ	n	n-s---mg-	Case=g|Gender=m|Number=s	16	ADV	_	t_85|gloss=Father
-19	.	.	u	u--------	_	4	AuxK	_	t_86|gloss=.
+19	.	.	u	u--------	_	1	AuxK	_	t_86|gloss=.
 
 
 # sentence_id = 4

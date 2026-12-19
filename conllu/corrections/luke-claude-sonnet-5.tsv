@@ -1,0 +1,117 @@
+# Corrections to conllu/generated/luke-claude-sonnet-5 (OGA v0.2.0 annotation of the Perseus text), applied by
+# kai run fix-tokens. Found by kai run check-tokens; see scripts/generate/fix-tokens.roc for the format.
+token	form	lemma	upos	xpos	feats	head	deprel	gloss	note
+t_1	Ἐπειδήπερ	ἐπειδήπερ	c	c--------	_	t_26	AuxC	=	WH opening capitals ΕΠΕΙΔΗΠΕΡ: the conjunction introducing the preface, under ἔδοξε
+t_2	πολλοὶ	=	a	a-p---mn-	=	t_3	SBJ	=	ΠΟΛΛΟΙ capitals: adjective, subject of ἐπεχείρησαν
+t_3	=	=	=	=	=	t_1	ADV	=	ἐπεχείρησαν is the clause of ἐπειδήπερ (was AuxY)
+t_49	Ἐγένετο	=	v	v3saim---	Mood=i|Number=s|Person=3|Tense=a|Voice=m	0	PRED	=	WH capitals ΕΓΕΝΕΤΟ: aorist indicative, the main verb (was a nominative noun)
+t_50	=	=	=	=	=	t_49	=	=	ἐν ταῖς ἡμέραις goes with ἐγένετο
+t_57	=	=	=	=	=	t_49	SBJ	=	ἱερεύς subject of ἐγένετο
+t_515	=	=	v	v2spma---	Mood=m|Number=s|Person=2|Tense=p|Voice=a	=	OBJ	=	χαῖρε imperative, quoted
+t_654	=	=	=	=	=	t_661	AuxY	=	ἰδού goes with the clause's verb, not a comma
+t_1731	=	=	=	v-sppana-	Case=a|Gender=n|Mood=p|Number=s|Tense=p|Voice=a	=	=	=	participle διανοῖγον: neuter accusative participle features
+t_1994	=	δέησις	=	=	=	=	=	=	δεήσεσιν is the noun δέησις
+t_2195	=	=	=	p2s---ca-	Case=a|Gender=c|Number=s|Person=2	=	=	=	σε pronoun had verb tags
+t_2269	Ἐν	=	=	=	=	=	=	=	WH capitals ΕΝ
+t_2270	ἔτει	ἔτος	n	n-s---nd-	Case=d|Gender=n|Number=s	t_2269	ADV	=	WH capitals ΕΤΕΙ: dative after ἐν, lemma ἔτος
+t_2790	=	ῥησά	=	=	=	=	=	=	the name Rhesa, not ἐρῶ
+t_2814	=	μαθθάτ	=	=	=	=	=	=	the name Matthat, not μανθάνω
+t_2970	=	=	v	v3srie---	Mood=i|Number=s|Person=3|Tense=r|Voice=e	=	OBJ	=	quoted γέγραπται
+t_2989	=	=	n	n-s---fg-	=	=	=	=	οἰκουμένη as a noun
+t_3517	=	ἔα	i	i--------	_	=	=	=	the interjection ἔα, not ἐάω
+t_4043	=	=	v	v1spia---	Mood=i|Number=s|Person=1|Tense=p|Voice=a	t_4042	OBJ	=	quoted θέλω, object of λέγων
+t_4045	=	=	v	=	=	t_4042	OBJ	=	aorist passive imperative καθαρίσθητι, quoted
+t_4273	=	=	v	v2spma---	Mood=m|Number=s|Person=2|Tense=p|Voice=a	=	OBJ	=	quoted imperative ἔγειρε
+t_4773	=	=	v	v2spma---	Mood=m|Number=s|Person=2|Tense=p|Voice=a	=	OBJ	=	quoted imperative ἔγειρε
+t_4792	=	=	v	v1spia---	Mood=i|Number=s|Person=1|Tense=p|Voice=a	=	OBJ	=	quoted ἐπερωτῶ
+t_4814	=	ἐκτείνω	v	v2sama---	Mood=m|Number=s|Person=2|Tense=a|Voice=a	=	OBJ	=	imperative ἔκτεινον of ἐκτείνω
+t_5824	=	=	v	v2samp---	Mood=m|Number=s|Person=2|Tense=a|Voice=p	t_5822	OBJ	=	quoted πορεύθητι
+t_5823	=	=	=	=	=	t_5822	OBJ	=	τούτῳ, to whom λέγω speaks
+t_5831	=	=	v	v2spme---	Mood=m|Number=s|Person=2|Tense=p|Voice=e	=	OBJ	=	quoted imperative ἔρχου
+t_5840	=	=	v	v2sama---	Mood=m|Number=s|Person=2|Tense=a|Voice=a	=	OBJ	=	quoted imperative ποίησον
+t_6317	=	=	v	=	=	=	=	=	finite verb ηὐλήσαμεν: part of speech v
+t_6406	=	=	a	a-s---fn-	Case=n|Gender=f|Number=s	=	=	=	ἁμαρτωλός adjective (of the woman)
+t_8138	=	=	v	v2sama---	Mood=m|Number=s|Person=2|Tense=a|Voice=a	=	OBJ	=	quoted imperative ἀπόλυσον
+t_8339	=	=	v	v3spia---	Mood=i|Number=s|Person=3|Tense=p|Voice=a	=	=	=	δεῖ impersonal verb
+t_8735	=	συντρίβω	=	v-sppana-	Case=a|Gender=n|Mood=p|Number=s|Tense=p|Voice=a	=	=	=	participle συντρῖβον of συντρίβω
+t_9078	=	=	v	=	=	=	=	=	finite verb ἀκολουθήσω: part of speech v
+t_9124	=	=	v	v2sama---	Mood=m|Number=s|Person=2|Tense=a|Voice=a	t_9123	OBJ	=	quoted imperative ἐπίτρεψον, object of εἶπεν
+t_9125	=	=	=	=	=	t_9124	OBJ	=	μοι with ἐπίτρεψον
+t_9128	=	=	=	v--ana---	Mood=n|Tense=a|Voice=a	t_9124	OBJ	=	θάψαι infinitive (was an imperative) under ἐπίτρεψον
+t_9136	=	=	v	v2sama---	Mood=m|Number=s|Person=2|Tense=a|Voice=a	=	OBJ	=	quoted imperative ἄφες
+t_9549	=	=	v	v1siia---	Mood=i|Number=s|Person=1|Tense=i|Voice=a	=	OBJ	=	quoted ἐθεώρουν
+t_9559	=	=	=	=	=	t_9560	AuxY	=	ἰδού goes with δέδωκα, not a comma
+t_9934	=	=	v	v2samp---	Mood=m|Number=s|Person=2|Tense=a|Voice=p	=	OBJ	=	aorist imperative ἐπιμελήθητι
+t_9980	=	=	v	v2spme---	Mood=m|Number=s|Person=2|Tense=p|Voice=e	=	OBJ	=	quoted imperative πορεύου
+t_11119	=	=	v	v1sfia---	Mood=i|Number=s|Person=1|Tense=f|Voice=a	=	OBJ	=	quoted future ἀποστελῶ
+t_11523	=	=	v	v2ppma---	Mood=m|Number=p|Person=2|Tense=p|Voice=a	=	OBJ	=	quoted imperative ὁρᾶτε
+t_11762	=	κρίνον	=	=	=	=	=	=	κρίνα, lilies: the noun κρίνον
+t_12466	=	=	v	v2ppia---	Mood=i|Number=p|Person=2|Tense=p|Voice=a	=	OBJ	=	quoted δοκεῖτε
+t_12645	=	=	=	=	=	t_12655	AuxY	=	ἰδού goes with ἦν, not a comma
+t_12972	=	=	v	v1paia---	Mood=i|Number=p|Person=1|Tense=a|Voice=a	=	OBJ	=	quoted ἐφάγομεν, object of λέγειν
+t_13054	=	=	=	=	=	t_13055	AuxY	=	ἰδού goes with εἰσίν, not a comma
+t_13330	=	=	v	v2sama---	Mood=m|Number=s|Person=2|Tense=a|Voice=a	=	OBJ	=	quoted imperative δός
+t_13940	=	=	v	=	=	=	=	=	participle: part of speech v
+t_14059	=	=	a	a-s---md-	=	=	=	=	ἁμαρτωλός adjective
+t_14567	=	=	v	v1sasa---	Mood=s|Number=s|Person=1|Tense=a|Voice=a	=	OBJ	=	deliberative τί ποιήσω, quoted
+t_14607	=	=	n	n-p---mg-	=	=	=	=	χρεοφειλέτης is a noun
+t_15095	=	=	v	v1spia---	Mood=i|Number=s|Person=1|Tense=p|Voice=a	=	OBJ	=	quoted ἐρωτῶ
+t_15256	=	=	v	v1spia---	Mood=i|Number=s|Person=1|Tense=p|Voice=a	=	OBJ	=	quoted μετανοῶ
+t_15267	=	=	v	v2sama---	Mood=m|Number=s|Person=2|Tense=a|Voice=a	=	OBJ	=	quoted imperative πρόσθες
+t_15412	=	=	=	=	Mood=i|Number=p|Person=3|Tense=a|Voice=a	=	PRED	=	ἦραν indicative had case features
+t_16240	=	=	v	v2spma---	Mood=m|Number=s|Person=2|Tense=p|Voice=a	=	=	=	imperative τίμα
+t_16583	=	=	v	v2sama---	Mood=m|Number=s|Person=2|Tense=a|Voice=a	=	OBJ	=	quoted imperative ἀνάβλεψον
+t_16619	=	=	=	=	=	t_16627	AuxY	=	ἰδού goes with ἦν, not a comma
+t_17195	=	=	v	v2ppia---	Mood=i|Number=p|Person=2|Tense=p|Voice=a	=	OBJ	=	quoted λύετε
+t_17412	=	=	v	v3srie---	Mood=i|Number=s|Person=3|Tense=r|Voice=e	=	OBJ	=	quoted γέγραπται
+t_17421	=	=	=	p2p---cn-	Case=n|Gender=c|Number=p|Person=2	=	=	=	ὑμεῖς pronoun tag
+t_17498	=	=	v	v2sama---	Mood=m|Number=s|Person=2|Tense=a|Voice=a	=	OBJ	=	quoted imperative εἰπόν
+t_18217	=	=	v	v2ppma---	Mood=m|Number=p|Person=2|Tense=p|Voice=a	=	OBJ	=	quoted imperative προσέχετε
+t_18378	=	=	v	v2ppma---	Mood=m|Number=p|Person=2|Tense=p|Voice=a	=	OBJ	=	quoted imperative βλέπετε
+t_18922	Ἤγγιζεν	=	v	v3siia---	Mood=i|Number=s|Person=3|Tense=i|Voice=a	0	PRED	=	WH capitals ΗΓΓΙΖΕΝ: imperfect, the main verb
+t_18925	=	=	=	=	=	t_18922	SBJ	=	ἡ ἑορτή subject of ἤγγιζεν
+t_19158	=	=	=	=	Mood=m|Number=p|Person=2|Tense=a|Voice=a	=	=	=	aorist imperative had case features
+t_19701	=	=	=	=	Mood=i|Number=p|Person=2|Tense=p|Voice=a	=	=	=	καθεύδετε had case features
+t_19788	=	=	v	v2ppma---	Mood=m|Number=p|Person=2|Tense=p|Voice=a	=	OBJ	=	quoted imperative ἐᾶτε
+t_20723	=	=	=	=	Mood=i|Number=p|Person=3|Tense=r|Voice=a	=	=	=	οἴδασιν had case features
+t_20794	Ὁ	ὁ	=	=	=	=	=	=	inscription in WH capitals
+t_20795	βασιλεὺς	βασιλεύς	=	=	=	t_20798	PNOM	=	inscription: lemma βασιλεύς (was βασιλεύω)
+t_20796	τῶν	ὁ	l	l-p---mg-	Case=g|Gender=m|Number=p	t_20797	ATR	=	inscription: genitive plural article
+t_20797	Ἰουδαίων	ἰουδαῖος	n	n-p---mg-	Case=g|Gender=m|Number=p	t_20795	ATR	=	inscription: Ἰουδαίων
+t_20798	οὗτος	οὗτος	p	p-s---mn-	Case=n|Gender=m|Number=s	t_20791	APOS	=	inscription: οὗτος, the words of the inscription
+t_20991	=	=	=	=	=	t_21006	AuxY	=	ἰδού goes with ἦν, not a comma
+t_21213	=	=	a	a-p---mg-	=	=	=	=	ἁμαρτωλός adjective
+t_21750	=	⟧	u	u--------	_	=	AuxG	=	closing bracket, punctuation
+t_21744	=	⟦	u	u--------	_	=	AuxG	=	opening bracket, punctuation
+t_21832	=	=	=	v2pria---	Mood=i|Number=p|Person=2|Tense=p|Voice=a	=	OBJ	=	quoted ἔχετε, indicative question
+lemma:μη	=	μή	=	=	=	=	=	=	μη (before δέ, from μηδέ split) is μή
+t_28	κἀμοὶ	=	=	=	=	=	=	also-to-me	crasis split at the lost coronis: κ + ἀμοὶ is one word
+t_27	DELETE	=	=	=	=	=	=	=	the κ of the crasis κἀμοὶ, merged into t_28
+t_10222	κἀκεῖνος	=	=	=	=	=	=	and-that-one	crasis split at the lost coronis: κ + ἀκεῖνος is one word
+t_10221	DELETE	=	=	=	=	=	=	=	the κ of the crasis κἀκεῖνος, merged into t_10222
+t_10280	Κἀγὼ	=	=	=	=	=	=	and-I	crasis split at the lost coronis: κ + ἀγὼ is one word
+t_10279	DELETE	=	=	=	=	=	=	=	the κ of the crasis Κἀγὼ, merged into t_10280
+t_10990	κἀκεῖνα	=	=	=	=	=	=	and-those-things	crasis split at the lost coronis: κ + ἀκεῖνα is one word
+t_10989	DELETE	=	=	=	=	=	=	=	the κ of the crasis κἀκεῖνα, merged into t_10990
+t_11197	Κἀκεῖθεν	=	=	=	=	=	=	and-from-there	crasis split at the lost coronis: κ + ἀκεῖθεν is one word
+t_11196	DELETE	=	=	=	=	=	=	=	the κ of the crasis Κἀκεῖθεν, merged into t_11197
+t_11974	κἂν	κἄν	=	=	=	=	=	and-if	crasis split at the lost coronis: κ + ἂν is one word
+t_11973	DELETE	=	=	=	=	=	=	=	the κ of the crasis κἂν, merged into t_11974
+t_11979	κἂν	κἄν	=	=	=	=	=	and-if	crasis split at the lost coronis: κ + ἂν is one word
+t_11978	DELETE	=	=	=	=	=	=	=	the κ of the crasis κἂν, merged into t_11979
+t_12618	κἂν	κἄν	=	=	=	=	=	and-if	crasis split at the lost coronis: κ + ἂν is one word
+t_12617	DELETE	=	=	=	=	=	=	=	the κ of the crasis κἂν, merged into t_12618
+t_17029	κἀγὼ	=	=	=	=	=	=	and-I	crasis split at the lost coronis: κ + ἀγὼ is one word
+t_17028	DELETE	=	=	=	=	=	=	=	the κ of the crasis κἀγὼ, merged into t_17029
+t_17524	κἀγὼ	=	=	=	=	=	=	also-i	crasis split at the lost coronis: κ + ἀγὼ is one word
+t_17523	DELETE	=	=	=	=	=	=	=	the κ of the crasis κἀγὼ, merged into t_17524
+t_17656	κἀκεῖνον	=	=	=	=	=	=	and-that-one	crasis split at the lost coronis: κ + ἀκεῖνον is one word
+t_17655	DELETE	=	=	=	=	=	=	=	the κ of the crasis κἀκεῖνον, merged into t_17656
+t_19084	κἀκεῖνος	=	=	=	=	=	=	and-that-man	crasis split at the lost coronis: κ + ἀκεῖνος is one word
+t_19083	DELETE	=	=	=	=	=	=	=	the κ of the crasis κἀκεῖνος, merged into t_19084
+t_19381	κἀγὼ	=	=	=	=	=	=	and-I	crasis split at the lost coronis: κ + ἀγὼ is one word
+t_19380	DELETE	=	=	=	=	=	=	=	the κ of the crasis κἀγὼ, merged into t_19381
+t_6455	=	=	v	v-sapamn-	Case=n|Gender=m|Mood=p|Number=s|Tense=a|Voice=a	t_6462	ADV	=	Ἰδὼν is the aorist participle, not a noun
+t_6458	=	=	=	=	=	t_6462	SBJ	=	its head was Ἰδὼν; subject of εἶπεν
+t_6457	=	=	=	=	=	t_6458	=	=	article of Φαρισαῖος
+t_64	=	=	=	=	=	t_49	=	=	the comma was the root; Ἐγένετο is

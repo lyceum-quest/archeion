@@ -1,0 +1,44 @@
+# Corrections for conllu/generated/oration29-claude-sonnet-5 (kai run fix-tokens); see scripts/generate/fix-tokens.roc.
+token	form	lemma	upos	xpos	feats	head	deprel	gloss	note
+lemma:μη	=	μή	=	=	=	=	=	=	unaccented duplicate of the lemma μή
+t_225	=	=	m	m-p---fn-	Case=n|Gender=f|Number=p	=	=	=	tag to match the numeral
+t_228	=	δόξα	=	=	=	=	=	=	the noun δόξα
+t_745	DELETE	=	=	=	=	=	=	=	first half of μορ-μολύττῃ; merged into t_747
+t_746	DELETE	=	=	=	=	=	=	=	line-break hyphen
+t_747	μορμολύττῃ	μορμολύττομαι	v	v2spse---	Mood=s|Number=s|Person=2|Tense=p|Voice=e	t_743	ADV	you-frighten	μορ-μολύττῃ joined
+t_896	DELETE	=	=	=	=	=	=	=	first half of ἀνεκλά-λητον; merged into t_898
+t_897	DELETE	=	=	=	=	=	=	=	line-break hyphen
+t_898	ἀνεκλάλητον	ἀνεκλάλητος	a	a-s---fa-	Case=a|Gender=f|Number=s	=	=	ineffable	ἀνεκλά-λητον joined
+t_1142	προφέρεται	=	=	=	=	=	=	=	capital Φ inside the word
+t_1267	DELETE	=	=	=	=	=	=	=	stray το (encoding artefact)
+t_1487	=	θέλησις	=	=	=	=	=	=	the noun θέλησις
+t_1504	=	=	v	v-sppamn-	Case=n|Gender=m|Mood=p|Number=s|Tense=p|Voice=a	=	=	=	participle γεννῶν
+t_1577	=	=	=	v--pna---	Mood=n|Tense=p|Voice=a	=	=	=	infinitive γεννᾶν
+t_1937	γέννησις	γέννησις	n	n-s---fn-	Case=n|Gender=f|Number=s	0	ExD	begetting	γέν-νησις joined
+t_1938	DELETE	=	=	=	=	=	=	=	line-break hyphen
+t_1939	DELETE	=	=	=	=	=	=	=	second half of γέν-νησις
+t_2380	=	=	=	=	=	t_2383	OBJ	=	object of δώσομεν
+t_2381	DELETE	=	=	=	=	=	=	=	first half of δώ-σομεν; merged into t_2383
+t_2382	DELETE	=	=	=	=	=	=	=	line-break hyphen
+t_2383	δώσομεν	δίδωμι	v	v1pfia---	Mood=i|Number=p|Person=1|Tense=f|Voice=a	0	PRED	we-shall-grant	δώ-σομεν joined
+t_2590	DELETE	=	=	=	=	=	=	=	stray ΙΟ (encoding artefact): οὐσία θεοῦ
+t_2664	=	=	v	v-srpann-	=	=	=	=	perfect participle
+t_2962	=	=	v	v3spia---	Mood=i|Number=s|Person=3|Tense=p|Voice=a	=	=	=	finite verb
+t_3304	=	ἕξις	=	=	=	=	=	=	the noun ἕξις
+t_4235	Ὁ	ὁ	=	=	=	=	=	=	article without its breathing
+t_4285	DELETE	=	=	=	=	=	=	=	first half of ὁμολογή-σοντας; merged into t_4287
+t_4286	DELETE	=	=	=	=	=	=	=	line-break hyphen
+t_4287	ὁμολογήσοντας	ὁμολογέω	v	v-pfpama-	Case=a|Gender=m|Mood=p|Number=p|Tense=f|Voice=a	=	=	going-to-confess	ὁμολογή-σοντας joined
+t_4526	κηρύσσομεν	κηρύσσω	v	v1ppia---	Mood=i|Number=p|Person=1|Tense=p|Voice=a	=	=	we-proclaim	garbled κηρύσφωνῶν σομεν: κηρύσσομεν
+t_4527	DELETE	=	=	=	=	=	=	=	second half of κηρύσσομεν
+t_4580	Ὁ	ὁ	l	l-s---mn-	Case=n|Gender=m|Number=s	t_4581	ATR	the-one	article without its breathing
+t_4581	=	καλέω	=	=	=	=	=	=	participle of καλέω, not καλός
+t_4592	Ὁ	ὁ	=	=	=	=	=	=	article without its breathing
+t_4750	DELETE	=	=	=	=	=	=	=	first half of προσ-γενόμενον; merged into t_4752
+t_4751	DELETE	=	=	=	=	=	=	=	line-break hyphen
+t_4752	προσγενόμενον	προσγίγνομαι	=	=	=	=	=	added	προσ-γενόμενον joined
+t_5079	=	=	v	v2sasa---	Mood=s|Number=s|Person=2|Tense=a|Voice=a	=	=	=	aorist subjunctive
+t_5604	=	καταγγέλλω	=	=	=	=	=	=	unaccented lemma
+t_5712	DELETE	=	=	=	=	=	=	=	first half of θά-πτεται; merged into t_5714
+t_5713	DELETE	=	=	=	=	=	=	=	line-break hyphen
+t_5714	θάπτεται	θάπτω	=	=	=	=	=	=	θά-πτεται joined

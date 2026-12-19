@@ -1,0 +1,45 @@
+# 1 Clement: OCR slips (μπταξύ, διανοιᾳ, Χριστος) and OGA's tagging slips that check-tokens finds.
+token	form	lemma	upos	xpos	feats	head	deprel	gloss	note
+t_1237	=	=	v	v1spia---	Mood=i|Number=s|Person=1|Tense=p|Voice=a	t_1245	ADV	=	ζῶ ἐγώ, the oath formula (was a vocative noun)
+t_1239	=	=	=	=	=	t_1237	SBJ	=	subject of ζῶ
+t_1445	=	βούλησις	=	=	=	=	=	=	noun βούλησις, not βούλομαι
+t_6171	=	βούλησις	=	=	=	=	=	=	noun βούλησις, not βούλομαι
+t_7172	=	βούλησις	=	=	=	=	=	=	noun βούλησις, not βούλομαι
+t_2322	=	=	a	a-s---ma-	Case=a|Gender=m|Number=s	=	=	=	adjective πραΰς (was a participle)
+t_3285	=	=	v	v1saia---	Mood=i|Number=s|Person=1|Tense=a|Voice=a	t_3300	PRED	=	aorist of εὑρίσκω, the first main verb (was an adjective)
+t_3291	=	=	=	=	=	t_3285	=	=	the apposition ἄνδρα, Δαυείδ is εὗρον's object
+t_3287	=	=	=	=	=	t_3285	=	=	κατὰ τὴν καρδίαν μου goes with εὗρον
+t_3337	=	=	=	v2sama---	Mood=m|Number=s|Person=2|Tense=a|Voice=a	=	=	=	aorist imperative (was indicative with a case)
+t_3394	=	=	=	=	=	t_3398	=	=	ἰδού goes with συνελήμφθην (was on a comma)
+t_3964	=	=	v	v2ppma---	Mood=m|Number=p|Person=2|Tense=p|Voice=a	0	PRED	=	imperative of ὁράω, the main verb (was a noun)
+t_3965	=	=	=	=	=	t_3964	=	=	comma
+t_3966	=	=	=	=	=	t_3964	=	=	vocative, with ὁρᾶτε
+t_3967	=	=	=	=	=	t_3964	=	=	comma
+t_3974	=	=	=	=	=	t_3964	OBJ	=	the μή clause depends on ὁρᾶτε
+t_3993	=	=	=	=	=	t_3964	=	=	final punctuation to the root
+t_8729	=	=	v	v2ppma---	Mood=m|Number=p|Person=2|Tense=p|Voice=a	0	PRED	=	imperative of ὁράω, the main verb (was a noun)
+t_8730	=	=	=	=	=	t_8729	=	=	comma
+t_8731	=	=	=	=	=	t_8729	ExD	=	vocative, with ὁρᾶτε
+t_8741	=	=	=	=	=	t_8729	OBJ	=	the two πῶς clauses depend on ὁρᾶτε
+t_8748	=	=	=	=	=	t_8729	=	=	final punctuation to the root
+t_4260	=	=	n	n-p---na-	Case=a|Gender=n|Number=p	t_4259	OBJ	=	noun χεῖλος, accusative plural (was a verb)
+t_4368	διανοίᾳ	διάνοια	=	=	=	=	=	=	accent restored (OCR); lemma διάνοια
+t_4421	=	=	=	=	=	t_4423	=	=	ἰδού goes with γεγηράκαμεν (was on a comma)
+t_4832	=	=	v	v1saip---	Mood=i|Number=s|Person=1|Tense=a|Voice=p	t_4833	PRED	=	aorist passive of κοιμάω, coordinated with ὕπνωσα (was a noun)
+t_4834	=	=	=	v1saia---	Mood=i|Number=s|Person=1|Tense=a|Voice=a	t_4833	PRED	=	aorist indicative 1st singular (was imperative 2nd)
+t_5987	=	=	n	n-s---mg-	Case=g|Gender=m|Number=s	t_5986	ATR	=	indeclinable σαβαώθ, Lord of hosts (was a verb)
+t_7366	Χριστὸς	χριστός	=	=	=	=	=	=	accent restored (OCR)
+t_7756	μεταξὺ	μεταξύ	=	=	=	=	=	=	OCR slip μπταξὺ for μεταξὺ
+t_9058	=	ἀναβάτης	=	=	=	=	=	=	noun ἀναβάτης (rider), not ἀναβαίνω
+t_9153	=	=	v	v2sama---	Mood=m|Number=s|Person=2|Tense=a|Voice=a	t_9152	PRED	=	aorist imperative of ἀποδίδωμι (was a noun)
+t_9155	=	=	=	=	=	t_9153	OBJ	=	dative with ἀπόδος
+t_10441	=	εὑρετής	=	=	=	=	=	=	noun εὑρετής (finder), not εὑρίσκω
+t_10634	=	=	a	a-s---mn-	Case=n|Gender=m|Number=s	=	=	=	adjective συνετός (was a participle)
+lemma:μη	=	μή	=	=	=	=	=	=	μή, accented like its other tokens
+t_10872	=	=	=	=	=	t_10871	ATR	=	ἐπουράνιε describes δέσποτα
+t_2428	=	=	v	v1saia---	Mood=i|Number=s|Person=1|Tense=a|Voice=a	=	=	=	aorist of ὁράω (εἶδον), 1st singular (was a noun)
+t_656	ἡ	ὁ	l	l-s---fn-	Case=n|Gender=f|Number=s	t_657	ATR	the	ή for ἡ: the article (Gen 4:7, ἡ ἀποστροφὴ αὐτοῦ)
+t_657	=	=	=	=	=	t_660	ExD	=	its head was the stray ή; subject of the elided verb, under καί
+t_654	=	=	=	=	=	t_657	=	=	its head was the stray ή
+t_6300	ἡ	ὁ	=	=	=	=	=	=	ή for ἡ: the article
+t_11223	ὁ	ὁ	l	l-s---mn-	Case=n|Gender=m|Number=s	t_11224	ATR	the-one-who	ό for ὁ: the article of ὁ ἐκλεξάμενος

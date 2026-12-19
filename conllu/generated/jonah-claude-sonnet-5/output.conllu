@@ -1,8 +1,8 @@
-# text = ΚΑΙ ἐγένετο λόγος Κυρίου πρὸς Ἰωνᾶν τὸν τοῦ Ἀμαθεὶ λέγων , ʼἈνάστηθι καὶ πορεύθητι εἰς Νινευὴ τὴν πόλιν τὴν μεγάλην καὶ κήρυξον ἐν αὐτῇ , ὅτι ἀνέβη ἡ κραυγὴ τῆς κακίας αὐτῆς πρὸς μέ .
+# text = Καὶ ἐγένετο λόγος Κυρίου πρὸς Ἰωνᾶν τὸν τοῦ Ἀμαθεὶ λέγων , ʼἈνάστηθι καὶ πορεύθητι εἰς Νινευὴ τὴν πόλιν τὴν μεγάλην καὶ κήρυξον ἐν αὐτῇ , ὅτι ἀνέβη ἡ κραυγὴ τῆς κακίας αὐτῆς πρὸς μέ .
 # sentence_id = 1
 # translation_lang = en
 # prose_translation = And the word of the Lord came to Jonah son of Amittai, saying, "Arise and go to Nineveh, the great city, and preach in it, for the cry of its wickedness has come up to me."
-1	ΚΑΙ	καί	d	d--------	_	2	AuxY	_	t_1|gloss=and
+1	Καὶ	καί	d	d--------	_	2	AuxY	_	t_1|gloss=and
 2	ἐγένετο	γίγνομαι	v	v3saim---	Mood=i|Number=s|Person=3|Tense=a|Voice=m	0	PRED	_	t_2|gloss=came-to-be
 3	λόγος	λόγος	n	n-s---mn-	Case=n|Gender=m|Number=s	2	SBJ	_	t_3|gloss=word
 4	Κυρίου	κύριος	n	n-s---mg-	Case=g|Gender=m|Number=s	3	ATR	_	t_4|gloss=of-the-Lord
@@ -672,11 +672,11 @@
 9	·	·	u	u--------	_	6	AuxK	_	t_505|gloss=.
 
 
-# text = ⁴ἀπέρριψάς με εἰς βάθη καρδίας θαλάσσης , καὶ ποταμοί με ἐκύκλωσαν , πάντες οἱ μετεωρισμοί σου καὶ τὰ κύματά σου ἐπʼ ἐμὲ διῆλθον .
+# text = ἀπέρριψάς με εἰς βάθη καρδίας θαλάσσης , καὶ ποταμοί με ἐκύκλωσαν , πάντες οἱ μετεωρισμοί σου καὶ τὰ κύματά σου ἐπʼ ἐμὲ διῆλθον .
 # sentence_id = 29
 # translation_lang = en
 # prose_translation = You cast me into the depths of the heart of the sea, and rivers encircled me; all your surgings and your waves passed over me.
-1	⁴ἀπέρριψάς	ἀπορρίπτω	v	v2saia---	Mood=i|Number=s|Person=2|Tense=a|Voice=a	12	PRED	_	t_506|gloss=you-cast
+1	ἀπέρριψάς	ἀπορρίπτω	v	v2saia---	Mood=i|Number=s|Person=2|Tense=a|Voice=a	12	PRED	_	t_506|gloss=you-cast
 2	με	ἐγώ	p	p1s---ca-	Case=a|Gender=c|Number=s|Person=1	1	OBJ	_	t_507|gloss=me
 3	εἰς	εἰς	r	r--------	_	1	AuxP	_	t_508|gloss=into
 4	βάθη	βάθος	n	n-p---na-	Case=a|Gender=n|Number=p	3	OBJ	_	t_509|gloss=depths
@@ -702,11 +702,11 @@
 24	.	.	u	u--------	_	7	AuxK	_	t_529|gloss=.
 
 
-# text = ⁵καὶ ἐγώ εἶπα Ἀπῶσμαι ἐξ ὀφθαλμῶν σου ·
+# text = καὶ ἐγώ εἶπα Ἀπῶσμαι ἐξ ὀφθαλμῶν σου ·
 # sentence_id = 30
 # translation_lang = en
 # prose_translation = And I said, 'I have been cast out from before your eyes;'
-1	⁵καὶ	5	d	d--------	_	0	COORD	_	t_530|gloss=and
+1	καὶ	καί	c	c--------	_	0	COORD	_	t_530|gloss=and
 2	ἐγώ	ἐγώ	p	p1s---cn-	Case=n|Gender=c|Number=s|Person=1	3	SBJ	_	t_531|gloss=i
 3	εἶπα	λέγω	v	v1saia---	Mood=i|Number=s|Person=1|Tense=a|Voice=a	1	PRED	_	t_532|gloss=said
 4	Ἀπῶσμαι	ἀπωθέω	n	n-s---md-	Case=d|Gender=m|Number=s	3	OBJ	_	t_533|gloss=i-have-been-cast-out
@@ -733,20 +733,19 @@
 11	;	;	u	u--------	_	2	AuxK	_	t_548|gloss=;
 
 
-# text = ⁶περιεχύθη ὕδωρ μοι ἕως ψυχῆς [0] .
+# text = περιεχύθη ὕδωρ μοι ἕως ψυχῆς .
 # sentence_id = 32
 # translation_lang = en
 # prose_translation = Water was poured around me, even to my soul.
-1	⁶περιεχύθη	περιχέω	n	n-s---fn-	Mood=i|Number=s|Person=3|Tense=a|Voice=p	6	PNOM	_	t_549|gloss=was-poured-around
-2	ὕδωρ	ὕδωρ	n	n-s---nn-	Case=n|Gender=n|Number=s	6	SBJ	_	t_550|gloss=water
-3	μοι	ἐγώ	p	p1s---cd-	Case=d|Gender=c|Number=s|Person=1	6	ADV	_	t_551|gloss=around-me
-4	ἕως	ἕως	r	r--------	_	6	AuxP	_	t_552|gloss=even-to
+1	περιεχύθη	περιχέω	v	v3saip---	Mood=i|Number=s|Person=3|Tense=a|Voice=p	0	PRED	_	t_549|gloss=was-poured-around
+2	ὕδωρ	ὕδωρ	n	n-s---nn-	Case=n|Gender=n|Number=s	1	SBJ	_	t_550|gloss=water
+3	μοι	ἐγώ	p	p1s---cd-	Case=d|Gender=c|Number=s|Person=1	1	ADV	_	t_551|gloss=around-me
+4	ἕως	ἕως	r	r--------	_	1	AuxP	_	t_552|gloss=even-to
 5	ψυχῆς	ψυχή	n	n-s---fg-	Case=g|Gender=f|Number=s	4	ADV	_	t_553|gloss=soul
-6	[0]	[0]	-	---------	_	0	PRED	_	e_2
-7	.	.	u	u--------	_	6	AuxK	_	t_554|gloss=.
+6	.	.	u	u--------	_	1	AuxK	_	t_554|gloss=.
 
 
-# text = ἄβυσσος ἐκύκλωσέν με ἐσχάτη , ἔδυ ἡ κεφαλή μου εἰς σχισμὰς ὀρέων , ⁷κατέβην εἰς γῆν ἧς οἱ μοχλοὶ αὐτῆς κάτοχοι αἰώνιοι [0] ·
+# text = ἄβυσσος ἐκύκλωσέν με ἐσχάτη , ἔδυ ἡ κεφαλή μου εἰς σχισμὰς ὀρέων , κατέβην εἰς γῆν ἧς οἱ μοχλοὶ αὐτῆς κάτοχοι αἰώνιοι [0] ·
 # sentence_id = 33
 # translation_lang = en
 # prose_translation = The abyss encircled me, the last [of waters], my head sank into the clefts of the mountains; I went down into a land whose bars were everlasting barriers [holding me] forever;
@@ -763,8 +762,8 @@
 11	σχισμὰς	σχισμή	n	n-p---fa-	Case=a|Gender=f|Number=p	10	OBJ	_	t_565|gloss=clefts
 12	ὀρέων	ὄρος	n	n-p---ng-	Case=g|Gender=n|Number=p	11	ATR	_	t_566|gloss=of-mountains
 13	,	,	u	u--------	_	6	AuxX	_	t_567|gloss=,
-14	⁷κατέβην	καταβαίνω	a	a-s---fa-	Case=a|Gender=f|Number=s	16	ATR	_	t_568|gloss=having-gone-down
-15	εἰς	εἰς	r	r--------	_	6	AuxP	_	t_569|gloss=into
+14	κατέβην	καταβαίνω	v	v1saia---	Mood=i|Number=s|Person=1|Tense=a|Voice=a	5	PRED	_	t_568|gloss=having-gone-down
+15	εἰς	εἰς	r	r--------	_	14	AuxP	_	t_569|gloss=into
 16	γῆν	γῆ	n	n-s---fa-	Case=a|Gender=f|Number=s	15	OBJ	_	t_570|gloss=a-land
 17	ἧς	ὅς	p	p-s---fg-	Case=g|Gender=f|Number=s	23	OBJ	_	t_571|gloss=whose
 18	οἱ	ὁ	l	l-p---mn-	Case=n|Gender=m|Number=p	19	ATR	_	t_572|gloss=the
@@ -776,7 +775,7 @@
 24	·	·	u	u--------	_	5	AuxK	_	t_577|gloss=·
 
 
-# text = καὶ ἀναβήτω φθορὰ ζωῆς μου , Κύριε ὁ θεός μου , 8ἐν τῷ ἐκλιπεῖν ἀπʼ ἐμοῦ τὴν ψυχήν μου τοῦ κυρίου ἐμνήσθην , καὶ ἔλθοι πρὸς σὲ ἡ εὐχή μου εἰς ναὸν ἅγιόν σου .
+# text = καὶ ἀναβήτω φθορὰ ζωῆς μου , Κύριε ὁ θεός μου , ἐν τῷ ἐκλιπεῖν ἀπʼ ἐμοῦ τὴν ψυχήν μου τοῦ κυρίου ἐμνήσθην , καὶ ἔλθοι πρὸς σὲ ἡ εὐχή μου εἰς ναὸν ἅγιόν σου .
 # sentence_id = 34
 # translation_lang = en
 # prose_translation = Let corruption of my life rise up, O Lord my God; when my soul was fainting within me, I remembered the Lord, and may my prayer come to you, into your holy temple.
@@ -791,7 +790,7 @@
 9	θεός	θεός	n	n-s---mn-	Case=n|Gender=m|Number=s	7	APOS	_	t_586|gloss=God
 10	μου	ἐγώ	p	p1s---cg-	Case=g|Gender=c|Number=s|Person=1	9	ATR	_	t_587|gloss=my
 11	,	,	u	u--------	_	6	AuxX	_	t_588|gloss=,
-12	8ἐν	8ἐν	r	r--------	_	22	ExD	_	t_589|gloss=when
+12	ἐν	ἐν	r	r--------	_	22	AuxP	_	t_589|gloss=when
 13	τῷ	ὁ	l	l-s---nd-	Case=d|Gender=n|Number=s	14	ATR	_	t_590|gloss=the
 14	ἐκλιπεῖν	ἐκλείπω	v	v--ana---	Mood=n|Tense=a|Voice=a	12	ADV	_	t_591|gloss=fainting
 15	ἀπʼ	ἀπό	r	r--------	_	14	AuxP	_	t_592|gloss=from
@@ -817,11 +816,11 @@
 35	.	.	u	u--------	_	6	AuxK	_	t_612|gloss=.
 
 
-# text = ⁹φυλασσόμενοι μάταια καὶ ψευδῆ ἔλεος αὐτῶν ἐγκατέλιπον .
+# text = φυλασσόμενοι μάταια καὶ ψευδῆ ἔλεος αὐτῶν ἐγκατέλιπον .
 # sentence_id = 35
 # translation_lang = en
 # prose_translation = Those who keep watch over vain and false things have forsaken their own mercy.
-1	⁹φυλασσόμενοι	φυλάσσω	v	v-pppemn-	Case=n|Gender=m|Mood=p|Number=p|Tense=p|Voice=e	7	ADV	_	t_613|gloss=keeping-watch-over
+1	φυλασσόμενοι	φυλάσσω	v	v-pppemn-	Case=n|Gender=m|Mood=p|Number=p|Tense=p|Voice=e	7	ADV	_	t_613|gloss=keeping-watch-over
 2	μάταια	μάταιος	a	a-p---na-	Case=a|Gender=n|Number=p	3	OBJ	_	t_614|gloss=vain-things
 3	καὶ	καί	c	c--------	_	1	COORD	_	t_615|gloss=and
 4	ψευδῆ	ψευδής	a	a-p---na-	Case=a|Gender=n|Number=p	3	OBJ	_	t_616|gloss=false-things
@@ -831,11 +830,11 @@
 8	.	.	u	u--------	_	7	AuxK	_	t_620|gloss=.
 
 
-# text = ¹⁰ἐγὼ δὲ μετὰ φωνῆς αἰνέσεως καὶ ἐξομολογήσεως θύσω σοι , ὅσα ηὐξάμην ἀποδώσω σοι σωτηρίου τῷ κυρίῳ .
+# text = ἐγὼ δὲ μετὰ φωνῆς αἰνέσεως καὶ ἐξομολογήσεως θύσω σοι , ὅσα ηὐξάμην ἀποδώσω σοι σωτηρίου τῷ κυρίῳ .
 # sentence_id = 36
 # translation_lang = en
 # prose_translation = But I will sacrifice to you with a voice of praise and thanksgiving; whatever I vowed I will pay to you, [for] of salvation [belongs] to the Lord.
-1	¹⁰ἐγὼ	ἐγώ	p	p1s---mn-	Case=n|Gender=m|Number=s|Person=1	8	SBJ	_	t_621|gloss=i
+1	ἐγὼ	ἐγώ	p	p1s---mn-	Case=n|Gender=m|Number=s|Person=1	8	SBJ	_	t_621|gloss=i
 2	δὲ	δέ	d	d--------	_	8	AuxY	_	t_622|gloss=but
 3	μετὰ	μετά	r	r--------	_	8	AuxP	_	t_623|gloss=with
 4	φωνῆς	φωνή	n	n-s---fg-	Case=g|Gender=f|Number=s	3	ADV	_	t_624|gloss=voice
@@ -855,11 +854,11 @@
 18	.	.	u	u--------	_	8	AuxK	_	t_638|gloss=.
 
 
-# text = ¹¹Καὶ προσετάγη τῷ κήτει , καὶ ἐξέβαλεν τὸν Ἰωνᾶν ἐπὶ τὴν ξηράν .
+# text = Καὶ προσετάγη τῷ κήτει , καὶ ἐξέβαλεν τὸν Ἰωνᾶν ἐπὶ τὴν ξηράν .
 # sentence_id = 37
 # translation_lang = en
 # prose_translation = ¹¹And it was commanded the sea creature, and it cast Jonah out onto the dry land.
-1	¹¹Καὶ	11	c	c--------	_	0	COORD	_	t_639|gloss=and
+1	Καὶ	καί	c	c--------	_	0	COORD	_	t_639|gloss=and
 2	προσετάγη	προστάσσω	v	v3saip---	Mood=i|Number=s|Person=3|Tense=a|Voice=p	6	PRED	_	t_640|gloss=it-was-commanded
 3	τῷ	ὁ	l	l-s---nd-	Case=d|Gender=n|Number=s	4	ATR	_	t_641|gloss=the
 4	κήτει	κῆτος	n	n-s---nd-	Case=d|Gender=n|Number=s	2	OBJ	_	t_642|gloss=sea-creature
@@ -1089,10 +1088,10 @@
 28	μὴ	μή	d	d--------	_	29	AuxZ	_	t_818|gloss=not
 29	γευσάσθωσαν	γεύω	v	v3ppme---	Mood=m|Number=p|Person=3|Tense=p|Voice=e	35	OBJ	_	t_819|gloss=let-them-taste
 30	μηδὲν	μηδείς	p	p-s---na-	Case=a|Gender=n|Number=s	29	OBJ	_	t_820|gloss=anything
-31	μη	μη	d	d--------	_	33	AuxZ	_	t_821|gloss=not
+31	μη	μή	d	d--------	_	33	AuxZ	_	t_821|gloss=not
 32	δὲ	δέ	d	d--------	_	35	AuxY	_	t_822|gloss=and
 33	νεμέσθωσαν	νέμω	v	v3ppme---	Mood=m|Number=p|Person=3|Tense=p|Voice=e	35	OBJ	_	t_823|gloss=let-them-graze
-34	μη	μη	d	d--------	_	37	AuxZ	_	t_824|gloss=not
+34	μη	μή	d	d--------	_	37	AuxZ	_	t_824|gloss=not
 35	δὲ	δέ	c	c--------	_	16	COORD	_	t_825|gloss=and
 36	ὕδωρ	ὕδωρ	n	n-s---na-	Case=a|Gender=n|Number=s	37	OBJ	_	t_826|gloss=water
 37	πιέτωσαν	πίνω	v	v3ppma---	Mood=m|Number=p|Person=3|Tense=p|Voice=a	35	OBJ	_	t_827|gloss=let-them-drink
@@ -1320,7 +1319,7 @@
 6	Εἰ	εἰ	c	c--------	_	2	ExD	_	t_999|gloss=if
 7	σφόδρα	σφόδρα	d	d--------	_	8	ADV	_	t_1000|gloss=exceedingly
 8	λελύπησαι	λελύπημαι	v	v2srie---	Mood=i|Number=s|Person=2|Tense=r|Voice=e	6	OBJ	_	t_1001|gloss=you-have-been-grieved
-9	σύ	σύ	p	a-d---fac	Case=n|Number=s|Person=2	8	SBJ	_	t_1002|gloss=you
+9	σύ	σύ	p	p2s---cn-	Case=n|Gender=c|Number=s|Person=2	8	SBJ	_	t_1002|gloss=you
 10	;	;	u	u--------	_	2	AuxK	_	t_1003|gloss=;
 
 

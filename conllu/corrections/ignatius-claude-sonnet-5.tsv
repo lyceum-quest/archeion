@@ -1,0 +1,31 @@
+# Ignatius: words split by the source (Χρις τιανούς), typos (δς, ὣν, το), and OGA's tagging slips that check-tokens finds.
+token	form	lemma	upos	xpos	feats	head	deprel	gloss	note
+t_1888	=	=	v	v3spsa---	Mood=s|Number=s|Person=3|Tense=p|Voice=a	t_1886	ADV	=	subjunctive of εἰμί (was an adjective)
+t_1887	=	=	n	n-s---nn-	Case=n|Gender=n|Number=s	t_1888	SBJ	=	θέλημα, subject of ᾖ
+t_2349	=	=	v	v-sppann-	Case=n|Gender=n|Mood=p|Number=s|Tense=p|Voice=a	=	=	=	participle of πρέπω (was a noun)
+t_2355	Χριστιανούς	χριστιανός	n	n-p---ma-	Case=a|Gender=m|Number=p	t_2354	PNOM	Christians	one word, split by the source into Χρις + τιανούς
+t_2356	DELETE	=	=	=	=	=	=	=	second half of Χριστιανούς
+t_2530	ὃς	ὅς	=	=	=	=	=	=	typo δς for ὃς
+t_3018	=	γέννησις	=	=	=	=	=	=	noun γέννησις, not γεννάω
+t_3052	=	=	=	v1saom---	Mood=o|Number=s|Person=1|Tense=a|Voice=m	=	=	=	aorist optative middle (feats had a case)
+t_8859	=	=	=	v1saom---	Mood=o|Number=s|Person=1|Tense=a|Voice=m	=	=	=	aorist optative middle (feats had a case)
+t_3193	=	=	v	v-srpamn-	Case=n|Gender=m|Mood=p|Number=s|Tense=r|Voice=a	t_3200	ADV	=	participle of οἶδα (was a noun)
+t_4347	=	=	=	v-sppamn-	Case=n|Gender=m|Mood=p|Number=s|Tense=p|Voice=a	t_4345	ADV	=	participle ὤν, nominative singular (feats were genitive plural)
+t_4348	=	=	a	a-s---mn-	Case=n|Gender=m|Number=s	t_4347	PNOM	=	adjective ἔσχατος (was a verb)
+t_4349	=	=	=	=	=	t_4348	ATR	=	last of those
+t_5515	ὢν	εἰμί	v	v-sppamn-	Case=n|Gender=m|Mood=p|Number=s|Tense=p|Voice=a	t_5513	ADV	=	typo ὣν for ὢν, participle of εἰμί (lemma was ὅς)
+t_5516	=	=	=	=	=	t_5515	PNOM	=	ἔσχατος, predicate of ὤν
+t_5643	=	καλάνδαι	=	=	=	=	=	=	noun καλάνδαι (calends), not καλέω
+t_7055	τὸ	ὁ	=	=	=	=	=	=	τὸ unaccented in the source; lemma ὁ
+t_7097	=	=	v	v2pama---	Mood=m|Number=p|Person=2|Tense=a|Voice=a	t_7101	PRED	=	imperative of λαμβάνω, coordinated with ψηλαφήσατε (was a noun)
+t_7239	=	=	a	a-s---ma-	Case=a|Gender=m|Number=s	=	=	=	adjective ἔκδοτος (was a participle)
+t_8300	=	=	=	v2spma---	Mood=m|Number=s|Person=2|Tense=p|Voice=a	=	=	=	imperative σχόλαζε (was tagged indicative 3rd singular)
+t_8301	=	=	a	a-p---fd-	Case=d|Gender=f|Number=p	=	=	=	adjective ἀδιάλειπτος (was a participle)
+t_8506	=	=	v	v2spme---	Mood=m|Number=s|Person=2|Tense=p|Voice=e	0	PRED	=	imperative of γίγνομαι, the main verb (was a noun)
+t_8504	=	=	=	=	=	t_8505	=	=	πλέον goes with σπουδαῖος
+t_8505	=	=	=	=	=	t_8506	=	=	predicate of γίνου
+t_8508	=	=	=	=	=	t_8506	ADV	=	οὗ εἶ, the comparison
+t_8509	=	=	=	=	=	t_8506	=	=	final punctuation to the root
+lemma:μη	=	μή	=	=	=	=	=	=	μή, accented like its other tokens
+t_1385	καλοκἀγαθίαν	καλοκἀγαθία	=	=	=	=	=	=	κ + αλοκἀγαθίαν: καλοκἀγαθίαν split by the source
+t_1384	DELETE	=	=	=	=	=	=	=	the κ of καλοκἀγαθίαν

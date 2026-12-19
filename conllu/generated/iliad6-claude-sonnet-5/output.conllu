@@ -298,7 +298,7 @@
 11	ἀπʼ	ἀπό	r	r--------	_	14	AuxP	_	t_27647|gloss=from
 12	ὤμων	ὦμος	n	n-p---mg-	Case=g|Gender=m|Number=p	11	OBJ	_	t_27648|gloss=shoulders
 13	τεύχεʼ	τεῦχος	n	n-p---na-	Case=a|Gender=n|Number=p	14	OBJ	_	t_27649|gloss=armor
-14	ἐσύλα	συλάω	v	v3siia---	Case=a|Gender=n|Number=p	10	PRED	_	t_27650|gloss=stripped
+14	ἐσύλα	συλάω	v	v3siia---	Mood=i|Number=s|Person=3|Tense=i|Voice=a	10	PRED	_	t_27650|gloss=stripped
 15	.	.	u	u--------	_	10	AuxK	_	t_27651|gloss=.
 
 
@@ -643,7 +643,7 @@
 8	θʼ	τε	g	g--------	_	4	COORD	_	t_27882|gloss=and
 9	ἡμετέρας	ἡμέτερος	a	a-p---fa-	Case=a|Gender=f|Number=p	7	ATR	_	t_27883|gloss=our
 10	,	,	u	u--------	_	22	AuxX	_	t_27884|gloss=,
-11	μη	μη	g	g--------	_	19	AuxZ	_	t_27885|gloss=not
+11	μη	μή	g	g--------	_	19	AuxZ	_	t_27885|gloss=not
 12	δʼ	δέ	g	g--------	_	22	AuxY	_	t_27886|gloss=but
 13	ὅν	ὅς	p	p-s---ma-	Case=a|Gender=m|Number=s	19	OBJ	_	t_27887|gloss=whom
 14	τινα	τις	p	p-s---ma-	Case=a|Gender=m|Number=s	13	ATR	_	t_27888|gloss=some
@@ -653,7 +653,7 @@
 18	ἐόντα	εἰμί	v	v-sppama-	Case=a|Gender=m|Mood=p|Number=s|Tense=p|Voice=a	13	ATV	_	t_27892|gloss=being
 19	φέροι	φέρω	v	v3spoa---	Mood=o|Number=s|Person=3|Tense=p|Voice=a	22	ADV	_	t_27893|gloss=carries
 20	,	,	u	u--------	_	22	AuxX	_	t_27894|gloss=,
-21	μη	μη	g	g--------	_	24	AuxZ	_	t_27895|gloss=not
+21	μη	μή	g	g--------	_	24	AuxZ	_	t_27895|gloss=not
 22	δʼ	δέ	g	g--------	_	4	COORD	_	t_27896|gloss=but
 23	ὃς	ὅς	p	p-s---mn-	Case=n|Gender=m|Number=s	24	SBJ	_	t_27897|gloss=who
 24	φύγοι	φεύγω	v	v3saoa---	Mood=o|Number=s|Person=3|Tense=a|Voice=a	22	OBJ	_	t_27898|gloss=might-flee
@@ -2184,21 +2184,21 @@
 # translation_lang = en
 # prose_translation = And indeed the Lycians cut out for him a demesne surpassing [those of] the others, a fine one of orchard and plowland, so that he might possess it.
 1	καὶ	καί	d	d--------	_	3	AuxZ	_	t_28986|gloss=and
-2	μέν	μέν	g	g--------	_	7	AuxY	_	t_28987|gloss=indeed
-3	οἱ	ὁ	p	p-s---md-	Case=d|Gender=m|Number=s	7	OBJ	_	t_28988|gloss=for-him
-4	Λύκιοι	λύκιος	n	n-p---mn-	Case=n|Gender=m|Number=p	7	SBJ	_	t_28989|gloss=Lycians
-5	τέμενος	τέμενος	n	n-s---na-	Case=a|Gender=n|Number=s	7	OBJ	_	t_28990|gloss=demesne
-6	τάμον	τέμνω	n	n-s---ma-	Case=a|Gender=m|Number=s	7	OBJ	_	t_28991|gloss=cut-out
-7	ἔξοχον	ἔξοχος	v	v3piia---	Case=a|Gender=n|Number=s	0	PRED	_	t_28992|gloss=surpassing
+2	μέν	μέν	g	g--------	_	6	AuxY	_	t_28987|gloss=indeed
+3	οἱ	ὁ	p	p-s---md-	Case=d|Gender=m|Number=s	6	OBJ	_	t_28988|gloss=for-him
+4	Λύκιοι	λύκιος	n	n-p---mn-	Case=n|Gender=m|Number=p	6	SBJ	_	t_28989|gloss=Lycians
+5	τέμενος	τέμενος	n	n-s---na-	Case=a|Gender=n|Number=s	6	OBJ	_	t_28990|gloss=demesne
+6	τάμον	τέμνω	v	v3paia---	Mood=i|Number=p|Person=3|Tense=a|Voice=a	0	PRED	_	t_28991|gloss=cut-out
+7	ἔξοχον	ἔξοχος	a	a-s---na-	Case=a|Gender=n|Number=s	5	ATR	_	t_28992|gloss=surpassing
 8	ἄλλων	ἄλλος	a	a-p---mg-	Case=g|Gender=m|Number=p	9	ATR	_	t_28993|gloss=the-others
-9	καλὸν	καλός	a	a-s---na-	Case=a|Gender=n|Number=s	7	ADV	_	t_28994|gloss=fine
+9	καλὸν	καλός	a	a-s---na-	Case=a|Gender=n|Number=s	5	ATR	_	t_28994|gloss=fine
 10	φυταλιῆς	φυταλιά	n	n-s---fg-	Case=g|Gender=f|Number=s	11	ATR	_	t_28995|gloss=of-orchard
 11	καὶ	καί	c	c--------	_	9	COORD	_	t_28996|gloss=and
 12	ἀρούρης	ἄρουρα	n	n-s---fg-	Case=g|Gender=f|Number=s	11	OBJ	_	t_28997|gloss=of-plowland
 13	,	,	u	u--------	_	14	AuxX	_	t_28998|gloss=,
-14	ὄφρα	ὄφρα	c	c--------	_	7	AuxC	_	t_28999|gloss=so-that
+14	ὄφρα	ὄφρα	c	c--------	_	6	AuxC	_	t_28999|gloss=so-that
 15	νέμοιτο	νέμω	v	v3spoe---	Mood=o|Number=s|Person=3|Tense=p|Voice=e	14	ADV	_	t_29000|gloss=he-might-possess-it
-16	.	.	u	u--------	_	7	AuxK	_	t_29001|gloss=.
+16	.	.	u	u--------	_	6	AuxK	_	t_29001|gloss=.
 
 
 # text = ἣ δʼ ἔτεκε τρία τέκνα δαΐφρονι Βελλεροφόντῃ Ἴσανδρόν τε καὶ Ἱππόλοχον καὶ Λαοδάμειαν .
@@ -2342,7 +2342,7 @@
 16	ἔμμεναι	εἰμί	v	v--pna---	Mood=n|Tense=p|Voice=a	14	SBJ	_	t_29099|gloss=to-be
 17	ἄλλων	ἄλλος	a	a-p---mg-	Case=g|Gender=m|Number=p	15	ATR	_	t_29100|gloss=others
 18	,	,	u	u--------	_	20	AuxX	_	t_29101|gloss=,
-19	μη	μη	g	g--------	_	23	AuxZ	_	t_29102|gloss=not
+19	μη	μή	g	g--------	_	23	AuxZ	_	t_29102|gloss=not
 20	δὲ	δέ	g	g--------	_	11	COORD	_	t_29103|gloss=and
 21	γένος	γένος	n	n-s---na-	Case=a|Gender=n|Number=s	23	OBJ	_	t_29104|gloss=lineage
 22	πατέρων	πατήρ	n	n-p---mg-	Case=g|Gender=m|Number=p	21	ATR	_	t_29105|gloss=of-fathers
@@ -2872,7 +2872,7 @@
 13	.	.	u	u--------	_	2	AuxK	_	t_29481|gloss=.
 
 
-# text = ἀλλὰ μένʼ ὄφρά κέ τοι μελιηδέα οἶνον ἐνείκω , ὡς σπείσῃς Διὶ πατρὶ καὶ ἄλλοις ἀθανάτοισι πρῶτον , ἔπειτα δὲ κ αὐτὸς ὀνήσεαι αἴ κε πίῃσθα .
+# text = ἀλλὰ μένʼ ὄφρά κέ τοι μελιηδέα οἶνον ἐνείκω , ὡς σπείσῃς Διὶ πατρὶ καὶ ἄλλοις ἀθανάτοισι πρῶτον , ἔπειτα δὲ καὐτὸς ὀνήσεαι αἴ κε πίῃσθα .
 # sentence_id = 136
 # translation_lang = en
 # prose_translation = But wait, so that I may bring you honey-sweet wine, so that you may pour a libation first to Zeus the father and to the other immortals, and then you yourself will also profit, if you drink.
@@ -2894,15 +2894,14 @@
 16	ἀθανάτοισι	ἀθάνατος	a	a-p---md-	Case=d|Gender=m|Number=p	14	OBJ	_	t_29497|gloss=immortals
 17	πρῶτον	πρῶτος	a	a-s---na-	Case=a|Gender=n|Number=s	11	ADV	_	t_29498|gloss=first
 18	,	,	u	u--------	_	20	AuxX	_	t_29499|gloss=,
-19	ἔπειτα	ἔπειτα	d	d--------	_	23	ADV	_	t_29500|gloss=then
+19	ἔπειτα	ἔπειτα	d	d--------	_	22	ADV	_	t_29500|gloss=then
 20	δὲ	δέ	g	g--------	_	10	COORD	_	t_29501|gloss=and
-21	κ	καί	d	d--------	_	22	AuxZ	_	t_29502|gloss=also
-22	αὐτὸς	αὐτός	a	a-s---mn-	Case=n|Gender=m|Number=s	23	AtvV	_	t_29503|gloss=yourself
-23	ὀνήσεαι	ὀνίνημι	v	v2sasm---	Mood=s|Number=s|Person=2|Tense=a|Voice=m	20	ADV	_	t_29504|gloss=you-will-profit
-24	αἴ	εἰ	c	c--------	_	23	AuxC	_	t_29505|gloss=if
-25	κε	ἄν	g	g--------	_	26	AuxZ	_	t_29506|gloss=(particle)
-26	πίῃσθα	πίνω	v	v2sasa---	Mood=s|Number=s|Person=2|Tense=a|Voice=a	24	ADV	_	t_29507|gloss=you-drink
-27	.	.	u	u--------	_	8	AuxK	_	t_29508|gloss=.
+21	καὐτὸς	αὐτός	a	a-s---mn-	Case=n|Gender=m|Number=s	22	AtvV	_	t_29503|gloss=yourself
+22	ὀνήσεαι	ὀνίνημι	v	v2sasm---	Mood=s|Number=s|Person=2|Tense=a|Voice=m	20	ADV	_	t_29504|gloss=you-will-profit
+23	αἴ	εἰ	c	c--------	_	22	AuxC	_	t_29505|gloss=if
+24	κε	ἄν	g	g--------	_	25	AuxZ	_	t_29506|gloss=(particle)
+25	πίῃσθα	πίνω	v	v2sasa---	Mood=s|Number=s|Person=2|Tense=a|Voice=a	23	ADV	_	t_29507|gloss=you-drink
+26	.	.	u	u--------	_	8	AuxK	_	t_29508|gloss=.
 
 
 # text = ἀνδρὶ δὲ κεκμηῶτι μένος μέγα οἶνος ἀέξει , ὡς τύνη κέκμηκας ἀμύνων σοῖσιν ἔτῃσι .
@@ -3677,12 +3676,12 @@
 7	·	·	u	u--------	_	2	AuxK	_	t_30071|gloss=·
 
 
-# text = Ἕκτορ ἐπεί με κατʼ αἶσαν ἐνείκεσας οὐ δʼ ὑπὲρ αἶσαν , τ οὔνεκά τοι ἐρέω ·
+# text = Ἕκτορ ἐπεί με κατʼ αἶσαν ἐνείκεσας οὐ δʼ ὑπὲρ αἶσαν , τοὔνεκά τοι ἐρέω ·
 # sentence_id = 171
 # translation_lang = en
 # prose_translation = Hector, since you have rebuked me rightly and not beyond what is right, for that reason I will tell you [something]:
-1	Ἕκτορ	ἕκτωρ	n	n-s---mv-	Case=v|Gender=m|Number=s	15	ExD	_	t_30072|gloss=Hector
-2	ἐπεί	ἐπεί	c	c--------	_	15	AuxC	_	t_30073|gloss=since
+1	Ἕκτορ	ἕκτωρ	n	n-s---mv-	Case=v|Gender=m|Number=s	14	ExD	_	t_30072|gloss=Hector
+2	ἐπεί	ἐπεί	c	c--------	_	14	AuxC	_	t_30073|gloss=since
 3	με	ἐγώ	p	p-s---ma-	Case=a|Gender=m|Number=s	6	OBJ	_	t_30074|gloss=me
 4	κατʼ	κατά	r	r--------	_	8	AuxP	_	t_30075|gloss=according-to
 5	αἶσαν	αἶσα	n	n-s---fa-	Case=a|Gender=f|Number=s	4	OBJ	_	t_30076|gloss=due-measure
@@ -3692,11 +3691,10 @@
 9	ὑπὲρ	ὑπέρ	r	r--------	_	8	AuxP	_	t_30080|gloss=beyond
 10	αἶσαν	αἶσα	n	n-s---fa-	Case=a|Gender=f|Number=s	9	OBJ	_	t_30081|gloss=due-measure
 11	,	,	u	u--------	_	2	AuxX	_	t_30082|gloss=,
-12	τ	ὁ	l	l--------	Case=a|Gender=n|Number=s	13	ADV	_	t_30083|gloss=[something]
-13	οὔνεκά	οὕνεκα	d	d--------	_	15	ADV	_	t_30084|gloss=for-that-reason
-14	τοι	σύ	p	p-s----d-	Case=d|Number=s	15	OBJ	_	t_30085|gloss=to-you
-15	ἐρέω	ἐρῶ	v	v1sfia---	Mood=i|Number=s|Person=1|Tense=f|Voice=a	0	PRED	_	t_30086|gloss=I-will-tell
-16	·	·	u	u--------	_	15	AuxK	_	t_30087|gloss=·
+12	τοὔνεκά	οὕνεκα	d	d--------	_	14	ADV	_	t_30084|gloss=for-that-reason
+13	τοι	σύ	p	p-s----d-	Case=d|Number=s	14	OBJ	_	t_30085|gloss=to-you
+14	ἐρέω	ἐρῶ	v	v1sfia---	Mood=i|Number=s|Person=1|Tense=f|Voice=a	0	PRED	_	t_30086|gloss=I-will-tell
+15	·	·	u	u--------	_	14	AuxK	_	t_30087|gloss=·
 
 
 # text = σὺ δὲ σύνθεο καί μευ ἄκουσον ·
@@ -3917,7 +3915,7 @@
 19	νέμεσίν	νέμω	n	n-s---fa-	Case=a|Gender=f|Number=s	21	OBJ	_	t_30233|gloss=resentment
 20	τε	τε	g	g--------	_	21	AuxY	_	t_30234|gloss=and
 21	καὶ	καί	c	c--------	_	10	COORD	_	t_30235|gloss=and
-22	αἴσχεα	αἶσχος	v	v3saia---	Case=a|Gender=n|Number=p	21	ATR	_	t_30236|gloss=reproaches
+22	αἴσχεα	αἶσχος	n	n-p---na-	Case=a|Gender=n|Number=p	21	ATR	_	t_30236|gloss=reproaches
 23	πόλλʼ	πολύς	a	a-p---na-	Case=a|Gender=n|Number=p	22	ATR	_	t_30237|gloss=many
 24	ἀνθρώπων	ἄνθρωπος	n	n-p---mg-	Case=g|Gender=m|Number=p	22	ATR	_	t_30238|gloss=of-men
 25	.	.	u	u--------	_	12	AuxK	_	t_30239|gloss=.
@@ -4281,13 +4279,13 @@
 6	μυθήσασθαι	μυθέομαι	v	v--ane---	Mood=n|Tense=a|Voice=e	4	OBJ	_	t_30494|gloss=to-tell
 7	,	,	u	u--------	_	2	AuxX	_	t_30495|gloss=,
 8	οὔτέ	οὔτε	d	d--------	_	17	AuxY	_	t_30496|gloss=neither
-9	πῃ	πη	g	g--------	_	15	AuxY	_	t_30497|gloss=anywhere
-10	ἐς	εἰς	r	r--------	_	15	AuxP	_	t_30498|gloss=to
+9	πῃ	πη	g	g--------	_	20	AuxY	_	t_30497|gloss=anywhere
+10	ἐς	εἰς	r	r--------	_	20	AuxP	_	t_30498|gloss=to
 11	γαλόων	γαλόος	n	n-p---mg-	Case=g|Gender=m|Number=p	10	OBJ	_	t_30499|gloss=sisters-in-law
-12	οὔ	οὐ	d	d--------	_	15	AuxZ	_	t_30500|gloss=not
+12	οὔ	οὐ	d	d--------	_	20	AuxZ	_	t_30500|gloss=not
 13	τʼ	τε	c	c--------	_	17	AuxY	_	t_30501|gloss=nor
-14	εἰνατέρων	εἷς	v	v-sppamn-	Case=g|Gender=m|Number=p	15	OBJ	_	t_30502|gloss=sisters-in-law
-15	ἐϋπέπλων	εὔπεπλος	v	v3siia---	Mood=i|Number=s|Person=3|Tense=i|Voice=a	17	PRED	_	t_30503|gloss=fair-robed
+14	εἰνατέρων	εἰνάτηρ	n	n-p---fg-	Case=g|Gender=f|Number=p	10	OBJ	_	t_30502|gloss=sisters-in-law
+15	ἐϋπέπλων	εὔπεπλος	a	a-p---fg-	Case=g|Gender=f|Number=p	14	ATR	_	t_30503|gloss=fair-robed
 16	οὔ	οὐ	d	d--------	_	20	AuxZ	_	t_30504|gloss=not
 17	τʼ	τε	g	g--------	_	31	COORD	_	t_30505|gloss=and
 18	ἐς	εἰς	r	r--------	_	20	AuxP	_	t_30506|gloss=to

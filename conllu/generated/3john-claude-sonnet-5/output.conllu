@@ -2,9 +2,9 @@
 # translation_lang = en
 # prose_translation = The elder, to the beloved Gaius, whom I love in truth.
 # literal_translation = The elder, to Gaius the beloved, whom I love in truth [I write/greet].
-1	Ο	ο	l	l-s---mn-	Case=n|Gender=m|Number=s	2	ATR	_	t_1|gloss=the
-2	ΠΡΕΣΒΥΤΕΡΟΣ	πρεσβυτεροσ	n	n-s---mn-	Case=n|Gender=m|Number=s	12	SBJ	_	t_2|gloss=elder
-3	Γαίῳ	γαῖα	n	n-s---md-	Case=d|Gender=m|Number=s	12	OBJ	_	t_3|gloss=Gaius
+1	Ὁ	ὁ	l	l-s---mn-	Case=n|Gender=m|Number=s	2	ATR	_	t_1|gloss=the
+2	πρεσβύτερος	πρεσβύτερος	n	n-s---mn-	Case=n|Gender=m|Number=s	12	SBJ	_	t_2|gloss=elder
+3	Γαίῳ	γάϊος	n	n-s---md-	Case=d|Gender=m|Number=s	12	OBJ	_	t_3|gloss=Gaius
 4	τῷ	ὁ	l	l-s---md-	Case=d|Gender=m|Number=s	3	ATR	_	t_4|gloss=the
 5	ἀγαπητῷ	ἀγαπητός	a	a-s---md-	Case=d|Gender=m|Number=s	3	ATR	_	t_5|gloss=beloved
 6	,	,	u	u--------	_	12	AuxX	_	t_6|gloss=,
@@ -273,7 +273,7 @@
 # translation_lang = en
 # prose_translation = Demetrius has been testified to by everyone, and by the truth itself;
 # literal_translation = To Demetrius it has been testified by all, and by the truth itself;
-1	Δημητρίῳ	δημ́ητριος	n	n-s---md-	Case=d|Gender=m|Number=s	2	OBJ	_	t_193|gloss=Demetrius
+1	Δημητρίῳ	δημήτριος	n	n-s---md-	Case=d|Gender=m|Number=s	2	OBJ	_	t_193|gloss=Demetrius
 2	μεμαρτύρηται	μαρτυρέω	v	v3srie---	Mood=i|Number=s|Person=3|Tense=r|Voice=e	0	PRED	_	t_194|gloss=has-been-testified-to
 3	ὑπὸ	ὑπό	r	r--------	_	5	AuxP	_	t_195|gloss=by
 4	πάντων	πᾶς	a	a-p---ng-	Case=g|Gender=n|Number=p	3	OBJ	_	t_196|gloss=all

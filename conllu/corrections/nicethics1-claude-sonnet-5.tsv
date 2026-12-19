@@ -1,0 +1,11 @@
+# Corrections for conllu/generated/nicethics1-claude-sonnet-5 (kai run fix-tokens); see scripts/generate/fix-tokens.roc.
+token	form	lemma	upos	xpos	feats	head	deprel	gloss	note
+lemma:μη	=	μή	=	=	=	=	=	=	unaccented duplicate of the lemma μή
+t_882	=	δόξα	=	=	=	=	=	=	the noun δόξα
+t_2398	=	=	a	a-p---ng-	Case=g|Gender=n|Number=p	=	=	=	adjective αἱρετός
+t_3453	=	κτῆσις	=	=	=	=	=	=	the noun κτῆσις
+t_3462	=	ἕξις	=	=	=	=	=	=	the noun ἕξις
+t_4094	=	=	a	a-s---fn-	=	=	=	=	adjective ποιός
+t_5097	=	δόξα	=	=	=	=	=	=	the noun δόξα
+t_5381	=	ποιός	a	a-s---ma-	Case=a|Gender=m|Number=s	=	=	=	adjective ποιός with τινα
+t_5512	=	=	a	a-p---ng-	Case=g|Gender=n|Number=p	=	=	=	adjective ἐπαινετός

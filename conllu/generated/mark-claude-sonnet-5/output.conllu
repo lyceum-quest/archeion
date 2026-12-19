@@ -1,8 +1,8 @@
-# text = ΑΡΧΗ τοῦ εὐαγγελίου Ἰησοῦ Χριστοῦ .
+# text = Ἀρχὴ τοῦ εὐαγγελίου Ἰησοῦ Χριστοῦ .
 # sentence_id = 1
 # translation_lang = en
 # prose_translation = The beginning of the gospel of Jesus Christ.
-1	ΑΡΧΗ	ἀρχή	n	n-s---fn-	Case=n|Gender=f|Number=s	0	ExD	_	t_1|gloss=beginning
+1	Ἀρχὴ	ἀρχή	n	n-s---fn-	Case=n|Gender=f|Number=s	0	ExD	_	t_1|gloss=beginning
 2	τοῦ	ὁ	l	l-s---ng-	Case=g|Gender=n|Number=s	3	ATR	_	t_2|gloss=the
 3	εὐαγγελίου	εὐαγγέλιον	n	n-s---ng-	Case=g|Gender=n|Number=s	1	ATR	_	t_3|gloss=gospel
 4	Ἰησοῦ	ἰησοῦς	n	n-s---mg-	Case=g|Gender=m|Number=s	3	ATR	_	t_4|gloss=Jesus
@@ -182,12 +182,12 @@
 12	.	.	u	u--------	_	7	AuxK	_	t_142|gloss=.
 
 
-# text = ΚΑΙ ΕΓΕΝΕΤΟ ἐν ἐκείναις ταῖς ἡμέραις ἦλθεν Ἰησοῦς ἀπὸ Ναζαρὲτ τῆς Γαλιλαίας καὶ ἐβαπτίσθη εἰς τὸν Ἰορδάνην ὑπὸ Ἰωάνου .
+# text = Καὶ ἐγένετο ἐν ἐκείναις ταῖς ἡμέραις ἦλθεν Ἰησοῦς ἀπὸ Ναζαρὲτ τῆς Γαλιλαίας καὶ ἐβαπτίσθη εἰς τὸν Ἰορδάνην ὑπὸ Ἰωάνου .
 # sentence_id = 8
 # translation_lang = en
 # prose_translation = In those days it happened that Jesus came from Nazareth of Galilee and was baptized in the Jordan by John.
-1	ΚΑΙ	καί	d	d--------	_	2	AuxY	_	t_143|gloss=and
-2	ΕΓΕΝΕΤΟ	γίγνομαι	v	v3saim---	Mood=i|Number=s|Person=3|Tense=a|Voice=m	0	PRED	_	t_144|gloss=it-happened
+1	Καὶ	καί	d	d--------	_	2	AuxY	_	t_143|gloss=and
+2	ἐγένετο	γίγνομαι	v	v3saim---	Mood=i|Number=s|Person=3|Tense=a|Voice=m	0	PRED	_	t_144|gloss=it-happened
 3	ἐν	ἐν	r	r--------	_	7	AuxP	_	t_145|gloss=in
 4	ἐκείναις	ἐκεῖνος	a	a-p---fd-	Case=d|Gender=f|Number=p	6	ATR	_	t_146|gloss=those
 5	ταῖς	ὁ	l	l-p---fd-	Case=d|Gender=f|Number=p	6	ATR	_	t_147|gloss=the
@@ -842,27 +842,26 @@
 28	.	.	u	u--------	_	14	AuxK	_	t_616|gloss=.
 
 
-# text = Καὶ πρωὶ ἔννυχα λίαν ἀναστὰς ἐξῆλθεν [ καὶ ἀπῆλθεν ] εἰς ἔρημον τόπον κ ἀκεῖ προσηύχετο .
+# text = Καὶ πρωὶ ἔννυχα λίαν ἀναστὰς ἐξῆλθεν [ καὶ ἀπῆλθεν ] εἰς ἔρημον τόπον κἀκεῖ προσηύχετο .
 # sentence_id = 39
 # translation_lang = en
 # prose_translation = And very early in the morning, while it was still night, he rose and went out [and went away] to a desolate place, and there he prayed.
-1	Καὶ	καί	d	d--------	_	14	AuxY	_	t_617|gloss=and
+1	Καὶ	καί	d	d--------	_	15	AuxY	_	t_617|gloss=and
 2	πρωὶ	πρωί	d	d--------	_	6	ADV	_	t_618|gloss=early
 3	ἔννυχα	ἔννυχος	a	a-p---na-	Case=a|Gender=n|Number=p	6	ADV	_	t_619|gloss=while-still-night
 4	λίαν	λίαν	d	d--------	_	3	ADV	_	t_620|gloss=very
 5	ἀναστὰς	ἀνίστημι	v	v-sapamn-	Case=n|Gender=m|Mood=p|Number=s|Tense=a|Voice=a	6	ADV	_	t_621|gloss=having-risen
 6	ἐξῆλθεν	ἐξέρχομαι	v	v3saia---	Mood=i|Number=s|Person=3|Tense=a|Voice=a	8	PRED	_	t_622|gloss=he-went-out
 7	[	[	u	u--------	_	8	AuxX	_	t_623|gloss=[
-8	καὶ	καί	c	c--------	_	14	COORD	_	t_624|gloss=and
+8	καὶ	καί	c	c--------	_	15	COORD	_	t_624|gloss=and
 9	ἀπῆλθεν	ἀπέρχομαι	v	v3saia---	Mood=i|Number=s|Person=3|Tense=a|Voice=a	8	PRED	_	t_625|gloss=he-went-away
 10	]	]	u	u--------	_	8	AuxX	_	t_626|gloss=]
 11	εἰς	εἰς	r	r--------	_	8	AuxP	_	t_627|gloss=to
 12	ἔρημον	ἔρημος	a	a-s---ma-	Case=a|Gender=m|Number=s	13	ATR	_	t_628|gloss=desolate
 13	τόπον	τόπος	n	n-s---ma-	Case=a|Gender=m|Number=s	11	ADV	_	t_629|gloss=place
-14	κ	καί	c	c--------	_	0	COORD	_	t_630|gloss=and
-15	ἀκεῖ	ἐκεῖ	d	d--------	_	16	ADV	_	t_631|gloss=there
-16	προσηύχετο	προσεύχομαι	v	v3siie---	Mood=i|Number=s|Person=3|Tense=i|Voice=e	14	PRED	_	t_632|gloss=he-was-praying
-17	.	.	u	u--------	_	14	AuxK	_	t_633|gloss=.
+14	κἀκεῖ	ἐκεῖ	d	d--------	_	15	ADV	_	t_631|gloss=and-there
+15	προσηύχετο	προσεύχομαι	v	v3siie---	Mood=i|Number=s|Person=3|Tense=i|Voice=e	0	PRED	_	t_632|gloss=he-was-praying
+16	.	.	u	u--------	_	15	AuxK	_	t_633|gloss=.
 
 
 # text = καὶ κατεδίωξεν αὐτὸν Σίμων καὶ οἱ μετʼ αὐτοῦ , καὶ εὗρον αὐτὸν καὶ λέγουσιν αὐτῷ ὅτι Πάντες ζητοῦσίν σε .
@@ -4431,22 +4430,21 @@
 46	·	·	u	u--------	_	42	AuxK	_	t_3305|gloss=·
 
 
-# text = ἔλεγεν γὰρ ὅτι Ἐὰν ἅψωμαι κ ἂν τῶν ἱματίων αὐτοῦ σωθήσομαι .
+# text = ἔλεγεν γὰρ ὅτι Ἐὰν ἅψωμαι κἂν τῶν ἱματίων αὐτοῦ σωθήσομαι .
 # sentence_id = 189
 # translation_lang = en
 # prose_translation = For she said, "If I touch even his garments, I will be saved."
 1	ἔλεγεν	λέγω	v	v3siia---	Mood=i|Number=s|Person=3|Tense=i|Voice=a	0	PRED	_	t_3306|gloss=she-was-saying
 2	γὰρ	γάρ	d	d--------	_	1	AuxY	_	t_3307|gloss=for
 3	ὅτι	ὅτι	c	c--------	_	1	AuxC	_	t_3308|gloss=that
-4	Ἐὰν	ἐάν	c	c--------	_	11	AuxC	_	t_3309|gloss=if
+4	Ἐὰν	ἐάν	c	c--------	_	10	AuxC	_	t_3309|gloss=if
 5	ἅψωμαι	ἅπτομαι	v	v1sasm---	Mood=s|Number=s|Person=1|Tense=a|Voice=m	4	ADV	_	t_3310|gloss=i-touch
-6	κ	καί	d	d--------	_	9	AuxZ	_	t_3311|gloss=even
-7	ἂν	ἄν	d	d--------	_	9	AuxZ	_	t_3312|gloss=ever
-8	τῶν	ὁ	l	l-p---ng-	Case=g|Gender=n|Number=p	9	ATR	_	t_3313|gloss=the
-9	ἱματίων	ἱμάτιον	n	n-p---ng-	Case=g|Gender=n|Number=p	5	OBJ	_	t_3314|gloss=garments
-10	αὐτοῦ	αὐτός	p	p-s---mg-	Case=g|Gender=m|Number=s	9	ATR	_	t_3315|gloss=his
-11	σωθήσομαι	σῴζω	v	v1sfip---	Mood=i|Number=s|Person=1|Tense=f|Voice=p	3	OBJ	_	t_3316|gloss=i-will-be-saved
-12	.	.	u	u--------	_	1	AuxK	_	t_3317|gloss=.
+6	κἂν	κἄν	d	d--------	_	8	AuxZ	_	t_3312|gloss=even-ever
+7	τῶν	ὁ	l	l-p---ng-	Case=g|Gender=n|Number=p	8	ATR	_	t_3313|gloss=the
+8	ἱματίων	ἱμάτιον	n	n-p---ng-	Case=g|Gender=n|Number=p	5	OBJ	_	t_3314|gloss=garments
+9	αὐτοῦ	αὐτός	p	p-s---mg-	Case=g|Gender=m|Number=s	8	ATR	_	t_3315|gloss=his
+10	σωθήσομαι	σῴζω	v	v1sfip---	Mood=i|Number=s|Person=1|Tense=f|Voice=p	3	OBJ	_	t_3316|gloss=i-will-be-saved
+11	.	.	u	u--------	_	1	AuxK	_	t_3317|gloss=.
 
 
 # text = καὶ εὐθὺς ἐξηράνθη ἡ πηγὴ τοῦ αἵματος αὐτῆς , καὶ ἔγνω τῷ σώματι ὅτι ἴαται ἀπὸ τῆς μάστιγος .
@@ -6280,7 +6278,7 @@
 28	.	.	u	u--------	_	15	AuxK	_	t_4662|gloss=.
 
 
-# text = καὶ ὅπου ἂν εἰσεπορεύετο εἰς κώμας ἢ εἰς πόλεις ἢ εἰς ἀγροὺς ἐν ταῖς ἀγοραῖς ἐτἵθεσαν τοὺς ἀσθενοῦντας , καὶ παρεκάλουν αὐτὸν ἵνα κ ἂν τοῦ κρασπέδου τοῦ ἱματίου αὐτοῦ ἅψωνται ·
+# text = καὶ ὅπου ἂν εἰσεπορεύετο εἰς κώμας ἢ εἰς πόλεις ἢ εἰς ἀγροὺς ἐν ταῖς ἀγοραῖς ἐτἵθεσαν τοὺς ἀσθενοῦντας , καὶ παρεκάλουν αὐτὸν ἵνα κἂν τοῦ κρασπέδου τοῦ ἱματίου αὐτοῦ ἅψωνται ·
 # sentence_id = 271
 # translation_lang = en
 # prose_translation = And wherever he went, into villages or into cities or into the fields, they laid the sick in the marketplaces, and begged him that they might touch even the fringe of his garment.
@@ -6307,15 +6305,14 @@
 21	παρεκάλουν	παρακαλέω	v	v3piia---	Mood=i|Number=p|Person=3|Tense=i|Voice=a	20	PRED	_	t_4683|gloss=they-were-begging
 22	αὐτὸν	αὐτός	p	p-s---ma-	Case=a|Gender=m|Number=s	21	OBJ	_	t_4684|gloss=him
 23	ἵνα	ἵνα	c	c--------	_	21	OBJ	_	t_4685|gloss=that
-24	κ	καί	d	d--------	_	31	AuxZ	_	t_4686|gloss=even
-25	ἂν	ἄν	d	d--------	_	31	AuxZ	_	t_4687|gloss=ever
-26	τοῦ	ὁ	l	l-s---ng-	Case=g|Gender=n|Number=s	27	ATR	_	t_4688|gloss=the
-27	κρασπέδου	κράσπεδον	n	n-s---ng-	Case=g|Gender=n|Number=s	31	OBJ	_	t_4689|gloss=fringe
-28	τοῦ	ὁ	l	l-s---ng-	Case=g|Gender=n|Number=s	29	ATR	_	t_4690|gloss=the
-29	ἱματίου	ἱμάτιον	n	n-s---ng-	Case=g|Gender=n|Number=s	27	ATR	_	t_4691|gloss=garment
-30	αὐτοῦ	αὐτός	p	p-s---mg-	Case=g|Gender=m|Number=s	29	ATR	_	t_4692|gloss=his
-31	ἅψωνται	ἅπτω	v	v3pasm---	Mood=s|Number=p|Person=3|Tense=a|Voice=m	23	OBJ	_	t_4693|gloss=they-might-touch
-32	·	·	u	u--------	_	20	AuxK	_	t_4694|gloss=·
+24	κἂν	κἄν	d	d--------	_	30	AuxZ	_	t_4687|gloss=even-ever
+25	τοῦ	ὁ	l	l-s---ng-	Case=g|Gender=n|Number=s	26	ATR	_	t_4688|gloss=the
+26	κρασπέδου	κράσπεδον	n	n-s---ng-	Case=g|Gender=n|Number=s	30	OBJ	_	t_4689|gloss=fringe
+27	τοῦ	ὁ	l	l-s---ng-	Case=g|Gender=n|Number=s	28	ATR	_	t_4690|gloss=the
+28	ἱματίου	ἱμάτιον	n	n-s---ng-	Case=g|Gender=n|Number=s	26	ATR	_	t_4691|gloss=garment
+29	αὐτοῦ	αὐτός	p	p-s---mg-	Case=g|Gender=m|Number=s	28	ATR	_	t_4692|gloss=his
+30	ἅψωνται	ἅπτω	v	v3pasm---	Mood=s|Number=p|Person=3|Tense=a|Voice=m	23	OBJ	_	t_4693|gloss=they-might-touch
+31	·	·	u	u--------	_	20	AuxK	_	t_4694|gloss=·
 
 
 # text = καὶ ὅσοι ἂν ἥψαντο αὐτοῦ ἐσώζοντο .
@@ -11918,16 +11915,15 @@
 8	·	·	u	u--------	_	3	AuxK	_	t_8758|gloss=·
 
 
-# text = κ ἀκεῖνον ἐκεφαλίωσαν καὶ ἠτίμασαν .
+# text = κἀκεῖνον ἐκεφαλίωσαν καὶ ἠτίμασαν .
 # sentence_id = 528
 # translation_lang = en
 # prose_translation = And that one they struck on the head, and they dishonored [him].
-1	κ	καί	d	d--------	_	4	AuxY	_	t_8759|gloss=and
-2	ἀκεῖνον	ἐκεῖνος	p	p-s---ma-	Case=a|Gender=m|Number=s	4	OBJ	_	t_8760|gloss=that-one
-3	ἐκεφαλίωσαν	κεφαλιόω	v	v3paia---	Mood=i|Number=p|Person=3|Tense=a|Voice=a	4	PRED	_	t_8761|gloss=struck-on-the-head
-4	καὶ	καί	c	c--------	_	0	COORD	_	t_8762|gloss=and
-5	ἠτίμασαν	ἀτιμάζω	v	v3paia---	Mood=i|Number=p|Person=3|Tense=a|Voice=a	4	PRED	_	t_8763|gloss=dishonored
-6	.	.	u	u--------	_	4	AuxK	_	t_8764|gloss=.
+1	κἀκεῖνον	ἐκεῖνος	p	p-s---ma-	Case=a|Gender=m|Number=s	3	OBJ	_	t_8760|gloss=and-that-one
+2	ἐκεφαλίωσαν	κεφαλιόω	v	v3paia---	Mood=i|Number=p|Person=3|Tense=a|Voice=a	3	PRED	_	t_8761|gloss=struck-on-the-head
+3	καὶ	καί	c	c--------	_	0	COORD	_	t_8762|gloss=and
+4	ἠτίμασαν	ἀτιμάζω	v	v3paia---	Mood=i|Number=p|Person=3|Tense=a|Voice=a	3	PRED	_	t_8763|gloss=dishonored
+5	.	.	u	u--------	_	3	AuxK	_	t_8764|gloss=.
 
 
 # text = καὶ ἄλλον ἀπέστειλεν ·
@@ -11940,25 +11936,24 @@
 4	·	·	u	u--------	_	3	AuxK	_	t_8768|gloss=;
 
 
-# text = κ ἀκεῖνον ἀπέκτειναν , καὶ πολλοὺς ἄλλους , οὓς μὲν δέροντες οὓς δὲ ἀποκτέννυντες .
+# text = κἀκεῖνον ἀπέκτειναν , καὶ πολλοὺς ἄλλους , οὓς μὲν δέροντες οὓς δὲ ἀποκτέννυντες .
 # sentence_id = 530
 # translation_lang = en
 # prose_translation = And that one they killed, and many others, beating some and killing others.
-1	κ	καί	d	d--------	_	3	AuxY	_	t_8769|gloss=and
-2	ἀκεῖνον	ἐκεῖνος	p	p-s---ma-	Case=a|Gender=m|Number=s	5	OBJ	_	t_8770|gloss=that-one
-3	ἀπέκτειναν	ἀποκτείνω	v	v3paia---	Mood=i|Number=p|Person=3|Tense=a|Voice=a	0	PRED	_	t_8771|gloss=they-killed
-4	,	,	u	u--------	_	5	AuxX	_	t_8772|gloss=,
-5	καὶ	καί	c	c--------	_	3	COORD	_	t_8773|gloss=and
-6	πολλοὺς	πολύς	a	a-p---ma-	Case=a|Gender=m|Number=p	7	ATR	_	t_8774|gloss=many
-7	ἄλλους	ἄλλος	p	p-p---ma-	Case=a|Gender=m|Number=p	5	OBJ	_	t_8775|gloss=others
-8	,	,	u	u--------	_	7	AuxX	_	t_8776|gloss=,
-9	οὓς	ὅς	p	p-p---ma-	Case=a|Gender=m|Number=p	11	OBJ	_	t_8777|gloss=whom
-10	μὲν	μέν	d	d--------	_	11	AuxZ	_	t_8778|gloss=on-the-one-hand
-11	δέροντες	δέρω	v	v-pppamn-	Case=n|Gender=m|Mood=p|Number=p|Tense=p|Voice=a	13	ADV	_	t_8779|gloss=beating
-12	οὓς	ὅς	p	p-p---ma-	Case=a|Gender=m|Number=p	14	OBJ	_	t_8780|gloss=whom
-13	δὲ	δέ	c	c--------	_	3	COORD	_	t_8781|gloss=but
-14	ἀποκτέννυντες	ἀποκτείνω	v	v-pppamn-	Case=n|Gender=m|Mood=p|Number=p|Tense=p|Voice=a	13	ADV	_	t_8782|gloss=killing
-15	.	.	u	u--------	_	3	AuxK	_	t_8783|gloss=.
+1	κἀκεῖνον	ἐκεῖνος	p	p-s---ma-	Case=a|Gender=m|Number=s	4	OBJ	_	t_8770|gloss=and-that-one
+2	ἀπέκτειναν	ἀποκτείνω	v	v3paia---	Mood=i|Number=p|Person=3|Tense=a|Voice=a	0	PRED	_	t_8771|gloss=they-killed
+3	,	,	u	u--------	_	4	AuxX	_	t_8772|gloss=,
+4	καὶ	καί	c	c--------	_	2	COORD	_	t_8773|gloss=and
+5	πολλοὺς	πολύς	a	a-p---ma-	Case=a|Gender=m|Number=p	6	ATR	_	t_8774|gloss=many
+6	ἄλλους	ἄλλος	p	p-p---ma-	Case=a|Gender=m|Number=p	4	OBJ	_	t_8775|gloss=others
+7	,	,	u	u--------	_	6	AuxX	_	t_8776|gloss=,
+8	οὓς	ὅς	p	p-p---ma-	Case=a|Gender=m|Number=p	10	OBJ	_	t_8777|gloss=whom
+9	μὲν	μέν	d	d--------	_	10	AuxZ	_	t_8778|gloss=on-the-one-hand
+10	δέροντες	δέρω	v	v-pppamn-	Case=n|Gender=m|Mood=p|Number=p|Tense=p|Voice=a	12	ADV	_	t_8779|gloss=beating
+11	οὓς	ὅς	p	p-p---ma-	Case=a|Gender=m|Number=p	13	OBJ	_	t_8780|gloss=whom
+12	δὲ	δέ	c	c--------	_	2	COORD	_	t_8781|gloss=but
+13	ἀποκτέννυντες	ἀποκτείνω	v	v-pppamn-	Case=n|Gender=m|Mood=p|Number=p|Tense=p|Voice=a	12	ADV	_	t_8782|gloss=killing
+14	.	.	u	u--------	_	2	AuxK	_	t_8783|gloss=.
 
 
 # text = ἔτι ἕνα εἶχεν , υἱὸν ἀγαπητόν ·
@@ -14009,14 +14004,14 @@
 9	.	.	u	u--------	_	6	AuxK	_	t_10267|gloss=.
 
 
-# text = ΗΝ ΔΕ ΤΟ ΠΑΣΧΑ καὶ τὰ ἄζυμα μετὰ δύο ἡμέρας .
+# text = Ἦν δὲ τὸ πάσχα καὶ τὰ ἄζυμα μετὰ δύο ἡμέρας .
 # sentence_id = 625
 # translation_lang = en
 # prose_translation = Now it was the Passover and the Feast of Unleavened Bread two days later.
-1	ΗΝ	εἰμί	v	v3siia---	Mood=i|Number=s|Person=3|Tense=i|Voice=a	0	PRED	_	t_10268|gloss=was
-2	ΔΕ	δέ	d	d--------	_	1	AuxY	_	t_10269|gloss=now
-3	ΤΟ	ὁ	l	l-s---nn-	Case=n|Gender=n|Number=s	4	ATR	_	t_10270|gloss=the
-4	ΠΑΣΧΑ	πάσχα	n	n-s---nn-	Case=n|Gender=n|Number=s	5	SBJ	_	t_10271|gloss=Passover
+1	Ἦν	εἰμί	v	v3siia---	Mood=i|Number=s|Person=3|Tense=i|Voice=a	0	PRED	_	t_10268|gloss=was
+2	δὲ	δέ	d	d--------	_	1	AuxY	_	t_10269|gloss=now
+3	τὸ	ὁ	l	l-s---nn-	Case=n|Gender=n|Number=s	4	ATR	_	t_10270|gloss=the
+4	πάσχα	πάσχα	n	n-s---nn-	Case=n|Gender=n|Number=s	5	SBJ	_	t_10271|gloss=Passover
 5	καὶ	καί	c	c--------	_	1	COORD	_	t_10272|gloss=and
 6	τὰ	ὁ	l	l-p---nn-	Case=n|Gender=n|Number=p	7	ATR	_	t_10273|gloss=the
 7	ἄζυμα	ἄζυμος	a	a-p---nn-	Case=n|Gender=n|Number=p	5	SBJ	_	t_10274|gloss=unleavened-bread
@@ -16431,7 +16426,7 @@
 8	.	.	u	u--------	_	5	AuxK	_	t_11987|gloss=.
 
 
-# text = καὶ ἦν ἡ ἐπιγραφὴ τῆς αἰτίας αὐτοῦ ἐπιγεγραμμένη Ο ΒΑΣΙΛΕΥΣ ΤΩΝ ΙΟΥΔΑΙΩΝ .
+# text = καὶ ἦν ἡ ἐπιγραφὴ τῆς αἰτίας αὐτοῦ ἐπιγεγραμμένη Ὁ βασιλεὺς τῶν Ἰουδαίων .
 # sentence_id = 742
 # translation_lang = en
 # prose_translation = And the inscription of the charge against him was written above: "THE KING OF THE JEWS."
@@ -16443,10 +16438,10 @@
 6	αἰτίας	αἰτία	n	n-s---fg-	Case=g|Gender=f|Number=s	4	ATR	_	t_11993|gloss=charge
 7	αὐτοῦ	αὐτός	p	p-s---mg-	Case=g|Gender=m|Number=s	6	ATR	_	t_11994|gloss=against-him
 8	ἐπιγεγραμμένη	ἐπιγράφω	v	v-srpefn-	Case=n|Gender=f|Mood=p|Number=s|Tense=r|Voice=e	2	PNOM	_	t_11995|gloss=written-above
-9	Ο	ὁ	l	l-s---mn-	Case=n|Gender=m|Number=s	10	ATR	_	t_11996|gloss=the
-10	ΒΑΣΙΛΕΥΣ	βασιλεύς	n	n-s---mn-	Case=n|Gender=m|Number=s	8	OBJ	_	t_11997|gloss=king
-11	ΤΩΝ	ὁ	l	l-p---mg-	Case=g|Gender=m|Number=p	12	ATR	_	t_11998|gloss=the
-12	ΙΟΥΔΑΙΩΝ	ἰουδαῖος	n	n-p---mg-	Case=g|Gender=m|Number=p	10	ATR	_	t_11999|gloss=jews
+9	Ὁ	ὁ	l	l-s---mn-	Case=n|Gender=m|Number=s	10	ATR	_	t_11996|gloss=the
+10	βασιλεὺς	βασιλεύς	n	n-s---mn-	Case=n|Gender=m|Number=s	8	OBJ	_	t_11997|gloss=king
+11	τῶν	ὁ	l	l-p---mg-	Case=g|Gender=m|Number=p	12	ATR	_	t_11998|gloss=the
+12	Ἰουδαίων	ἰουδαῖος	n	n-p---mg-	Case=g|Gender=m|Number=p	10	ATR	_	t_11999|gloss=jews
 13	.	.	u	u--------	_	2	AuxK	_	t_12000|gloss=.
 
 
@@ -17210,21 +17205,20 @@
 11	·	·	u	u--------	_	3	AuxK	_	t_12556|gloss=·
 
 
-# text = κ ἀκεῖνοι ἀκούσαντες ὅτι ζῇ καὶ ἐθεάθη ὑπʼ αὐτῆς ἠπίστησαν .
+# text = κἀκεῖνοι ἀκούσαντες ὅτι ζῇ καὶ ἐθεάθη ὑπʼ αὐτῆς ἠπίστησαν .
 # sentence_id = 777
 # translation_lang = en
 # prose_translation = And when those men heard that he was alive and had been seen by her, they did not believe it.
-1	κ	καί	d	d--------	_	10	AuxY	_	t_12557|gloss=and
-2	ἀκεῖνοι	ἐκεῖνος	p	p-p---mn-	Case=n|Gender=m|Number=p	10	SBJ	_	t_12558|gloss=those-men
-3	ἀκούσαντες	ἀκούω	v	v-papamn-	Case=n|Gender=m|Mood=p|Number=p|Tense=a|Voice=a	10	ADV	_	t_12559|gloss=having-heard
-4	ὅτι	ὅτι	c	c--------	_	3	OBJ	_	t_12560|gloss=that
-5	ζῇ	ζάω	v	v3spia---	Mood=i|Number=s|Person=3|Tense=p|Voice=a	6	OBJ	_	t_12561|gloss=he-is-alive
-6	καὶ	καί	c	c--------	_	4	OBJ	_	t_12562|gloss=and
-7	ἐθεάθη	θεάομαι	v	v3saip---	Mood=i|Number=s|Person=3|Tense=a|Voice=p	6	OBJ	_	t_12563|gloss=he-had-been-seen
-8	ὑπʼ	ὑπό	r	r--------	_	7	AuxP	_	t_12564|gloss=by
-9	αὐτῆς	αὐτός	p	p-s---fg-	Case=g|Gender=f|Number=s	8	ADV	_	t_12565|gloss=her
-10	ἠπίστησαν	ἀπιστέω	v	v3paia---	Mood=i|Number=p|Person=3|Tense=a|Voice=a	0	PRED	_	t_12566|gloss=did-not-believe
-11	.	.	u	u--------	_	10	AuxK	_	t_12567|gloss=.
+1	κἀκεῖνοι	ἐκεῖνος	p	p-p---mn-	Case=n|Gender=m|Number=p	9	SBJ	_	t_12558|gloss=and-those-men
+2	ἀκούσαντες	ἀκούω	v	v-papamn-	Case=n|Gender=m|Mood=p|Number=p|Tense=a|Voice=a	9	ADV	_	t_12559|gloss=having-heard
+3	ὅτι	ὅτι	c	c--------	_	2	OBJ	_	t_12560|gloss=that
+4	ζῇ	ζάω	v	v3spia---	Mood=i|Number=s|Person=3|Tense=p|Voice=a	5	OBJ	_	t_12561|gloss=he-is-alive
+5	καὶ	καί	c	c--------	_	3	OBJ	_	t_12562|gloss=and
+6	ἐθεάθη	θεάομαι	v	v3saip---	Mood=i|Number=s|Person=3|Tense=a|Voice=p	5	OBJ	_	t_12563|gloss=he-had-been-seen
+7	ὑπʼ	ὑπό	r	r--------	_	6	AuxP	_	t_12564|gloss=by
+8	αὐτῆς	αὐτός	p	p-s---fg-	Case=g|Gender=f|Number=s	7	ADV	_	t_12565|gloss=her
+9	ἠπίστησαν	ἀπιστέω	v	v3paia---	Mood=i|Number=p|Person=3|Tense=a|Voice=a	0	PRED	_	t_12566|gloss=did-not-believe
+10	.	.	u	u--------	_	9	AuxK	_	t_12567|gloss=.
 
 
 # text = Μετὰ δὲ ταῦτα δυσὶν ἐξ αὐτῶν περιπατοῦσιν ἐφανερώθη ἐν ἑτέρᾳ μορφῇ πορευομένοις εἰς ἀγρόν ·
@@ -17248,17 +17242,16 @@
 15	·	·	u	u--------	_	8	AuxK	_	t_12582|gloss=·
 
 
-# text = κ ἀκεῖνοι ἀπελθόντες ἀπήγγειλαν τοῖς λοιποῖς ·
+# text = κἀκεῖνοι ἀπελθόντες ἀπήγγειλαν τοῖς λοιποῖς ·
 # sentence_id = 779
 # translation_lang = en
 # prose_translation = And those went off and reported it to the rest.
-1	κ	καί	d	d--------	_	4	AuxY	_	t_12583|gloss=and
-2	ἀκεῖνοι	ἐκεῖνος	p	p-p---mn-	Case=n|Gender=m|Number=p	4	SBJ	_	t_12584|gloss=those
-3	ἀπελθόντες	ἀπέρχομαι	v	v-papamn-	Case=n|Gender=m|Mood=p|Number=p|Tense=a|Voice=a	4	ADV	_	t_12585|gloss=having-gone-off
-4	ἀπήγγειλαν	ἀπαγγέλλω	v	v3paia---	Mood=i|Number=p|Person=3|Tense=a|Voice=a	0	PRED	_	t_12586|gloss=reported
-5	τοῖς	ὁ	l	l-p---md-	Case=d|Gender=m|Number=p	6	ATR	_	t_12587|gloss=to-the
-6	λοιποῖς	λοιπός	a	a-p---md-	Case=d|Gender=m|Number=p	4	OBJ	_	t_12588|gloss=rest
-7	·	·	u	u--------	_	4	AuxK	_	t_12589|gloss=·
+1	κἀκεῖνοι	ἐκεῖνος	p	p-p---mn-	Case=n|Gender=m|Number=p	3	SBJ	_	t_12584|gloss=and-those
+2	ἀπελθόντες	ἀπέρχομαι	v	v-papamn-	Case=n|Gender=m|Mood=p|Number=p|Tense=a|Voice=a	3	ADV	_	t_12585|gloss=having-gone-off
+3	ἀπήγγειλαν	ἀπαγγέλλω	v	v3paia---	Mood=i|Number=p|Person=3|Tense=a|Voice=a	0	PRED	_	t_12586|gloss=reported
+4	τοῖς	ὁ	l	l-p---md-	Case=d|Gender=m|Number=p	5	ATR	_	t_12587|gloss=to-the
+5	λοιποῖς	λοιπός	a	a-p---md-	Case=d|Gender=m|Number=p	3	OBJ	_	t_12588|gloss=rest
+6	·	·	u	u--------	_	3	AuxK	_	t_12589|gloss=·
 
 
 # text = οὐ δὲ ἐκείνοις ἐπίστευσαν .
@@ -17339,7 +17332,7 @@
 11	.	.	u	u--------	_	8	AuxK	_	t_12649|gloss=.
 
 
-# text = σημεῖα δὲ τοῖς πιστεύσασιν ἀκολουθήσει ταῦτα , ἐν τῶ ὀνόματί μου δαιμόνια ἐκβαλοῦσιν , γλώσσαις λαλήσουσιν , [ καὶ ἐν ταῖς χερσὶν ] ὄφεις ἀροῦσιν κ ἂν θανάσιμόν τι πίωσιν οὐ μὴ αὐτοὺς βλάψῃ , ἐπὶ ἀρρώστους χεῖρας ἐπιθήσουσιν καὶ καλῶς ἕξουσιν .
+# text = σημεῖα δὲ τοῖς πιστεύσασιν ἀκολουθήσει ταῦτα , ἐν τῶ ὀνόματί μου δαιμόνια ἐκβαλοῦσιν , γλώσσαις λαλήσουσιν , [ καὶ ἐν ταῖς χερσὶν ] ὄφεις ἀροῦσιν κἂν θανάσιμόν τι πίωσιν οὐ μὴ αὐτοὺς βλάψῃ , ἐπὶ ἀρρώστους χεῖρας ἐπιθήσουσιν καὶ καλῶς ἕξουσιν .
 # sentence_id = 783
 # translation_lang = en
 # prose_translation = And these signs will accompany those who believe: in my name they will cast out demons, they will speak in [new] tongues, [and] they will pick up serpents [with their hands], and if they drink anything deadly, it will not hurt them at all; they will lay hands on the sick, and they will be well.
@@ -17368,24 +17361,23 @@
 23	]	]	u	u--------	_	19	AuxX	_	t_12672|gloss=]
 24	ὄφεις	ὄφις	n	n-p---ma-	Case=a|Gender=m|Number=p	25	OBJ	_	t_12673|gloss=serpents
 25	ἀροῦσιν	αἴρω	v	v3pfia---	Mood=i|Number=p|Person=3|Tense=f|Voice=a	16	APOS	_	t_12674|gloss=they-will-pick-up
-26	κ	καί	d	d--------	_	34	AuxY	_	t_12675|gloss=and
-27	ἂν	ἐάν	c	c--------	_	34	AuxC	_	t_12676|gloss=if
-28	θανάσιμόν	θανάσιμος	a	a-s---na-	Case=a|Gender=n|Number=s	29	ATR	_	t_12677|gloss=deadly
-29	τι	τις	p	p-s---na-	Case=a|Gender=n|Number=s	30	OBJ	_	t_12678|gloss=anything
-30	πίωσιν	πίνω	v	v3pasa---	Mood=s|Number=p|Person=3|Tense=a|Voice=a	27	ADV	_	t_12679|gloss=they-drink
-31	οὐ	οὐ	d	d--------	_	34	AuxZ	_	t_12680|gloss=not
-32	μὴ	μή	d	d--------	_	34	AuxZ	_	t_12681|gloss=not
-33	αὐτοὺς	αὐτός	p	p-p---ma-	Case=a|Gender=m|Number=p	34	OBJ	_	t_12682|gloss=them
-34	βλάψῃ	βλάπτω	v	v3sasa---	Mood=s|Number=s|Person=3|Tense=a|Voice=a	25	APOS	_	t_12683|gloss=it-will-hurt
-35	,	,	u	u--------	_	34	AuxX	_	t_12684|gloss=,
-36	ἐπὶ	ἐπί	r	r--------	_	39	AuxP	_	t_12685|gloss=upon
-37	ἀρρώστους	ἄρρωστος	a	a-p---ma-	Case=a|Gender=m|Number=p	36	ADV	_	t_12686|gloss=sick-people
-38	χεῖρας	χείρ	n	n-p---fa-	Case=a|Gender=f|Number=p	39	OBJ	_	t_12687|gloss=hands
-39	ἐπιθήσουσιν	ἐπιτίθημι	v	v3pfia---	Mood=i|Number=p|Person=3|Tense=f|Voice=a	40	APOS	_	t_12688|gloss=they-will-lay
-40	καὶ	καί	c	c--------	_	34	APOS	_	t_12689|gloss=and
-41	καλῶς	καλῶς	d	d--------	_	42	ADV	_	t_12690|gloss=well
-42	ἕξουσιν	ἔχω	v	v3pfia---	Mood=i|Number=p|Person=3|Tense=f|Voice=a	40	APOS	_	t_12691|gloss=they-will-be
-43	.	.	u	u--------	_	5	AuxK	_	t_12692|gloss=.
+26	κἂν	κἄν	c	c--------	_	33	AuxC	_	t_12676|gloss=and-if
+27	θανάσιμόν	θανάσιμος	a	a-s---na-	Case=a|Gender=n|Number=s	28	ATR	_	t_12677|gloss=deadly
+28	τι	τις	p	p-s---na-	Case=a|Gender=n|Number=s	29	OBJ	_	t_12678|gloss=anything
+29	πίωσιν	πίνω	v	v3pasa---	Mood=s|Number=p|Person=3|Tense=a|Voice=a	26	ADV	_	t_12679|gloss=they-drink
+30	οὐ	οὐ	d	d--------	_	33	AuxZ	_	t_12680|gloss=not
+31	μὴ	μή	d	d--------	_	33	AuxZ	_	t_12681|gloss=not
+32	αὐτοὺς	αὐτός	p	p-p---ma-	Case=a|Gender=m|Number=p	33	OBJ	_	t_12682|gloss=them
+33	βλάψῃ	βλάπτω	v	v3sasa---	Mood=s|Number=s|Person=3|Tense=a|Voice=a	25	APOS	_	t_12683|gloss=it-will-hurt
+34	,	,	u	u--------	_	33	AuxX	_	t_12684|gloss=,
+35	ἐπὶ	ἐπί	r	r--------	_	38	AuxP	_	t_12685|gloss=upon
+36	ἀρρώστους	ἄρρωστος	a	a-p---ma-	Case=a|Gender=m|Number=p	35	ADV	_	t_12686|gloss=sick-people
+37	χεῖρας	χείρ	n	n-p---fa-	Case=a|Gender=f|Number=p	38	OBJ	_	t_12687|gloss=hands
+38	ἐπιθήσουσιν	ἐπιτίθημι	v	v3pfia---	Mood=i|Number=p|Person=3|Tense=f|Voice=a	39	APOS	_	t_12688|gloss=they-will-lay
+39	καὶ	καί	c	c--------	_	33	APOS	_	t_12689|gloss=and
+40	καλῶς	καλῶς	d	d--------	_	41	ADV	_	t_12690|gloss=well
+41	ἕξουσιν	ἔχω	v	v3pfia---	Mood=i|Number=p|Person=3|Tense=f|Voice=a	39	APOS	_	t_12691|gloss=they-will-be
+42	.	.	u	u--------	_	5	AuxK	_	t_12692|gloss=.
 
 
 # text = Ὁ μὲν οὖν κύριος [ Ἰησοῦς ] μετὰ τὸ λαλῆσαι αὐτοῖς ἀνελήμφθη εἰς τὸν οὐρανὸν καὶ ἐκάθισεν ἐκ δεξιῶν τοῦ θεοῦ .

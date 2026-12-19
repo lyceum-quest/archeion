@@ -3877,7 +3877,7 @@
 25	οὐ	οὐ	d	d--------	_	26	AuxZ	_	t_123875|gloss=not
 26	λάθον	λανθάνω	v	v3paia---	Mood=i|Number=p|Person=3|Tense=a|Voice=a	24	PRED	_	t_123876|gloss=escaped-the-notice-of
 27	εὐρύοπα	εὐρύοπα	a	a-s---ma-	Case=a|Gender=m|Number=s	28	ATR	_	t_123877|gloss=wide-seeing
-28	Ζῆν	ζάω	n	n-s---ma-	Case=a|Gender=m|Number=s	26	OBJ	_	t_123878|gloss=Zeus
+28	Ζῆν	ζεύς	n	n-s---ma-	Case=a|Gender=m|Number=s	26	OBJ	_	t_123878|gloss=Zeus
 29	ἐς	εἰς	r	r--------	_	31	AuxP	_	t_123879|gloss=in
 30	πεδίον	πεδίον	n	n-s---na-	Case=a|Gender=n|Number=s	29	OBJ	_	t_123880|gloss=the-plain
 31	προφανέντε	προφαίνω	v	v3paip---	Mood=i|Number=p|Person=3|Tense=a|Voice=p	26	ADV	_	t_123881|gloss=appearing
@@ -4984,7 +4984,7 @@
 4	πάντα	πᾶς	a	a-p---nn-	Case=n|Gender=n|Number=p	3	ATR	_	t_124656|gloss=all
 5	μέμυκεν	μυκάομαι	v	v3sria---	Mood=i|Number=s|Person=3|Tense=r|Voice=a	2	PRED	_	t_124657|gloss=closed-up
 6	ὅσσʼ	ὅσος	a	a-p---nn-	Case=n|Gender=n|Number=p	7	OBJ	_	t_124658|gloss=as-many-as
-7	ἐτύπη	ἐτύπω	v	v3siia---	Case=n|Gender=n|Number=p	3	ATR	_	t_124659|gloss=had-been-dealt
+7	ἐτύπη	τύπτω	v	v3saip---	Mood=i|Number=s|Person=3|Tense=a|Voice=p	3	ATR	_	t_124659|gloss=had-been-dealt
 8	·	·	u	u--------	_	2	AuxK	_	t_124660|gloss=;
 
 
@@ -6951,7 +6951,7 @@
 18	μὴ	μή	c	c--------	_	17	AuxC	_	t_126087|gloss=lest
 19	ὃ	ὅς	p	p-s---mn-	Case=n|Gender=m|Number=s	25	SBJ	_	t_126088|gloss=he
 20	μὲν	μέν	g	g--------	_	40	AuxY	_	t_126089|gloss=on-one-hand
-21	ἀχνυμένῃ	ἀχεύω	v	v-sppefd-	Case=d|Gender=f|Number=s	22	ATR	_	t_126090|gloss=grieving
+21	ἀχνυμένῃ	ἄχνυμαι	v	v-sppefd-	Case=d|Gender=f|Mood=p|Number=s|Tense=p|Voice=e	22	ATR	_	t_126090|gloss=grieving
 22	κραδίῃ	καρδία	n	n-s---fd-	Case=d|Gender=f|Number=s	25	ADV	_	t_126091|gloss=in-heart
 23	χόλον	χόλος	n	n-s---ma-	Case=a|Gender=m|Number=s	25	OBJ	_	t_126092|gloss=anger
 24	οὐκ	οὐ	d	d--------	_	25	AuxZ	_	t_126093|gloss=not
@@ -7703,7 +7703,7 @@
 14	στόρεσαν	στορέννυμι	v	v3paia---	Mood=i|Number=p|Person=3|Tense=a|Voice=a	12	PRED	_	t_126632|gloss=made-ready
 15	δοιὼ	δοιώ	a	a-d---na-	Case=a|Gender=n|Number=d	16	ATR	_	t_126633|gloss=two
 16	λέχεʼ	λέχος	n	n-p---na-	Case=a|Gender=n|Number=d	14	OBJ	_	t_126634|gloss=beds
-17	ἐγκονέουσαι	ἐγκονέω	a	v-pppafn-	Case=n|Gender=f|Mood=p|Number=p|Tense=p|Voice=a	14	ADV	_	t_126635|gloss=hurrying
+17	ἐγκονέουσαι	ἐγκονέω	v	v-pppafn-	Case=n|Gender=f|Mood=p|Number=p|Tense=p|Voice=a	14	ADV	_	t_126635|gloss=hurrying
 18	.	.	u	u--------	_	12	AuxK	_	t_126636|gloss=.
 
 
@@ -7809,7 +7809,7 @@
 20	μένω	μένω	v	v1spsa---	Mood=s|Number=s|Person=1|Tense=p|Voice=a	21	ADV	_	t_126714|gloss=may-wait
 21	καὶ	καί	c	c--------	_	16	COORD	_	t_126715|gloss=and
 22	λαὸν	λαός	n	n-s---ma-	Case=a|Gender=m|Number=s	23	OBJ	_	t_126716|gloss=the-army
-23	ἐρύκω	ἐρύκω	v	a-d---na-	Mood=s|Number=s|Person=1|Tense=a|Voice=a	21	ADV	_	t_126717|gloss=may-hold-back
+23	ἐρύκω	ἐρύκω	v	v1spsa---	Mood=s|Number=s|Person=1|Tense=p|Voice=a	21	ADV	_	t_126717|gloss=may-hold-back
 24	.	.	u	u--------	_	6	AuxK	_	t_126718|gloss=.
 
 

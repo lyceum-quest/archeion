@@ -1,0 +1,32 @@
+# Romans: Westcott-Hort's capitals (1:1, 10:9), a word split in two (9:27), and OGA's tagging slips that check-tokens finds.
+token	form	lemma	upos	xpos	feats	head	deprel	gloss	note
+t_1	Παῦλος	παῦλος	=	=	=	=	=	=	capitals: WH prints the opening in capitals
+t_537	=	ἐπίγνωσις	=	=	=	=	=	=	noun ἐπίγνωσις, not γιγνώσκω
+t_1360	=	=	n	n-s---mn-	Case=n|Gender=m|Number=s	e_20	SBJ	=	noun ἰός (venom), not a verb; subject of the verbless clause
+t_1379	=	=	v	v--ana---	Mood=n|Tense=a|Voice=a	t_1375	ADV	=	aorist infinitive with ὀξεῖς (swift to shed)
+t_1380	=	=	n	n-s---na-	Case=a|Gender=n|Number=s	t_1379	OBJ	=	αἷμα, object of ἐκχέαι
+t_1762	=	=	v	v3saip---	Mood=i|Number=s|Person=3|Tense=a|Voice=p	t_1760	OBJ	=	aorist passive verb (was a noun); the quotation λέγομεν introduces
+t_1764	=	=	=	=	=	t_1762	=	=	dative with ἐλογίσθη
+t_1766	=	=	=	=	=	t_1762	SBJ	=	subject of ἐλογίσθη
+t_1946	=	τίθημι	v	v1sria---	Mood=i|Number=s|Person=1|Tense=r|Voice=a	t_1942	ADV	=	perfect of τίθημι, 1st singular (was καθίστημι with a case)
+t_1943	=	=	n	n-s---ma-	Case=a|Gender=m|Number=s	t_1946	OCOMP	=	πατέρα, accusative predicate of τέθεικα
+t_1945	=	=	=	=	=	t_1943	ATR	=	father of many nations
+t_4274	=	=	=	=	Case=n|Gender=n|Mood=p|Number=p|Tense=r|Voice=a	=	=	=	perfect participle: Mood, Tense and Voice were missing
+t_4747	=	=	n	n-s---md-	Case=d|Gender=m|Number=s	t_4745	ADV	=	Hosea, dative after ἐν (was a verb)
+t_4746	=	=	=	=	=	t_4747	ATR	=	article of Ὠσηέ
+t_4749	=	=	v	v1sfia---	Mood=i|Number=s|Person=1|Tense=f|Voice=a	t_4748	OBJ	=	future of καλέω (was a noun); the quotation
+t_4803	ὑπόλιμμα	ὑπόλειμμα	n	n-s---nn-	Case=n|Gender=n|Number=s	t_4805	SBJ	remnant	one word, ὑπόλιμμα, split by the source into ὑπό + λιμμα
+t_4804	DELETE	=	=	=	=	=	=	=	second half of ὑπόλιμμα
+t_4802	=	=	=	=	=	t_4803	ATR	=	article of ὑπόλιμμα
+t_5062	Κύριος	κύριος	n	n-s---mn-	Case=n|Gender=m|Number=s	=	=	=	capitals: WH prints the confession in capitals
+t_5063	Ἰησοῦς	ἰησοῦς	n	n-s---mn-	Case=n|Gender=m|Number=s	=	=	=	capitals
+t_5262	=	=	v	v1saip---	Mood=i|Number=s|Person=1|Tense=a|Voice=p	=	=	=	aorist passive of εὑρίσκω (was a noun)
+t_5466	=	=	v	v3samp---	Mood=m|Number=s|Person=3|Tense=a|Voice=p	t_5465	OBJ	=	aorist imperative (was a noun); the quotation λέγει introduces
+t_5468	=	=	=	=	=	t_5466	SBJ	=	subject of γενηθήτω
+t_5670	=	=	=	p2s---cn-	Case=n|Gender=c|Number=s|Person=2	=	=	=	pronoun tag (was an adjective tag)
+t_6871	=	=	v	v1spia---	Mood=i|Number=s|Person=1|Tense=p|Voice=a	t_6869	OBJ	=	ζῶ ἐγώ, present verb (was a vocative noun)
+t_6872	=	=	=	=	=	t_6871	SBJ	=	subject of ζῶ
+t_7311	=	=	v	v3sfim---	Mood=i|Number=s|Person=3|Tense=f|Voice=m	t_7310	OBJ	=	future of εἰμί (was a noun); the quotation
+t_7313	=	=	=	=	=	t_7311	SBJ	=	subject of ἔσται
+t_7965	=	πατροβᾶς	=	=	=	=	=	=	lemma accented
+lemma:μη	=	μή	=	=	=	=	=	=	μή, accented like its other tokens

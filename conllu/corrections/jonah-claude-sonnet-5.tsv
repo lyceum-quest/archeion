@@ -1,0 +1,20 @@
+# Corrections to conllu/generated/jonah-claude-sonnet-5 (OGA v0.2.0 annotation of the Perseus text), applied by
+# kai run fix-tokens. Found by kai run check-tokens; see scripts/generate/fix-tokens.roc for the format.
+token	form	lemma	upos	xpos	feats	head	deprel	gloss	note
+t_1	Καὶ	=	=	=	=	=	=	=	the edition's opening capitals ΚΑΙ
+t_506	ἀπέρριψάς	=	=	=	=	=	=	=	verse number 4 fused to the word
+t_530	καὶ	καί	c	c--------	=	=	=	=	verse number 5 fused to the word; lemma was 5
+t_549	περιεχύθη	=	v	v3saip---	=	0	PRED	=	verse number 6 fused to the word; finite verb, the sentence's predicate (was a noun under an elided verb)
+t_550	=	=	=	=	=	t_549	SBJ	=	ὕδωρ subject of περιεχύθη
+t_551	=	=	=	=	=	t_549	ADV	=	μοι with περιεχύθη
+t_552	=	=	=	=	=	t_549	AuxP	=	ἕως with περιεχύθη
+t_554	=	=	=	=	=	t_549	AuxK	=	full stop on the predicate
+e_2	DELETE	=	=	=	=	=	=	=	no verb is elided: περιεχύθη is the predicate
+t_568	κατέβην	=	v	v1saia---	Mood=i|Number=s|Person=1|Tense=a|Voice=a	t_559	PRED	=	verse number 7 fused to the word; aorist indicative coordinated with ἐκύκλωσεν and ἔδυ (was an adjective)
+t_569	=	=	=	=	=	t_568	AuxP	=	εἰς γῆν goes with κατέβην
+t_589	ἐν	ἐν	r	r--------	_	t_599	AuxP	=	verse number 8 fused to the word; ἐν τῷ ἐκλιπεῖν
+t_613	φυλασσόμενοι	=	=	=	=	=	=	=	verse number 9 fused to the word
+t_621	ἐγὼ	=	=	=	=	=	=	=	verse number 10 fused to the word
+t_639	Καὶ	καί	=	=	=	=	=	=	verse number 11 fused to the word; lemma was 11
+t_1002	=	=	p	p2s---cn-	Case=n|Gender=c|Number=s|Person=2	=	=	=	σύ pronoun tag (was an adjective tag)
+lemma:μη	=	μή	=	=	=	=	=	=	μη (before δέ, from μηδέ split) is μή

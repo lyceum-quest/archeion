@@ -1,10 +1,10 @@
-# text = ΠΟΛΥΜΕΡΩΣ ΚΑΙ ΠΟΛΥΤΡΟΠΩΣ πάλαι ὁ θεὸς λαλήσας τοῖς πατράσιν ἐν τοῖς προφήταις ἐπʼ ἐσχάτου τῶν ἡμερῶν τούτων ἐλάλησεν ἡμῖν ἐν υἱῷ , ὃν ἔθηκεν κληρονόμον πάντων , διʼ οὗ καὶ ἐποίησεν τοὺς αἰῶνας ·
+# text = Πολυμερῶς καὶ πολυτρόπως πάλαι ὁ θεὸς λαλήσας τοῖς πατράσιν ἐν τοῖς προφήταις ἐπʼ ἐσχάτου τῶν ἡμερῶν τούτων ἐλάλησεν ἡμῖν ἐν υἱῷ , ὃν ἔθηκεν κληρονόμον πάντων , διʼ οὗ καὶ ἐποίησεν τοὺς αἰῶνας ·
 # sentence_id = 1
 # translation_lang = en
 # prose_translation = God, who spoke of old to the fathers in the prophets in many portions and in many ways, has in these last days spoken to us in a Son, whom he appointed heir of all things, through whom also he made the ages,
-1	ΠΟΛΥΜΕΡΩΣ	πολυμερωσ	d	d--------	_	2	ADV	_	t_1|gloss=in-many-portions
-2	ΚΑΙ	καί	c	c--------	_	18	COORD	_	t_2|gloss=and
-3	ΠΟΛΥΤΡΟΠΩΣ	πολύτροπος	d	d--------	_	2	ADV	_	t_3|gloss=in-many-ways
+1	Πολυμερῶς	πολυμερῶς	d	d--------	_	2	ADV	_	t_1|gloss=in-many-portions
+2	καὶ	καί	c	c--------	_	18	COORD	_	t_2|gloss=and
+3	πολυτρόπως	πολυτρόπως	d	d--------	_	2	ADV	_	t_3|gloss=in-many-ways
 4	πάλαι	πάλαι	d	d--------	_	7	ADV	_	t_4|gloss=long-ago
 5	ὁ	ὁ	l	l-s---mn-	Case=n|Gender=m|Number=s	6	ATR	_	t_5|gloss=-
 6	θεὸς	θεός	n	n-s---mn-	Case=n|Gender=m|Number=s	18	SBJ	_	t_6|gloss=God
@@ -868,12 +868,12 @@
 # prose_translation = Therefore, holy brothers, partakers of a heavenly calling, consider the apostle and high priest of our confession, Jesus, who was faithful to him who made him, as also Moses was [faithful] in all his house.
 1	Ὅθεν	ὅθεν	d	d--------	_	10	ADV	_	t_665|gloss=therefore
 2	,	,	u	u--------	_	10	AuxX	_	t_666|gloss=,
-3	ἀδελφοὶ	ἀδελφός	n	n-p---mv-	Case=v|Gender=m|Number=p	5	ExD	_	t_667|gloss=brothers
+3	ἀδελφοὶ	ἀδελφός	n	n-p---mv-	Case=v|Gender=m|Number=p	10	ExD	_	t_667|gloss=brothers
 4	ἅγιοι	ἅγιος	a	a-p---mv-	Case=v|Gender=m|Number=p	3	ATR	_	t_668|gloss=holy
-5	,	,	u	u--------	_	10	APOS	_	t_669|gloss=,
+5	,	,	u	u--------	_	10	AuxX	_	t_669|gloss=,
 6	κλήσεως	κλῆσις	n	n-s---fg-	Case=g|Gender=f|Number=s	8	ATR	_	t_670|gloss=calling
 7	ἐπουρανίου	ἐπουράνιος	a	a-s---fg-	Case=g|Gender=f|Number=s	6	ATR	_	t_671|gloss=heavenly
-8	μέτοχοι	μέτοχος	n	n-p---mv-	Case=v|Gender=m|Number=p	5	ExD	_	t_672|gloss=partakers
+8	μέτοχοι	μέτοχος	n	n-p---mv-	Case=v|Gender=m|Number=p	3	ATR	_	t_672|gloss=partakers
 9	,	,	u	u--------	_	10	AuxX	_	t_673|gloss=,
 10	κατανοήσατε	κατανοέω	v	v2pama---	Mood=m|Number=p|Person=2|Tense=a|Voice=a	0	PRED	_	t_674|gloss=consider
 11	τὸν	ὁ	l	l-s---ma-	Case=a|Gender=m|Number=s	12	ATR	_	t_675|gloss=the
@@ -1333,35 +1333,34 @@
 17	·	·	u	u--------	_	1	AuxK	_	t_1011|gloss=.
 
 
-# text = καὶ γάρ ἐσμεν εὐηγγελισμένοι καθάπερ κ ἀκεῖνοι , ἀλλʼ οὐκ ὠφέλησεν ὁ λόγος τῆς ἀκοῆς ἐκείνους , μὴ συνκεκερασμένους τῇ πίστει τοῖς ἀκούσασιν [0] .
+# text = καὶ γάρ ἐσμεν εὐηγγελισμένοι καθάπερ κἀκεῖνοι , ἀλλʼ οὐκ ὠφέλησεν ὁ λόγος τῆς ἀκοῆς ἐκείνους , μὴ συνκεκερασμένους τῇ πίστει τοῖς ἀκούσασιν [0] .
 # sentence_id = 52
 # translation_lang = en
 # prose_translation = For indeed we have had good news preached to us, just as they also did, but the message heard did not profit those [who heard it], because they were not united by faith with those who heard [it].
-1	καὶ	καί	d	d--------	_	9	AuxY	_	t_1012|gloss=indeed
-2	γάρ	γάρ	d	d--------	_	9	AuxY	_	t_1013|gloss=for
-3	ἐσμεν	εἰμί	v	v1ppia---	Mood=i|Number=p|Person=1|Tense=p|Voice=a	9	PRED	_	t_1014|gloss=we-are
+1	καὶ	καί	d	d--------	_	8	AuxY	_	t_1012|gloss=indeed
+2	γάρ	γάρ	d	d--------	_	8	AuxY	_	t_1013|gloss=for
+3	ἐσμεν	εἰμί	v	v1ppia---	Mood=i|Number=p|Person=1|Tense=p|Voice=a	8	PRED	_	t_1014|gloss=we-are
 4	εὐηγγελισμένοι	εὐαγγελίζομαι	v	v-prpemn-	Case=n|Gender=m|Mood=p|Number=p|Tense=r|Voice=e	3	PNOM	_	t_1015|gloss=having-had-good-news-preached
 5	καθάπερ	καθά	c	c--------	_	3	AuxC	_	t_1016|gloss=just-as
-6	κ	καί	d	d--------	_	7	AuxZ	_	t_1017|gloss=also
-7	ἀκεῖνοι	ἐκεῖνος	p	p-p---mn-	Case=n|Gender=m|Number=p	24	SBJ	_	t_1018|gloss=those
-8	,	,	u	u--------	_	0	AuxX	_	t_1019|gloss=,
-9	ἀλλʼ	ἀλλά	c	c--------	_	8	COORD	_	t_1020|gloss=but
-10	οὐκ	οὐ	d	d--------	_	11	AuxZ	_	t_1021|gloss=not
-11	ὠφέλησεν	ὠφελέω	v	v3saia---	Mood=i|Number=s|Person=3|Tense=a|Voice=a	9	PRED	_	t_1022|gloss=it-profited
-12	ὁ	ὁ	l	l-s---mn-	Case=n|Gender=m|Number=s	13	ATR	_	t_1023|gloss=the
-13	λόγος	λόγος	n	n-s---mn-	Case=n|Gender=m|Number=s	11	SBJ	_	t_1024|gloss=message
-14	τῆς	ὁ	l	l-s---fg-	Case=g|Gender=f|Number=s	15	ATR	_	t_1025|gloss=of-the
-15	ἀκοῆς	ἀκοή	n	n-s---fg-	Case=g|Gender=f|Number=s	13	ATR	_	t_1026|gloss=hearing
-16	ἐκείνους	ἐκεῖνος	p	p-p---ma-	Case=a|Gender=m|Number=p	11	OBJ	_	t_1027|gloss=those
-17	,	,	u	u--------	_	8	AuxX	_	t_1028|gloss=,
-18	μὴ	μή	d	d--------	_	19	AuxZ	_	t_1029|gloss=not
-19	συνκεκερασμένους	συγκεράζω	v	v-prpema-	Case=a|Gender=m|Mood=p|Number=p|Tense=r|Voice=e	11	ADV	_	t_1030|gloss=being-united
-20	τῇ	ὁ	l	l-s---fd-	Case=d|Gender=f|Number=s	21	ATR	_	t_1031|gloss=with-the
-21	πίστει	πίστις	n	n-s---fd-	Case=d|Gender=f|Number=s	19	OBJ	_	t_1032|gloss=faith
-22	τοῖς	ὁ	l	l-p---md-	Case=d|Gender=m|Number=p	23	ATR	_	t_1033|gloss=of-those
-23	ἀκούσασιν	ἀκούω	v	v-papamd-	Case=d|Gender=m|Mood=p|Number=p|Tense=a|Voice=a	19	OBJ	_	t_1034|gloss=who-heard
-24	[0]	[0]	-	---------	_	5	ADV	_	e_19
-25	.	.	u	u--------	_	8	AuxK	_	t_1035|gloss=.
+6	κἀκεῖνοι	ἐκεῖνος	p	p-p---mn-	Case=n|Gender=m|Number=p	23	SBJ	_	t_1018|gloss=those
+7	,	,	u	u--------	_	0	AuxX	_	t_1019|gloss=,
+8	ἀλλʼ	ἀλλά	c	c--------	_	7	COORD	_	t_1020|gloss=but
+9	οὐκ	οὐ	d	d--------	_	10	AuxZ	_	t_1021|gloss=not
+10	ὠφέλησεν	ὠφελέω	v	v3saia---	Mood=i|Number=s|Person=3|Tense=a|Voice=a	8	PRED	_	t_1022|gloss=it-profited
+11	ὁ	ὁ	l	l-s---mn-	Case=n|Gender=m|Number=s	12	ATR	_	t_1023|gloss=the
+12	λόγος	λόγος	n	n-s---mn-	Case=n|Gender=m|Number=s	10	SBJ	_	t_1024|gloss=message
+13	τῆς	ὁ	l	l-s---fg-	Case=g|Gender=f|Number=s	14	ATR	_	t_1025|gloss=of-the
+14	ἀκοῆς	ἀκοή	n	n-s---fg-	Case=g|Gender=f|Number=s	12	ATR	_	t_1026|gloss=hearing
+15	ἐκείνους	ἐκεῖνος	p	p-p---ma-	Case=a|Gender=m|Number=p	10	OBJ	_	t_1027|gloss=those
+16	,	,	u	u--------	_	7	AuxX	_	t_1028|gloss=,
+17	μὴ	μή	d	d--------	_	18	AuxZ	_	t_1029|gloss=not
+18	συνκεκερασμένους	συγκεράζω	v	v-prpema-	Case=a|Gender=m|Mood=p|Number=p|Tense=r|Voice=e	10	ADV	_	t_1030|gloss=being-united
+19	τῇ	ὁ	l	l-s---fd-	Case=d|Gender=f|Number=s	20	ATR	_	t_1031|gloss=with-the
+20	πίστει	πίστις	n	n-s---fd-	Case=d|Gender=f|Number=s	18	OBJ	_	t_1032|gloss=faith
+21	τοῖς	ὁ	l	l-p---md-	Case=d|Gender=m|Number=p	22	ATR	_	t_1033|gloss=of-those
+22	ἀκούσασιν	ἀκούω	v	v-papamd-	Case=d|Gender=m|Mood=p|Number=p|Tense=a|Voice=a	18	OBJ	_	t_1034|gloss=who-heard
+23	[0]	[0]	-	---------	_	5	ADV	_	e_19
+24	.	.	u	u--------	_	7	AuxK	_	t_1035|gloss=.
 
 
 # text = Εἰσερχόμεθα γὰρ εἰς [ τὴν ] κατάπαυσιν οἱ πιστεύσαντες , καθὼς εἴρηκεν Ὡς ὤμοσα ἐν τῇ ὀργῇ μου Εἰ εἰσελεύσονται εἰς τὴν κατάπαυσίν μου , καίτοι τῶν ἔργων ἀπὸ καταβολῆς κόσμου γενηθέντων , εἴρηκεν γάρ που περὶ τῆς ἑβδόμης οὕτως Καὶ κατέπαυσεν ὁ θεὸς ἐν τῇ ἡμέρᾳ τῇ ἑβδόμῃ ἀπὸ πάντων τῶν ἔργων αὐτοῦ , καὶ ἐν τούτῳ πάλιν Εἰ εἰσελεύσονται εἰς τὴν κατάπαυσίν μου .
@@ -1842,11 +1841,11 @@
 25	·	·	u	u--------	_	10	AuxK	_	t_1424|gloss=;
 
 
-# text = καθὼς καὶ ἐν ἑτέρῳ λέγει Σὺ ἱερεὺς εἰς τὸν αἰῶνα κατὰ τὴν τάξιν Μελ - χισεδέκ [0] .
+# text = καθὼς καὶ ἐν ἑτέρῳ λέγει Σὺ ἱερεὺς εἰς τὸν αἰῶνα κατὰ τὴν τάξιν Μελχισεδέκ [0] .
 # sentence_id = 67
 # translation_lang = en
 # prose_translation = as he also says in another place, "You are a priest forever according to the order of Melchizedek."
-1	καθὼς	καθώς	c	c--------	_	17	AuxC	_	t_1425|gloss=as
+1	καθὼς	καθώς	c	c--------	_	15	AuxC	_	t_1425|gloss=as
 2	καὶ	καί	d	d--------	_	4	AuxZ	_	t_1426|gloss=also
 3	ἐν	ἐν	r	r--------	_	5	AuxP	_	t_1427|gloss=in
 4	ἑτέρῳ	ἕτερος	a	a-s---md-	Case=d|Gender=m|Number=s	3	ADV	_	t_1428|gloss=another
@@ -1859,11 +1858,9 @@
 11	κατὰ	κατά	r	r--------	_	5	AuxP	_	t_1435|gloss=according-to
 12	τὴν	ὁ	l	l-s---fa-	Case=a|Gender=f|Number=s	13	ATR	_	t_1436|gloss=the
 13	τάξιν	τάξις	n	n-s---fa-	Case=a|Gender=f|Number=s	11	ADV	_	t_1437|gloss=order
-14	Μελ	μελ	n	n-s---mn-	Case=n|Gender=m|Number=s	13	APOS	_	t_1438|gloss=of-Melchizedek
-15	-	-	u	u--------	_	17	AuxG	_	t_1439|gloss=-
-16	χισεδέκ	χισεδέκ	n	n-s---mn-	Case=v|Gender=m|Number=s	5	OBJ	_	t_1440|gloss=Melchizedek
-17	[0]	[0]	-	---------	_	0	PRED	_	e_25
-18	.	.	u	u--------	_	17	AuxK	_	t_1441|gloss=.
+14	Μελχισεδέκ	μελχισεδὲκ	n	n-s---mg-	Case=g|Gender=m|Number=s	13	ATR	_	t_1438|gloss=Melchizedek
+15	[0]	[0]	-	---------	_	0	PRED	_	e_25
+16	.	.	u	u--------	_	15	AuxK	_	t_1441|gloss=.
 
 
 # text = ὃς ἐν ταῖς ἡμέραις τῆς σαρκὸς αὐτοῦ , δεήσεις τε καὶ ἱκετηρίας πρὸς τὸν δυνάμενον σώζειν αὐτὸν ἐκ θανάτου μετὰ κραυγῆς ἰσχυρᾶς καὶ δακρύων προσενέγκας καὶ εἰσακουσθεὶς ἀπὸ τῆς εὐλαβείας , καίπερ ὢν υἱός , ἔμαθεν ἀφʼ ὧν ἔπαθεν τὴν ὑπακοήν , καὶ τελειωθεὶς ἐγένετο πᾶσιν τοῖς ὑπακούουσιν αὐτῷ αἴτιος σωτηρίας αἰωνίου , προσαγορευθεὶς ὑπὸ τοῦ θεοῦ ἀρχιερεὺς κατὰ τὴν τάξιν Μελχισεδέκ .
@@ -3259,8 +3256,8 @@
 8	ἐπουρανίων	ἐπουράνιος	a	a-p---mg-	Case=g|Gender=m|Number=p	6	OBJ	_	t_2546|gloss=heavenly-things
 9	,	,	u	u--------	_	21	AuxX	_	t_2547|gloss=,
 10	καθὼς	καθώς	d	d--------	_	6	AuxC	_	t_2548|gloss=just-as
-11	κεχρημάτισται	χρηματίζω	v	v3srie---	Case=n|Gender=m|Number=p	10	ADV	_	t_2549|gloss=was-instructed
-12	Μωυσῆς	μωυσῆς	n	n-s---mn-	Case=n|Gender=m|Number=p	11	SBJ	_	t_2550|gloss=Moses
+11	κεχρημάτισται	χρηματίζω	v	v3srie---	Mood=i|Number=s|Person=3|Tense=r|Voice=e	10	ADV	_	t_2549|gloss=was-instructed
+12	Μωυσῆς	μωυσῆς	n	n-s---mn-	Case=n|Gender=m|Number=s	11	SBJ	_	t_2550|gloss=Moses
 13	μέλλων	μέλλω	v	v-sppamn-	Case=n|Gender=m|Mood=p|Number=s|Tense=p|Voice=a	23	ADV	_	t_2551|gloss=being-about
 14	ἐπιτελεῖν	ἐπιτελέω	v	v--pna---	Mood=n|Tense=p|Voice=a	13	OBJ	_	t_2552|gloss=to-complete
 15	τὴν	ὁ	l	l-s---fa-	Case=a|Gender=f|Number=s	16	ATR	_	t_2553|gloss=the
@@ -3332,7 +3329,7 @@
 14	·	·	u	u--------	_	12	AuxK	_	t_2607|gloss=·
 
 
-# text = μεμφόμενος γὰρ αὐτοὺς λέγει Ἰδοὺ ἡμέραι ἔρχονται , λέγει Κύριος , καὶ συντελέσω ἐπὶ τὸν οἶκον Ἰσραὴλ καὶ ἐπι τὸν οἶκον Ἰούδα διαθήκην καινήν , οὐ κατὰ τὴν διαθήκην ἣν ἐποίησα τοῖς πατράσιν αὐτῶν ἐν ἡμέρᾳ ἐπιλαβομένου μου τῆς χειρὸς αὐτῶν ἐξαγαγεῖν αὐτοὺς ἐκ γῆς Αἰγύπτου , ὅτι αὐτοὶ οὐκ ἐνέμειναν ἐν τῇ διαθήκῃ μου , κ ἀγὼ ἠμέλησα αὐτῶν , λέγει Κύριος .
+# text = μεμφόμενος γὰρ αὐτοὺς λέγει Ἰδοὺ ἡμέραι ἔρχονται , λέγει Κύριος , καὶ συντελέσω ἐπὶ τὸν οἶκον Ἰσραὴλ καὶ ἐπι τὸν οἶκον Ἰούδα διαθήκην καινήν , οὐ κατὰ τὴν διαθήκην ἣν ἐποίησα τοῖς πατράσιν αὐτῶν ἐν ἡμέρᾳ ἐπιλαβομένου μου τῆς χειρὸς αὐτῶν ἐξαγαγεῖν αὐτοὺς ἐκ γῆς Αἰγύπτου , ὅτι αὐτοὶ οὐκ ἐνέμειναν ἐν τῇ διαθήκῃ μου , κἀγὼ ἠμέλησα αὐτῶν , λέγει Κύριος .
 # sentence_id = 115
 # translation_lang = en
 # prose_translation = For finding fault with them he says, "Behold, days are coming, says the Lord, when I will complete a new covenant with the house of Israel and with the house of Judah, not according to the covenant that I made with their fathers in the day when I took them by the hand to lead them out of the land of Egypt, because they did not continue in my covenant, and I disregarded them, says the Lord."
@@ -3382,24 +3379,23 @@
 44	ἐκ	ἐκ	r	r--------	_	42	AuxP	_	t_2651|gloss=from
 45	γῆς	γῆ	n	n-s---fg-	Case=g|Gender=f|Number=s	44	ADV	_	t_2652|gloss=land
 46	Αἰγύπτου	αἴγυπτος	n	n-s---fg-	Case=g|Gender=f|Number=s	45	ATR	_	t_2653|gloss=of-egypt
-47	,	,	u	u--------	_	62	AuxX	_	t_2654|gloss=,
+47	,	,	u	u--------	_	61	AuxX	_	t_2654|gloss=,
 48	ὅτι	ὅτι	c	c--------	_	42	AuxC	_	t_2655|gloss=because
 49	αὐτοὶ	αὐτός	p	p-p---mn-	Case=n|Gender=m|Number=p	51	SBJ	_	t_2656|gloss=they
 50	οὐκ	οὐ	d	d--------	_	51	AuxZ	_	t_2657|gloss=not
-51	ἐνέμειναν	ἐμμένω	v	v3paia---	Mood=i|Number=p|Person=3|Tense=a|Voice=a	57	ADV	_	t_2658|gloss=continued
+51	ἐνέμειναν	ἐμμένω	v	v3paia---	Mood=i|Number=p|Person=3|Tense=a|Voice=a	48	ADV	_	t_2658|gloss=continued
 52	ἐν	ἐν	r	r--------	_	51	AuxP	_	t_2659|gloss=in
 53	τῇ	ὁ	l	l-s---fd-	Case=d|Gender=f|Number=s	54	ATR	_	t_2660|gloss=the
 54	διαθήκῃ	διαθήκη	n	n-s---fd-	Case=d|Gender=f|Number=s	52	ADV	_	t_2661|gloss=covenant
 55	μου	ἐγώ	p	p1s---mg-	Case=g|Gender=m|Number=s|Person=1	54	ATR	_	t_2662|gloss=of-me
-56	,	,	u	u--------	_	62	AuxX	_	t_2663|gloss=,
-57	κ	καί	c	c--------	_	48	COORD	_	t_2664|gloss=and
-58	ἀγὼ	ἐγώ	p	p-s---mn-	Case=n|Gender=m|Number=s	59	SBJ	_	t_2665|gloss=i
-59	ἠμέλησα	ἀμελέω	v	v1saia---	Mood=i|Number=s|Person=1|Tense=a|Voice=a	57	ADV	_	t_2666|gloss=disregarded
-60	αὐτῶν	αὐτός	p	p-p---mg-	Case=g|Gender=m|Number=p	59	OBJ	_	t_2667|gloss=them
-61	,	,	u	u--------	_	62	AuxX	_	t_2668|gloss=,
-62	λέγει	λέγω3	v	v3spia---	Mood=i|Number=s|Person=3|Tense=p|Voice=a	9	PRED	_	t_2669|gloss=says
-63	Κύριος	κύριος	n	n-s---mn-	Case=n|Gender=m|Number=s	62	SBJ	_	t_2670|gloss=the-Lord
-64	.	.	u	u--------	_	62	AuxK	_	t_2671|gloss=.
+56	,	,	u	u--------	_	61	AuxX	_	t_2663|gloss=,
+57	κἀγὼ	ἐγώ	p	p-s---mn-	Case=n|Gender=m|Number=s	58	SBJ	_	t_2665|gloss=i
+58	ἠμέλησα	ἀμελέω	v	v1saia---	Mood=i|Number=s|Person=1|Tense=a|Voice=a	48	ADV	_	t_2666|gloss=disregarded
+59	αὐτῶν	αὐτός	p	p-p---mg-	Case=g|Gender=m|Number=p	58	OBJ	_	t_2667|gloss=them
+60	,	,	u	u--------	_	61	AuxX	_	t_2668|gloss=,
+61	λέγει	λέγω3	v	v3spia---	Mood=i|Number=s|Person=3|Tense=p|Voice=a	9	PRED	_	t_2669|gloss=says
+62	Κύριος	κύριος	n	n-s---mn-	Case=n|Gender=m|Number=s	61	SBJ	_	t_2670|gloss=the-Lord
+63	.	.	u	u--------	_	61	AuxK	_	t_2671|gloss=.
 
 
 # text = ὅτι αὕτη ἡ διαθήκη ἣν διαθήσομαι τῷ οἴκῳ Ἰσραήλ μετὰ τὰς ἡμέρας ὲκείνας , λέγει Κύριος , διδοὺς νόμους μου εἰς τὴν διάνοιαν αὐτῶν , καὶ ἐπὶ καρδίας αὐτῶν ἐπιγράψω αὐτούς , καὶ ἔσομαι αὐτοῖς εἰς θεόν καὶ αὐτοὶ ἔσονται μοι εἰς λαόν [0] .
@@ -3472,9 +3468,9 @@
 13	αὐτοῦ	αὐτός	p	p-s---mg-	Case=g|Gender=m|Number=s	12	ATR	_	t_2728|gloss=his
 14	,	,	u	u--------	_	4	AuxX	_	t_2729|gloss=,
 15	λέγων	λέγω3	v	v-sppamn-	Case=n|Gender=m|Mood=p|Number=s|Tense=p|Voice=a	4	ADV	_	t_2730|gloss=saying
-16	Γνῶθι	γιγνώσκω	n	n-s---ma-	Case=d|Gender=m|Number=s	15	OBJ	_	t_2731|gloss=know
+16	Γνῶθι	γιγνώσκω	v	v2sama---	Mood=m|Number=s|Person=2|Tense=a|Voice=a	15	OBJ	_	t_2731|gloss=know
 17	τὸν	ὁ	l	l-s---ma-	Case=a|Gender=m|Number=s	18	ATR	_	t_2732|gloss=the
-18	κύριον	κύριος	n	n-s---ma-	Case=a|Gender=m|Number=s	29	OBJ	_	t_2733|gloss=Lord
+18	κύριον	κύριος	n	n-s---ma-	Case=a|Gender=m|Number=s	16	OBJ	_	t_2733|gloss=Lord
 19	,	,	u	u--------	_	4	AuxX	_	t_2734|gloss=,
 20	ὅτι	ὅτι	c	c--------	_	15	AuxC	_	t_2735|gloss=because
 21	παντες	πᾶς	a	a-p---mn-	Case=n|Gender=m|Number=p	22	SBJ	_	t_2736|gloss=all
@@ -3714,7 +3710,7 @@
 40	τῶν	ὁ	l	l-p---ng-	Case=g|Gender=n|Number=p	43	ATR	_	t_2915|gloss=the
 41	τοῦ	ὁ	l	l-s---mg-	Case=g|Gender=m|Number=s	42	ATR	_	t_2916|gloss=the
 42	λαοῦ	λαός	n	n-s---mg-	Case=g|Gender=m|Number=s	43	ATR	_	t_2917|gloss=people
-43	ἀγνοημάτων	ἀγνοέω	n	n-p---ng-	Case=g|Gender=n|Number=p	39	ADV	_	t_2918|gloss=sins-of-ignorance
+43	ἀγνοημάτων	ἀγνόημα	n	n-p---ng-	Case=g|Gender=n|Number=p	39	ADV	_	t_2918|gloss=sins-of-ignorance
 44	,	,	u	u--------	_	32	AuxX	_	t_2919|gloss=,
 45	τοῦτο	οὗτος	p	p-s---na-	Case=a|Gender=n|Number=s	46	OBJ	_	t_2920|gloss=this
 46	δηλοῦντος	δηλόω	v	v-sppang-	Case=g|Gender=n|Mood=p|Number=s|Tense=p|Voice=a	103	ADV	_	t_2921|gloss=signifying
@@ -4373,7 +4369,7 @@
 7	.	.	u	u--------	_	6	AuxK	_	t_3444|gloss=.
 
 
-# text = τότε εἶπον Ἰδοὺ ἥκω , ἐν κεφαλίδι βιβλίου γέ - γραπται περὶ ἐμοῦ , τοῦ ποιῆσαι , ὁ θεός , τὸ θέλημά σου .
+# text = τότε εἶπον Ἰδοὺ ἥκω , ἐν κεφαλίδι βιβλίου γέγραπται περὶ ἐμοῦ , τοῦ ποιῆσαι , ὁ θεός , τὸ θέλημά σου .
 # sentence_id = 146
 # translation_lang = en
 # prose_translation = Then I said, "Behold, I have come—in the roll of the book it is written of me—to do, O God, your will."
@@ -4382,25 +4378,23 @@
 3	Ἰδοὺ	ἰδού	n	n-s---fa-	_	4	OBJ	_	t_3447|gloss=behold
 4	ἥκω	ἥκω	v	v1spia---	Mood=i|Number=s|Person=1|Tense=p|Voice=a	2	ExD	_	t_3448|gloss=i-have-come
 5	,	,	u	u--------	_	2	AuxX	_	t_3449|gloss=,
-6	ἐν	ἐν	r	r--------	_	4	AuxP	_	t_3450|gloss=in
+6	ἐν	ἐν	r	r--------	_	9	AuxP	_	t_3450|gloss=in
 7	κεφαλίδι	κεφαλίδις	n	n-s---nd-	Case=d|Gender=n|Number=s	6	ADV	_	t_3451|gloss=roll
 8	βιβλίου	βιβλίον	n	n-s---ng-	Case=g|Gender=n|Number=s	7	ATR	_	t_3452|gloss=of-the-book
-9	γέ	γε	d	d--------	_	8	AuxZ	_	t_3453|gloss=indeed
-10	-	-	u	u--------	_	2	AuxG	_	t_3454|gloss=-
-11	γραπται	γραπται	v	a-p---fv-	Case=v|Gender=f|Number=p	2	OBJ	_	t_3455|gloss=it-is-written
-12	περὶ	περί	r	r--------	_	11	AuxP	_	t_3456|gloss=concerning
-13	ἐμοῦ	ἐγώ	p	p1s---cg-	Case=g|Gender=c|Number=s|Person=1	12	ADV	_	t_3457|gloss=me
-14	,	,	u	u--------	_	2	AuxX	_	t_3458|gloss=,
-15	τοῦ	ὁ	l	l-s---ng-	Case=g|Gender=n|Number=s	16	ATR	_	t_3459|gloss=-
-16	ποιῆσαι	ποιέω	v	v--ana---	Mood=n|Tense=a|Voice=a	14	OBJ	_	t_3460|gloss=to-do
-17	,	,	u	u--------	_	2	AuxX	_	t_3461|gloss=,
-18	ὁ	ὁ	l	l-s---mn-	Case=n|Gender=m|Number=s	19	ATR	_	t_3462|gloss=-
-19	θεός	θεός	n	n-s---mn-	Case=n|Gender=m|Number=s	11	ExD	_	t_3463|gloss=God
-20	,	,	u	u--------	_	2	AuxX	_	t_3464|gloss=,
-21	τὸ	ὁ	l	l-s---na-	Case=a|Gender=n|Number=s	22	ATR	_	t_3465|gloss=-
-22	θέλημά	θέλημα	n	n-s---na-	Case=a|Gender=n|Number=s	16	OBJ	_	t_3466|gloss=will
-23	σου	σύ	p	p2s---cg-	Case=g|Gender=c|Number=s|Person=2	22	ATR	_	t_3467|gloss=your
-24	.	.	u	u--------	_	2	AuxK	_	t_3468|gloss=.
+9	γέγραπται	γράφω	v	v3srie---	Mood=i|Number=s|Person=3|Tense=r|Voice=e	4	ADV	_	t_3453|gloss=it-is-written
+10	περὶ	περί	r	r--------	_	9	AuxP	_	t_3456|gloss=concerning
+11	ἐμοῦ	ἐγώ	p	p1s---cg-	Case=g|Gender=c|Number=s|Person=1	10	ADV	_	t_3457|gloss=me
+12	,	,	u	u--------	_	2	AuxX	_	t_3458|gloss=,
+13	τοῦ	ὁ	l	l-s---ng-	Case=g|Gender=n|Number=s	14	ATR	_	t_3459|gloss=-
+14	ποιῆσαι	ποιέω	v	v--ana---	Mood=n|Tense=a|Voice=a	12	OBJ	_	t_3460|gloss=to-do
+15	,	,	u	u--------	_	2	AuxX	_	t_3461|gloss=,
+16	ὁ	ὁ	l	l-s---mn-	Case=n|Gender=m|Number=s	17	ATR	_	t_3462|gloss=-
+17	θεός	θεός	n	n-s---mn-	Case=n|Gender=m|Number=s	2	ExD	_	t_3463|gloss=God
+18	,	,	u	u--------	_	2	AuxX	_	t_3464|gloss=,
+19	τὸ	ὁ	l	l-s---na-	Case=a|Gender=n|Number=s	20	ATR	_	t_3465|gloss=-
+20	θέλημά	θέλημα	n	n-s---na-	Case=a|Gender=n|Number=s	14	OBJ	_	t_3466|gloss=will
+21	σου	σύ	p	p2s---cg-	Case=g|Gender=c|Number=s|Person=2	20	ATR	_	t_3467|gloss=your
+22	.	.	u	u--------	_	2	AuxK	_	t_3468|gloss=.
 
 
 # text = ἀνώτερον λέγων ὅτι Θυσίας καὶ προσφορὰς καὶ ὁλοκαυτώματα καὶ περὶ ἁμαρτίας οὐκ ἠθέλησας οὐ δὲ εὐδόκησας , αἵτινες κατὰ νόμον προσφέρονται , τότε εἴρηκεν Ἰδοὺ ἥκω τοῦ ποιῆσαι τὸ θέλημά σου ·
@@ -6140,7 +6134,7 @@
 26	παιδείας	παιδεία	n	n-s---fg-	Case=g|Gender=f|Number=s	25	OBJ	_	t_4826|gloss=discipline
 27	Κυρίου	κύριος	n	n-s---mg-	Case=g|Gender=m|Number=s	26	ATR	_	t_4827|gloss=of-the-Lord
 28	,	,	u	u--------	_	9	AuxX	_	t_4828|gloss=,
-29	μη	μη	d	d--------	_	31	AuxZ	_	t_4829|gloss=nor
+29	μη	μή	d	d--------	_	31	AuxZ	_	t_4829|gloss=nor
 30	δὲ	δέ	c	c--------	_	10	COORD	_	t_4830|gloss=nor
 31	ἐκλύου	ἐκλύω	v	v2spme---	Mood=m|Number=s|Person=2|Tense=p|Voice=e	30	OBJ	_	t_4831|gloss=faint
 32	ὑπʼ	ὑπό	r	r--------	_	31	AuxP	_	t_4832|gloss=by
@@ -6487,24 +6481,23 @@
 28	·	·	u	u--------	_	3	AuxK	_	t_5093|gloss=·
 
 
-# text = οὐκ ἔφερον γὰρ τὸ διαστελλόμενον Κ ἂν θηρίον θίγῃ τοῦ ὄρους , λιθοβοληθήσεται ·
+# text = οὐκ ἔφερον γὰρ τὸ διαστελλόμενον κἂν θηρίον θίγῃ τοῦ ὄρους , λιθοβοληθήσεται ·
 # sentence_id = 221
 # translation_lang = en
 # prose_translation = For they could not bear what was being commanded: "Even if a beast touches the mountain, it will be stoned."
 1	οὐκ	οὐ	d	d--------	_	2	AuxZ	_	t_5094|gloss=not
-2	ἔφερον	φέρω	v	v3piia---	Mood=i|Number=p|Person=3|Tense=i|Voice=a	13	ADV	_	t_5095|gloss=could-bear
+2	ἔφερον	φέρω	v	v3piia---	Mood=i|Number=p|Person=3|Tense=i|Voice=a	12	ADV	_	t_5095|gloss=could-bear
 3	γὰρ	γάρ	d	d--------	_	2	AuxY	_	t_5096|gloss=for
-4	τὸ	ὁ	l	l-s---na-	Case=a|Gender=n|Number=s	8	ATR	_	t_5097|gloss=the
-5	διαστελλόμενον	διαστέλλω	v	v-sppena-	Case=a|Gender=n|Mood=p|Number=s|Tense=p|Voice=e	8	ATR	_	t_5098|gloss=being-commanded
-6	Κ	καί	n	n--------	_	8	APOS	_	t_5099|gloss=even
-7	ἂν	ἄν	c	c--------	_	2	AuxC	_	t_5100|gloss=if
-8	θηρίον	θηρίον	n	n-s---na-	Case=a|Gender=n|Number=s	2	OBJ	_	t_5101|gloss=beast
-9	θίγῃ	θιγγάνω	n	n-s---fd-	Case=d|Gender=f|Number=s	2	ADV	_	t_5102|gloss=touches
-10	τοῦ	ὁ	l	l-s---ng-	Case=g|Gender=n|Number=s	11	ATR	_	t_5103|gloss=the
-11	ὄρους	ὄρος	n	n-s---ng-	Case=g|Gender=n|Number=s	9	ATR	_	t_5104|gloss=mountain
-12	,	,	u	u--------	_	0	AuxX	_	t_5105|gloss=,
-13	λιθοβοληθήσεται	λιθοβολέω	v	v3sfip---	Mood=i|Number=s|Person=3|Tense=f|Voice=p	12	PRED	_	t_5106|gloss=it-will-be-stoned
-14	·	·	u	u--------	_	12	AuxK	_	t_5107|gloss=·
+4	τὸ	ὁ	l	l-s---na-	Case=a|Gender=n|Number=s	7	ATR	_	t_5097|gloss=the
+5	διαστελλόμενον	διαστέλλω	v	v-sppena-	Case=a|Gender=n|Mood=p|Number=s|Tense=p|Voice=e	7	ATR	_	t_5098|gloss=being-commanded
+6	κἂν	κἄν	c	c--------	_	12	AuxC	_	t_5099|gloss=even-if
+7	θηρίον	θηρίον	n	n-s---nn-	Case=n|Gender=n|Number=s	8	SBJ	_	t_5101|gloss=beast
+8	θίγῃ	θιγγάνω	v	v3sasa---	Mood=s|Number=s|Person=3|Tense=a|Voice=a	6	ADV	_	t_5102|gloss=touches
+9	τοῦ	ὁ	l	l-s---ng-	Case=g|Gender=n|Number=s	10	ATR	_	t_5103|gloss=the
+10	ὄρους	ὄρος	n	n-s---ng-	Case=g|Gender=n|Number=s	8	ATR	_	t_5104|gloss=mountain
+11	,	,	u	u--------	_	0	AuxX	_	t_5105|gloss=,
+12	λιθοβοληθήσεται	λιθοβολέω	v	v3sfip---	Mood=i|Number=s|Person=3|Tense=f|Voice=p	11	PRED	_	t_5106|gloss=it-will-be-stoned
+13	·	·	u	u--------	_	11	AuxK	_	t_5107|gloss=·
 
 
 # text = καί , οὕτω φοβερὸν ἦν τὸ φανταζόμενον , Μωυσῆς εἶπεν Ἐκφοβός εἰμι καὶ ἔντρομος .
@@ -6641,7 +6634,7 @@
 13	Ἔτι	ἔτι	c	c--------	_	12	AuxC	_	t_5210|gloss=yet
 14	ἅπαξ	ἅπαξ	d	d--------	_	16	ADV	_	t_5211|gloss=once-more
 15	ἐγὼ	ἐγώ	p	p1s---cn-	Case=n|Gender=c|Number=s|Person=1	16	SBJ	_	t_5212|gloss=I
-16	σείσω	σείω	p	v1sfia---	Mood=i|Number=s|Person=1|Tense=f|Voice=a	13	OBJ	_	t_5213|gloss=will-shake
+16	σείσω	σείω	v	v1sfia---	Mood=i|Number=s|Person=1|Tense=f|Voice=a	13	OBJ	_	t_5213|gloss=will-shake
 17	οὐ	οὐ	d	d--------	_	18	AuxZ	_	t_5214|gloss=not
 18	μόνον	μόνος	a	a-s---na-	Case=a|Gender=n|Number=s	20	AuxZ	_	t_5215|gloss=only
 19	τὴν	ὁ	l	l-s---fa-	Case=a|Gender=f|Number=s	20	ATR	_	t_5216|gloss=the

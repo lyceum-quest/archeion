@@ -1,0 +1,17 @@
+# 1 Peter: Westcott-Hort's capitals at 1:1, and OGA's tagging slips that check-tokens finds.
+token	form	lemma	upos	xpos	feats	head	deprel	gloss	note
+t_1	Πέτρος	πέτρος	=	=	=	=	=	=	capitals: WH prints the opening in capitals
+t_168	=	=	=	=	=	0	COORD	=	καί joins ἐξεζήτησαν and ἐξηραύνησαν (was under προφῆται)
+t_167	=	=	=	=	=	=	PRED	=	coordinated predicate
+t_169	=	=	=	=	=	=	PRED	=	coordinated predicate
+t_170	=	=	n	n-p---mn-	Case=n|Gender=m|Number=p	t_168	SBJ	=	noun, not a verb; subject of the two verbs
+t_177	=	=	=	=	=	=	ATR	=	οἱ … προφητεύσαντες describes προφῆται
+t_178	=	=	=	=	=	t_168	=	=	punctuation to the clause
+t_179	=	=	=	=	=	t_168	=	=	circumstantial participle of the clause
+t_201	=	=	=	=	=	t_168	=	=	final punctuation to the root
+t_200	=	δόξα	=	=	=	=	=	=	noun δόξα, not δοκέω
+t_272	=	=	=	p2p---ca-	=	=	=	=	pronoun tag (was a verb tag)
+t_596	=	=	a	a-s---nn-	Case=n|Gender=n|Number=s	t_595	ATR	=	adjective ἐκλεκτόν describes γένος (was a verb)
+t_595	=	=	n	n-s---nn-	Case=n|Gender=n|Number=s	t_603	SBJ	=	γένος ἐκλεκτόν, nominative like its coordinates
+lemma:μη	=	μή	=	=	=	=	=	=	μή, accented like its other tokens
+t_1742	=	=	n	n-s---mg-	Case=g|Gender=m|Number=s	=	=	=	noun, not a participle

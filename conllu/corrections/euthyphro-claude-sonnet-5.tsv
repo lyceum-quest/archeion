@@ -1,0 +1,13 @@
+# Corrections for conllu/generated/euthyphro-claude-sonnet-5 (kai run fix-tokens); see scripts/generate/fix-tokens.roc.
+token	form	lemma	upos	xpos	feats	head	deprel	gloss	note
+lemma:μη	=	μή	=	=	=	=	=	=	unaccented duplicate of the lemma μή
+t_2265	DELETE	=	=	=	=	=	=	=	stray γ before a speaker label
+t_2582	DELETE	=	=	=	=	=	=	=	stray γ before a speaker label
+t_3472	DELETE	=	=	=	=	=	=	=	stray γ before a speaker label
+t_3703	DELETE	=	=	=	=	=	=	=	stray γ before a speaker label
+t_3915	DELETE	=	=	=	=	=	=	=	stray γ before a speaker label
+t_4021	DELETE	=	=	=	=	=	=	=	stray γ before a speaker label
+t_5625	DELETE	=	=	=	=	=	=	=	stray γ before a speaker label
+t_6156	DELETE	=	=	=	=	=	=	=	stray γ before a speaker label
+t_6217	DELETE	=	=	=	=	=	=	=	stray γ before a speaker label
+t_5763	=	=	=	v3spia---	Mood=i|Number=s|Person=3|Tense=p|Voice=a	=	=	=	finite verb, not cased

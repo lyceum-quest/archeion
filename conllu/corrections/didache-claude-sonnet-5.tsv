@@ -1,0 +1,16 @@
+# Didache: an encoding artefact (ʽΠ for Ἡ), and OGA's tagging slips that check-tokens finds.
+token	form	lemma	upos	xpos	feats	head	deprel	gloss	note
+t_9	μία	εἷς	=	=	=	=	=	=	μία, unaccented in the source; lemma εἷς
+t_939	Ἡ	ὁ	l	l-s---fn-	Case=n|Gender=f|Number=s	t_943	ATR	=	encoding artefact ʽΠ for Ἡ, the article of ὁδός
+t_1090	=	=	v	v2spma---	Mood=m|Number=s|Person=2|Tense=p|Voice=a	0	PRED	=	imperative of ὁράω, the main verb (was a vocative noun)
+t_1092	=	=	c	c--------	_	t_1090	AuxC	=	μή introduces the clause after ὅρα
+t_1095	=	=	=	=	=	t_1092	ADV	=	verb of the μή clause
+t_1102	=	=	=	=	=	t_1095	=	=	comma before ἐπεί
+t_1108	=	=	=	=	=	t_1090	=	=	final punctuation to the root
+t_1148	=	=	v	v2spma---	Mood=m|Number=s|Person=2|Tense=p|Voice=a	0	PRED	=	imperative of προσέχω (was an adjective)
+t_1143	=	=	=	=	=	t_1148	=	=	ἀπὸ τοῦ εἰδωλοθύτου goes with πρόσεχε
+t_1144	=	=	=	=	=	t_1148	=	=	δέ of the first clause
+t_1533	=	=	n	n-p---md-	Case=d|Gender=m|Number=p	=	=	=	noun κύων (was a participle)
+t_1542	=	=	=	v1ppia---	Mood=i|Number=p|Person=1|Tense=p|Voice=a	=	=	=	present indicative, 1st plural (feats had a case)
+lemma:μη	=	μή	=	=	=	=	=	=	μή, accented like its other tokens
+t_1151	=	=	=	=	=	t_1148	ADV	=	the γάρ clause hangs on the imperative πρόσεχε, the root

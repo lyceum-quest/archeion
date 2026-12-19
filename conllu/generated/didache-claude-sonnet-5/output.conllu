@@ -1,4 +1,4 @@
-# text = Ὁδοὶ δύο εἰσί , μία τῆς ζωῆς καὶ μια τοῦ θανάτου , διαφορὰ δὲ πολλὴ μεταξὺ τῶν δύο ὁδῶν [0] .
+# text = Ὁδοὶ δύο εἰσί , μία τῆς ζωῆς καὶ μία τοῦ θανάτου , διαφορὰ δὲ πολλὴ μεταξὺ τῶν δύο ὁδῶν [0] .
 # sentence_id = 1
 # translation_lang = en
 # prose_translation = There are two ways, one of life and one of death, and there [is] a great difference between the two ways.
@@ -10,7 +10,7 @@
 6	τῆς	ὁ	l	l-s---fg-	Case=g|Gender=f|Number=s	7	ATR	_	t_6|gloss=of-the
 7	ζωῆς	ζωή	n	n-s---fg-	Case=g|Gender=f|Number=s	5	ATR	_	t_7|gloss=life
 8	καὶ	καί	c	c--------	_	1	COORD	_	t_8|gloss=and
-9	μια	μια	a	a-s---fn-	Case=n|Gender=f|Number=s	8	ATR	_	t_9|gloss=one
+9	μία	εἷς	a	a-s---fn-	Case=n|Gender=f|Number=s	8	ATR	_	t_9|gloss=one
 10	τοῦ	ὁ	l	l-s---mg-	Case=g|Gender=m|Number=s	11	ATR	_	t_10|gloss=of-the
 11	θανάτου	θάνατος	n	n-s---mg-	Case=g|Gender=m|Number=s	9	ATR	_	t_11|gloss=death
 12	,	,	u	u--------	_	4	AuxX	_	t_12|gloss=,
@@ -658,13 +658,13 @@
 10	τὸν	ὁ	l	l-s---ma-	Case=a|Gender=m|Number=s	11	ATR	_	t_442|gloss=the
 11	φόνον	φόνος	n	n-s---ma-	Case=a|Gender=m|Number=s	9	OBJ	_	t_443|gloss=murder
 12	,	,	u	u--------	_	5	AuxX	_	t_444|gloss=,
-13	μη	μη	d	d--------	_	15	AuxZ	_	t_445|gloss=not
+13	μη	μή	d	d--------	_	15	AuxZ	_	t_445|gloss=not
 14	δὲ	δέ	d	d--------	_	20	AuxY	_	t_446|gloss=nor
 15	ζηλωτὴς	ζηλωτὴς	a	a-s---mn-	Case=n|Gender=m|Number=s	20	PNOM	_	t_447|gloss=jealous
-16	μη	μη	d	d--------	_	18	AuxZ	_	t_448|gloss=not
+16	μη	μή	d	d--------	_	18	AuxZ	_	t_448|gloss=not
 17	δὲ	δέ	d	d--------	_	20	AuxY	_	t_449|gloss=nor
 18	ἐριστικὸς	ἐριστικός	a	a-s---mn-	Case=n|Gender=m|Number=s	20	PNOM	_	t_450|gloss=contentious
-19	μη	μη	d	d--------	_	21	AuxZ	_	t_451|gloss=not
+19	μη	μή	d	d--------	_	21	AuxZ	_	t_451|gloss=not
 20	δὲ	δέ	c	c--------	_	22	COORD	_	t_452|gloss=nor
 21	θυμικός	θυμικός	a	a-s---mn-	Case=n|Gender=m|Number=s	20	PNOM	_	t_453|gloss=hot-tempered
 22	[0]	[0]	-	---------	_	5	PRED	_	e_9
@@ -703,10 +703,10 @@
 13	τὴν	ὁ	l	l-s---fa-	Case=a|Gender=f|Number=s	14	ATR	_	t_474|gloss=the
 14	πορνείαν	πορνεία	n	n-s---fa-	Case=a|Gender=f|Number=s	12	OBJ	_	t_475|gloss=sexual-immorality
 15	,	,	u	u--------	_	8	AuxX	_	t_476|gloss=,
-16	μη	μη	d	d--------	_	18	AuxZ	_	t_477|gloss=not
+16	μη	μή	d	d--------	_	18	AuxZ	_	t_477|gloss=not
 17	δὲ	δέ	c	c--------	_	20	AuxY	_	t_478|gloss=nor
 18	αἰσχρολόγος	αἰσχρολόγος	a	a-s---mn-	Case=n|Gender=m|Number=s	20	PNOM	_	t_479|gloss=foul-mouthed
-19	μη	μη	d	d--------	_	21	AuxZ	_	t_480|gloss=not
+19	μη	μή	d	d--------	_	21	AuxZ	_	t_480|gloss=not
 20	δὲ	δέ	c	c--------	_	22	COORD	_	t_481|gloss=nor
 21	ὑψηλόφθαλμος	ὑψηλόφθαλμος	a	a-s---fn-	Case=n|Gender=m|Number=s	20	PNOM	_	t_482|gloss=haughty-eyed
 22	[0]	[0]	-	---------	_	8	PRED	_	e_10
@@ -749,17 +749,17 @@
 4	τὴν	ὁ	l	l-s---fa-	Case=a|Gender=f|Number=s	5	ATR	_	t_501|gloss=the
 5	εἰδωλολατρίαν	εἰδωλολατρία	n	n-s---fa-	Case=a|Gender=f|Number=s	3	OBJ	_	t_502|gloss=idolatry
 6	,	,	u	u--------	_	19	AuxX	_	t_503|gloss=,
-7	μη	μη	d	d--------	_	9	AuxZ	_	t_504|gloss=not
+7	μη	μή	d	d--------	_	9	AuxZ	_	t_504|gloss=not
 8	δὲ	δέ	d	d--------	_	14	AuxY	_	t_505|gloss=and
 9	ἐπαοιδὸς	ἐπαοιδός	n	n-s---mn-	Case=n|Gender=m|Number=s	14	PNOM	_	t_506|gloss=enchanter
-10	μη	μη	d	d--------	_	14	AuxZ	_	t_507|gloss=not
+10	μη	μή	d	d--------	_	14	AuxZ	_	t_507|gloss=not
 11	δὲ	δέ	d	d--------	_	14	AuxY	_	t_508|gloss=and
 12	μαθηματικὸς	μαθηματικός	a	a-s---mn-	Case=n|Gender=m|Number=s	14	SBJ	_	t_509|gloss=astrologer
-13	μη	μη	d	d--------	_	15	AuxZ	_	t_510|gloss=not
+13	μη	μή	d	d--------	_	15	AuxZ	_	t_510|gloss=not
 14	δὲ	δέ	c	c--------	_	22	COORD	_	t_511|gloss=nor
 15	περικαθαίρων	περικαθαίρω	v	v-sppamn-	Case=n|Gender=m|Mood=p|Number=s|Tense=p|Voice=a	14	PNOM	_	t_512|gloss=purifier
 16	,	,	u	u--------	_	19	AuxX	_	t_513|gloss=,
-17	μη	μη	d	d--------	_	19	AuxZ	_	t_514|gloss=not
+17	μη	μή	d	d--------	_	19	AuxZ	_	t_514|gloss=not
 18	δὲ	δέ	d	d--------	_	17	AuxY	_	t_515|gloss=and
 19	θέλε	ἐθέλω	v	v2spma---	Mood=m|Number=s|Person=2|Tense=p|Voice=a	0	PRED	_	t_516|gloss=be-willing
 20	αὐτὰ	αὐτός	p	p-p---na-	Case=a|Gender=n|Number=p	21	OBJ	_	t_517|gloss=them
@@ -806,10 +806,10 @@
 6	τὴν	ὁ	l	l-s---fa-	Case=a|Gender=f|Number=s	7	ATR	_	t_539|gloss=the
 7	κλοπήν	κλοπή	n	n-s---fa-	Case=a|Gender=f|Number=s	5	OBJ	_	t_540|gloss=theft
 8	,	,	u	u--------	_	15	AuxX	_	t_541|gloss=,
-9	μη	μη	d	d--------	_	11	AuxZ	_	t_542|gloss=not
+9	μη	μή	d	d--------	_	11	AuxZ	_	t_542|gloss=not
 10	δὲ	δέ	d	d--------	_	13	AuxY	_	t_543|gloss=and
 11	φιλάργυρος	φιλάργυρος	a	a-s---mn-	Case=n|Gender=m|Number=s	13	PNOM	_	t_544|gloss=a-lover-of-money
-12	μη	μη	d	d--------	_	14	AuxZ	_	t_545|gloss=not
+12	μη	μή	d	d--------	_	14	AuxZ	_	t_545|gloss=not
 13	δὲ	δέ	c	c--------	_	15	COORD	_	t_546|gloss=nor
 14	κενόδοξος	φιλάργυρος	a	a-s---mn-	Case=n|Gender=m|Number=s	13	PNOM	_	t_547|gloss=vainglorious
 15	[0]	[0]	-	---------	_	0	PRED	_	e_12
@@ -846,10 +846,10 @@
 11	τὴν	ὁ	l	l-s---fa-	Case=a|Gender=f|Number=s	12	ATR	_	t_566|gloss=the
 12	βλασφημίαν	βλασφημία	n	n-s---fa-	Case=a|Gender=f|Number=s	10	OBJ	_	t_567|gloss=blasphemy
 13	,	,	u	u--------	_	5	AuxX	_	t_568|gloss=,
-14	μη	μη	d	d--------	_	16	AuxZ	_	t_569|gloss=not
+14	μη	μή	d	d--------	_	16	AuxZ	_	t_569|gloss=not
 15	δὲ	δέ	d	d--------	_	5	COORD	_	t_570|gloss=nor
 16	αὐθάδης	αὐθάδης	a	a-s---mn-	Case=n|Gender=m|Number=s	18	PNOM	_	t_571|gloss=arrogant
-17	μη	μη	d	d--------	_	19	AuxZ	_	t_572|gloss=not
+17	μη	μή	d	d--------	_	19	AuxZ	_	t_572|gloss=not
 18	δὲ	δέ	c	c--------	_	15	COORD	_	t_573|gloss=nor
 19	πονηρόφρων	πονηρόφρων	a	a-s---mn-	Case=n|Gender=m|Number=s	18	PNOM	_	t_574|gloss=evil-minded
 20	:	:	u	u--------	_	5	AuxK	_	t_575|gloss=:
@@ -1372,11 +1372,11 @@
 7	.	.	u	u--------	_	2	AuxK	_	t_938|gloss=.
 
 
-# text = ʽΠ δὲ τοῦ θανάτου ὁδός ἐστιν αὕτη :
+# text = Ἡ δὲ τοῦ θανάτου ὁδός ἐστιν αὕτη :
 # sentence_id = 71
 # translation_lang = en
 # prose_translation = But this is the way of death:
-1	ʽΠ	ὁ	n	n--------	_	5	APOS	_	t_939|gloss=the
+1	Ἡ	ὁ	l	l-s---fn-	Case=n|Gender=f|Number=s	5	ATR	_	t_939|gloss=the
 2	δὲ	δέ	d	d--------	_	6	AuxY	_	t_940|gloss=but
 3	τοῦ	ὁ	l	l-s---mg-	Case=g|Gender=m|Number=s	4	ATR	_	t_941|gloss=of
 4	θανάτου	θάνατος	n	n-s---mg-	Case=g|Gender=m|Number=s	5	ATR	_	t_942|gloss=death
@@ -1558,19 +1558,19 @@
 # sentence_id = 76
 # translation_lang = en
 # prose_translation = Watch, let no one lead you astray from this way of the teaching, since he teaches you apart from God.
-1	Ὅρα	ὁράω	n	n-s---mv-	Case=v|Gender=m|Number=s	6	ExD	_	t_1090|gloss=watch
+1	Ὅρα	ὁράω	v	v2spma---	Mood=m|Number=s|Person=2|Tense=p|Voice=a	0	PRED	_	t_1090|gloss=watch
 2	,	,	u	u--------	_	1	AuxX	_	t_1091|gloss=,
-3	μή	μή	d	d--------	_	6	AuxZ	_	t_1092|gloss=not
+3	μή	μή	c	c--------	_	1	AuxC	_	t_1092|gloss=not
 4	τίς	τις	p	p-s---mn-	Case=n|Gender=m|Number=s	6	SBJ	_	t_1093|gloss=someone
 5	σε	σύ	p	p-s---ma-	Case=a|Gender=m|Number=s	6	OBJ	_	t_1094|gloss=you
-6	πλανήσῃ	πλανάω	v	v3sasa---	Mood=s|Number=s|Person=3|Tense=a|Voice=a	0	PRED	_	t_1095|gloss=lead-astray
+6	πλανήσῃ	πλανάω	v	v3sasa---	Mood=s|Number=s|Person=3|Tense=a|Voice=a	3	ADV	_	t_1095|gloss=lead-astray
 7	ἀπὸ	ἀπό	r	r--------	_	6	AuxP	_	t_1096|gloss=from
 8	ταύτης	οὗτος	a	a-s---fg-	Case=g|Gender=f|Number=s	10	ATR	_	t_1097|gloss=this
 9	τῆς	ὁ	l	l-s---fg-	Case=g|Gender=f|Number=s	10	ATR	_	t_1098|gloss=the
 10	ὁδοῦ	ὁδός	n	n-s---fg-	Case=g|Gender=f|Number=s	7	ADV	_	t_1099|gloss=way
 11	τῆς	ὁ	l	l-s---fg-	Case=g|Gender=f|Number=s	12	ATR	_	t_1100|gloss=the
 12	διδαχῆς	διδαχή	n	n-s---fg-	Case=g|Gender=f|Number=s	10	ATR	_	t_1101|gloss=teaching
-13	,	,	u	u--------	_	1	AuxX	_	t_1102|gloss=,
+13	,	,	u	u--------	_	6	AuxX	_	t_1102|gloss=,
 14	ἐπεὶ	ἐπεί	c	c--------	_	6	AuxC	_	t_1103|gloss=since
 15	παρεκτὸς	παρεκτός	v	v-srpann-	Case=n|Gender=n|Mood=p|Number=s|Tense=r|Voice=a	18	ADV	_	t_1104|gloss=apart
 16	θεοῦ	θεός	n	n-s---mg-	Case=g|Gender=m|Number=s	15	ADV	_	t_1105|gloss=God
@@ -1635,15 +1635,15 @@
 # sentence_id = 80
 # translation_lang = en
 # prose_translation = But keep well away from food sacrificed to idols, for it is the worship of dead gods.
-1	ἀπὸ	ἀπό	r	r--------	_	9	AuxP	_	t_1143|gloss=from
-2	δὲ	δέ	d	d--------	_	9	AuxY	_	t_1144|gloss=but
+1	ἀπὸ	ἀπό	r	r--------	_	6	AuxP	_	t_1143|gloss=from
+2	δὲ	δέ	d	d--------	_	6	AuxY	_	t_1144|gloss=but
 3	τοῦ	ὁ	l	l-s---ng-	Case=g|Gender=n|Number=s	4	ATR	_	t_1145|gloss=the
 4	εἰδωλοθύτου	εἰδωλόθυτον	a	a-s---ng-	Case=g|Gender=m|Number=s	1	ADV	_	t_1146|gloss=idol-sacrificed-food
 5	λίαν	λίαν	d	d--------	_	6	ADV	_	t_1147|gloss=exceedingly
-6	πρόσεχε	προσέχω	a	a-s---fn-	Case=n|Gender=f|Number=s	9	PNOM	_	t_1148|gloss=keep-away
+6	πρόσεχε	προσέχω	v	v2spma---	Mood=m|Number=s|Person=2|Tense=p|Voice=a	0	PRED	_	t_1148|gloss=keep-away
 7	λατρεία	λατρεία	n	n-s---fn-	Case=n|Gender=f|Number=s	9	SBJ	_	t_1149|gloss=worship
 8	γάρ	γάρ	d	d--------	_	9	AuxY	_	t_1150|gloss=for
-9	ἐστι	εἰμί	v	v3spia---	Mood=i|Number=s|Person=3|Tense=p|Voice=a	0	PRED	_	t_1151|gloss=it-is
+9	ἐστι	εἰμί	v	v3spia---	Mood=i|Number=s|Person=3|Tense=p|Voice=a	6	ADV	_	t_1151|gloss=it-is
 10	θεῶν	θεός	n	n-p---mg-	Case=g|Gender=m|Number=p	7	ATR	_	t_1152|gloss=of-gods
 11	νεκρῶν	νεκρός	a	a-p---mg-	Case=g|Gender=m|Number=p	10	ATR	_	t_1153|gloss=dead
 12	[0]	[0]	-	---------	_	1	ADV	_	e_18
@@ -1837,7 +1837,7 @@
 # sentence_id = 91
 # translation_lang = en
 # prose_translation = Do not pray as the hypocrites [pray], but as the Lord commanded in his gospel, pray thus:
-1	μη	μη	d	d--------	_	3	AuxZ	_	t_1277|gloss=not
+1	μη	μή	d	d--------	_	3	AuxZ	_	t_1277|gloss=not
 2	δὲ	δέ	d	d--------	_	1	AuxZ	_	t_1278|gloss=but
 3	προσεύχεσθε	προσεύχομαι	v	v2ppme---	Mood=m|Number=p|Person=2|Tense=p|Voice=e	8	PRED	_	t_1279|gloss=pray
 4	ὡς	ὡς	c	c--------	_	3	AuxC	_	t_1280|gloss=as
@@ -2157,7 +2157,7 @@
 1	μηδεὶς	μηδείς	p	p-s---mn-	Case=n|Gender=m|Number=s	12	SBJ	_	t_1502|gloss=no-one
 2	δὲ	δέ	d	d--------	_	5	AuxY	_	t_1503|gloss=but
 3	φαγέτω	ἐσθίω	v	v3spma---	Mood=m|Number=s|Person=3|Tense=p|Voice=a	5	PRED	_	t_1504|gloss=let-eat
-4	μη	μη	d	d--------	_	5	AuxY	_	t_1505|gloss=not
+4	μη	μή	d	d--------	_	5	AuxY	_	t_1505|gloss=not
 5	δὲ	δέ	c	c--------	_	0	COORD	_	t_1506|gloss=but
 6	πιέτω	πίνω	v	v3sama---	Mood=m|Number=s|Person=3|Tense=a|Voice=a	5	PRED	_	t_1507|gloss=let-drink
 7	ἀπὸ	ἀπό	r	r--------	_	6	AuxP	_	t_1508|gloss=from
@@ -2197,7 +2197,7 @@
 3	τὸ	ὁ	l	l-s---na-	Case=a|Gender=n|Number=s	4	ATR	_	t_1530|gloss=the
 4	ἄγιον	ἄγιος	a	a-s---na-	Case=a|Gender=n|Number=s	2	OBJ	_	t_1531|gloss=holy-thing
 5	τοῖς	ὁ	l	l-p---md-	Case=d|Gender=m|Number=p	6	ATR	_	t_1532|gloss=to-the
-6	κυσί	κύων	v	v-pppamd-	Case=d|Gender=m|Number=p	2	OBJ	_	t_1533|gloss=dogs
+6	κυσί	κύων	n	n-p---md-	Case=d|Gender=m|Number=p	2	OBJ	_	t_1533|gloss=dogs
 7	.	.	u	u--------	_	2	AuxK	_	t_1534|gloss=.
 
 
@@ -2218,7 +2218,7 @@
 # sentence_id = 109
 # translation_lang = en
 # prose_translation = We give thanks to You, holy Father, for Your holy name, which You have caused to dwell in our hearts, and for the knowledge and faith and immortality which You have made known to us through Jesus Your servant:
-1	Εὐχαριστοῦμέν	εὐχαριστέω	v	v2spme---	Case=g|Gender=m|Number=s	0	PRED	_	t_1542|gloss=we-give-thanks
+1	Εὐχαριστοῦμέν	εὐχαριστέω	v	v1ppia---	Mood=i|Number=p|Person=1|Tense=p|Voice=a	0	PRED	_	t_1542|gloss=we-give-thanks
 2	σοι	σύ	p	p-s---md-	Case=d|Gender=m|Number=s	1	OBJ	_	t_1543|gloss=to-you
 3	,	,	u	u--------	_	1	AuxX	_	t_1544|gloss=,
 4	πάτερ	πατήρ	n	n-s---mv-	Case=v|Gender=m|Number=s	1	ExD	_	t_1545|gloss=Father
@@ -3457,7 +3457,7 @@
 6	ἑτέρου	ἕτερος	a	a-s---mg-	Case=g|Gender=m|Number=s	4	ADV	_	t_2377|gloss=other
 7	μηδεὶς	μηδείς	p	p-s---mn-	Case=n|Gender=m|Number=s	10	SBJ	_	t_2378|gloss=no-one
 8	λαλείτω	λαλέω	v	v3spma---	Mood=m|Number=s|Person=3|Tense=p|Voice=a	10	PRED	_	t_2379|gloss=let-him-speak
-9	μη	μη	d	d--------	_	13	AuxZ	_	t_2380|gloss=not
+9	μη	μή	d	d--------	_	13	AuxZ	_	t_2380|gloss=not
 10	δὲ	δέ	c	c--------	_	0	COORD	_	t_2381|gloss=but
 11	παῤ	παρά	r	r--------	_	13	AuxP	_	t_2382|gloss=from
 12	ὑμῶν	σύ	p	p-p---mg-	Case=g|Gender=m|Number=p	11	OBJ	_	t_2383|gloss=you
