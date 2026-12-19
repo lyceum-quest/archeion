@@ -1,0 +1,175 @@
+{
+  "archeion": "republic1",
+  "work": "urn:cts:greekLit:tlg0059.tlg030",
+  "places": {
+    "source": "pleiades"
+  },
+  "wikidata": "Q123397",
+  "greek": "Πολιτεία",
+  "description": "Plato's dialogue on justice and the just city; Book 1 is set in the Piraeus at the house of the old metic Cephalus on the night of Bendis' first festival, where Socrates questions Cephalus and Polemarchus and is challenged by Thrasymachus' claim that justice is the advantage of the stronger.",
+  "composed": {
+    "from": -380,
+    "to": -370,
+    "label": "c. 375 BCE (Book 1 perhaps earlier)",
+    "confidence": "probable",
+    "source": "wikipedia-en",
+    "url": "https://en.wikipedia.org/wiki/Republic_(Plato)",
+    "note": "The Republic is usually dated to about 375 BCE, in Plato's middle period; Book 1, with its early-dialogue form, may first have been written as a separate work. Wikidata P571 gives only the 380s BCE (decade precision)."
+  },
+  "authors": [
+    {
+      "wikidata": "Q859",
+      "confidence": "certain",
+      "note": "Transmitted under Plato's name as the second work of the eighth tetralogy; its authenticity is not doubted."
+    }
+  ],
+  "composed_at": {
+    "place": "pleiades:579885",
+    "confidence": "probable",
+    "note": "Plato lived and taught in Athens; the dialogue is set in its harbour town, the Piraeus.",
+    "source": "wikipedia-en",
+    "url": "https://en.wikipedia.org/wiki/Plato"
+  },
+  "timeline": [
+    {
+      "wikidata": "Q913",
+      "kind": "person",
+      "note": "The narrator, who tells how he went down to the Piraeus with Glaucon to see the new festival (327a)."
+    },
+    {
+      "wikidata": "Q859",
+      "kind": "person",
+      "note": "The author, whose brothers Glaucon and Adeimantus are among the speakers."
+    },
+    {
+      "id": "pinax:bendis-cult-comes-to-athens",
+      "kind": "event",
+      "label": "The Thracian goddess Bendis is worshipped in Attica",
+      "when": {
+        "from": -431,
+        "to": -429,
+        "label": "c. 430 BCE"
+      },
+      "source": "wikipedia-en",
+      "url": "https://en.wikipedia.org/wiki/Bendis",
+      "note": "The dialogue opens on the day the Athenians first held Bendis' festival in the Piraeus, with a procession and a torch race on horseback promised for the evening (327a-328a)."
+    },
+    {
+      "wikidata": "Q33745",
+      "kind": "event",
+      "note": "The conversation is imagined during the war with Sparta, while Cephalus' family still prospered in the Piraeus."
+    },
+    {
+      "wikidata": "Q320955",
+      "kind": "person",
+      "note": "The sophist from Chalcedon who bursts in to argue that justice is the advantage of the stronger (336b-338c)."
+    },
+    {
+      "wikidata": "Q310164",
+      "kind": "person",
+      "note": "Cephalus' son, the speechwriter, present at the house but silent (328b)."
+    },
+    {
+      "wikidata": "Q3371179",
+      "kind": "person",
+      "note": "Cephalus' son and heir to the argument (331d), who defends Simonides' saying that justice is giving each what is owed; the Thirty later put him to death."
+    },
+    {
+      "id": "pinax:rule-of-the-thirty",
+      "kind": "event",
+      "label": "Rule of the Thirty in Athens",
+      "when": {
+        "from": -404,
+        "to": -403,
+        "label": "404–403 BCE"
+      },
+      "source": "wikipedia-en",
+      "url": "https://en.wikipedia.org/wiki/Thirty_Tyrants",
+      "note": "The Thirty seized the family's property and executed Polemarchus, which casts a shadow over the house where the dialogue takes place."
+    },
+    {
+      "wikidata": "Q3110066",
+      "kind": "event",
+      "note": "Socrates' trial and death, the background against which Plato wrote the dialogue."
+    },
+    {
+      "id": "pinax:founding-of-the-academy",
+      "kind": "event",
+      "label": "Plato founds the Academy",
+      "when": {
+        "from": -387,
+        "to": -387,
+        "label": "387 BCE"
+      },
+      "source": "wikidata",
+      "url": "https://www.wikidata.org/wiki/Q193093",
+      "note": "The Republic was written in the years after Plato founded the Academy."
+    },
+    {
+      "wikidata": "Q192374",
+      "kind": "person",
+      "note": "Marsilio Ficino's Latin translation of Plato (printed 1484) brought the Republic to Western readers."
+    },
+    {
+      "wikidata": "Q213220",
+      "kind": "person",
+      "note": "Aldus Manutius printed the first Greek edition of Plato, the Republic included, in Venice in 1513."
+    },
+    {
+      "wikidata": "Q664748",
+      "kind": "person",
+      "note": "Henri Estienne's 1578 edition gave the Stephanus page numbers (Book 1 runs from 327 to 354) by which the Republic is cited."
+    }
+  ],
+  "art": [
+    {
+      "museum": "met",
+      "object": "11385",
+      "caption": "John La Farge's color study for a mural in the Minnesota State Capitol: Socrates and his friends discussing the Republic, the conversation on justice that Book 1 begins."
+    },
+    {
+      "museum": "met",
+      "object": "242029",
+      "caption": "A Cypriot statue of Artemis Bendis: the Thracian goddess whose first festival in the Piraeus draws Socrates down from the city (327a)."
+    },
+    {
+      "museum": "met",
+      "object": "254907",
+      "caption": "Youths in the spiked crowns of torch-race victors lead a bull to sacrifice, on an Athenian krater of about 410–400 BCE: Adeimantus tempts Socrates to stay for the evening's torch race, run on horseback for the goddess (328a)."
+    },
+    {
+      "museum": "aic",
+      "object": "65344",
+      "caption": "Young Sophocles leading the victory chorus after Salamis: Cephalus recalls how Sophocles, asked in old age about love, said he was glad to have escaped a raging and savage master (329b-c)."
+    }
+  ],
+  "manuscripts": [
+    {
+      "id": "ms:bnf:grec-1807",
+      "label": "Parisinus graecus 1807 (A)",
+      "holder": "Bibliothèque nationale de France, Paris",
+      "shelfmark": "Grec 1807",
+      "date": {
+        "from": 850,
+        "to": 900,
+        "label": "second half of the 9th century"
+      },
+      "material": "parchment",
+      "note": "The oldest manuscript of the Republic, which with the other works of tetralogies 8–9 and the spuria it carries; editors' siglum A.",
+      "image": {
+        "commons": "File:Politeia beginning. Codex Parisinus graecus 1807.jpg",
+        "shows": [
+          "1.327~1-1.328~1"
+        ]
+      }
+    }
+  ],
+  "review": [
+    "Paris A image (Commons, from Omont's 1908 facsimile, PD-Art): I checked it. Heading ΠΛΑΤΩΝΟΣ ΠΟΛΙΤΕΙΑΙ Η ΠΕΡΙ ΔΙΚΑΙΟΥ Α, then two columns from 327a1 (κατέβην χθὲς εἰς Πειραιᾶ) to about 328d (Cephalus greeting Socrates, οὐδὲ θαμίζεις ἡμῖν καταβαίνων εἰς τὸν Πειραιᾶ), so it ends inside page 328 and I claimed only up to 328~1. Refs assume Book 1 units will be '1.327~1' etc.; check once republic1 is generated. Margins have scholia (one on the Bendideia).",
+    "Left out: P.Oxy. LII 3679 (Commons) is Republic Book 5 (about 472e-473a), not Book 1; 'Plato Republic manuscript.jpg' is a Latin translation (Biblioteca Colombina, Seville), not the Greek text; 'Politeia I beginning. Editio princeps.jpg' is the 1513 Aldine, not a manuscript and with no holder given (Aldus is on the timeline). Venetus D, Vindob. F (suppl. gr. 39) and Venetus T have no free images I could find. The Nag Hammadi fragment is from Book 9.",
+    "met:254907 (Kekrops Painter bell-krater, 56.171.49): the Met API has no description and its page was blocked to me; I identified the scene from the image (Nike, youths with spiked crowns, a bull) and from the API search for 'torch race' returning it. Confirm on the Met page. The race in the Republic is a new kind, on horseback, so the image shows the custom, not that race.",
+    "met:242029 is a 3rd-century BCE Cypriot limestone statue the Met titles Artemis Bendis: an Artemis-type goddess, not an Attic image of Bendis. The Bendis votive relief from the Piraeus (British Museum) is not open access.",
+    "aic:65344 is a weak fit (Sophocles as a youth, not the old man Cephalus quotes); drop it if nothing better turns up. AIC's image server refused my direct download (Cloudflare), so I did not view it.",
+    "Cephalus (Q3010242) and Glaucon/Adeimantus have no year-precision dates on Wikidata, so they are not on the timeline. The Bendis event uses Wikipedia's 'around 430 BC'; the dramatic date of the dialogue itself is disputed (c. 430–411 BCE), so I did not add it as an event."
+  ]
+}

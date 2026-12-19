@@ -172,7 +172,7 @@ kai run pinax-context -- <work> --ai       # seed, then places; --ai: claude -p 
 kai run pinax-validate && kai run pinax-build
 kai run pinax-prototype -- ~/src/lyceum-prototype/data/context.json iliad=iliad-1 truehistory=true-history-1 jonah=lxx-jonah \
   martpolycarp=mart-polycarp iliad6=iliad-6 iliad24=iliad-24 odyssey6=odyssey-6 odyssey9=odyssey-9 lysias1=lysias-1 \
-  philippic1=philippic-1 nicethics1=nic-ethics-1
+  philippic1=philippic-1 nicethics1=nic-ethics-1 republic1=republic-1
 ```
 
 The model's place decisions, with a note each, are kept in `pinax/review/<work>.places.json`; edit one to correct it, and

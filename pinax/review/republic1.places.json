@@ -1,0 +1,243 @@
+{
+ "work": "republic1",
+ "source": "pleiades",
+ "decided_by": "claude-sonnet-5",
+ "note": "Candidates are pinax-import's; each decision names the place (or null), the Greek the text uses, and why. Edit a decision to correct it; a rerun with the same candidates keeps it.",
+ "items": [
+  {
+   "item": "p1",
+   "name": "πειραιεύς",
+   "forms": [
+    "Πειραιεύς",
+    "Πειραιᾶ"
+   ],
+   "passages": "2",
+   "examples": [
+    "1.327~1: κατέβην χθὲς εἰς Πειραιᾶ μετὰ Γλαύκωνος τοῦ Ἀρίστωνος προσευξόμενός τε τῇ θεῷ καὶ ἅμα τὴν ἑορτὴν βουλόμενος θεάσασθαι τίνα τρόπον ποιήσουσιν ἅτε νῦν πρῶτον ἄγοντες . | I went down yesterday to the Piraeus with Glaucon, son of Ariston, both to pray to the goddess and also because I wanted to see how they would conduct the festival, since they were holding it now for the first time.",
+    "1.328~23: ὦ Σώκρατες , οὐ δὲ θαμίζεις ἡμῖν καταβαίνων εἰς τὸν Πειραιᾶ . | \"Socrates, you don't come down to visit us in the Piraeus very often.\""
+   ],
+   "candidates": [
+    {
+     "place": "pleiades:580062",
+     "title": "Peiraieus/Piraeus",
+     "type": "region",
+     "at": "37.93722, 23.6446",
+     "description": "The ancient, fortified port settlement of ancient Athens. It was also the coastal deme of the tribe Hippothoontis."
+    },
+    {
+     "place": "pleiades:857024",
+     "title": "Amisus/Peiraieus",
+     "type": "settlement",
+     "at": "41.29272, 36.3313",
+     "description": "A colony of Miletus that eventually came to be part of the kingdom of Pontus."
+    }
+   ]
+  },
+  {
+   "item": "p2",
+   "name": "λυσίας",
+   "forms": [
+    "Λυσίας",
+    "Λυσίαν"
+   ],
+   "passages": "1",
+   "examples": [
+    "1.328~14: ἦιμεν οὖν οἴκαδε εἰς τοῦ Πολεμάρχου , καὶ Λυσίαν τε αὐτόθι κατελάβομεν καὶ Εὐθύδημον , τοὺς τοῦ Πολεμάρχου ἀδελφούς , καὶ δὴ καὶ Θρασύμαχον τὸν Καλχηδόνιον καὶ Χαρμαντίδην τὸν Παιανιᾶ καὶ Κλειτοφῶντα τὸν Ἀριστωνύμου · | We were going home then to Polemarchus' house, and there we found Lysias and Euthydemus, Polemarchus' brothers, and also Thrasymachus the Chalcedonian, and Charmantides of Paeania, and Cleitophon the son of Aristonymus."
+   ],
+   "candidates": [
+    {
+     "place": "pleiades:668300",
+     "title": "Lysias?",
+     "type": "settlement",
+     "at": "35.64599, 36.15541",
+     "description": "An ancient place, cited: BAtlas 68 B2 Lysias?"
+    }
+   ]
+  },
+  {
+   "item": "p3",
+   "name": "φαίνω",
+   "forms": [
+    "Φαίνω",
+    "Κέφαλε"
+   ],
+   "passages": "4",
+   "examples": [
+    "1.328~29: καὶ μήν , ἦν δʼ ἐγώ , ὦ Κέφαλε , χαίρω γε διαλεγόμενος τοῖς σφόδρα πρεσβύταις · | And indeed, I said, Cephalus, I quite enjoy conversing with those who are very old.",
+    "1.329~19: ὦ Κέφαλε , οἶμαί σου τοὺς πολλούς , ὅταν ταῦτα λέγῃς , οὐκ ἀποδέχεσθαι ἀλλʼ ἡγεῖσθαί σε ῥᾳδίως τὸ γῆρας φέρειν οὐ διὰ τὸν τρόπον ἀλλὰ διὰ τὸ πολλὴν οὐσίαν κεκτῆσθαι · | Cephalus, I think that most people, when you say these things, do not accept them, but believe that you bear old age easily not because of your character but because you possess much property.",
+    "1.330~6: πότερον δέ , ἦν δʼ ἐγώ , ὦ Κέφαλε , ὧν κέκτησαι τὰ πλείω παρέλαβες ἢ ἐπεκτήσω ; | \"Did you, Cephalus,\" I said, \"inherit most of what you possess, or did you acquire it in addition yourself?\""
+   ],
+   "candidates": [
+    {
+     "place": "pleiades:697726",
+     "title": "Phaino",
+     "type": "settlement",
+     "at": "30.62731, 35.49401",
+     "description": "An ancient place, cited: BAtlas 71 A4 Phaino"
+    }
+   ]
+  },
+  {
+   "item": "p4",
+   "name": "ζεύς",
+   "forms": [
+    "Ζεύς",
+    "Δία",
+    "Δίʼ",
+    "Διός"
+   ],
+   "passages": "8",
+   "examples": [
+    "1.329~1: ἐγώ σοι , ἔφη , νὴ τὸν Δία ἐρῶ , ὦ Σώκρατες , οἷόν γέ μοι φαίνεται . | \"By Zeus,\" he said, \"I will tell you what it seems like to me.\"",
+    "1.332~9: ἄλλο μέντοι νὴ Δίʼ , ἔφη · | \"Something else, by Zeus,\" he said [something else].",
+    "1.332~20: ὦ πρὸς Διός , ἦν δʼ ἐγώ , εἰ οὖν τις αὐτὸν ἤρετο · | \"By Zeus,\" I said, \"if someone then asked him...\""
+   ],
+   "candidates": [
+    {
+     "place": "pleiades:599541",
+     "title": "Athena, Zeus?, T.",
+     "type": "sanctuary",
+     "at": "36.432, 25.418",
+     "description": "An ancient place, cited: BAtlas 61 A5 Athena, Zeus?, T."
+    },
+    {
+     "place": "pleiades:570763",
+     "title": "Zeus, T.",
+     "type": "temple-2",
+     "at": "37.62103, 24.35907",
+     "description": "The temple of Zeus Ikmaios on Keos."
+    }
+   ]
+  },
+  {
+   "item": "p5",
+   "name": "ὅμηρος",
+   "forms": [
+    "Ὅμηρος",
+    "Ὁμήρου",
+    "Ὅμηρον"
+   ],
+   "passages": "2",
+   "examples": [
+    "1.334~7: κλέπτης ἄρα τις ὁ δίκαιος , ὡς ἔοικεν , ἀναπέφανται , καὶ κινδυνεύεις παρʼ Ὁμήρου μεμαθηκέναι αὐτό · | So some sort of thief, it seems, has turned out to be a just man, and you are likely to have learned this from Homer.",
+    "1.334~9: ἔοικεν οὖν ἡ δικαιοσύνη καὶ κατὰ σὲ καὶ καθʼ Ὅμηρον καὶ κατὰ Σιμωνίδην κλεπτική τις εἶναι , ἐπʼ ὠφελίᾳ μέντοι τῶν φίλων καὶ ἐπὶ βλάβῃ τῶν ἐχθρῶν . | So justice, it seems, both according to you and according to Homer and according to Simonides, is a kind of thievery, [done] for the benefit of friends and for the harm of enemies."
+   ],
+   "candidates": [
+    {
+     "place": "pleiades:658558",
+     "title": "Omeros?",
+     "type": "settlement",
+     "at": "36.65439, 36.96678",
+     "description": "An ancient place, cited: BAtlas 67 D3 Omeros?"
+    }
+   ]
+  },
+  {
+   "item": "p6",
+   "name": "βίας",
+   "forms": [
+    "Βίας",
+    "Βίαντα"
+   ],
+   "passages": "1",
+   "examples": [
+    "1.335~45: μαχούμεθα ἄρα , ἦν δʼ ἐγώ , κοινῇ ἐγώ τε καὶ σύ , ἐάν τις αὐτὸ φῇ ἢ Σιμωνίδην ἢ Βίαντα ἢ Πιττακὸν εἰρηκέναι ἤ τινʼ ἄλλον τῶν σοφῶν τε καὶ μακαρίων ἀνδρῶν . | We shall be fighting, then, I said, I together with you, against anyone who asserts that Simonides, or Bias, or Pittacus, or some other of the wise and blessed men, has said this."
+   ],
+   "candidates": [
+    {
+     "place": "pleiades:573142",
+     "title": "Bias (river)",
+     "type": "unlocated",
+     "at": "37.11034, 21.90597",
+     "description": "A small river of Messenia, flowing into the sea between the Pamisus and Korone; now unlocated."
+    }
+   ]
+  },
+  {
+   "item": "p7",
+   "name": "ἡρακλέης",
+   "forms": [
+    "Ἡρακλέης",
+    "Ἡράκλεις"
+   ],
+   "passages": "1",
+   "examples": [
+    "1.337~5: ὦ Ἡράκλεις , ἔφη , αὕτη ʼκείνη ἡ εἰωθυῖα εἰρωνεία Σωκράτους , καὶ ταῦτʼ ἐγὼ ᾔδη τε καὶ τούτοις προύλεγον , ὅτι σὺ ἀποκρίνασθαι μὲν οὐκ ἐθελήσοις , εἰρωνεύσοιο δὲ καὶ πάντα μᾶλλον ποιήσοις ἢ ἀποκρινοῖο , εἴ τίς τί σε ἐρωτᾷ . | \"By Heracles,\" he said, \"this is that familiar irony of Socrates, and I knew this and told these people beforehand that you would not be willing to answer, but would be ironical and do anything rather than answer, if someone asked you something.\""
+   ],
+   "candidates": [
+    {
+     "place": "pleiades:550572",
+     "title": "Herakles, T.",
+     "type": "sanctuary",
+     "at": "39.9085, 25.3099",
+     "description": "A sanctuary of Herakles located on the island of Lemnos, active from the Archaic period through to the time of the Roman empire."
+    },
+    {
+     "place": "pleiades:541080",
+     "title": "Pyra",
+     "type": "sanctuary",
+     "at": "38.75196, 22.29911",
+     "description": "Pyra is a place with preserved ruins of a Doric temple dating to the third century B.C. The sources connect Pyra with the pyre of the hero Herakles."
+    }
+   ]
+  }
+ ],
+ "decisions": [
+  {
+   "item": "p1",
+   "place": "pleiades:580062",
+   "lemma": null,
+   "greek": "Πειραιεύς",
+   "confidence": "certain",
+   "note": "This is the port of Athens, matching the Piraeus near Athens, not the Pontic Amisus."
+  },
+  {
+   "item": "p2",
+   "place": null,
+   "lemma": null,
+   "greek": "Λυσίας",
+   "confidence": "certain",
+   "note": "Lysias here is Polemarchus' brother, a person, not the Syrian settlement Lysias."
+  },
+  {
+   "item": "p3",
+   "place": null,
+   "lemma": null,
+   "greek": "Κέφαλος",
+   "confidence": "certain",
+   "note": "Cephalus is a person (Polemarchus' father), not the place Phaino."
+  },
+  {
+   "item": "p4",
+   "place": null,
+   "lemma": null,
+   "greek": "Ζεύς",
+   "confidence": "certain",
+   "note": "Zeus is invoked only as a god in oaths (νὴ τὸν Δία etc.), not as a place."
+  },
+  {
+   "item": "p5",
+   "place": null,
+   "lemma": null,
+   "greek": "Ὅμηρος",
+   "confidence": "certain",
+   "note": "Homer is the poet referenced, a person, not the settlement Omeros."
+  },
+  {
+   "item": "p6",
+   "place": null,
+   "lemma": null,
+   "greek": "Βίας",
+   "confidence": "certain",
+   "note": "Bias is one of the Seven Sages, a person, not the river Bias."
+  },
+  {
+   "item": "p7",
+   "place": null,
+   "lemma": null,
+   "greek": "Ἡρακλέης",
+   "confidence": "certain",
+   "note": "Ἡράκλεις is an oath exclamation invoking the hero Heracles, not a place."
+  }
+ ]
+}
