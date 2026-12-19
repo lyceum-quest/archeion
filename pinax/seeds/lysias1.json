@@ -1,0 +1,113 @@
+{
+  "archeion": "lysias1",
+  "places": {
+    "source": "pleiades"
+  },
+  "wikidata": "Q3899542",
+  "greek": "Ὑπὲρ τοῦ Ἐρατοσθένους φόνου ἀπολογία",
+  "description": "A courtroom speech Lysias wrote for Euphiletos, an Athenian on trial for killing Eratosthenes, whom he caught in bed with his wife; he tells how the affair began and was found out, and argues that the law itself ordered the killing.",
+  "composed": {
+    "from": -403,
+    "to": -380,
+    "label": "c. 403–380 BCE, during Lysias' career as a speechwriter",
+    "confidence": "possible",
+    "source": "wikipedia-en",
+    "url": "https://en.wikipedia.org/wiki/Lysias",
+    "note": "Nothing in the speech fixes its year, and Wikidata gives none. Lysias wrote speeches for the courts from 403 to about 380 BCE, so the speech falls in that span."
+  },
+  "authors": [
+    {
+      "wikidata": "Q310164",
+      "confidence": "certain",
+      "note": "Lysias wrote it for his client Euphiletos to deliver; it opens the transmitted corpus of his speeches and its authenticity is not doubted."
+    }
+  ],
+  "composed_at": {
+    "place": "pleiades:579885",
+    "confidence": "probable",
+    "note": "Lysias lived and worked as a speechwriter in Athens, and the case was heard there, at the Delphinion.",
+    "source": "wikipedia-en",
+    "url": "https://en.wikipedia.org/wiki/On_the_Murder_of_Eratosthenes"
+  },
+  "timeline": [
+    {
+      "wikidata": "Q310164",
+      "kind": "person",
+      "note": "The author, a metic from a Syracusan family who wrote speeches for others to deliver in the Athenian courts."
+    },
+    {
+      "id": "pinax:rule-of-the-thirty",
+      "kind": "event",
+      "label": "Rule of the Thirty in Athens",
+      "when": {
+        "from": -404,
+        "to": -403,
+        "label": "404–403 BCE"
+      },
+      "source": "wikipedia-en",
+      "url": "https://en.wikipedia.org/wiki/Thirty_Tyrants",
+      "note": "The Thirty killed Lysias' brother Polemarchus and seized the family's property; Lysias escaped to Megara, and afterwards earned his living writing speeches like this one."
+    },
+    {
+      "wikidata": "Q354403",
+      "kind": "person",
+      "note": "Thrasybulus led the democrats back to Athens in 403 and proposed citizenship for Lysias; the restored democracy's courts are the setting of the speech."
+    },
+    {
+      "wikidata": "Q26204",
+      "kind": "person",
+      "note": "Dionysius of Halicarnassus made Lysias the model of the plain Attic style and praised his skill at giving each client a voice of his own, as with the simple, trusting Euphiletos."
+    },
+    {
+      "id": "pinax:aldine-oratores-graeci",
+      "kind": "event",
+      "label": "Aldus prints the Attic orators",
+      "when": {
+        "from": 1513,
+        "to": 1513,
+        "label": "1513"
+      },
+      "source": "wikipedia-en",
+      "url": "https://en.wikipedia.org/wiki/List_of_editiones_principes_in_Greek",
+      "note": "Aldus Manutius' Oratores Graeci (Venice), edited by Marcus Musurus, was the first printed edition of Lysias."
+    }
+  ],
+  "art": [
+    {
+      "museum": "met",
+      "object": "254801",
+      "caption": "Women mourning over the dead on a funerary plaque: it was at such a funeral, his mother's, that Eratosthenes first saw Euphiletos' wife (7-8)."
+    },
+    {
+      "museum": "met",
+      "object": "247535",
+      "caption": "A mistress and her maid in the women's rooms, on a red-figure box: the house where the women lived downstairs, and the slave girl who carried Eratosthenes' messages (8-11)."
+    },
+    {
+      "museum": "cma",
+      "object": "1926.521",
+      "caption": "An Athenian terracotta of Demeter with a piglet, the sacrifice of her festival, the Thesmophoria: the wife went to it with Eratosthenes' mother while her husband was in the country (20)."
+    }
+  ],
+  "manuscripts": [
+    {
+      "id": "ms:heidelberg:cod-pal-graec-88",
+      "label": "Palatinus graecus 88",
+      "holder": "Universitätsbibliothek Heidelberg",
+      "shelfmark": "Cod. Pal. graec. 88",
+      "date": {
+        "from": 1050,
+        "to": 1250,
+        "label": "11th–13th century"
+      },
+      "material": "parchment",
+      "note": "The manuscript on which the text of Lysias' speeches depends (editors' siglum X); the later copies of the corpus descend from it."
+    }
+  ],
+  "review": [
+    "Palatinus graecus 88 (X): no image on Commons. Heidelberg's own digitisation (digi.ub.uni-heidelberg.de/diglit/cpgraec88) is marked Public Domain Mark 1.0 in its IIIF manifest, so a folio with Lysias 1 could be uploaded to Commons and added; I could not view the pages (the site's bot check blocked me), so no shows refs. The date 1050–1250 is the range Heidelberg's manifest gives; editors usually say 12th century. 'material: parchment' is from the editions, not checked against the catalogue. No Wikidata item found.",
+    "Euphiletos and Eratosthenes of Oe have no Wikidata items with dates. Whether this Eratosthenes was the member of the Thirty whom Lysias prosecuted in speech 12 is disputed, so I did not link them.",
+    "The Delphinion court (Q2677787 is a generic item for sanctuaries of Apollo Delphinios) and the law on the pillar of the Areopagus (30) have no fitting dated items, so they are not on the timeline.",
+    "Art: no ancient image of an adultery trial exists; the three pieces illustrate the funeral (8), the women's quarters (9-11) and the Thesmophoria (20). met:254801 is late 6th century and met:247535 c. 460, both older than the speech. cma:1926.521 is titled 'Figurine of Demeter with Pig' (Athens, 400s BCE); the CMA gives no description, so the identification is the museum's title. The Amasis Painter lekythos of women working wool (met:253348) is a good alternative for the household. aic:147623 (Aligny's view of the Pnyx and Areopagus) went to the First Philippic instead."
+  ]
+}

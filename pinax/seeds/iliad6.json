@@ -1,0 +1,120 @@
+{
+  "archeion": "iliad6",
+  "work": "urn:cts:greekLit:tlg0012.tlg001:6",
+  "places": {
+    "source": "pleiades"
+  },
+  "label": "Iliad, Book 6",
+  "greek": "Ἰλιάς Ζ",
+  "description": "Book 6 of the Iliad: as the battle turns against Troy, Glaucus and Diomedes meet as guest-friends and exchange armour, Hector goes into the city to have the women pray to Athena, rebukes Paris, and parts from Andromache and their son Astyanax at the Scaean gates.",
+  "composed": {
+    "from": -750,
+    "to": -630,
+    "label": "late 8th or 7th century BCE (before c. 630 BCE)",
+    "confidence": "probable",
+    "source": "wikipedia-en",
+    "url": "https://en.wikipedia.org/wiki/Iliad",
+    "note": "As for the whole poem: most scholars place it in the late 8th century BCE, some in the 7th; echoes in art and literature set a latest date of about 630 BCE. Wikidata P571 gives only the 8th century BCE."
+  },
+  "authors": [
+    {
+      "wikidata": "Q6691",
+      "confidence": "traditional",
+      "note": "Antiquity attributed the poem to Homer; who he was and how the poem took shape from oral tradition is the Homeric Question."
+    }
+  ],
+  "composed_at": {
+    "place": "pleiades:550597",
+    "confidence": "possible",
+    "note": "The poem's Ionic-based dialect and the ancient traditions about Homer point to Ionia, but nobody knows where it was composed.",
+    "source": "wikipedia-en",
+    "url": "https://en.wikipedia.org/wiki/Iliad"
+  },
+  "timeline": [
+    {
+      "id": "pinax:trojan-war",
+      "kind": "event",
+      "label": "Trojan War, by the traditional Greek reckoning",
+      "when": {
+        "from": -1194,
+        "to": -1184,
+        "label": "traditionally 1194–1184 BCE"
+      },
+      "source": "wikipedia-en",
+      "url": "https://en.wikipedia.org/wiki/Trojan_War",
+      "note": "The war in whose tenth year the book is set; Hector's farewell looks ahead to the city's fall and Andromache's slavery (6.447-465)."
+    },
+    {
+      "id": "pinax:homer",
+      "kind": "person",
+      "label": "Homer, as the poem's composer is placed",
+      "when": {
+        "from": -800,
+        "to": -700,
+        "label": "8th century BCE"
+      },
+      "source": "wikipedia-en",
+      "url": "https://en.wikipedia.org/wiki/Homer",
+      "note": "Wikidata gives Homer only century-precision dates, so he is a pinax item here."
+    },
+    {
+      "wikidata": "Q189718",
+      "kind": "person",
+      "note": "First librarian at Alexandria and the first known critical editor of Homer."
+    },
+    {
+      "wikidata": "Q312114",
+      "kind": "person",
+      "note": "The Alexandrian editor whose judgements, preserved in the Venetus A scholia, include doubts about Andromache's advice on tactics (6.433-439)."
+    },
+    {
+      "wikidata": "Q983661",
+      "kind": "person",
+      "note": "Demetrios Chalkokondyles edited the first printed Homer (Florence, 1488)."
+    },
+    {
+      "wikidata": "Q57106",
+      "kind": "person",
+      "note": "His excavations at Hisarlik from 1870 identified the site of Troy, whose Scaean gates frame Hector's farewell."
+    }
+  ],
+  "art": [
+    {
+      "museum": "cma",
+      "object": "1977.179",
+      "caption": "Bellerophon on Pegasus spearing the Chimaera, 'a lion in front, a serpent behind, a she-goat in the middle', the first of the labours Glaucus tells of his grandfather (6.178-183)."
+    },
+    {
+      "museum": "aic",
+      "object": "82868",
+      "caption": "Flaxman's drawing of Hector finding Paris in his chamber handling his armour, with Helen seated among her women, and rebuking him back to battle (6.321-331)."
+    },
+    {
+      "museum": "met",
+      "object": "340717",
+      "caption": "Benjamin West's 'Hector taking leave of Andromache: the Fright of Astyanax': the child shrinks from his father's crested helmet, and Hector takes it off (6.466-473)."
+    }
+  ],
+  "manuscripts": [
+    {
+      "id": "ms:marciana:gr-z-454-822",
+      "label": "Venetus A",
+      "holder": "Biblioteca Nazionale Marciana, Venice",
+      "shelfmark": "Marc. gr. Z. 454 (= 822)",
+      "wikidata": "Q2512863",
+      "date": {
+        "from": 900,
+        "to": 1000,
+        "label": "10th century"
+      },
+      "material": "parchment",
+      "note": "The oldest complete manuscript of the Iliad, Book 6 included, with the A scholia that preserve Alexandrian scholarship on the text."
+    }
+  ],
+  "review": [
+    "Work identity: a book of the Iliad (urn:cts:greekLit:tlg0012.tlg001, which iliad, Book 1, holds), so its own work id urn:cts:greekLit:tlg0012.tlg001:6 (Schema.cts_work allows a book), and no Wikidata item: the poem's item stays with the whole-work record and no book has an item of its own.",
+    "Manuscripts: no public-domain image of Book 6 found on Commons (the Venetus A has only Book 1 and 2 images there; the Iliad papyri on Commons are of Books 2, 10, 15, 18 and 24). So the Venetus A is listed without an image.",
+    "Aristarchus' athetesis of 6.433-439 (Andromache's advice on the weak point in the wall) is from memory; check against the scholia before relying on the note.",
+    "Art: met:188474 (Benzoni's marble group 'Hector and Andromache') shows the same farewell as the West drawing and is a good substitute. No free piece found for Glaucus and Diomedes exchanging armour or for Hecuba's robe offered to Athena."
+  ]
+}

@@ -1,0 +1,46 @@
+{
+ "work": "nicethics1",
+ "source": "pleiades",
+ "decided_by": "claude-sonnet-5",
+ "note": "Candidates are pinax-import's; each decision names the place (or null), the Greek the text uses, and why. Edit a decision to correct it; a rerun with the same candidates keeps it.",
+ "items": [
+  {
+   "item": "p1",
+   "name": "ὀλυμπία",
+   "forms": [
+    "Ὀλυμπία",
+    "Ὀλυμπίασιν"
+   ],
+   "passages": "1",
+   "examples": [
+    "1.8~19: ὥσπερ δʼ Ὀλυμπίασιν οὐχ οἱ κάλλιστοι καὶ ἰσχυρότατοι στεφανοῦνται ἀλλʼ οἱ ἀγωνιζόμενοι ( τούτων γάρ τινες νικῶσιν ) , οὕτω καὶ τῶν ἐν τῷ βίῳ καλῶν κ ἀγαθῶν οἱ πράττοντες ὀρθῶς ἐπήβολοι γίνονται . | But just as at the Olympic games it is not the finest and strongest who are crowned, but those who compete (for it is from among these that some are victors), so too it is those who act rightly who attain the fine and good things in life."
+   ],
+   "candidates": [
+    {
+     "place": "pleiades:570531",
+     "title": "Olympia",
+     "type": "sanctuary",
+     "at": "37.63868, 21.63081",
+     "description": "Ancient sanctuary of Zeus and home of the ancient Olympic games."
+    },
+    {
+     "place": "pleiades:584889481",
+     "title": "Temple of Hera, Olympia",
+     "type": "temple-2",
+     "at": "37.63886, 21.62979",
+     "description": "The Temple of Hera at Olympia, also known as the Heraion, is a peripteral temple located in the northwest corner of the Altis precinct, dedicated to Hera. Built ca. 600-590 B.C., the Heraion is the oldest temple at Olympia and one of the earliest known examples of the Doric order in Greece."
+    }
+   ]
+  }
+ ],
+ "decisions": [
+  {
+   "item": "p1",
+   "place": "pleiades:570531",
+   "lemma": "Ὀλυμπία",
+   "greek": "Ὀλυμπίασιν",
+   "confidence": "certain",
+   "note": "Refers to the Olympic games held at the sanctuary of Olympia, not the smaller Temple of Hera."
+  }
+ ]
+}

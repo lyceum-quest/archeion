@@ -1,0 +1,704 @@
+{
+ "work": "philippic1",
+ "source": "pleiades",
+ "decided_by": "claude-sonnet-5",
+ "note": "Candidates are pinax-import's; each decision names the place (or null), the Greek the text uses, and why. Edit a decision to correct it; a rerun with the same candidates keeps it.",
+ "items": [
+  {
+   "item": "p1",
+   "name": "πύδνα",
+   "forms": [
+    "Πύδνα",
+    "Πύδναν"
+   ],
+   "passages": "1",
+   "examples": [
+    "4: εἰ δέ τις ὑμῶν , ὦ ἄνδρες Ἀθηναῖοι , δυσπολέμητον οἴεται τὸν Φίλιππον εἶναι , σκοπῶν τό τε πλῆθος τῆς ὑπαρχούσης αὐτῷ δυνάμεως καὶ τὸ τὰ χωρία πάντʼ ἀπολωλέναι τῇ πόλει , ὀρθῶς μὲν οἴεται , λογισάσθω μέντοι τοῦθʼ , ὅτι εἴχομέν ποθʼ ἡμεῖς , ὦ ἄνδρες Ἀθηναῖοι , Πύδναν καὶ Ποτείδαιαν καὶ Μεθώνην καὶ πάντα τὸν τόπον τοῦτον οἰκεῖον κύκλῳ , καὶ πολλὰ τῶν μετʼ ἐκείνου νῦν ὄντων ἐθνῶν αὐτονομούμενα κ ἀλεύθερʼ κ ἀλεύθερʼ ὑπῆρχε , καὶ μᾶλλον ἡμῖν ἐβούλετʼ ἔχειν οἰκείως ἢ ʼκείνῳ . | But if any one of you, men of Athens, supposes that Philip is hard to fight, looking at the number of the forces now at his disposal and the fact that all the places have been lost to the city, he thinks rightly in one respect; yet let him nonetheless reckon this, that we ourselves once held Pydna and Potidaea and Methone and all this region round about as our own, and that many of the nations now with him were then free and self-governing, and were more inclined to be on friendly terms with us than with him."
+   ],
+   "candidates": [
+    {
+     "place": "pleiades:491703",
+     "title": "Pydna",
+     "type": "settlement",
+     "at": "40.39756, 22.61499",
+     "description": "An ancient settlement and seaport in Macedonia, located south of modern Makrigialos. According to Apollodorus, the population was relocated to a new, inland site by Archelaos (see Pydna/Kitron), but it is clear that this original, coastal site was reoccupied."
+    },
+    {
+     "place": "pleiades:491704",
+     "title": "Pydna/Kitron",
+     "type": "settlement",
+     "at": "40.37441, 22.57767",
+     "description": "According to Apollodorus, Archelaos relocated the population of coastal ancient Pydna (q.v.), remains of which lie on the southern edge of modern Marygialos, to a new, inland site. Scholars believe that, by the Roman era, this site had become or moved to the area of modern Kitros, although no definitive urban center has yet been identified. Several locations between Marygialos, Kitros, and Alonia (further inland and north of Kitros) have produced related funerary material and epigraphy."
+    }
+   ]
+  },
+  {
+   "item": "p2",
+   "name": "ποτείδαια",
+   "forms": [
+    "Ποτείδαια",
+    "Ποτείδαιαν"
+   ],
+   "passages": "2",
+   "examples": [
+    "4: εἰ δέ τις ὑμῶν , ὦ ἄνδρες Ἀθηναῖοι , δυσπολέμητον οἴεται τὸν Φίλιππον εἶναι , σκοπῶν τό τε πλῆθος τῆς ὑπαρχούσης αὐτῷ δυνάμεως καὶ τὸ τὰ χωρία πάντʼ ἀπολωλέναι τῇ πόλει , ὀρθῶς μὲν οἴεται , λογισάσθω μέντοι τοῦθʼ , ὅτι εἴχομέν ποθʼ ἡμεῖς , ὦ ἄνδρες Ἀθηναῖοι , Πύδναν καὶ Ποτείδαιαν καὶ Μεθώνην καὶ πάντα τὸν τόπον τοῦτον οἰκεῖον κύκλῳ , καὶ πολλὰ τῶν μετʼ ἐκείνου νῦν ὄντων ἐθνῶν αὐτονομούμενα κ ἀλεύθερʼ κ ἀλεύθερʼ ὑπῆρχε , καὶ μᾶλλον ἡμῖν ἐβούλετʼ ἔχειν οἰκείως ἢ ʼκείνῳ . | But if any one of you, men of Athens, supposes that Philip is hard to fight, looking at the number of the forces now at his disposal and the fact that all the places have been lost to the city, he thinks rightly in one respect; yet let him nonetheless reckon this, that we ourselves once held Pydna and Potidaea and Methone and all this region round about as our own, and that many of the nations now with him were then free and self-governing, and were more inclined to be on friendly terms with us than with him.",
+    "35: καίτοι τί δήποτʼ , ὦ ἄνδρες Ἀθηναῖοι , νομίζετε τὴν μὲν τῶν Παναθηναίων ἑορτὴν καὶ τὴν τῶν Διονυσίων ἀεὶ τοῦ καθήκοντος χρόνου γίγνεσθαι , ἄν τε δεινοὶ λάχωσιν ἄν τʼ ἰδιῶται οἱ τούτων ἑκατέρων ἐπιμελούμενοι , εἰς ἃ τοσαῦτʼ ἀναλίσκεται χρήματα , ὅσʼ οὐ δʼ εἰς ἕνα τῶν ἀποστόλων , καὶ τοσοῦτον ὄχλον καὶ παρασκευὴν ὅσην οὐκ οἶδʼ εἴ τι τῶν ἁπάντων ἔχει , τοὺς δʼ ἀποστόλους πάντας ὑμῖν ὑστερίζειν τῶν καιρῶν , τὸν εἰς Μεθώνην , τὸν εἰς Παγασάς , τὸν εἰς Ποτείδαιαν ; | And yet, men of Athens, what in the world do you suppose is the reason that the festival of the Panathenaea and that of the Dionysia always take place at the appointed time, whether those to whom their lot assigns the task happen to be skilled men or ordinary citizens — each group taking care of these matters — and on which so much money is spent, more than on any one of your expeditions, and such a crowd and array as, I do not know whether anyone at all possesses, is gathered for them, and yet all your expeditions, in your reckoning, always come too late for the critical moments — [this happens with] the one to Methone, the one to Pagasae, and the one to Potidaea?"
+   ],
+   "candidates": [
+    {
+     "place": "pleiades:491701",
+     "title": "Poteidaia/Kassandreia",
+     "type": "settlement",
+     "at": "40.19369, 23.32781",
+     "description": "Poteidaia/Kassandreia was a Greek colony founded ca. 600 BC by Corinthians on the peninsula of Pallene in western Chalcidice. The site received a Roman colony in 43 B.C. and in 30 B.C. Augustus settled veterans there, renaming it as Colonia Iulia Augusta Cassandrensis."
+    }
+   ]
+  },
+  {
+   "item": "p3",
+   "name": "μεθώνη",
+   "forms": [
+    "Μεθώνη",
+    "Μεθώνην"
+   ],
+   "passages": "2",
+   "examples": [
+    "4: εἰ δέ τις ὑμῶν , ὦ ἄνδρες Ἀθηναῖοι , δυσπολέμητον οἴεται τὸν Φίλιππον εἶναι , σκοπῶν τό τε πλῆθος τῆς ὑπαρχούσης αὐτῷ δυνάμεως καὶ τὸ τὰ χωρία πάντʼ ἀπολωλέναι τῇ πόλει , ὀρθῶς μὲν οἴεται , λογισάσθω μέντοι τοῦθʼ , ὅτι εἴχομέν ποθʼ ἡμεῖς , ὦ ἄνδρες Ἀθηναῖοι , Πύδναν καὶ Ποτείδαιαν καὶ Μεθώνην καὶ πάντα τὸν τόπον τοῦτον οἰκεῖον κύκλῳ , καὶ πολλὰ τῶν μετʼ ἐκείνου νῦν ὄντων ἐθνῶν αὐτονομούμενα κ ἀλεύθερʼ κ ἀλεύθερʼ ὑπῆρχε , καὶ μᾶλλον ἡμῖν ἐβούλετʼ ἔχειν οἰκείως ἢ ʼκείνῳ . | But if any one of you, men of Athens, supposes that Philip is hard to fight, looking at the number of the forces now at his disposal and the fact that all the places have been lost to the city, he thinks rightly in one respect; yet let him nonetheless reckon this, that we ourselves once held Pydna and Potidaea and Methone and all this region round about as our own, and that many of the nations now with him were then free and self-governing, and were more inclined to be on friendly terms with us than with him.",
+    "35: καίτοι τί δήποτʼ , ὦ ἄνδρες Ἀθηναῖοι , νομίζετε τὴν μὲν τῶν Παναθηναίων ἑορτὴν καὶ τὴν τῶν Διονυσίων ἀεὶ τοῦ καθήκοντος χρόνου γίγνεσθαι , ἄν τε δεινοὶ λάχωσιν ἄν τʼ ἰδιῶται οἱ τούτων ἑκατέρων ἐπιμελούμενοι , εἰς ἃ τοσαῦτʼ ἀναλίσκεται χρήματα , ὅσʼ οὐ δʼ εἰς ἕνα τῶν ἀποστόλων , καὶ τοσοῦτον ὄχλον καὶ παρασκευὴν ὅσην οὐκ οἶδʼ εἴ τι τῶν ἁπάντων ἔχει , τοὺς δʼ ἀποστόλους πάντας ὑμῖν ὑστερίζειν τῶν καιρῶν , τὸν εἰς Μεθώνην , τὸν εἰς Παγασάς , τὸν εἰς Ποτείδαιαν ; | And yet, men of Athens, what in the world do you suppose is the reason that the festival of the Panathenaea and that of the Dionysia always take place at the appointed time, whether those to whom their lot assigns the task happen to be skilled men or ordinary citizens — each group taking care of these matters — and on which so much money is spent, more than on any one of your expeditions, and such a crowd and array as, I do not know whether anyone at all possesses, is gathered for them, and yet all your expeditions, in your reckoning, always come too late for the critical moments — [this happens with] the one to Methone, the one to Pagasae, and the one to Potidaea?"
+   ],
+   "candidates": [
+    {
+     "place": "pleiades:570483",
+     "title": "Methone/Mothone (Messenian)",
+     "type": "settlement",
+     "at": "36.81435, 21.70444",
+     "description": "An ancient settlement situated on the west coast of the Messenian peninsula of the Peloponnese. The collocated modern settlement is called Methoni and is located in the administrative part of the Pylos-Nestoras municipality, Messenia regional unit, of the modern Greek state."
+    },
+    {
+     "place": "pleiades:540946",
+     "title": "Methone (Magnesian)",
+     "type": "settlement",
+     "at": "39.3316, 23.0527",
+     "description": "An ancient settlement located on the western side of the Magnesian peninsula on a hill named Nevestiki near modern Lekhonia (Volos municipality, Greece)."
+    },
+    {
+     "place": "pleiades:491663",
+     "title": "Methone (Pieria)",
+     "type": "settlement",
+     "at": "40.46747, 22.58274",
+     "description": "An ancient settlement in Macedonian Pieria on a hilltop named Koryphi, near modern Nea Agathoupolis in the Pydna-Kalindros municipality in Pieria, Greece. The site was occupied from the Late Neolithic period (ca. 4000 BCE) through 354 BCE, when it was destroyed by the armies of Philip II. It was succeeded by a new settlement approximately 1km to the northwest; known as Macedonian Methone, this later settlement was occupied in the Hellenistic and Roman periods."
+    },
+    {
+     "place": "pleiades:501518",
+     "title": "Methone (Thracian)",
+     "type": "settlement",
+     "at": "40.86499, 24.1129",
+     "description": "The so-called Thracian (or Macedonian) Methone is an unlocated settlement attested by ancient sources. Modern scholars suggest Moustheni as a possible identification."
+    }
+   ]
+  },
+  {
+   "item": "p4",
+   "name": "ζεύς",
+   "forms": [
+    "Ζεύς",
+    "Δίʼ"
+   ],
+   "passages": "3",
+   "examples": [
+    "10: πότʼ οὖν , ὦ ἄνδρες Ἀθηναῖοι , πόθʼ ἃ χρὴ πράξετε ; ἐπειδὰν τί γένηται ; ἐπειδὰν νὴ Δίʼ ἀνάγκη τις ᾖ . νῦν δὲ τί χρὴ τὰ γιγνόμενʼ ἡγεῖσθαι ; ἐγὼ μὲν γὰρ οἴομαι τοῖς ἐλευθέροις μεγίστην ἀνάγκην τὴν ὑπὲρ τῶν πραγμάτων αἰσχύνην εἶναι . ἢ βούλεσθʼ , εἰπέ μοι , περιιόντες αὑτῶν πυνθάνεσθαι , λέγεταί τι καινόν ; γένοιτο γὰρ ἄν τι καινότερον ἢ Μακεδὼν ἀνὴρ Ἀθηναίους καταπολεμῶν καὶ τὰ τῶν Ἑλλήνων διοικῶν ; τέθνηκε Φίλιππος ; οὐ μὰ Δίʼ , ἀλλʼ ἀσθενεῖ . | When then, men of Athens, when will you do what you must do? whenever something happens— whenever, by Zeus, there is some necessity But now, what must one think of what is happening? For I think that for free men the greatest disgrace is shame felt on behalf of [their] affairs. Or what do you want? Tell me—is it going around asking each other, \"Is something new being said?\" For what could happen that is stranger than that a man of Macedon should be warring down the Athenians and managing the affairs of the Greeks? Is Philip dead? No, by Zeus, [it is] not, but it is weak.",
+    "25: τί οὖν κελεύω ; τὰς προφάσεις ἀφελεῖν καὶ τοῦ στρατηγοῦ καὶ τῶν στρατιωτῶν , μισθὸν πορίσαντας καὶ στρατιώτας οἰκείους ὥσπερ ἐπόπτας τῶν στρατηγουμένων παρακαταστήσαντας · ἐπεὶ νῦν γε γέλως ἔσθʼ ὡς χρώμεθα τοῖς πράγμασιν . εἰ γὰρ ἔροιτό τις ὑμᾶς , εἰρήνην ἄγετʼ , ὦ ἄνδρες Ἀθηναῖοι ; μὰ Δίʼ οὐχ ἡμεῖς γʼ , εἴποιτʼ ἄν , ἀλλὰ Φιλίππῳ πολεμοῦμεν . | What, then, am I urging? [We must] remove the pretexts both of the general and of the soldiers, by providing pay and by setting alongside them citizen soldiers, as it were overseers of those in command. Since now, at any rate, it is actually a laughing matter how we deal with affairs. For if someone should ask you, men of Athens, \"Are you at peace?\" No, by Zeus, you would not say that we are, but that we are at war with Philip.",
+    "49: ἐγὼ δʼ οἶμαι μέν , ὦ ἄνδρες Ἀθηναῖοι , νὴ τοὺς θεοὺς ἐκεῖνον μεθύειν τῷ μεγέθει τῶν πεπραγμένων καὶ πολλὰ τοιαῦτʼ ὀνειροπολεῖν ἐν τῇ γνώμῃ , τήν τʼ ἐρημίαν τῶν κωλυσόντων ὁρῶντα καὶ τοῖς πεπραγμένοις ἐπῃρμένον , οὐ μέντοι μὰ Δίʼ οὕτω γε προαιρεῖσθαι πράττειν ὥστε τοὺς ἀνοητοτάτους τῶν παρʼ ἡμῖν εἰδέναι τί μέλλει ποιεῖν ἐκεῖνος · ἀνοητότατοι γάρ εἰσιν οἱ λογοποιοῦντες . | I, men of Athens, think—by the gods—that he is drunk with the magnitude of his achievements and dreams many such dreams in his mind, seeing the absence of those who would hinder him and elated by what he has accomplished; yet, by Zeus, I do not think he has so chosen his course of action that the most foolish of men among us know what he intends to do. For those who spread these rumors are the most senseless of all."
+   ],
+   "candidates": [
+    {
+     "place": "pleiades:599541",
+     "title": "Athena, Zeus?, T.",
+     "type": "sanctuary",
+     "at": "36.432, 25.418",
+     "description": "An ancient place, cited: BAtlas 61 A5 Athena, Zeus?, T."
+    },
+    {
+     "place": "pleiades:570763",
+     "title": "Zeus, T.",
+     "type": "temple-2",
+     "at": "37.62103, 24.35907",
+     "description": "The temple of Zeus Ikmaios on Keos."
+    }
+   ]
+  },
+  {
+   "item": "p5",
+   "name": "ἕλλην",
+   "forms": [
+    "Ἕλλην",
+    "Ἑλλήνων"
+   ],
+   "passages": "2",
+   "examples": [
+    "10: πότʼ οὖν , ὦ ἄνδρες Ἀθηναῖοι , πόθʼ ἃ χρὴ πράξετε ; ἐπειδὰν τί γένηται ; ἐπειδὰν νὴ Δίʼ ἀνάγκη τις ᾖ . νῦν δὲ τί χρὴ τὰ γιγνόμενʼ ἡγεῖσθαι ; ἐγὼ μὲν γὰρ οἴομαι τοῖς ἐλευθέροις μεγίστην ἀνάγκην τὴν ὑπὲρ τῶν πραγμάτων αἰσχύνην εἶναι . ἢ βούλεσθʼ , εἰπέ μοι , περιιόντες αὑτῶν πυνθάνεσθαι , λέγεταί τι καινόν ; γένοιτο γὰρ ἄν τι καινότερον ἢ Μακεδὼν ἀνὴρ Ἀθηναίους καταπολεμῶν καὶ τὰ τῶν Ἑλλήνων διοικῶν ; τέθνηκε Φίλιππος ; οὐ μὰ Δίʼ , ἀλλʼ ἀσθενεῖ . | When then, men of Athens, when will you do what you must do? whenever something happens— whenever, by Zeus, there is some necessity But now, what must one think of what is happening? For I think that for free men the greatest disgrace is shame felt on behalf of [their] affairs. Or what do you want? Tell me—is it going around asking each other, \"Is something new being said?\" For what could happen that is stranger than that a man of Macedon should be warring down the Athenians and managing the affairs of the Greeks? Is Philip dead? No, by Zeus, [it is] not, but it is weak.",
+    "29: εἰ δέ τις οἴεται μικρὰν ἀφορμὴν εἶναι , σιτηρέσιον τοῖς στρατευομένοις ὑπάρχειν , οὐκ ὀρθῶς ἔγνωκεν · ἐγὼ γὰρ οἶδα σαφῶς ὅτι , τοῦτʼ ἂν γένηται , προσποριεῖ τὰ λοιπὰ αὐτὸ τὸ στράτευμʼ ἀπὸ τοῦ πολέμου , οὐδένα τῶν Ἑλλήνων ἀδικοῦν οὐ δὲ τῶν συμμάχων , ὥστʼ ἔχειν μισθὸν ἐντελῆ . ἐγὼ συμπλέων ἐθελοντὴς πάσχειν ὁτιοῦν ἕτοιμος , ἐὰν μὴ ταῦθʼ οὕτως ἔχῃ . πόθεν οὖν ὁ πόρος τῶν χρημάτων , ἃ παρʼ ὑμῶν κελεύω γενέσθαι ; τοῦτʼ ἤδη λέξω . | But if someone thinks that a small resource exists, and that provisions for the soldiers are available, he has not judged rightly; For I know well that, if this should happen, it will supply itself the rest of its needs, this force itself, from the war, wronging none of the Greeks and none of the allies, so as to have full pay. I, [0] sailing along as a volunteer, am ready to suffer whatever [punishment], if this is not so. Where, then, [is] the supply of funds to come from, which I bid [you] contribute? This I will now tell."
+   ],
+   "candidates": [
+    {
+     "place": "pleiades:589801",
+     "title": "Hellen (river)",
+     "type": "river",
+     "at": "35.024, 25.69852",
+     "description": "An ancient river of southeast Crete, possibly to be identified with a modern stream that empties into the Libyan Sea just east of the modern village of Gra Lygia in the Ierapetra municipal region."
+    }
+   ]
+  },
+  {
+   "item": "p6",
+   "name": "ἀμφίπολις",
+   "forms": [
+    "Ἀμφίπολις",
+    "Ἀμφίπολιν"
+   ],
+   "passages": "1",
+   "examples": [
+    "12: καίτοι καὶ τοῦτο · εἴ τι πάθοι καὶ τὰ τῆς τύχης ἡμῖν , ἥπερ ἀεὶ βέλτιον ἢ ἡμεῖς ἡμῶν αὐτῶν ἐπιμελούμεθα , καὶ τοῦτʼ ἐξεργάσαιτο , ἴσθʼ ὅτι πλησίον μὲν ὄντες , ἅπασιν ἂν τοῖς πράγμασιν τεταραγμένοις ἐπιστάντες ὅπως βούλεσθε διοικήσαισθε , ὡς δὲ νῦν ἔχετε , οὐ δὲ διδόντων τῶν καιρῶν Ἀμφίπολιν δέξασθαι δύναισθʼ ἄν , ἀπηρτημένοι καὶ ταῖς παρασκευαῖς καὶ ταῖς γνώμαις . | And yet [this] too [is so]. For if something should happen to us, and that [sort of] fortune which always takes better care of us than we take of ourselves should bring this about too, know that although you are near at hand, if you had set yourselves over all these troubled affairs, you could have managed them however you wished; but as you now stand, with the opportunities not giving [you the chance], you could not even receive Amphipolis, being so far removed both in your preparations and in your resolutions."
+   ],
+   "candidates": [
+    {
+     "place": "pleiades:501347",
+     "title": "Amphipolis",
+     "type": "city-wall",
+     "at": "40.82581, 23.84157",
+     "description": "A Greek city in Thrace located on the east bank of the Strymon river, Amphipolis was originally founded as an Athenian colony."
+    },
+    {
+     "place": "pleiades:658377",
+     "title": "Amphipolis/Tourmeda/Nikatoris?",
+     "type": "settlement",
+     "at": "36.35354, 38.17583",
+     "description": "An ancient settlement in Syria on the Euphrates river. Its precise location is not known, although various suggestions have been made by modern scholars."
+    }
+   ]
+  },
+  {
+   "item": "p7",
+   "name": "χερσόνησος",
+   "forms": [
+    "Χερσόνησος",
+    "Χερρόνησον",
+    "Χερρονήσῳ"
+   ],
+   "passages": "2",
+   "examples": [
+    "17: ταῦτα μὲν οἶμαι δεῖν ὑπάρχειν ἐπὶ τὰς ἐξαίφνης ταύτας ἀπὸ τῆς οἰκείας χώρας αὐτοῦ στρατείας εἰς Πύλας καὶ Χερρόνησον καὶ Ὄλυνθον καὶ ὅποι βούλεται · δεῖ γὰρ ἐκείνῳ τοῦτʼ ἐν τῇ γνώμῃ παραστῆσαι , ὡς ὑμεῖς ἐκ τῆς ἀμελείας ταύτης τῆς ἄγαν , ὥσπερ εἰς Εὔβοιαν καὶ πρότερόν ποτέ φασιν εἰς Ἁλίαρτον καὶ τὰ τελευταῖα πρώην εἰς Πύλας , ἴσως ἂν ὁρμήσαιτε — | This, then, I think must be provided against these sudden expeditions of his from his own home territory, directed to Thermopylae and the Chersonese and Olynthus and wherever he pleases; for it is necessary to impress this upon his mind, that you, roused out of this excessive negligence of yours—just as, they say, you once before set out for Euboea, and even earlier for Haliartus, and most recently, the other day, for Thermopylae—might perhaps rouse yourselves to march; not that this is entirely likely, yet it is not, even if you would not do this, as I at least say you ought, a thing to be despised—so that he, knowing through fear that you stand ready (for he will know it precisely).",
+    "41: καὶ ὑμεῖς , ἂν ἐν Χερρονήσῳ πύθησθε Φίλιππον , ἐκεῖσε βοηθεῖν ψηφίζεσθε , ἂν ἐν Πύλαις , ἐκεῖσε , ἂν ἄλλοθί που , συμπαραθεῖτʼ ἄνω κάτω , καὶ στρατηγεῖσθʼ ὑπʼ ἐκείνου , βεβούλευσθε δʼ οὐδὲν αὐτοὶ συμφέρον περὶ τοῦ πολέμου , οὐ δὲ πρὸ τῶν πραγμάτων προορᾶτʼ οὐδέν , πρὶν ἂν ἢ γεγενημένον ἢ γιγνόμενόν τι πύθησθε . ταῦτα δʼ ἴσως πρότερον μὲν ἐνῆν · νῦν δʼ ἐπʼ αὐτὴν ἥκει τὴν ἀκμήν , ὥστʼ οὐκέτʼ ἐγχωρεῖ . | And you, too, whenever you learn that Philip is in the Chersonese, vote to send aid there; whenever he is at Thermopylae, [vote to send aid] there; whenever anywhere else, you run along up and down at his heels and are generalled by him, but you yourselves have deliberated nothing advantageous concerning the war, nor do you foresee anything before the events occur, until you learn that something has happened or is happening [there]. This, perhaps, was possible earlier. But now it has come exactly to that critical point, so that it is no longer possible [to delay]."
+   ],
+   "candidates": [
+    {
+     "place": "pleiades:501386",
+     "title": "Chersonesus",
+     "type": "peninsula",
+     "at": "40.33662, 26.48797",
+     "description": "Chersonesus, sometimes referred to as the Thracian Chersonese, is the modern-day Gallipoli peninsula."
+    },
+    {
+     "place": "pleiades:226564",
+     "title": "Chersonesos",
+     "type": "settlement",
+     "at": "44.6111, 33.49227",
+     "description": "Chersonesos was an ancient Greek colony founded in the southwestern part of the Crimean Peninsula, ancient Taurica. Settlers from Heraclea Pontica established the site in the sixth century B.C."
+    },
+    {
+     "place": "pleiades:668335",
+     "title": "Pella/Apamea",
+     "type": "settlement",
+     "at": "35.42137, 36.40241",
+     "description": "Pella/Apamea in Syria was an ancient city established by the Seleucids ca. 300 B.C."
+    },
+    {
+     "place": "pleiades:216765",
+     "title": "Chersonesos",
+     "type": "settlement",
+     "at": "42.28009, 27.76981",
+     "description": "An ancient place, cited: BAtlas 22 E6 Chersonesos"
+    },
+    {
+     "place": "pleiades:589745",
+     "title": "Chersonesos",
+     "type": "settlement",
+     "at": "35.37874, 23.53368",
+     "description": "An ancient place, cited: BAtlas 60 A2 Chersonesos"
+    },
+    {
+     "place": "pleiades:599571",
+     "title": "Chersonesos",
+     "type": "peninsula",
+     "at": "36.74421, 28.17047",
+     "description": "Carian Chersonesos was located on what is now known as the Daraçya (or Loryma) Peninsula. According to Cook, this may be the same as the Bybassian Chersonese of Herodotus' account."
+    }
+   ]
+  },
+  {
+   "item": "p8",
+   "name": "ὄλυνθος",
+   "forms": [
+    "Ὄλυνθος",
+    "Ὄλυνθον"
+   ],
+   "passages": "1",
+   "examples": [
+    "17: ταῦτα μὲν οἶμαι δεῖν ὑπάρχειν ἐπὶ τὰς ἐξαίφνης ταύτας ἀπὸ τῆς οἰκείας χώρας αὐτοῦ στρατείας εἰς Πύλας καὶ Χερρόνησον καὶ Ὄλυνθον καὶ ὅποι βούλεται · δεῖ γὰρ ἐκείνῳ τοῦτʼ ἐν τῇ γνώμῃ παραστῆσαι , ὡς ὑμεῖς ἐκ τῆς ἀμελείας ταύτης τῆς ἄγαν , ὥσπερ εἰς Εὔβοιαν καὶ πρότερόν ποτέ φασιν εἰς Ἁλίαρτον καὶ τὰ τελευταῖα πρώην εἰς Πύλας , ἴσως ἂν ὁρμήσαιτε — | This, then, I think must be provided against these sudden expeditions of his from his own home territory, directed to Thermopylae and the Chersonese and Olynthus and wherever he pleases; for it is necessary to impress this upon his mind, that you, roused out of this excessive negligence of yours—just as, they say, you once before set out for Euboea, and even earlier for Haliartus, and most recently, the other day, for Thermopylae—might perhaps rouse yourselves to march; not that this is entirely likely, yet it is not, even if you would not do this, as I at least say you ought, a thing to be despised—so that he, knowing through fear that you stand ready (for he will know it precisely)."
+   ],
+   "candidates": [
+    {
+     "place": "pleiades:491678",
+     "title": "Olynthos",
+     "type": "settlement",
+     "at": "40.29524, 23.35426",
+     "description": "Olynthos was an ancient city of the Chalcidice, founded in the seventh century B.C. and destroyed in 348 B.C. by the forces of Philip II of Macedon."
+    },
+    {
+     "place": "pleiades:764913388",
+     "title": "Olynthus, House A 11",
+     "type": "architecturalcomplex",
+     "at": "40.29383, 23.35424",
+     "description": "House A 11 describes the archaeological remains of an irregularly planned house located in ancient Olynthus. These Olynthian houses date after 432 BCE and are destroyed in 348 BCE."
+    }
+   ]
+  },
+  {
+   "item": "p9",
+   "name": "εὔβοια",
+   "forms": [
+    "Εὔβοια",
+    "Εὔβοιαν"
+   ],
+   "passages": "1",
+   "examples": [
+    "17: ταῦτα μὲν οἶμαι δεῖν ὑπάρχειν ἐπὶ τὰς ἐξαίφνης ταύτας ἀπὸ τῆς οἰκείας χώρας αὐτοῦ στρατείας εἰς Πύλας καὶ Χερρόνησον καὶ Ὄλυνθον καὶ ὅποι βούλεται · δεῖ γὰρ ἐκείνῳ τοῦτʼ ἐν τῇ γνώμῃ παραστῆσαι , ὡς ὑμεῖς ἐκ τῆς ἀμελείας ταύτης τῆς ἄγαν , ὥσπερ εἰς Εὔβοιαν καὶ πρότερόν ποτέ φασιν εἰς Ἁλίαρτον καὶ τὰ τελευταῖα πρώην εἰς Πύλας , ἴσως ἂν ὁρμήσαιτε — | This, then, I think must be provided against these sudden expeditions of his from his own home territory, directed to Thermopylae and the Chersonese and Olynthus and wherever he pleases; for it is necessary to impress this upon his mind, that you, roused out of this excessive negligence of yours—just as, they say, you once before set out for Euboea, and even earlier for Haliartus, and most recently, the other day, for Thermopylae—might perhaps rouse yourselves to march; not that this is entirely likely, yet it is not, even if you would not do this, as I at least say you ought, a thing to be despised—so that he, knowing through fear that you stand ready (for he will know it precisely)."
+   ],
+   "candidates": [
+    {
+     "place": "pleiades:540775",
+     "title": "Euboea (island)",
+     "type": "island",
+     "at": "38.53, 23.87",
+     "description": "Euboea is the second largest Greek island by area and is separated from the Greek mainland by the Euripus Strait."
+    },
+    {
+     "place": "pleiades:570245",
+     "title": "Euboia (mountain)",
+     "type": "mountain",
+     "at": "37.70695, 22.79319",
+     "description": "Evia M."
+    },
+    {
+     "place": "pleiades:462203",
+     "title": "Euboia?",
+     "type": "settlement",
+     "at": "37.15473, 14.69969",
+     "description": "An ancient place, cited: BAtlas 47 F4 Euboia?"
+    },
+    {
+     "place": "pleiades:491593",
+     "title": "Euboia/Dausara",
+     "type": "settlement",
+     "at": "40.76918, 22.12943",
+     "description": "An ancient place, cited: BAtlas 50 B3 Euboia/Dausara"
+    }
+   ]
+  },
+  {
+   "item": "p10",
+   "name": "ἁλίαρτος",
+   "forms": [
+    "Ἁλίαρτος",
+    "Ἁλίαρτον"
+   ],
+   "passages": "1",
+   "examples": [
+    "17: ταῦτα μὲν οἶμαι δεῖν ὑπάρχειν ἐπὶ τὰς ἐξαίφνης ταύτας ἀπὸ τῆς οἰκείας χώρας αὐτοῦ στρατείας εἰς Πύλας καὶ Χερρόνησον καὶ Ὄλυνθον καὶ ὅποι βούλεται · δεῖ γὰρ ἐκείνῳ τοῦτʼ ἐν τῇ γνώμῃ παραστῆσαι , ὡς ὑμεῖς ἐκ τῆς ἀμελείας ταύτης τῆς ἄγαν , ὥσπερ εἰς Εὔβοιαν καὶ πρότερόν ποτέ φασιν εἰς Ἁλίαρτον καὶ τὰ τελευταῖα πρώην εἰς Πύλας , ἴσως ἂν ὁρμήσαιτε — | This, then, I think must be provided against these sudden expeditions of his from his own home territory, directed to Thermopylae and the Chersonese and Olynthus and wherever he pleases; for it is necessary to impress this upon his mind, that you, roused out of this excessive negligence of yours—just as, they say, you once before set out for Euboea, and even earlier for Haliartus, and most recently, the other day, for Thermopylae—might perhaps rouse yourselves to march; not that this is entirely likely, yet it is not, even if you would not do this, as I at least say you ought, a thing to be despised—so that he, knowing through fear that you stand ready (for he will know it precisely)."
+   ],
+   "candidates": [
+    {
+     "place": "pleiades:540801",
+     "title": "Haliartos",
+     "type": "settlement",
+     "at": "38.37832, 23.0866",
+     "description": "Haliartos was an ancient city of Boeotia, founded as a contemporary of Orchomenos. The city was destroyed by C. Lucretius during the Third Macedonian War. There is a modern Greek town adjacent to the site, which now carries the ancient name."
+    }
+   ]
+  },
+  {
+   "item": "p11",
+   "name": "κόρινθος",
+   "forms": [
+    "Κόρινθος",
+    "Κορίνθῳ"
+   ],
+   "passages": "1",
+   "examples": [
+    "24: πολίτας δὲ παρεῖναι καὶ συμπλεῖν διὰ ταῦτα κελεύω , ὅτι καὶ πρότερόν ποτʼ ἀκούω ξενικὸν τρέφειν ἐν Κορίνθῳ τὴν πόλιν , οὗ Πολύστρατος ἡγεῖτο καὶ Ἰφικράτης καὶ Χαβρίας καὶ ἄλλοι τινές , καὶ αὐτοὺς ὑμᾶς συστρατεύεσθαι · καὶ οἶδʼ ἀκούων ὅτι Λακεδαιμονίους παραταττόμενοι μεθʼ ὑμῶν ἐνίκων οὗτοι οἱ ξένοι καὶ ὑμεῖς μετʼ ἐκείνων . ἐξ οὗ δʼ αὐτὰ καθʼ αὑτὰ τὰ ξενικὰ ὑμῖν στρατεύεται , τοὺς φίλους νικᾷ καὶ τοὺς συμμάχους , οἱ δʼ ἐχθροὶ μείζους τοῦ δέοντος γεγόνασιν . καὶ παρακύψαντʼ ἐπὶ τὸν τῆς πόλεως πόλεμον , πρὸς Ἀρτάβαζον καὶ πανταχοῖ μᾶλλον οἴχεται πλέοντα , ὁ δὲ στρατηγὸς ἀκολουθεῖ , εἰκότως · οὐ γὰρ ἔστιν ἄρχειν μὴ διδόντα μισθόν . | I urge this, that citizens too should be present and should sail along, because of this, since I also hear that once before the city maintained a mercenary force at Corinth, which Polystratus commanded, and Iphicrates, and Chabrias, and certain others, and that you yourselves also campaigned along with them; And indeed I know too, from hearing it, that these mercenaries, drawn up in battle alongside the Lacedaemonians, used to defeat them—and [they would defeat] you [drawn up] alongside those others. Ever since his mercenary force has been campaigning against itself on its own account, defeating your friends and allies, his enemies have grown greater than they ought to be. And, having just peeped out upon war against the city, he is off sailing anywhere rather than toward Artabazus, and the general follows him, quite reasonably; For it is not possible to command without paying wages."
+   ],
+   "candidates": [
+    {
+     "place": "pleiades:570182",
+     "title": "Corinthus/Korinthos",
+     "type": "settlement",
+     "at": "37.90564, 22.87861",
+     "description": "The ancient Greek and Roman city of Corinth, located in the Peloponnese, Greece. Also known today as Archaia Korinthos and not to be confused with the nearby modern town."
+    }
+   ]
+  },
+  {
+   "item": "p12",
+   "name": "λῆμνος",
+   "forms": [
+    "Λῆμνος",
+    "Λῆμνον",
+    "Λήμνῳ"
+   ],
+   "passages": "3",
+   "examples": [
+    "27: οὐ γὰρ ἐχρῆν , ὦ ἄνδρες Ἀθηναῖοι , ταξιάρχους παρʼ ὑμῶν , ἵππαρχον παρʼ ὑμῶν , ἄρχοντας οἰκείους εἶναι , ἵνʼ ἦν ὡς ἀληθῶς τῆς πόλεως ἡ δύναμις ; ἀλλʼ εἰς μὲν Λῆμνον τὸν παρʼ ὑμῶν ἵππαρχον δεῖ πλεῖν , τῶν δʼ ὑπὲρ τῶν τῆς πόλεως κτημάτων ἀγωνιζομένων Μενέλαον ἱππαρχεῖν . καὶ οὐ τὸν ἄνδρα μεμφόμενος ταῦτα λέγω , ἀλλʼ ὑφʼ ὑμῶν ἔδει κεχειροτονημένον εἶναι τοῦτον , ὅστις ἂν ᾖ . | For you ought not, men of Athens, to have brigade commanders [chosen] from among yourselves, and a cavalry commander [chosen] from among yourselves, and [to have] domestic officials, so that the city's force might really be [a force] in name only. But a cavalry-commander appointed from among yourselves must sail to Lemnos, while Menelaus must command the cavalry on behalf of the possessions of the city that are being fought for. And I say this not blaming the man, but whoever he may be who should have been elected by you to be this man.",
+    "32: δεῖ τοίνυν ταῦτʼ ἐνθυμουμένους μὴ βοηθείαις πολεμεῖν ( ὑστεριοῦμεν γὰρ ἁπάντων ) , ἀλλὰ παρασκευῇ συνεχεῖ καὶ δυνάμει . ὑπάρχει δʼ ὑμῖν χειμαδίῳ μὲν χρῆσθαι τῇ δυνάμει Λήμνῳ καὶ Θάσῳ καὶ Σκιάθῳ καὶ ταῖς ἐν τούτῳ τῷ τόπῳ νήσοις , ἐν αἷς καὶ λιμένες καὶ σῖτος καὶ ἃ χρὴ στρατεύματι πάνθʼ ὑπάρχει · τὴν δʼ ὥραν τοῦ ἔτους , ὅτε καὶ πρὸς τῇ γῇ γενέσθαι ῥᾴδιον καὶ τὸ τῶν πνευμάτων ἀσφαλές , πρὸς αὐτῇ τῇ χώρᾳ καὶ πρὸς τοῖς τῶν ἐμπορίων στόμασιν ῥᾳδίως ἔσται . | We must, then, bear this in mind, that we not fight with relief-expeditions (for we shall be too late for everything), but with a continuous force and preparation. But it is available to you to use the force, as a winter station, at Lemnos and Thasos and Sciathus and the islands in that region, in which there are both harbors and grain and all the things that are needed for an army, are all available. and at that season of the year, whenever it will be easy both for it to come about on land and for the condition of the winds to be safe, [and] easily, right at the country itself and also at the mouths of the trading-ports.",
+    "34: καὶ ἔτι πρὸς τούτῳ πρῶτον μέν , ὦ ἄνδρες Ἀθηναῖοι , τὸν μέγιστον τῶν ἐκείνου πόρων ἀφαιρήσεσθε . ἔστι δʼ οὗτος τίς ; ἀπὸ τῶν ὑμετέρων ὑμῖν πολεμεῖ συμμάχων , ἄγων καὶ φέρων τοὺς πλέοντας τὴν θάλατταν . ἔπειτα τί πρὸς τούτῳ ; τοῦ πάσχειν αὐτοὶ κακῶς ἔξω γενήσεσθε , οὐχ ὥσπερ τὸν παρελθόντα χρόνον εἰς Λῆμνον καὶ Ἴμβρον ἐμβαλὼν αἰχμαλώτους πολίτας ὑμετέρους ᾤχετʼ ἔχων , πρὸς τῷ Γεραιστῷ τὰ πλοῖα συλλαβὼν ἀμύθητα χρήματʼ ἐξέλεξε , τὰ τελευταῖʼ εἰς Μαραθῶνʼ ἀπέβη καὶ τὴν ἱερὰν ἀπὸ τῆς χώρας ᾤχετʼ ἔχων τριήρη , ὑμεῖς δʼ οὔ τε ταῦτα δύνασθε κωλύειν οὔ τʼ εἰς τοὺς χρόνους , οὓς ἂν προθῆσθε , βοηθεῖν . | and besides this, men of Athens, you will in the first place also take away from him the greatest of his resources. But who is this? He is making war on you with allies no longer his own, leading off and plundering those who sail the sea. Besides this, what else is there? You yourselves will be free from suffering harm—not as in the time that has gone by, when he invaded Lemnos and Imbros and went off holding your citizens there as captives, when, seizing the ships off Geraestus, he collected untold sums of money, and when, most recently, he landed at Marathon and went off holding the sacred trireme he had taken from the country; while you are able neither to prevent these things nor to come to the rescue in time for the occasions you may appoint."
+   ],
+   "candidates": [
+    {
+     "place": "pleiades:550693",
+     "title": "Lemnos (island)",
+     "type": "island",
+     "at": "39.90501, 25.22909",
+     "description": "A large volcanic island in the northern Aegean Sea. Lemnos appears frequently in Greek myth, not least as the crash-landing place of the god Hephaestos (Vulcan) when he was thrown from Mount Olympus by Zeus for attempting to protect his mother Hera."
+    }
+   ]
+  },
+  {
+   "item": "p13",
+   "name": "μενέλαος",
+   "forms": [
+    "Μενέλαος",
+    "Μενέλαον"
+   ],
+   "passages": "1",
+   "examples": [
+    "27: οὐ γὰρ ἐχρῆν , ὦ ἄνδρες Ἀθηναῖοι , ταξιάρχους παρʼ ὑμῶν , ἵππαρχον παρʼ ὑμῶν , ἄρχοντας οἰκείους εἶναι , ἵνʼ ἦν ὡς ἀληθῶς τῆς πόλεως ἡ δύναμις ; ἀλλʼ εἰς μὲν Λῆμνον τὸν παρʼ ὑμῶν ἵππαρχον δεῖ πλεῖν , τῶν δʼ ὑπὲρ τῶν τῆς πόλεως κτημάτων ἀγωνιζομένων Μενέλαον ἱππαρχεῖν . καὶ οὐ τὸν ἄνδρα μεμφόμενος ταῦτα λέγω , ἀλλʼ ὑφʼ ὑμῶν ἔδει κεχειροτονημένον εἶναι τοῦτον , ὅστις ἂν ᾖ . | For you ought not, men of Athens, to have brigade commanders [chosen] from among yourselves, and a cavalry commander [chosen] from among yourselves, and [to have] domestic officials, so that the city's force might really be [a force] in name only. But a cavalry-commander appointed from among yourselves must sail to Lemnos, while Menelaus must command the cavalry on behalf of the possessions of the city that are being fought for. And I say this not blaming the man, but whoever he may be who should have been elected by you to be this man."
+   ],
+   "candidates": [
+    {
+     "place": "pleiades:716599",
+     "title": "Menelaos",
+     "type": "settlement",
+     "at": "31.96738, 24.89277",
+     "description": "An ancient place, cited: None"
+    }
+   ]
+  },
+  {
+   "item": "p14",
+   "name": "θάσος",
+   "forms": [
+    "Θάσος",
+    "Θάσῳ"
+   ],
+   "passages": "1",
+   "examples": [
+    "32: δεῖ τοίνυν ταῦτʼ ἐνθυμουμένους μὴ βοηθείαις πολεμεῖν ( ὑστεριοῦμεν γὰρ ἁπάντων ) , ἀλλὰ παρασκευῇ συνεχεῖ καὶ δυνάμει . ὑπάρχει δʼ ὑμῖν χειμαδίῳ μὲν χρῆσθαι τῇ δυνάμει Λήμνῳ καὶ Θάσῳ καὶ Σκιάθῳ καὶ ταῖς ἐν τούτῳ τῷ τόπῳ νήσοις , ἐν αἷς καὶ λιμένες καὶ σῖτος καὶ ἃ χρὴ στρατεύματι πάνθʼ ὑπάρχει · τὴν δʼ ὥραν τοῦ ἔτους , ὅτε καὶ πρὸς τῇ γῇ γενέσθαι ῥᾴδιον καὶ τὸ τῶν πνευμάτων ἀσφαλές , πρὸς αὐτῇ τῇ χώρᾳ καὶ πρὸς τοῖς τῶν ἐμπορίων στόμασιν ῥᾳδίως ἔσται . | We must, then, bear this in mind, that we not fight with relief-expeditions (for we shall be too late for everything), but with a continuous force and preparation. But it is available to you to use the force, as a winter station, at Lemnos and Thasos and Sciathus and the islands in that region, in which there are both harbors and grain and all the things that are needed for an army, are all available. and at that season of the year, whenever it will be easy both for it to come about on land and for the condition of the winds to be safe, [and] easily, right at the country itself and also at the mouths of the trading-ports."
+   ],
+   "candidates": [
+    {
+     "place": "pleiades:501635",
+     "title": "Thasos (island)",
+     "type": "island",
+     "at": "40.67649, 24.66503",
+     "description": "The Aegean island of Thasos."
+    },
+    {
+     "place": "pleiades:501634",
+     "title": "Thasos (settlement)",
+     "type": "settlement",
+     "at": "40.78201, 24.71753",
+     "description": "Greeks from Paros founded a colony on Thasos in the middle of the seventh century B.C."
+    }
+   ]
+  },
+  {
+   "item": "p15",
+   "name": "σκίαθος",
+   "forms": [
+    "Σκίαθος",
+    "Σκιάθῳ"
+   ],
+   "passages": "1",
+   "examples": [
+    "32: δεῖ τοίνυν ταῦτʼ ἐνθυμουμένους μὴ βοηθείαις πολεμεῖν ( ὑστεριοῦμεν γὰρ ἁπάντων ) , ἀλλὰ παρασκευῇ συνεχεῖ καὶ δυνάμει . ὑπάρχει δʼ ὑμῖν χειμαδίῳ μὲν χρῆσθαι τῇ δυνάμει Λήμνῳ καὶ Θάσῳ καὶ Σκιάθῳ καὶ ταῖς ἐν τούτῳ τῷ τόπῳ νήσοις , ἐν αἷς καὶ λιμένες καὶ σῖτος καὶ ἃ χρὴ στρατεύματι πάνθʼ ὑπάρχει · τὴν δʼ ὥραν τοῦ ἔτους , ὅτε καὶ πρὸς τῇ γῇ γενέσθαι ῥᾴδιον καὶ τὸ τῶν πνευμάτων ἀσφαλές , πρὸς αὐτῇ τῇ χώρᾳ καὶ πρὸς τοῖς τῶν ἐμπορίων στόμασιν ῥᾳδίως ἔσται . | We must, then, bear this in mind, that we not fight with relief-expeditions (for we shall be too late for everything), but with a continuous force and preparation. But it is available to you to use the force, as a winter station, at Lemnos and Thasos and Sciathus and the islands in that region, in which there are both harbors and grain and all the things that are needed for an army, are all available. and at that season of the year, whenever it will be easy both for it to come about on land and for the condition of the winds to be safe, [and] easily, right at the country itself and also at the mouths of the trading-ports."
+   ],
+   "candidates": [
+    {
+     "place": "pleiades:541092",
+     "title": "Skiathos/Sciathus (island)",
+     "type": "island",
+     "at": "39.1669, 23.4539",
+     "description": "Skiathos is an island in the northwestern part of the Aegean Sea and the westernmost island of the northern Sporades."
+    },
+    {
+     "place": "pleiades:541104",
+     "title": "Skiathos (settlement)",
+     "type": "settlement",
+     "at": "39.16619, 23.48889",
+     "description": "An ancient settlement on the Sporadic island of the same name, founded in the 6th or 5th century BCE."
+    }
+   ]
+  },
+  {
+   "item": "p16",
+   "name": "ἴμβρος",
+   "forms": [
+    "Ἴμβρος",
+    "Ἴμβρον"
+   ],
+   "passages": "1",
+   "examples": [
+    "34: καὶ ἔτι πρὸς τούτῳ πρῶτον μέν , ὦ ἄνδρες Ἀθηναῖοι , τὸν μέγιστον τῶν ἐκείνου πόρων ἀφαιρήσεσθε . ἔστι δʼ οὗτος τίς ; ἀπὸ τῶν ὑμετέρων ὑμῖν πολεμεῖ συμμάχων , ἄγων καὶ φέρων τοὺς πλέοντας τὴν θάλατταν . ἔπειτα τί πρὸς τούτῳ ; τοῦ πάσχειν αὐτοὶ κακῶς ἔξω γενήσεσθε , οὐχ ὥσπερ τὸν παρελθόντα χρόνον εἰς Λῆμνον καὶ Ἴμβρον ἐμβαλὼν αἰχμαλώτους πολίτας ὑμετέρους ᾤχετʼ ἔχων , πρὸς τῷ Γεραιστῷ τὰ πλοῖα συλλαβὼν ἀμύθητα χρήματʼ ἐξέλεξε , τὰ τελευταῖʼ εἰς Μαραθῶνʼ ἀπέβη καὶ τὴν ἱερὰν ἀπὸ τῆς χώρας ᾤχετʼ ἔχων τριήρη , ὑμεῖς δʼ οὔ τε ταῦτα δύνασθε κωλύειν οὔ τʼ εἰς τοὺς χρόνους , οὓς ἂν προθῆσθε , βοηθεῖν . | and besides this, men of Athens, you will in the first place also take away from him the greatest of his resources. But who is this? He is making war on you with allies no longer his own, leading off and plundering those who sail the sea. Besides this, what else is there? You yourselves will be free from suffering harm—not as in the time that has gone by, when he invaded Lemnos and Imbros and went off holding your citizens there as captives, when, seizing the ships off Geraestus, he collected untold sums of money, and when, most recently, he landed at Marathon and went off holding the sacred trireme he had taken from the country; while you are able neither to prevent these things nor to come to the rescue in time for the occasions you may appoint."
+   ],
+   "candidates": [
+    {
+     "place": "pleiades:501439",
+     "title": "Imbros (island)",
+     "type": "island",
+     "at": "40.16331, 25.85671",
+     "description": "The island of Imbros (modern Gökçeada in Turkey) was colonized by Athens in antiquity."
+    },
+    {
+     "place": "pleiades:638869",
+     "title": "Imbros (mountain)",
+     "type": "mountain",
+     "at": "36.85, 28.6",
+     "description": "Evlemez Dağ."
+    },
+    {
+     "place": "pleiades:501438",
+     "title": "Imbros (settlement)",
+     "type": "settlement",
+     "at": "40.2333, 25.90081",
+     "description": "An ancient settlement (modern Kaleköy on the Turkish island of Gökçeada)."
+    }
+   ]
+  },
+  {
+   "item": "p17",
+   "name": "γεραιστός",
+   "forms": [
+    "Γεραιστός",
+    "Γεραιστῷ"
+   ],
+   "passages": "1",
+   "examples": [
+    "34: καὶ ἔτι πρὸς τούτῳ πρῶτον μέν , ὦ ἄνδρες Ἀθηναῖοι , τὸν μέγιστον τῶν ἐκείνου πόρων ἀφαιρήσεσθε . ἔστι δʼ οὗτος τίς ; ἀπὸ τῶν ὑμετέρων ὑμῖν πολεμεῖ συμμάχων , ἄγων καὶ φέρων τοὺς πλέοντας τὴν θάλατταν . ἔπειτα τί πρὸς τούτῳ ; τοῦ πάσχειν αὐτοὶ κακῶς ἔξω γενήσεσθε , οὐχ ὥσπερ τὸν παρελθόντα χρόνον εἰς Λῆμνον καὶ Ἴμβρον ἐμβαλὼν αἰχμαλώτους πολίτας ὑμετέρους ᾤχετʼ ἔχων , πρὸς τῷ Γεραιστῷ τὰ πλοῖα συλλαβὼν ἀμύθητα χρήματʼ ἐξέλεξε , τὰ τελευταῖʼ εἰς Μαραθῶνʼ ἀπέβη καὶ τὴν ἱερὰν ἀπὸ τῆς χώρας ᾤχετʼ ἔχων τριήρη , ὑμεῖς δʼ οὔ τε ταῦτα δύνασθε κωλύειν οὔ τʼ εἰς τοὺς χρόνους , οὓς ἂν προθῆσθε , βοηθεῖν . | and besides this, men of Athens, you will in the first place also take away from him the greatest of his resources. But who is this? He is making war on you with allies no longer his own, leading off and plundering those who sail the sea. Besides this, what else is there? You yourselves will be free from suffering harm—not as in the time that has gone by, when he invaded Lemnos and Imbros and went off holding your citizens there as captives, when, seizing the ships off Geraestus, he collected untold sums of money, and when, most recently, he landed at Marathon and went off holding the sacred trireme he had taken from the country; while you are able neither to prevent these things nor to come to the rescue in time for the occasions you may appoint."
+   ],
+   "candidates": [
+    {
+     "place": "pleiades:570258",
+     "title": "Geraistos",
+     "type": "settlement",
+     "at": "37.97729, 24.53835",
+     "description": "An ancient place, cited: BAtlas 58 H2 Geraistos"
+    }
+   ]
+  },
+  {
+   "item": "p18",
+   "name": "μαραθῶν",
+   "forms": [
+    "Μαραθῶν",
+    "Μαραθῶνʼ"
+   ],
+   "passages": "1",
+   "examples": [
+    "34: καὶ ἔτι πρὸς τούτῳ πρῶτον μέν , ὦ ἄνδρες Ἀθηναῖοι , τὸν μέγιστον τῶν ἐκείνου πόρων ἀφαιρήσεσθε . ἔστι δʼ οὗτος τίς ; ἀπὸ τῶν ὑμετέρων ὑμῖν πολεμεῖ συμμάχων , ἄγων καὶ φέρων τοὺς πλέοντας τὴν θάλατταν . ἔπειτα τί πρὸς τούτῳ ; τοῦ πάσχειν αὐτοὶ κακῶς ἔξω γενήσεσθε , οὐχ ὥσπερ τὸν παρελθόντα χρόνον εἰς Λῆμνον καὶ Ἴμβρον ἐμβαλὼν αἰχμαλώτους πολίτας ὑμετέρους ᾤχετʼ ἔχων , πρὸς τῷ Γεραιστῷ τὰ πλοῖα συλλαβὼν ἀμύθητα χρήματʼ ἐξέλεξε , τὰ τελευταῖʼ εἰς Μαραθῶνʼ ἀπέβη καὶ τὴν ἱερὰν ἀπὸ τῆς χώρας ᾤχετʼ ἔχων τριήρη , ὑμεῖς δʼ οὔ τε ταῦτα δύνασθε κωλύειν οὔ τʼ εἰς τοὺς χρόνους , οὓς ἂν προθῆσθε , βοηθεῖν . | and besides this, men of Athens, you will in the first place also take away from him the greatest of his resources. But who is this? He is making war on you with allies no longer his own, leading off and plundering those who sail the sea. Besides this, what else is there? You yourselves will be free from suffering harm—not as in the time that has gone by, when he invaded Lemnos and Imbros and went off holding your citizens there as captives, when, seizing the ships off Geraestus, he collected untold sums of money, and when, most recently, he landed at Marathon and went off holding the sacred trireme he had taken from the country; while you are able neither to prevent these things nor to come to the rescue in time for the occasions you may appoint."
+   ],
+   "candidates": [
+    {
+     "place": "pleiades:580021",
+     "title": "Marathon",
+     "type": "settlement",
+     "at": "38.14655, 23.97014",
+     "description": "Marathon was a coastal deme of the tribe Aiantis, in northeastern Attica, the site of the Battle of Marathon in 490 BC, and capital of the Marathon tetrapolis."
+    }
+   ]
+  },
+  {
+   "item": "p19",
+   "name": "παγασαί",
+   "forms": [
+    "Παγασαί",
+    "Παγασάς"
+   ],
+   "passages": "1",
+   "examples": [
+    "35: καίτοι τί δήποτʼ , ὦ ἄνδρες Ἀθηναῖοι , νομίζετε τὴν μὲν τῶν Παναθηναίων ἑορτὴν καὶ τὴν τῶν Διονυσίων ἀεὶ τοῦ καθήκοντος χρόνου γίγνεσθαι , ἄν τε δεινοὶ λάχωσιν ἄν τʼ ἰδιῶται οἱ τούτων ἑκατέρων ἐπιμελούμενοι , εἰς ἃ τοσαῦτʼ ἀναλίσκεται χρήματα , ὅσʼ οὐ δʼ εἰς ἕνα τῶν ἀποστόλων , καὶ τοσοῦτον ὄχλον καὶ παρασκευὴν ὅσην οὐκ οἶδʼ εἴ τι τῶν ἁπάντων ἔχει , τοὺς δʼ ἀποστόλους πάντας ὑμῖν ὑστερίζειν τῶν καιρῶν , τὸν εἰς Μεθώνην , τὸν εἰς Παγασάς , τὸν εἰς Ποτείδαιαν ; | And yet, men of Athens, what in the world do you suppose is the reason that the festival of the Panathenaea and that of the Dionysia always take place at the appointed time, whether those to whom their lot assigns the task happen to be skilled men or ordinary citizens — each group taking care of these matters — and on which so much money is spent, more than on any one of your expeditions, and such a crowd and array as, I do not know whether anyone at all possesses, is gathered for them, and yet all your expeditions, in your reckoning, always come too late for the critical moments — [this happens with] the one to Methone, the one to Pagasae, and the one to Potidaea?"
+   ],
+   "candidates": [
+    {
+     "place": "pleiades:540998",
+     "title": "Pagasai",
+     "type": "settlement",
+     "at": "39.31084, 22.94439",
+     "description": "An ancient place, cited: BAtlas 55 D2 Pagasai"
+    }
+   ]
+  }
+ ],
+ "decisions": [
+  {
+   "item": "p1",
+   "place": "pleiades:491703",
+   "lemma": null,
+   "greek": "Πύδνα",
+   "confidence": "probable",
+   "note": "Macedonian coastal city once held by Athens, grouped with Potidaea and Methone."
+  },
+  {
+   "item": "p2",
+   "place": "pleiades:491701",
+   "lemma": null,
+   "greek": "Ποτείδαια",
+   "confidence": "certain",
+   "note": "Only candidate; the Chalcidic city of Potidaea."
+  },
+  {
+   "item": "p3",
+   "place": "pleiades:491663",
+   "lemma": null,
+   "greek": "Μεθώνη",
+   "confidence": "certain",
+   "note": "Macedonian Methone in Pieria, grouped with Pydna/Potidaea and later besieged by Philip."
+  },
+  {
+   "item": "p4",
+   "place": null,
+   "lemma": null,
+   "greek": "Ζεύς",
+   "confidence": "certain",
+   "note": "Refers to the god Zeus in an oath formula, not a place."
+  },
+  {
+   "item": "p5",
+   "place": null,
+   "lemma": null,
+   "greek": "Ἕλλην",
+   "confidence": "certain",
+   "note": "Refers to the Greeks as a people, not a place."
+  },
+  {
+   "item": "p6",
+   "place": "pleiades:501347",
+   "lemma": null,
+   "greek": "Ἀμφίπολις",
+   "confidence": "certain",
+   "note": "The Athenian colony in Thrace contested with Philip."
+  },
+  {
+   "item": "p7",
+   "place": "pleiades:501386",
+   "lemma": null,
+   "greek": "Χερσόνησος",
+   "confidence": "certain",
+   "note": "The Thracian Chersonese (Gallipoli peninsula), Athenian strategic territory."
+  },
+  {
+   "item": "p8",
+   "place": "pleiades:491678",
+   "lemma": null,
+   "greek": "Ὄλυνθος",
+   "confidence": "certain",
+   "note": "The Chalcidic city destroyed by Philip II."
+  },
+  {
+   "item": "p9",
+   "place": "pleiades:540775",
+   "lemma": null,
+   "greek": "Εὔβοια",
+   "confidence": "certain",
+   "note": "The island of Euboea, site of an earlier Athenian expedition."
+  },
+  {
+   "item": "p10",
+   "place": "pleiades:540801",
+   "lemma": null,
+   "greek": "Ἁλίαρτος",
+   "confidence": "certain",
+   "note": "The Boeotian city, site of an earlier Athenian expedition."
+  },
+  {
+   "item": "p11",
+   "place": "pleiades:570182",
+   "lemma": null,
+   "greek": "Κόρινθος",
+   "confidence": "certain",
+   "note": "The city of Corinth where Athenian mercenaries once served."
+  },
+  {
+   "item": "p12",
+   "place": "pleiades:550693",
+   "lemma": null,
+   "greek": "Λῆμνος",
+   "confidence": "certain",
+   "note": "The Aegean island, Athenian possession."
+  },
+  {
+   "item": "p13",
+   "place": null,
+   "lemma": null,
+   "greek": "Μενέλαος",
+   "confidence": "certain",
+   "note": "Refers to a person (cavalry commander), not a place."
+  },
+  {
+   "item": "p14",
+   "place": "pleiades:501635",
+   "lemma": null,
+   "greek": "Θάσος",
+   "confidence": "probable",
+   "note": "The island used as winter base, grouped with Lemnos and Sciathus as islands."
+  },
+  {
+   "item": "p15",
+   "place": "pleiades:541092",
+   "lemma": null,
+   "greek": "Σκίαθος",
+   "confidence": "probable",
+   "note": "The island used as winter base, grouped with Lemnos and Thasos as islands."
+  },
+  {
+   "item": "p16",
+   "place": "pleiades:501439",
+   "lemma": null,
+   "greek": "Ἴμβρος",
+   "confidence": "probable",
+   "note": "The island invaded by Philip, paired with Lemnos."
+  },
+  {
+   "item": "p17",
+   "place": "pleiades:570258",
+   "lemma": null,
+   "greek": "Γεραιστός",
+   "confidence": "certain",
+   "note": "Promontory/settlement on Euboea where ships were seized."
+  },
+  {
+   "item": "p18",
+   "place": "pleiades:580021",
+   "lemma": null,
+   "greek": "Μαραθών",
+   "confidence": "certain",
+   "note": "The Attic deme where Philip's forces landed."
+  },
+  {
+   "item": "p19",
+   "place": "pleiades:540998",
+   "lemma": null,
+   "greek": "Παγασαί",
+   "confidence": "certain",
+   "note": "Thessalian port town, target of a tardy Athenian expedition."
+  }
+ ]
+}

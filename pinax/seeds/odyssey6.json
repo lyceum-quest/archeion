@@ -1,0 +1,119 @@
+{
+  "archeion": "odyssey6",
+  "work": "urn:cts:greekLit:tlg0012.tlg002:6",
+  "places": {
+    "source": "pleiades"
+  },
+  "label": "Odyssey, Book 6",
+  "greek": "Ὀδύσσεια ζ",
+  "description": "Book 6 of the Odyssey: Athena sends the Phaeacian princess Nausicaa in a dream to wash clothes at the river mouth, where the shipwrecked Odysseus, naked and salt-caked, wakes to the girls' cries and asks her help, and she guides him toward her father Alcinous' city.",
+  "composed": {
+    "from": -750,
+    "to": -650,
+    "label": "late 8th or 7th century BCE",
+    "confidence": "probable",
+    "source": "wikipedia-en",
+    "url": "https://en.wikipedia.org/wiki/Odyssey",
+    "note": "Wikipedia: 'first composed in Homeric Greek around the 8th or 7th century BC', with no consensus on a closer date; if the poems were among the first products of Greek alphabetic writing they would belong to the late 8th century. Wikidata P571 gives only the 8th century BCE."
+  },
+  "authors": [
+    {
+      "wikidata": "Q6691",
+      "confidence": "traditional",
+      "note": "Antiquity attributed the poem to Homer; most scholars now hold that the Iliad and the Odyssey took shape independently in long oral traditions."
+    }
+  ],
+  "composed_at": {
+    "place": "pleiades:550597",
+    "confidence": "possible",
+    "note": "As for the Iliad, the Ionic-based dialect and the traditions about Homer point to Ionia, but nobody knows where the poem was composed.",
+    "source": "wikipedia-en",
+    "url": "https://en.wikipedia.org/wiki/Homer"
+  },
+  "timeline": [
+    {
+      "id": "pinax:trojan-war",
+      "kind": "event",
+      "label": "Trojan War, by the traditional Greek reckoning",
+      "when": {
+        "from": -1194,
+        "to": -1184,
+        "label": "traditionally 1194–1184 BCE"
+      },
+      "source": "wikipedia-en",
+      "url": "https://en.wikipedia.org/wiki/Trojan_War",
+      "note": "Odysseus reaches Scheria in the tenth year of his voyage home from Troy."
+    },
+    {
+      "id": "pinax:homer",
+      "kind": "person",
+      "label": "Homer, as the poem's composer is placed",
+      "when": {
+        "from": -800,
+        "to": -700,
+        "label": "8th century BCE"
+      },
+      "source": "wikipedia-en",
+      "url": "https://en.wikipedia.org/wiki/Homer",
+      "note": "Wikidata gives Homer only century-precision dates, so he is a pinax item here."
+    },
+    {
+      "wikidata": "Q189718",
+      "kind": "person",
+      "note": "First librarian at Alexandria and the first known critical editor of the Homeric poems."
+    },
+    {
+      "wikidata": "Q983661",
+      "kind": "person",
+      "note": "Demetrios Chalkokondyles edited the first printed Homer (Florence, 1488), with the Odyssey beside the Iliad."
+    },
+    {
+      "wikidata": "Q5879",
+      "kind": "person",
+      "note": "Goethe planned a tragedy 'Nausikaa' while travelling in Sicily in 1787 and left it a fragment."
+    },
+    {
+      "wikidata": "Q312829",
+      "kind": "person",
+      "note": "In 'The Authoress of the Odyssey' (1897) Samuel Butler argued that the poem was written by a young Sicilian woman who drew herself as Nausicaa."
+    }
+  ],
+  "art": [
+    {
+      "museum": "aic",
+      "object": "81883",
+      "caption": "Cipriani's drawing, inscribed 'Homer Odyssey Book 6': Odysseus kneels with a branch to cover himself, Nausicaa stands her ground while a maid flees and another runs after the ball, and Athena watches from a cloud (6.115-148)."
+    },
+    {
+      "museum": "cma",
+      "object": "1965.540",
+      "caption": "Daumier's mock-heroic 'Introduction of Ulysses to Nausica' (Histoire ancienne, 1842): the hero 'soiled with black mud' among the washing, the girls fleeing, Nausicaa alone staying put (6.127-141)."
+    },
+    {
+      "museum": "aic",
+      "object": "110760",
+      "caption": "A Florentine cassone panel of Ulysses' adventures: at lower right the naked hero meets Nausicaa and her maids by the shore, with Polyphemus at the left and Circe behind."
+    }
+  ],
+  "manuscripts": [
+    {
+      "id": "ms:bml:plut-32.24",
+      "label": "Codex Laurentianus 32.24",
+      "holder": "Biblioteca Medicea Laurenziana, Florence",
+      "shelfmark": "Plut. 32.24",
+      "date": {
+        "from": 901,
+        "to": 1000,
+        "label": "10th century"
+      },
+      "material": "parchment",
+      "note": "Among the oldest medieval manuscripts of the Odyssey (editors' G)."
+    }
+  ],
+  "review": [
+    "Work identity: a book of the Odyssey (urn:cts:greekLit:tlg0012.tlg002; odyssey9 is another book of it), so its own work id urn:cts:greekLit:tlg0012.tlg002:6 (Schema.cts_work allows a book), and no Wikidata item: the poem's item stays with the whole-work record and no book has an item of its own.",
+    "Laurentianus 32.24: shelfmark, 10th-century date and siglum G are from memory, not checked against a catalogue; verify before import or drop. No Wikidata item and no Commons image found.",
+    "No manuscript image of Book 6: the Odyssey images on Commons are Harley MS 6325 f. 1r (Book 1), Vat. Pal. gr. 7 f. 46v (Book 5, Ino and the raft, 5.3xx; checked), P.Ryl. 53 and PSI 1563 (Book 4) and the Sorbonne papyrus (Books 9-10).",
+    "Art: the Daumier is a caricature; keep it if a lighter note suits, else drop it. The cassone (aic:110760) shows many episodes; the Nausicaa scene is the lower right group. The Goethe and Butler notes are from memory (Italienische Reise, 1787; Butler 1897)."
+  ]
+}

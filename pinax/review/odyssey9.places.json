@@ -1,0 +1,462 @@
+{
+ "work": "odyssey9",
+ "source": "pleiades",
+ "decided_by": "claude-sonnet-5",
+ "note": "Candidates are pinax-import's; each decision names the place (or null), the Greek the text uses, and why. Edit a decision to correct it; a rerun with the same candidates keeps it.",
+ "items": [
+  {
+   "item": "p1",
+   "name": "ἰθάκη",
+   "forms": [
+    "Ἰθάκη",
+    "Ἰθάκην",
+    "Ἰθάκῃ"
+   ],
+   "passages": "3",
+   "examples": [
+    "9.21: ναιετάω δʼ Ἰθάκην ἐυδείελον · | And I dwell in clear-seen Ithaca.",
+    "9.502: Κύκλωψ , αἴ κέν τίς σε καταθνητῶν ἀνθρώπων ὀφθαλμοῦ εἴρηται ἀεικελίην ἀλαωτύν , φάσθαι Ὀδυσσῆα πτολιπόρθιον ἐξαλαῶσαι , υἱὸν Λαέρτεω , Ἰθάκῃ ἔνι οἰκίʼ ἔχοντα . | Cyclops, if any one of mortal men should ask you about the shameful blinding of your eye, say that resourceful Odysseus blinded it, the sacker of cities, son of Laertes, who has his home in Ithaca.",
+    "9.528: κλῦθι , Ποσείδαον γαιήοχε κυανοχαῖτα , εἰ ἐτεόν γε σός εἰμι , πατὴρ δʼ ἐμὸς εὔχεαι εἶναι , δὸς μὴ Ὀδυσσῆα πτολιπόρθιον οἴκαδʼ ἱκέσθαι υἱὸν Λαέρτεω , Ἰθάκῃ ἔνι οἰκίʼ ἔχοντα . | \"Hear me, Poseidon, holder of the earth, dark-haired god, if I am truly yours, and you claim to be my father, grant that Odysseus, sacker of cities, the son of Laertes, who has his home in Ithaca, may never reach home.\""
+   ],
+   "candidates": [
+    {
+     "place": "pleiades:530906",
+     "title": "Ithaca (island)",
+     "type": "island",
+     "at": "38.40031, 20.6928",
+     "description": "A rocky, Ionian island located off the west coast of Greece that boasted important natural harbors. By historical Greek times, the island was assumed to be identical with the Ithaca of Homer (i.e., the home of Odysseus) and a hero cult dedicated to him was active there."
+    }
+   ]
+  },
+  {
+   "item": "p2",
+   "name": "δουλίχιον",
+   "forms": [
+    "Δουλίχιόν"
+   ],
+   "passages": "1",
+   "examples": [
+    "9.22: ἀμφὶ δὲ νῆσοι πολλαὶ ναιετάουσι μάλα σχεδὸν ἀλλήλῃσι , Δουλίχιόν τε Σάμη τε καὶ ὑλήεσσα Ζάκυνθος . | And around it lie many islands, very close to one another, Dulichium and Same and wooded Zacynthus."
+   ],
+   "candidates": [
+    {
+     "place": "pleiades:530845",
+     "title": "Dolicha (island)",
+     "type": "island",
+     "at": "38.32248, 21.14824",
+     "description": "The ancient Ionian island of Dolicha is probably to be associated with the modern, now-landlocked peak known as Koutsilaris in the modern Greek municipality of Mesolongi."
+    }
+   ]
+  },
+  {
+   "item": "p3",
+   "name": "σάμη",
+   "forms": [
+    "Σάμη"
+   ],
+   "passages": "1",
+   "examples": [
+    "9.22: ἀμφὶ δὲ νῆσοι πολλαὶ ναιετάουσι μάλα σχεδὸν ἀλλήλῃσι , Δουλίχιόν τε Σάμη τε καὶ ὑλήεσσα Ζάκυνθος . | And around it lie many islands, very close to one another, Dulichium and Same and wooded Zacynthus."
+   ],
+   "candidates": [
+    {
+     "place": "pleiades:531093",
+     "title": "Same/Samos (settlement)",
+     "type": "settlement",
+     "at": "38.25082, 20.64762",
+     "description": "The primary ancient settlement and port on the island of Samos (modern Sami)."
+    }
+   ]
+  },
+  {
+   "item": "p4",
+   "name": "ζάκυνθος",
+   "forms": [
+    "Ζάκυνθος"
+   ],
+   "passages": "1",
+   "examples": [
+    "9.22: ἀμφὶ δὲ νῆσοι πολλαὶ ναιετάουσι μάλα σχεδὸν ἀλλήλῃσι , Δουλίχιόν τε Σάμη τε καὶ ὑλήεσσα Ζάκυνθος . | And around it lie many islands, very close to one another, Dulichium and Same and wooded Zacynthus."
+   ],
+   "candidates": [
+    {
+     "place": "pleiades:531154",
+     "title": "Zakythos/Zacynthus (settlement)",
+     "type": "settlement",
+     "at": "37.79138, 20.89527",
+     "description": "An ancient settlement on the Aegean island of the same name."
+    },
+    {
+     "place": "pleiades:531155",
+     "title": "Zacynthus (island)",
+     "type": "island",
+     "at": "37.778, 20.78044",
+     "description": "An island in the Ionian Sea."
+    }
+   ]
+  },
+  {
+   "item": "p5",
+   "name": "ζεύς",
+   "forms": [
+    "Ζεὺς"
+   ],
+   "passages": "14",
+   "examples": [
+    "9.37: εἰ δʼ ἄγε τοι καὶ νόστον ἐμὸν πολυκηδέʼ ἐνίσπω , ὅν μοι Ζεὺς ἐφέηκεν ἀπὸ Τροίηθεν ἰόντι . | But come, tell me also of my sorrowful homecoming, which Zeus laid upon me as I was going from Troy.",
+    "9.52: τότε δή ῥα κακὴ Διὸς αἶσα παρέστη ἡμῖν αἰνομόροισιν , ἵνʼ ἄλγεα πολλὰ πάθοιμεν . | Then it was, surely, that an evil fate from Zeus stood beside us doom-fated men, so that we might suffer many pains.",
+    "9.67: νηυσὶ δʼ ἐπῶρσʼ ἄνεμον Βορέην νεφεληγερέτα Ζεὺς λαίλαπι θεσπεσίῃ , σὺν δὲ νεφέεσσι κάλυψε γαῖαν ὁμοῦ καὶ πόντον · | And against the ships [Zeus] roused the wind Boreas with a wondrous storm, and the cloud-gathering Zeus hid land and sea alike together with clouds."
+   ],
+   "candidates": [
+    {
+     "place": "pleiades:599541",
+     "title": "Athena, Zeus?, T.",
+     "type": "sanctuary",
+     "at": "36.432, 25.418",
+     "description": "An ancient place, cited: BAtlas 61 A5 Athena, Zeus?, T."
+    },
+    {
+     "place": "pleiades:570763",
+     "title": "Zeus, T.",
+     "type": "temple-2",
+     "at": "37.62103, 24.35907",
+     "description": "The temple of Zeus Ikmaios on Keos."
+    }
+   ]
+  },
+  {
+   "item": "p6",
+   "name": "κίκονες",
+   "forms": [
+    "Κίκονες",
+    "Κικόνεσσι"
+   ],
+   "passages": "5",
+   "examples": [
+    "9.39: Ἰλιόθεν με φέρων ἄνεμος Κικόνεσσι πέλασσεν , Ἰσμάρῳ . | The wind, carrying me from Ilios, brought me to the Cicones, at Ismarus.",
+    "9.47: τόφρα δʼ ἄρʼ οἰχόμενοι Κίκονες Κικόνεσσι γεγώνευν , οἵ σφιν γείτονες ἦσαν , ἅμα πλέονες καὶ ἀρείους , ἤπειρον ναίοντες , ἐπιστάμενοι μὲν ἀφʼ ἵππων ἀνδράσι μάρνασθαι καὶ ὅθι χρὴ πεζὸν ἐόντα . | Meanwhile the Cicones called out to the other Cicones who were their neighbors, and who were more numerous and better men—men dwelling inland, and skilled both at fighting men from chariots, and, where need be, on foot as well.",
+    "9.58: ἦμος δʼ ἠέλιος μετενίσσετο βουλυτόνδε , καὶ τότε δὴ Κίκονες κλῖναν δαμάσαντες Ἀχαιούς . | But when the sun was passing toward the time of unyoking oxen, then at last the Cicones turned [and routed] us, having overcome the Achaeans."
+   ],
+   "candidates": [
+    {
+     "place": "pleiades:501468",
+     "title": "Kikones",
+     "type": "label",
+     "at": "40.93563, 25.56107",
+     "description": "An ancient place, cited: BAtlas 51 F3 Kikones"
+    }
+   ]
+  },
+  {
+   "item": "p7",
+   "name": "ἀχαιός",
+   "forms": [
+    "Ἀχαιοὶ",
+    "Ἀχαιούς"
+   ],
+   "passages": "2",
+   "examples": [
+    "9.58: ἦμος δʼ ἠέλιος μετενίσσετο βουλυτόνδε , καὶ τότε δὴ Κίκονες κλῖναν δαμάσαντες Ἀχαιούς . | But when the sun was passing toward the time of unyoking oxen, then at last the Cicones turned [and routed] us, having overcome the Achaeans.",
+    "9.259: ἡμεῖς τοι Τροίηθεν ἀποπλαγχθέντες Ἀχαιοὶ παντοίοις ἀνέμοισιν ὑπὲρ μέγα λαῖτμα θαλάσσης , οἴκαδε ἱέμενοι , ἄλλην ὁδὸν ἄλλα κέλευθα ἤλθομεν · | We, driven astray from Troy by all kinds of winds over the great gulf of the sea, came, longing for home, by another way, other paths."
+   ],
+   "candidates": [
+    {
+     "place": "pleiades:857009",
+     "title": "Achaious? (river)",
+     "type": "river",
+     "at": "43.60968, 39.73119",
+     "description": "An ancient place, cited: BAtlas 87 E1 Achaious? fl."
+    }
+   ]
+  },
+  {
+   "item": "p8",
+   "name": "ἠώς",
+   "forms": [
+    "Ἠώς"
+   ],
+   "passages": "9",
+   "examples": [
+    "9.76: ἀλλʼ ὅτε δὴ τρίτον ἦμαρ ἐυπλόκαμος τέλεσʼ Ἠώς , ἱστοὺς στησάμενοι ἀνά θʼ ἱστία λεύκʼ ἐρύσαντες ἥμεθα , τὰς δʼ ἄνεμός τε κυβερνῆταί τʼ ἴθυνον . | But when rosy-fingered Dawn brought on the third day, having set up the masts and hauled up the white sails, we sat, and the wind and the helmsmen steered them.",
+    "9.151: ἔνθα δʼ ἀποβρίξαντες ἐμείναμεν Ἠῶ δῖαν . | There we fell asleep and waited for sacred Dawn.",
+    "9.152: ἦμος δʼ ἠριγένεια φάνη ῥοδοδάκτυλος Ἠώς , νῆσον θαυμάζοντες ἐδινεόμεσθα κατʼ αὐτήν . | But when early-born rosy-fingered Dawn appeared, we roamed about the island marveling at it."
+   ],
+   "candidates": [
+    {
+     "place": "pleiades:912845",
+     "title": "Eridu",
+     "type": "settlement",
+     "at": "30.81999, 45.99564",
+     "description": "Eridu was an ancient city of Sumeria and perhaps one of the first true cities. The site is settled from ca. 5300 B.C. onward. Eridu was located approximately 12 km southwest of Ur and was the southernmost of a conglomeration of Sumerian cities that grew up around temple complexes."
+    },
+    {
+     "place": "pleiades:816619466",
+     "title": "Eridu Ur Survey",
+     "type": "settlement",
+     "at": "30.5, 46.5",
+     "description": "A place from the TAVO Index"
+    }
+   ]
+  },
+  {
+   "item": "p9",
+   "name": "κύθηρα",
+   "forms": [
+    "Κύθηρα",
+    "Κυθήρων"
+   ],
+   "passages": "1",
+   "examples": [
+    "9.80: ἀλλά με κῦμα ῥόος τε περιγνάμπτοντα Μάλειαν καὶ Βορέης ἀπέωσε , παρέπλαγξεν δὲ Κυθήρων . | But a wave and a current, as I was rounding Malea, and the North Wind drove me back and swept me astray, past Cythera."
+   ],
+   "candidates": [
+    {
+     "place": "pleiades:570186",
+     "title": "Cythera (island)",
+     "type": "island",
+     "at": "36.24011, 22.98287",
+     "description": "An Aegean island located off the southeastern peninsula of the Peloponnese. It appears frequently in Greek and Roman literature beginning with Homer."
+    },
+    {
+     "place": "pleiades:570400",
+     "title": "Kythera (settlement)",
+     "type": "settlement",
+     "at": "36.2295, 23.0291",
+     "description": "An ancient settlement on the Aegean island of the same name. Its acropolis was probably at the site now known as Palaikastro."
+    }
+   ]
+  },
+  {
+   "item": "p10",
+   "name": "ἀθήνη",
+   "forms": [
+    "Ἀθήνη"
+   ],
+   "passages": "1",
+   "examples": [
+    "9.316: αὐτὰρ ἐγὼ λιπόμην κακὰ βυσσοδομεύων , εἴ πως τισαίμην , δοίη δέ μοι εὖχος Ἀθήνη . | But I was left behind brooding on evil, [wondering] if somehow I might take vengeance, and if Athena might grant me the glory of it."
+   ],
+   "candidates": [
+    {
+     "place": "pleiades:570085",
+     "title": "A(n)thene",
+     "type": "settlement",
+     "at": "37.45039, 22.6695",
+     "description": "An ancient place, cited: BAtlas 58 D3 A(n)thene"
+    },
+    {
+     "place": "pleiades:579883",
+     "title": "Atene",
+     "type": "fort-2",
+     "at": "37.67534, 23.96641",
+     "description": "Atene was a paralia (coastal) deme of Attica and belonged to the phyle Antiochis."
+    },
+    {
+     "place": "pleiades:932438",
+     "title": "Attene/Chattenia",
+     "type": "region",
+     "at": "25.42548, 50.05638",
+     "description": "An ancient place, cited: BAtlas 95 B4 Attene/Chattenia"
+    }
+   ]
+  },
+  {
+   "item": "p11",
+   "name": "λαέρτης",
+   "forms": [
+    "Λαέρτης",
+    "Λαέρτεω"
+   ],
+   "passages": "2",
+   "examples": [
+    "9.502: Κύκλωψ , αἴ κέν τίς σε καταθνητῶν ἀνθρώπων ὀφθαλμοῦ εἴρηται ἀεικελίην ἀλαωτύν , φάσθαι Ὀδυσσῆα πτολιπόρθιον ἐξαλαῶσαι , υἱὸν Λαέρτεω , Ἰθάκῃ ἔνι οἰκίʼ ἔχοντα . | Cyclops, if any one of mortal men should ask you about the shameful blinding of your eye, say that resourceful Odysseus blinded it, the sacker of cities, son of Laertes, who has his home in Ithaca.",
+    "9.528: κλῦθι , Ποσείδαον γαιήοχε κυανοχαῖτα , εἰ ἐτεόν γε σός εἰμι , πατὴρ δʼ ἐμὸς εὔχεαι εἶναι , δὸς μὴ Ὀδυσσῆα πτολιπόρθιον οἴκαδʼ ἱκέσθαι υἱὸν Λαέρτεω , Ἰθάκῃ ἔνι οἰκίʼ ἔχοντα . | \"Hear me, Poseidon, holder of the earth, dark-haired god, if I am truly yours, and you claim to be my father, grant that Odysseus, sacker of cities, the son of Laertes, who has his home in Ithaca, may never reach home.\""
+   ],
+   "candidates": [
+    {
+     "place": "pleiades:648685",
+     "title": "Laertes",
+     "type": "settlement",
+     "at": "36.51049, 32.16551",
+     "description": "An ancient place, cited: BAtlas 66 A3 Laertes"
+    },
+    {
+     "place": "pleiades:648686",
+     "title": "Laertes (mountain)",
+     "type": "mountain",
+     "at": "36.52249, 32.2239",
+     "description": "Cebelires."
+    }
+   ]
+  },
+  {
+   "item": "p12",
+   "name": "ἀίδης",
+   "forms": [
+    "Ἀίδης",
+    "Ἄϊδος"
+   ],
+   "passages": "1",
+   "examples": [
+    "9.523: αἲ γὰρ δὴ ψυχῆς τε καὶ αἰῶνός σε δυναίμην εὖνιν ποιήσας πέμψαι δόμον Ἄϊδος εἴσω , ὡς οὐκ ὀφθαλμόν γʼ ἰήσεται οὐ δʼ ἐνοσίχθων . | \"For I wish I could as surely rob you of life and breath and send you to the house of Hades, as the fact that not even the Earth-shaker will heal your eye.\""
+   ],
+   "candidates": [
+    {
+     "place": "pleiades:192818177",
+     "title": "Temple of Magna Mater",
+     "type": "sanctuary",
+     "at": "41.88949, 12.48497",
+     "description": "The Temple of Magna Mater, also known as the Temple of Cybele, was dedicated near the Clivus Victoriae on the Palatine Hill on 11 April 191 BCE. The original temple was destroyed by fire in 111 BCE. Following another series of destructive fires, Augustus restored the temple, as he records in his Res Gestae Divi Augusti."
+    }
+   ]
+  },
+  {
+   "item": "p13",
+   "name": "ποσειδῶν",
+   "forms": [
+    "Ποσειδῶν",
+    "Ποσείδαον"
+   ],
+   "passages": "1",
+   "examples": [
+    "9.528: κλῦθι , Ποσείδαον γαιήοχε κυανοχαῖτα , εἰ ἐτεόν γε σός εἰμι , πατὴρ δʼ ἐμὸς εὔχεαι εἶναι , δὸς μὴ Ὀδυσσῆα πτολιπόρθιον οἴκαδʼ ἱκέσθαι υἱὸν Λαέρτεω , Ἰθάκῃ ἔνι οἰκίʼ ἔχοντα . | \"Hear me, Poseidon, holder of the earth, dark-haired god, if I am truly yours, and you claim to be my father, grant that Odysseus, sacker of cities, the son of Laertes, who has his home in Ithaca, may never reach home.\""
+   ],
+   "candidates": [
+    {
+     "place": "pleiades:845043",
+     "title": "Poseidon, T.",
+     "type": "sanctuary",
+     "at": "41.68679, 32.2507",
+     "description": "An ancient place, cited: BAtlas 86 C2 Poseidon, T."
+    },
+    {
+     "place": "pleiades:590006",
+     "title": "Temple of Poseidon and Amphitrite on Tenos",
+     "type": "temple-2",
+     "at": "37.55168, 25.14288",
+     "description": "A peripteral temple."
+    },
+    {
+     "place": "pleiades:599901",
+     "title": "Poseidon?, T.",
+     "type": "temple-2",
+     "at": "37.14561, 25.2931",
+     "description": "An ancient place, cited: BAtlas 61 A3 Poseidon?, T."
+    },
+    {
+     "place": "pleiades:599902",
+     "title": "Poseidon?, T.",
+     "type": "temple-2",
+     "at": "37.71216, 27.05084",
+     "description": "Poseidon?, T. a sanctuary of Poseidon on the island of Samos."
+    }
+   ]
+  }
+ ],
+ "decisions": [
+  {
+   "item": "p1",
+   "place": "pleiades:530906",
+   "lemma": null,
+   "greek": "Ἰθάκη",
+   "confidence": "certain",
+   "note": "Odysseus's home island, clearly Ithaca."
+  },
+  {
+   "item": "p2",
+   "place": "pleiades:530845",
+   "lemma": null,
+   "greek": "Δουλίχιον",
+   "confidence": "probable",
+   "note": "Island named among those near Ithaca; only candidate given."
+  },
+  {
+   "item": "p3",
+   "place": "pleiades:531093",
+   "lemma": null,
+   "greek": "Σάμη",
+   "confidence": "probable",
+   "note": "Island named among those near Ithaca; only candidate given."
+  },
+  {
+   "item": "p4",
+   "place": "pleiades:531155",
+   "lemma": null,
+   "greek": "Ζάκυνθος",
+   "confidence": "probable",
+   "note": "Listed as an island (νῆσοι) with the others, so the island rather than the settlement."
+  },
+  {
+   "item": "p5",
+   "place": null,
+   "lemma": null,
+   "greek": "Ζεύς",
+   "confidence": "certain",
+   "note": "Zeus is a god, not a place."
+  },
+  {
+   "item": "p6",
+   "place": null,
+   "lemma": null,
+   "greek": "Κίκονες",
+   "confidence": "certain",
+   "note": "Kikones is a people/ethnonym, not a place name."
+  },
+  {
+   "item": "p7",
+   "place": null,
+   "lemma": null,
+   "greek": "Ἀχαιοί",
+   "confidence": "certain",
+   "note": "Achaeans is a people, not a place name."
+  },
+  {
+   "item": "p8",
+   "place": null,
+   "lemma": null,
+   "greek": "Ἠώς",
+   "confidence": "certain",
+   "note": "Eos/Dawn is a personification/goddess, not a place; candidates (Eridu) are unrelated."
+  },
+  {
+   "item": "p9",
+   "place": "pleiades:570186",
+   "lemma": null,
+   "greek": "Κύθηρα",
+   "confidence": "probable",
+   "note": "Sailing past Cythera refers to the island itself, not the settlement."
+  },
+  {
+   "item": "p10",
+   "place": null,
+   "lemma": null,
+   "greek": "Ἀθήνη",
+   "confidence": "certain",
+   "note": "Athena is a goddess here, not a place."
+  },
+  {
+   "item": "p11",
+   "place": null,
+   "lemma": null,
+   "greek": "Λαέρτης",
+   "confidence": "certain",
+   "note": "Laertes is a person (Odysseus's father), not a place."
+  },
+  {
+   "item": "p12",
+   "place": null,
+   "lemma": null,
+   "greek": "Ἀίδης",
+   "confidence": "certain",
+   "note": "Hades here is the god/underworld concept; the candidate (Temple of Magna Mater) is unrelated."
+  },
+  {
+   "item": "p13",
+   "place": null,
+   "lemma": null,
+   "greek": "Ποσειδῶν",
+   "confidence": "certain",
+   "note": "Poseidon is a god being addressed, not a place."
+  }
+ ]
+}

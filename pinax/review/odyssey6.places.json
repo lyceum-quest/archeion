@@ -1,0 +1,388 @@
+{
+ "work": "odyssey6",
+ "source": "pleiades",
+ "decided_by": "claude-sonnet-5",
+ "note": "Candidates are pinax-import's; each decision names the place (or null), the Greek the text uses, and why. Edit a decision to correct it; a rerun with the same candidates keeps it.",
+ "items": [
+  {
+   "item": "p1",
+   "name": "ἀθήνη",
+   "forms": [
+    "Ἀθήνη",
+    "Ἀθηναίη"
+   ],
+   "passages": "11",
+   "examples": [
+    "6.2: αὐτὰρ Ἀθήνη βῆ ῥʼ ἐς Φαιήκων ἀνδρῶν δῆμόν τε πόλιν τε , οἳ πρὶν μέν ποτʼ ἔναιον ἐν εὐρυχόρῳ Ὑπερείῃ , ἀγχοῦ Κυκλώπων ἀνδρῶν ὑπερηνορεόντων , οἵ σφεας σινέσκοντο , βίηφι δὲ φέρτεροι ἦσαν . | And Athena went to the land and city of the men of the Phaeacians, who formerly used to dwell in spacious Hyperea, near the Cyclopes, men overbearing in their might, who used to despoil them, being stronger than they in force.",
+    "6.13: τοῦ μὲν ἔβη πρὸς δῶμα θεά , γλαυκῶπις Ἀθήνη , νόστον Ὀδυσσῆι μεγαλήτορι μητιόωσα . | She, the goddess grey-eyed Athena, went to the house [of Alcinous], devising the return home for Odysseus the great-hearted.",
+    "6.24: τῇ μιν ἐεισαμένη προσέφη γλαυκῶπις Ἀθήνη · | Likening herself to her, grey-eyed Athena spoke to her:"
+   ],
+   "candidates": [
+    {
+     "place": "pleiades:570085",
+     "title": "A(n)thene",
+     "type": "settlement",
+     "at": "37.45039, 22.6695",
+     "description": "An ancient place, cited: BAtlas 58 D3 A(n)thene"
+    },
+    {
+     "place": "pleiades:579883",
+     "title": "Atene",
+     "type": "fort-2",
+     "at": "37.67534, 23.96641",
+     "description": "Atene was a paralia (coastal) deme of Attica and belonged to the phyle Antiochis."
+    },
+    {
+     "place": "pleiades:932438",
+     "title": "Attene/Chattenia",
+     "type": "region",
+     "at": "25.42548, 50.05638",
+     "description": "An ancient place, cited: BAtlas 95 B4 Attene/Chattenia"
+    }
+   ]
+  },
+  {
+   "item": "p2",
+   "name": "ἀίδης",
+   "forms": [
+    "Ἀίδης",
+    "Ἄϊδόσδε"
+   ],
+   "passages": "1",
+   "examples": [
+    "6.11: ἀλλʼ ὁ μὲν ἤδη κηρὶ δαμεὶς Ἄϊδόσδε βεβήκει , Ἀλκίνοος δὲ τότʼ ἦρχε , θεῶν ἄπο μήδεα εἰδώς . | But he indeed, subdued in heart, had already gone to Hades, and Alcinous then began [to rule] in his place, he who knew counsels from the gods."
+   ],
+   "candidates": [
+    {
+     "place": "pleiades:192818177",
+     "title": "Temple of Magna Mater",
+     "type": "sanctuary",
+     "at": "41.88949, 12.48497",
+     "description": "The Temple of Magna Mater, also known as the Temple of Cybele, was dedicated near the Clivus Victoriae on the Palatine Hill on 11 April 191 BCE. The original temple was destroyed by fire in 111 BCE. Following another series of destructive fires, Augustus restored the temple, as he records in his Res Gestae Divi Augusti."
+    }
+   ]
+  },
+  {
+   "item": "p3",
+   "name": "χάρις",
+   "forms": [
+    "Χάρις",
+    "Χαρίτων"
+   ],
+   "passages": "1",
+   "examples": [
+    "6.15: βῆ δʼ ἴμεν ἐς θάλαμον πολυδαίδαλον , ᾧ ἔνι κούρη κοιμᾶτʼ ἀθανάτῃσι φυὴν καὶ εἶδος ὁμοίη , Ναυσικάα , θυγάτηρ μεγαλήτορος Ἀλκινόοιο , πὰρ δὲ δύʼ ἀμφίπολοι , Χαρίτων ἄπο κάλλος ἔχουσαι , σταθμοῖιν ἑκάτερθε · | He went to walk to the richly wrought chamber, in which slept the maiden, Nausicaa, like the immortal goddesses in form and beauty, daughter of great-hearted Alcinous; and beside her [slept] two handmaidens having beauty from the Graces, [one] by each doorpost."
+   ],
+   "candidates": [
+    {
+     "place": "pleiades:658427",
+     "title": "Harran/Carrhae",
+     "type": "settlement",
+     "at": "36.86359, 39.03074",
+     "description": "A major settlement of Upper Mesopotamia from the Bronze Age onward. The earliest mentions of the site are found in the Ebla tablets (ca. 2300 B.C.). Notably, the location of the Battle of Carrhae between the Roman Republic and Parthian Empire in 53 B.C., which proved to be a devastating defeat for the Romans. Modern-day Ḥarrān, Turkey."
+    }
+   ]
+  },
+  {
+   "item": "p4",
+   "name": "ἠώς",
+   "forms": [
+    "Ἠὼς"
+   ],
+   "passages": "1",
+   "examples": [
+    "6.48: αὐτίκα δʼ Ἠὼς ἦλθεν ἐύθρονος , ἥ μιν ἔγειρε Ναυσικάαν ἐύπεπλον · | At once fair-throned Dawn came, and she awakened white-armed Nausicaa, who had been sleeping beside her."
+   ],
+   "candidates": [
+    {
+     "place": "pleiades:912845",
+     "title": "Eridu",
+     "type": "settlement",
+     "at": "30.81999, 45.99564",
+     "description": "Eridu was an ancient city of Sumeria and perhaps one of the first true cities. The site is settled from ca. 5300 B.C. onward. Eridu was located approximately 12 km southwest of Ur and was the southernmost of a conglomeration of Sumerian cities that grew up around temple complexes."
+    },
+    {
+     "place": "pleiades:816619466",
+     "title": "Eridu Ur Survey",
+     "type": "settlement",
+     "at": "30.5, 46.5",
+     "description": "A place from the TAVO Index"
+    }
+   ]
+  },
+  {
+   "item": "p5",
+   "name": "ἄρτεμις",
+   "forms": [
+    "Ἄρτεμις",
+    "Ἀρτέμιδί"
+   ],
+   "passages": "2",
+   "examples": [
+    "6.102: οἵη δʼ Ἄρτεμις εἶσι κατʼ οὔρεα ἰοχέαιρα , ἢ κατὰ Τηΰγετον περιμήκετον ἢ Ἐρύμανθον , τερπομένη κάπροισι καὶ ὠκείῃς ἐλάφοισι · | Such as Artemis the archer goes along the mountains, either over towering Taygetus or Erymanthus, delighting in boars and swift deer,",
+    "6.150: εἰ μέν τις θεός ἐσσι , τοὶ οὐρανὸν εὐρὺν ἔχουσιν , Ἀρτέμιδί σε ἐγώ γε , Διὸς κούρῃ μεγάλοιο , εἶδός τε μέγεθός τε φυήν τʼ ἄγχιστα ἐίσκω · | \"If indeed you are some goddess, of those who hold the wide heaven—to Artemis, the daughter of great Zeus, I liken you most closely in beauty and in stature and in form.\""
+   ],
+   "candidates": [
+    {
+     "place": "pleiades:707486",
+     "title": "Achna",
+     "type": "sanctuary",
+     "at": "35.05708, 33.79148",
+     "description": "Achna is a modern village on Cyprus where evidence exists for an ancient sanctuary dedicated to a goddess perhaps associated with Artemis."
+    },
+    {
+     "place": "pleiades:579878",
+     "title": "Artemis Tauropolos temple",
+     "type": "sanctuary",
+     "at": "37.97975, 24.00891",
+     "description": "Near Artemida/Loutsa in modern Attiki, the archaeological remains of a temple in the Doric order were first identified in 1956. Excavators identified the sanctuary as belonging to Artemis Tauropolos. The compilers of the Barrington Atlas, in keeping with the discussion offered in PECS by C.W.J. Eliot, associate the temple site with the deme of Halai Araphenides."
+    },
+    {
+     "place": "pleiades:511163",
+     "title": "Artemis",
+     "type": "station",
+     "at": "40.28635, 30.5933",
+     "description": "An ancient place, cited: BAtlas 52 H4 Artemis"
+    }
+   ]
+  },
+  {
+   "item": "p6",
+   "name": "ἐρύμανθος",
+   "forms": [
+    "Ἐρύμανθος",
+    "Ἐρύμανθον"
+   ],
+   "passages": "1",
+   "examples": [
+    "6.102: οἵη δʼ Ἄρτεμις εἶσι κατʼ οὔρεα ἰοχέαιρα , ἢ κατὰ Τηΰγετον περιμήκετον ἢ Ἐρύμανθον , τερπομένη κάπροισι καὶ ὠκείῃς ἐλάφοισι · | Such as Artemis the archer goes along the mountains, either over towering Taygetus or Erymanthus, delighting in boars and swift deer,"
+   ],
+   "candidates": [
+    {
+     "place": "pleiades:570237",
+     "title": "Erymanthos (river)",
+     "type": "river",
+     "at": "37.61748, 21.79486",
+     "description": "A right tributary of the Alpheios river in the Peloponnese."
+    },
+    {
+     "place": "pleiades:570238",
+     "title": "Erymanthos (mountain)",
+     "type": "mountain",
+     "at": "37.96666, 21.83333",
+     "description": "An ancient place, cited: BAtlas 58 B2 Erymanthos M."
+    }
+   ]
+  },
+  {
+   "item": "p7",
+   "name": "ζεύς",
+   "forms": [
+    "Ζεύς",
+    "Διὸς",
+    "Διός"
+   ],
+   "passages": "6",
+   "examples": [
+    "6.105: τῇ δέ θʼ ἅμα νύμφαι , κοῦραι Διὸς αἰγιόχοιο , ἀγρονόμοι παίζουσι , γέγηθε δέ τε φρένα Λητώ · | There the nymphs, the daughters of aegis-bearing Zeus, fields-roaming, play together with her, and Leto rejoices in her heart.",
+    "6.150: εἰ μέν τις θεός ἐσσι , τοὶ οὐρανὸν εὐρὺν ἔχουσιν , Ἀρτέμιδί σε ἐγώ γε , Διὸς κούρῃ μεγάλοιο , εἶδός τε μέγεθός τε φυήν τʼ ἄγχιστα ἐίσκω · | \"If indeed you are some goddess, of those who hold the wide heaven—to Artemis, the daughter of great Zeus, I liken you most closely in beauty and in stature and in form.\"",
+    "6.207: πρὸς γὰρ Διός εἰσιν ἅπαντες ξεῖνοί τε πτωχοί τε , δόσις δʼ ὀλίγη τε φίλη τε . | for all strangers and beggars are from Zeus, and a gift, even [though] small, is welcome."
+   ],
+   "candidates": [
+    {
+     "place": "pleiades:599541",
+     "title": "Athena, Zeus?, T.",
+     "type": "sanctuary",
+     "at": "36.432, 25.418",
+     "description": "An ancient place, cited: BAtlas 61 A5 Athena, Zeus?, T."
+    },
+    {
+     "place": "pleiades:570763",
+     "title": "Zeus, T.",
+     "type": "temple-2",
+     "at": "37.62103, 24.35907",
+     "description": "The temple of Zeus Ikmaios on Keos."
+    }
+   ]
+  },
+  {
+   "item": "p8",
+   "name": "ἥφαιστος",
+   "forms": [
+    "Ἥφαιστος"
+   ],
+   "passages": "1",
+   "examples": [
+    "6.232: ὡς δʼ ὅτε τις χρυσὸν περιχεύεται ἀργύρῳ ἀνὴρ ἴδρις , ὃν Ἥφαιστος δέδαεν καὶ Παλλὰς Ἀθήνη τέχνην παντοίην , χαρίεντα δὲ ἔργα τελείει , ὣς ἄρα τῷ κατέχευε χάριν κεφαλῇ τε καὶ ὤμοις . | And as when some skillful man pours gold over silver, one whom Hephaestus and Pallas Athena have taught every kind of craft, and he completes graceful works, so [then] she poured grace upon his head and shoulders."
+   ],
+   "candidates": [
+    {
+     "place": "pleiades:727119",
+     "title": "Hephaistos",
+     "type": "settlement",
+     "at": "31.21058, 31.85031",
+     "description": "An ancient place, cited: BAtlas 74 G2 Hephaistos"
+    }
+   ]
+  },
+  {
+   "item": "p9",
+   "name": "παλλάς",
+   "forms": [
+    "Παλλὰς"
+   ],
+   "passages": "2",
+   "examples": [
+    "6.232: ὡς δʼ ὅτε τις χρυσὸν περιχεύεται ἀργύρῳ ἀνὴρ ἴδρις , ὃν Ἥφαιστος δέδαεν καὶ Παλλὰς Ἀθήνη τέχνην παντοίην , χαρίεντα δὲ ἔργα τελείει , ὣς ἄρα τῷ κατέχευε χάριν κεφαλῇ τε καὶ ὤμοις . | And as when some skillful man pours gold over silver, one whom Hephaestus and Pallas Athena have taught every kind of craft, and he completes graceful works, so [then] she poured grace upon his head and shoulders.",
+    "6.328: ὣς ἔφατʼ εὐχόμενος , τοῦ δʼ ἔκλυε Παλλὰς Ἀθήνη . | So he spoke praying, and Pallas Athena heard him."
+   ],
+   "candidates": [
+    {
+     "place": "pleiades:786081",
+     "title": "Pallas",
+     "type": "settlement",
+     "at": "25.95849, 32.7287",
+     "description": "An ancient place, cited: BAtlas 80 B1 Pallas"
+    }
+   ]
+  },
+  {
+   "item": "p10",
+   "name": "ὄλυμπος",
+   "forms": [
+    "Ὄλυμπος",
+    "Ὄλυμπον"
+   ],
+   "passages": "1",
+   "examples": [
+    "6.240: οὐ πάντων ἀέκητι θεῶν , οἳ Ὄλυμπον ἔχουσιν , Φαιήκεσσʼ ὅδʼ ἀνὴρ ἐπιμίσγεται ἀντιθέοισι · | not at all against the will of the gods who hold Olympus does this man have dealings with the godlike Phaeacians"
+   ],
+   "candidates": [
+    {
+     "place": "pleiades:491677",
+     "title": "Olympos (mountain in Greece)",
+     "type": "mountain",
+     "at": "40.08555, 22.35861",
+     "description": "Olympus is the highest mountain in Greece, located in the Olympus Range. In Greek mythology, it is the home of the Olympian gods. The mountain was inscribed as a UNESCO World Heritage site in 2026 under the heading \"The wider area of Mount Olympus\"."
+    },
+    {
+     "place": "pleiades:550786",
+     "title": "Nif/Olympos? (mountain)",
+     "type": "mountain",
+     "at": "38.38786, 27.3565",
+     "description": "A mountain in modern Turkey's İzmir province that was probably known as \"Olympos\" in antiquity."
+    },
+    {
+     "place": "pleiades:707593",
+     "title": "Olympos?",
+     "type": "settlement",
+     "at": "35.68528, 34.5785",
+     "description": "An ancient place, cited: BAtlas 72 F1 Olympos?"
+    },
+    {
+     "place": "pleiades:511343",
+     "title": "Olympus (mountain)",
+     "type": "mountain",
+     "at": "40.06859, 29.21933",
+     "description": "Ulu Dağ."
+    },
+    {
+     "place": "pleiades:550784",
+     "title": "Olympos",
+     "type": "settlement",
+     "at": "38.84354, 27.22671",
+     "description": "An ancient place, cited: BAtlas 56 E4 Olympos"
+    },
+    {
+     "place": "pleiades:550785",
+     "title": "Olympos (mountain)",
+     "type": "mountain",
+     "at": "39.07242, 26.35341",
+     "description": "Ag. Elias, on Lesbos."
+    }
+   ]
+  }
+ ],
+ "decisions": [
+  {
+   "item": "p1",
+   "place": null,
+   "lemma": null,
+   "greek": null,
+   "confidence": "certain",
+   "note": "Ἀθήνη here is the goddess Athena, not a place."
+  },
+  {
+   "item": "p2",
+   "place": null,
+   "lemma": null,
+   "greek": null,
+   "confidence": "certain",
+   "note": "Ἄϊδόσδε refers to death/the god Hades, not a mapped place."
+  },
+  {
+   "item": "p3",
+   "place": null,
+   "lemma": null,
+   "greek": null,
+   "confidence": "certain",
+   "note": "Χαρίτων refers to the goddesses the Graces, not a place."
+  },
+  {
+   "item": "p4",
+   "place": null,
+   "lemma": null,
+   "greek": null,
+   "confidence": "certain",
+   "note": "Ἠὼς is the goddess/personification of Dawn, not a place."
+  },
+  {
+   "item": "p5",
+   "place": null,
+   "lemma": null,
+   "greek": null,
+   "confidence": "certain",
+   "note": "Ἄρτεμις is the goddess, not a place."
+  },
+  {
+   "item": "p6",
+   "place": "pleiades:570238",
+   "lemma": null,
+   "greek": "Ἐρύμανθος",
+   "confidence": "certain",
+   "note": "Text pairs it with Taygetus as a mountain Artemis roams over."
+  },
+  {
+   "item": "p7",
+   "place": null,
+   "lemma": null,
+   "greek": null,
+   "confidence": "certain",
+   "note": "Ζεύς/Διός is the god, not a place."
+  },
+  {
+   "item": "p8",
+   "place": null,
+   "lemma": null,
+   "greek": null,
+   "confidence": "certain",
+   "note": "Ἥφαιστος is the god, not a place."
+  },
+  {
+   "item": "p9",
+   "place": null,
+   "lemma": null,
+   "greek": null,
+   "confidence": "certain",
+   "note": "Παλλάς is an epithet of the goddess Athena, not a place."
+  },
+  {
+   "item": "p10",
+   "place": "pleiades:491677",
+   "lemma": null,
+   "greek": "Ὄλυμπος",
+   "confidence": "certain",
+   "note": "Olympos as home of the gods refers to the famous Greek mountain."
+  }
+ ]
+}

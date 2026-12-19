@@ -1,0 +1,134 @@
+{
+  "archeion": "odyssey9",
+  "work": "urn:cts:greekLit:tlg0012.tlg002:9",
+  "places": {
+    "source": "pleiades"
+  },
+  "label": "Odyssey, Book 9",
+  "greek": "Ὀδύσσεια ι",
+  "description": "Book 9 of the Odyssey: at Alcinous' court Odysseus names himself and begins the tale of his wanderings, the raid on the Cicones, the Lotus-eaters, and the cave of the Cyclops Polyphemus, whom he makes drunk, tricks with the name 'Nobody', blinds, and escapes under his rams.",
+  "composed": {
+    "from": -750,
+    "to": -650,
+    "label": "late 8th or 7th century BCE",
+    "confidence": "probable",
+    "source": "wikipedia-en",
+    "url": "https://en.wikipedia.org/wiki/Odyssey",
+    "note": "Wikipedia: 'first composed in Homeric Greek around the 8th or 7th century BC', with no consensus on a closer date; if the poems were among the first products of Greek alphabetic writing they would belong to the late 8th century. Wikidata P571 gives only the 8th century BCE."
+  },
+  "authors": [
+    {
+      "wikidata": "Q6691",
+      "confidence": "traditional",
+      "note": "Antiquity attributed the poem to Homer; most scholars now hold that the Iliad and the Odyssey took shape independently in long oral traditions."
+    }
+  ],
+  "composed_at": {
+    "place": "pleiades:550597",
+    "confidence": "possible",
+    "note": "As for the Iliad, the Ionic-based dialect and the traditions about Homer point to Ionia, but nobody knows where the poem was composed.",
+    "source": "wikipedia-en",
+    "url": "https://en.wikipedia.org/wiki/Homer"
+  },
+  "timeline": [
+    {
+      "id": "pinax:trojan-war",
+      "kind": "event",
+      "label": "Trojan War, by the traditional Greek reckoning",
+      "when": {
+        "from": -1194,
+        "to": -1184,
+        "label": "traditionally 1194–1184 BCE"
+      },
+      "source": "wikipedia-en",
+      "url": "https://en.wikipedia.org/wiki/Trojan_War",
+      "note": "Odysseus' tale starts as he sails from Troy and the wind drives him to the Cicones at Ismarus (9.39-40)."
+    },
+    {
+      "id": "pinax:homer",
+      "kind": "person",
+      "label": "Homer, as the poem's composer is placed",
+      "when": {
+        "from": -800,
+        "to": -700,
+        "label": "8th century BCE"
+      },
+      "source": "wikipedia-en",
+      "url": "https://en.wikipedia.org/wiki/Homer",
+      "note": "Wikidata gives Homer only century-precision dates, so he is a pinax item here."
+    },
+    {
+      "id": "pinax:eleusis-amphora",
+      "kind": "event",
+      "label": "The Eleusis Amphora is painted with the blinding of Polyphemus",
+      "when": {
+        "from": -650,
+        "to": -625,
+        "label": "c. 650–625 BCE"
+      },
+      "source": "wikipedia-en",
+      "url": "https://en.wikipedia.org/wiki/Eleusis_Amphora",
+      "note": "An Attic amphora of the Middle Protoattic period, among the earliest pictures of the Cyclops story: Odysseus and his men drive the stake into Polyphemus' eye."
+    },
+    {
+      "wikidata": "Q189718",
+      "kind": "person",
+      "note": "First librarian at Alexandria and the first known critical editor of the Homeric poems."
+    },
+    {
+      "wikidata": "Q312114",
+      "kind": "person",
+      "note": "The Alexandrian editor of Homer; after his time the longer, freer copies of the Ptolemaic papyri, like the one of this book listed below, give way to the standard text."
+    },
+    {
+      "wikidata": "Q983661",
+      "kind": "person",
+      "note": "Demetrios Chalkokondyles edited the first printed Homer (Florence, 1488), with the Odyssey beside the Iliad."
+    }
+  ],
+  "art": [
+    {
+      "museum": "aic",
+      "object": "77255",
+      "caption": "Flaxman's drawing, inscribed from Pope's Odyssey, of Polyphemus holding out his bowl: 'Give me more, and tell me your name' (9.355-359)."
+    },
+    {
+      "museum": "met",
+      "object": "818304",
+      "caption": "Crivellari's etching of Odysseus driving the burning olive stake into the sleeping Cyclops' eye while his men look on (9.375-394)."
+    },
+    {
+      "museum": "met",
+      "object": "818315",
+      "caption": "Crivellari's etching of the blinded Polyphemus at the mouth of his cave as Odysseus and his men slip out beneath the rams (9.437-461)."
+    }
+  ],
+  "manuscripts": [
+    {
+      "id": "ms:sorbonne-papyrologie:inv-2245",
+      "label": "Sorbonne Odyssey papyrus (P.Sorb. inv. 2245)",
+      "holder": "Institut de Papyrologie de la Sorbonne, Paris",
+      "shelfmark": "P.Sorb. inv. 2245",
+      "date": {
+        "from": -300,
+        "to": -201,
+        "label": "3rd century BCE"
+      },
+      "material": "papyrus",
+      "note": "Found at Medinet Ghoran in Jouguet's excavations, it carries parts of Books 9 and 10 and is the oldest surviving manuscript of the Odyssey.",
+      "image": {
+        "commons": "File:Fragment Odyssee 2245.jpg",
+        "shows": [
+          "9.419-9.458"
+        ]
+      }
+    }
+  ],
+  "review": [
+    "Work identity: a book of the Odyssey (urn:cts:greekLit:tlg0012.tlg002; odyssey6 is another book of it), so its own work id urn:cts:greekLit:tlg0012.tlg002:9 (Schema.cts_work allows a book), and no Wikidata item: the poem's item stays with the whole-work record and no book has an item of its own.",
+    "Sorbonne papyrus image (Commons 'Fragment Odyssee 2245.jpg', CC BY-SA 4.0, own photograph by Zunkir): I read the first column as 9.418-438 (from 'εἴ τινά που μετ᾽ ὄεσσι λάβοι' to 'νομόνδ᾽ ἐξέσσυτο') and the second as about 9.440-459 (the ram passage, 'κριὲ πέπον ...' 447, to 'θεινομένου ῥαίοιτο' 459). Unit 9.415 covers 415-418, so the range starts at 9.419; 9.458 covers 458-460 and only 458-459 are visible. The narrow third column at the right edge is unread (perhaps Book 10). A second photograph, 'Fragment Odyssee 2245 2.jpg', was not used.",
+    "The Sorbonne papyrus' find-place, Medinet Ghoran, and the 'oldest manuscript of the Odyssey' claim are from the Commons description; no Wikidata or Trismegistos number checked.",
+    "Art: met:401167 (Tempesta, Polyphemus eating Odysseus' men, after Ovid) and aic:110760 (cassone with Polyphemus at left; used for odyssey6) are alternatives. met:241503 (Roman lamp with a ram) may show Odysseus under the ram but the photo is too small to be sure.",
+    "Laurentianus 32.24 (listed without image in odyssey6) also carries Book 9; left out here to keep the papyrus as the manuscript entry."
+  ]
+}

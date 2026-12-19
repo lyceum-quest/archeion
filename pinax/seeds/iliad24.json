@@ -1,0 +1,135 @@
+{
+  "archeion": "iliad24",
+  "work": "urn:cts:greekLit:tlg0012.tlg001:24",
+  "places": {
+    "source": "pleiades"
+  },
+  "label": "Iliad, Book 24",
+  "greek": "Ἰλιάς Ω",
+  "description": "The last book of the Iliad: the gods stop Achilles' daily outrage on Hector's body, Priam crosses by night to the Greek camp to ransom his son, the two enemies weep together, and Troy mourns and buries Hector.",
+  "composed": {
+    "from": -750,
+    "to": -630,
+    "label": "late 8th or 7th century BCE (before c. 630 BCE)",
+    "confidence": "probable",
+    "source": "wikipedia-en",
+    "url": "https://en.wikipedia.org/wiki/Iliad",
+    "note": "As for the whole poem: most scholars place it in the late 8th century BCE, some in the 7th; echoes in art and literature set a latest date of about 630 BCE. Wikidata P571 gives only the 8th century BCE."
+  },
+  "authors": [
+    {
+      "wikidata": "Q6691",
+      "confidence": "traditional",
+      "note": "Antiquity attributed the poem to Homer; who he was and how the poem took shape from oral tradition is the Homeric Question."
+    }
+  ],
+  "composed_at": {
+    "place": "pleiades:550597",
+    "confidence": "possible",
+    "note": "The poem's Ionic-based dialect and the ancient traditions about Homer point to Ionia, but nobody knows where it was composed.",
+    "source": "wikipedia-en",
+    "url": "https://en.wikipedia.org/wiki/Iliad"
+  },
+  "timeline": [
+    {
+      "id": "pinax:trojan-war",
+      "kind": "event",
+      "label": "Trojan War, by the traditional Greek reckoning",
+      "when": {
+        "from": -1194,
+        "to": -1184,
+        "label": "traditionally 1194–1184 BCE"
+      },
+      "source": "wikipedia-en",
+      "url": "https://en.wikipedia.org/wiki/Trojan_War",
+      "note": "Book 24 ends the poem in the tenth year of the war, with a truce of eleven days for Hector's funeral; the fall of Troy lies beyond it."
+    },
+    {
+      "id": "pinax:homer",
+      "kind": "person",
+      "label": "Homer, as the poem's composer is placed",
+      "when": {
+        "from": -800,
+        "to": -700,
+        "label": "8th century BCE"
+      },
+      "source": "wikipedia-en",
+      "url": "https://en.wikipedia.org/wiki/Homer",
+      "note": "Wikidata gives Homer only century-precision dates, so he is a pinax item here."
+    },
+    {
+      "wikidata": "Q242172",
+      "kind": "person",
+      "note": "Tradition credits Peisistratos with fixing the Homeric text for recitation at the Panathenaia in Athens."
+    },
+    {
+      "wikidata": "Q312114",
+      "kind": "person",
+      "note": "The Alexandrian editor whose readings and critical signs, preserved in the Venetus A scholia, still shape the text of the poem's last book."
+    },
+    {
+      "wikidata": "Q984014",
+      "kind": "person",
+      "note": "William John Bankes acquired in Egypt (1821) the papyrus roll of Book 24 now called the Bankes Homer."
+    }
+  ],
+  "art": [
+    {
+      "museum": "cma",
+      "object": "1981.95",
+      "caption": "Testa's etching of Achilles dragging Hector's body behind his chariot: the outrage Book 24 opens with, repeated each dawn round Patroclus' tomb until the gods intervene (24.14-22). Testa sets it before the walls of Troy, as in Book 22."
+    },
+    {
+      "museum": "met",
+      "object": "209059",
+      "caption": "Benzoni's relief of Priam kneeling to clasp Achilles' knees while his men bring the ransom: 'Remember your father, godlike Achilles' (24.477-506)."
+    },
+    {
+      "museum": "met",
+      "object": "209062",
+      "caption": "Benzoni's relief of Hector laid out and mourned by the women of Troy, the laments of Andromache, Hecuba and Helen that close the poem before the pyre (24.719-804)."
+    }
+  ],
+  "manuscripts": [
+    {
+      "id": "ms:marciana:gr-z-454-822",
+      "label": "Venetus A",
+      "holder": "Biblioteca Nazionale Marciana, Venice",
+      "shelfmark": "Marc. gr. Z. 454 (= 822)",
+      "wikidata": "Q2512863",
+      "date": {
+        "from": 900,
+        "to": 1000,
+        "label": "10th century"
+      },
+      "material": "parchment",
+      "note": "The oldest complete manuscript of the Iliad, Book 24 included, with the A scholia that preserve Alexandrian scholarship on the text."
+    },
+    {
+      "id": "ms:british-library:papyrus-114",
+      "label": "Bankes Homer",
+      "holder": "British Library, London",
+      "shelfmark": "Papyrus 114",
+      "date": {
+        "from": 101,
+        "to": 200,
+        "label": "2nd century CE"
+      },
+      "material": "papyrus",
+      "note": "A papyrus roll from Elephantine carrying most of Book 24 (from about line 127 to the end), one of the best-preserved Homeric papyri.",
+      "image": {
+        "commons": "File:Bankes Homer - 2nd Century..JPG",
+        "shows": [
+          "24.707-24.712"
+        ]
+      }
+    }
+  ],
+  "review": [
+    "Work identity: a book of the Iliad (urn:cts:greekLit:tlg0012.tlg001, which iliad, Book 1, holds), so its own work id urn:cts:greekLit:tlg0012.tlg001:24 (Schema.cts_work allows a book), and no Wikidata item: the poem's item stays with the whole-work record and no book has an item of its own.",
+    "Bankes Homer image (Commons, public domain): a black-and-white facsimile tracing, not a photograph, of six lines, 24.707-712 ('ὣς ἔφατ᾽, οὐδέ τις αὐτόθ᾽ ἐνὶ πτόλεϊ ...' to 'ἁπτόμεναι κεφαλῆς'), each cut off at the right. 24.712 (its unit is the second half of line 712) is only partly visible. Shelfmark (Papyrus 114) is from the Commons description of 'Acedia Banks Homer.png'; the start at about line 127 and the Elephantine find are from memory and should be checked. No Wikidata item found.",
+    "Venetus A: Commons has only folio 24r (Book 1) and a Book 2 detail; no image of Book 24, so none here. Homer Multitext images (CC BY) exist but would need uploading.",
+    "Art: met:198621 (Girometti cameo) and aic:2297 / aic:68006 (Hackwood wax, Wedgwood plaque) also show Priam before Achilles, the same scene as the Benzoni relief. met:209061 (Benzoni, Priam holding the golden urn with Hector's remains, 24.795) is a good alternative to the Testa. The Testa shows the dragging before Troy's gates (Book 22's version), so its caption says so.",
+    "Iliad.json's Townley Homer (Burney 86) also carries Book 24 but has no Commons image of it, so it is left out."
+  ]
+}

@@ -1,0 +1,138 @@
+{
+  "archeion": "enchiridion",
+  "places": {
+    "source": "pleiades"
+  },
+  "wikidata": "Q2137133",
+  "greek": "Ἐγχειρίδιον Ἐπικτήτου",
+  "description": "A short handbook of Stoic precepts that Arrian drew from the teaching of Epictetus: what is up to us and what is not, how to meet loss, insult and death, and how to make progress in philosophy.",
+  "composed": {
+    "from": 108,
+    "to": 150,
+    "label": "early 2nd century CE, after Arrian heard Epictetus at Nicopolis (c. 108)",
+    "confidence": "probable",
+    "source": "wikipedia-en",
+    "url": "https://en.wikipedia.org/wiki/Enchiridion_of_Epictetus",
+    "note": "Compiled some time in the early 2nd century from the Discourses; Arrian studied with Epictetus around 108 CE. Wikidata gives no date for the work."
+  },
+  "authors": [
+    {
+      "wikidata": "Q31845",
+      "confidence": "probable",
+      "note": "Arrian selected and arranged the precepts; Simplicius, in the preface to his commentary, cites a letter of Arrian's that prefaced the Handbook."
+    },
+    {
+      "wikidata": "Q183144",
+      "confidence": "certain",
+      "note": "The teaching is Epictetus', who wrote nothing himself; about half of the Handbook can be matched to the surviving Discourses."
+    }
+  ],
+  "composed_at": {
+    "place": "pleiades:531013",
+    "confidence": "possible",
+    "note": "Epictetus taught at Nicopolis in Epirus, where Arrian took the notes behind the Discourses and the Handbook; where Arrian made the selection is not known.",
+    "source": "wikipedia-en",
+    "url": "https://en.wikipedia.org/wiki/Epictetus"
+  },
+  "timeline": [
+    {
+      "wikidata": "Q913",
+      "kind": "person",
+      "note": "The Handbook's model of the philosopher: death did not seem terrible to him (5.1), and it closes with his words to Crito and on Anytus and Meletus (53.3-53.4)."
+    },
+    {
+      "wikidata": "Q59180",
+      "kind": "person",
+      "note": "Named with Heraclitus as one who refused even what was offered him and so was rightly called divine (15.1)."
+    },
+    {
+      "wikidata": "Q310149",
+      "kind": "person",
+      "note": "The Stoic whose prayer 'Lead me, O Zeus, and you, Destiny' is the first of the sayings to keep at hand (53.1)."
+    },
+    {
+      "wikidata": "Q289327",
+      "kind": "person",
+      "note": "Nero's freedman and secretary, Epictetus' master while he was a slave in Rome."
+    },
+    {
+      "wikidata": "Q183144",
+      "kind": "person",
+      "note": "The teacher, born a slave at Hierapolis and lame (9.1), whose lectures the Handbook condenses."
+    },
+    {
+      "id": "pinax:domitian-expels-the-philosophers",
+      "kind": "event",
+      "label": "Domitian banishes the philosophers from Rome",
+      "when": {
+        "from": 93,
+        "to": 95,
+        "label": "c. 93–95 CE"
+      },
+      "source": "wikipedia-en",
+      "url": "https://en.wikipedia.org/wiki/Epictetus",
+      "note": "The banishment that sent Epictetus to Nicopolis in Epirus, where he founded the school Arrian attended."
+    },
+    {
+      "wikidata": "Q31845",
+      "kind": "person",
+      "note": "Epictetus' pupil at Nicopolis around 108, who wrote down the Discourses and compiled the Handbook from them."
+    },
+    {
+      "wikidata": "Q1430",
+      "kind": "person",
+      "note": "The Stoic emperor thanks Rusticus for lending him Epictetus' 'notes' (Meditations 1.7) and quotes Epictetus throughout."
+    },
+    {
+      "wikidata": "Q351518",
+      "kind": "person",
+      "note": "The Neoplatonist who wrote a vast commentary on the Handbook and preserves what we know of Arrian's prefatory letter."
+    },
+    {
+      "wikidata": "Q250414",
+      "kind": "person",
+      "note": "Poliziano translated the Handbook into Latin in 1479; printed in 1497, it was the work's first edition."
+    },
+    {
+      "id": "pinax:enchiridion-greek-editio-princeps",
+      "kind": "event",
+      "label": "The Greek Handbook first printed, with Simplicius' commentary",
+      "when": {
+        "from": 1528,
+        "to": 1528,
+        "label": "1528"
+      },
+      "source": "wikipedia-en",
+      "url": "https://en.wikipedia.org/wiki/Enchiridion_of_Epictetus",
+      "note": "The original Greek, somewhat abbreviated, first appeared in print together with Simplicius' commentary."
+    }
+  ],
+  "art": [
+    {
+      "museum": "cma",
+      "object": "1975.51",
+      "caption": "Salvator Rosa's Diogenes throwing away his cup on seeing a boy drink from his hands: the Diogenes who, the Handbook says, refused even what was set before him and was rightly called divine (15.1)."
+    },
+    {
+      "museum": "cma",
+      "object": "1989.73",
+      "caption": "Comic actors in masks around Dionysos on an Apulian krater: 'Remember that you are an actor in a play of whatever kind the playwright wishes' (17.1)."
+    },
+    {
+      "museum": "met",
+      "object": "436105",
+      "caption": "David's Death of Socrates: the Handbook ends with Socrates' words to Crito and 'Anytus and Meletus can kill me, but they cannot harm me' (53.3-53.4), and calls death nothing terrible, 'else it would have seemed so to Socrates' (5.1)."
+    }
+  ],
+  "manuscripts": [],
+  "review": [
+    "No free image of a medieval Greek manuscript of the Handbook turned up on Commons. Over a hundred survive; the oldest of the authentic text are 14th century, and the Christian adaptations (Paraphrasis Christiana, 10th century; pseudo-Nilus, 11th; Vat. gr. 2231, 14th) are older. The Bodleian codex on Commons (Cod. graec. Misc. 251, Auct. T.4.13) is the archetype of the Discourses, not the Handbook, so I left it out.",
+    "Both 'manuscripts' are printed books, as with the Vossius Ignatius. Poliziano page (Heidelberg copy, PD-scan): Latin chapters I-II, which are Handbook 1.1-1.3 in Archeion's units (Poliziano's 'Cap. II' is 1.3). The holder's shelfmark is not given on Commons and the Heidelberg site blocked automated access.",
+    "Berkel 1683 image ('File:Epictetus Enchiridion 1683 page1.jpg', PD-US, a Google Books scan of a Ghent University copy): the Greek on that page is 1.1 only (to οὐχ ἡμέτερα ἔργα), with the same sentence in Latin beside it. Commons also has a retouched copy and a two-page PNG. I did not confirm the place of printing (probably Delft), so the label omits it.",
+    "met:436105 (David, Death of Socrates) is already used for the Crito; I reuse it because the Handbook ends on Socrates' trial and death (53.3-53.4).",
+    "Art considered and left out: cma:1922.143 (Beatrizet's equestrian Marcus Aurelius), which ties to Marcus as a reader of Epictetus rather than to any passage; no free portrait of Epictetus was found at the Met, Cleveland or Chicago (Commons has 17th-century prints, but they are not museum objects).",
+    "Heraclitus (15.1) and Chrysippus (49.1) are not on the timeline; Wikidata has only approximate dates for Heraclitus and they add little. Musonius Rufus, Epictetus' teacher, is not named in the Handbook.",
+    "Arrian's authorship rests on Simplicius' report of his letter, so it is 'probable'; Wikidata P50 names both Arrian and Epictetus.",
+    "Dropped the two printed books (Basel 1554 Latin, 1683 edition) from manuscripts: they are not manuscripts and had no shelfmark. No free image of a Greek manuscript of the Handbook was found."
+  ]
+}

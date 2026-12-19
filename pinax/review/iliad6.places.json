@@ -1,0 +1,1349 @@
+{
+ "work": "iliad6",
+ "source": "pleiades",
+ "decided_by": "claude-sonnet-5",
+ "note": "Candidates are pinax-import's; each decision names the place (or null), the Greek the text uses, and why. Edit a decision to correct it; a rerun with the same candidates keeps it.",
+ "items": [
+  {
+   "item": "p1",
+   "name": "ἀχαιός",
+   "forms": [
+    "Ἀχαιοὶ",
+    "Ἀχαιῶν"
+   ],
+   "passages": "16",
+   "examples": [
+    "6.1: Τρώων δʼ οἰώθη καὶ Ἀχαιῶν φύλοπις αἰνή · | The dread battle-din of the Trojans and Achaeans was left to rage alone.",
+    "6.5: Αἴας δὲ πρῶτος Τελαμώνιος ἕρκος Ἀχαιῶν Τρώων ῥῆξε φάλαγγα , φόως δʼ ἑτάροισιν ἔθηκεν , ἄνδρα βαλὼν ὃς ἄριστος ἐνὶ Θρῄκεσσι τέτυκτο υἱὸν Ἐϋσσώρου Ἀκάμαντʼ ἠΰν τε μέγαν τε . | But Ajax, son of Telamon, was first to break through a line of Trojans, and he brought light to his comrades, striking a man, Acamas, son of Eussorus, who was the best among the Thracians, great and strong, [and] the goodly Acamas.",
+    "6.47: πολλὰ δʼ ἐν ἀφνειοῦ πατρὸς κειμήλια κεῖται χαλκός τε χρυσός τε πολύκμητός τε σίδηρος , τῶν κέν τοι χαρίσαιτο πατὴρ ἀπερείσιʼ ἄποινα εἴ κεν ἐμὲ ζωὸν πεπύθοιτʼ ἐπὶ νηυσὶν Ἀχαιῶν . | And many treasures lie stored in the house of [my] wealthy father, bronze and gold and much-wrought iron, of which my father would gladly give you boundless ransom, if he should learn that I am alive at the ships of the Achaeans."
+   ],
+   "candidates": [
+    {
+     "place": "pleiades:857009",
+     "title": "Achaious? (river)",
+     "type": "river",
+     "at": "43.60968, 39.73119",
+     "description": "An ancient place, cited: BAtlas 87 E1 Achaious? fl."
+    }
+   ]
+  },
+  {
+   "item": "p2",
+   "name": "σιμόεις",
+   "forms": [
+    "Σιμόεις",
+    "Σιμόεντος"
+   ],
+   "passages": "1",
+   "examples": [
+    "6.2: πολλὰ δʼ ἄρʼ ἔνθα καὶ ἔνθʼ ἴθυσε μάχη πεδίοιο ἀλλήλων ἰθυνομένων χαλκήρεα δοῦρα μεσσηγὺς Σιμόεντος ἰδὲ Ξάνθοιο ῥοάων . | And there too the battle surged violently, as the men's bronze-fitted spears, aimed at one another, drove across the plain between the streams of the Simoeis and the Xanthus."
+   ],
+   "candidates": [
+    {
+     "place": "pleiades:550883",
+     "title": "Simoeis (river)",
+     "type": "river",
+     "at": "39.96811, 26.24336",
+     "description": "An intermittent stream attested in the Troad, whose plain features as the scene of battles in Homer's account of the Trojan War. After Pliny the Elder, RE and BAtlas make the Simoeis a late, right tributary of the Xanthos. New Pauly asserts it was a tributary of the Scamander. The topography of the Scamander/Xanthos delta has changed significantly throughout antiquity and up to today by virtue of both natural processes and modern agricultural and hydraulic engineering. Modern commentators agree in identifying it with the modern Dümruk Su (i.e., Dümrek Çayı), despite the varying views of its ultimate confluence."
+    }
+   ]
+  },
+  {
+   "item": "p3",
+   "name": "ξάνθος",
+   "forms": [
+    "Ξάνθος",
+    "Ξάνθοιο",
+    "Ξάνθόν"
+   ],
+   "passages": "2",
+   "examples": [
+    "6.2: πολλὰ δʼ ἄρʼ ἔνθα καὶ ἔνθʼ ἴθυσε μάχη πεδίοιο ἀλλήλων ἰθυνομένων χαλκήρεα δοῦρα μεσσηγὺς Σιμόεντος ἰδὲ Ξάνθοιο ῥοάων . | And there too the battle surged violently, as the men's bronze-fitted spears, aimed at one another, drove across the plain between the streams of the Simoeis and the Xanthus.",
+    "6.172: ἀλλʼ ὅτε δὴ Λυκίην ἷξε Ξάνθόν τε ῥέοντα , προφρονέως μιν τῖεν ἄναξ Λυκίης εὐρείης · | But when he had come to Lycia and the Xanthus flowing with its yellow stream, the lord of broad Lycia honored him heartily."
+   ],
+   "candidates": [
+    {
+     "place": "pleiades:639166",
+     "title": "Xanthos",
+     "type": "settlement",
+     "at": "36.3571, 29.32018",
+     "description": "An ancient city of Lycia."
+    },
+    {
+     "place": "pleiades:639167",
+     "title": "Xanthos/Sirbis (river)",
+     "type": "river",
+     "at": "36.6133, 29.41294",
+     "description": "An ancient place, cited: BAtlas 65 B5 Xanthos/Sirbis fl."
+    },
+    {
+     "place": "pleiades:550951",
+     "title": "Xanthos (river)",
+     "type": "river",
+     "at": "39.75, 26.25",
+     "description": "An ancient place, cited: BAtlas 56 C2 Xanthos fl."
+    },
+    {
+     "place": "pleiades:845090",
+     "title": "Xanthos (river)",
+     "type": "river",
+     "at": "40.5, 33.5",
+     "description": "An ancient place, cited: BAtlas 86 D3 Xanthos fl."
+    }
+   ]
+  },
+  {
+   "item": "p4",
+   "name": "τελαμών",
+   "forms": [
+    "Τελαμώνιος"
+   ],
+   "passages": "1",
+   "examples": [
+    "6.5: Αἴας δὲ πρῶτος Τελαμώνιος ἕρκος Ἀχαιῶν Τρώων ῥῆξε φάλαγγα , φόως δʼ ἑτάροισιν ἔθηκεν , ἄνδρα βαλὼν ὃς ἄριστος ἐνὶ Θρῄκεσσι τέτυκτο υἱὸν Ἐϋσσώρου Ἀκάμαντʼ ἠΰν τε μέγαν τε . | But Ajax, son of Telamon, was first to break through a line of Trojans, and he brought light to his comrades, striking a man, Acamas, son of Eussorus, who was the best among the Thracians, great and strong, [and] the goodly Acamas."
+   ],
+   "candidates": [
+    {
+     "place": "pleiades:403280",
+     "title": "Telamon",
+     "type": "settlement",
+     "at": "42.55532, 11.13327",
+     "description": "An ancient city of coastal Etruria, Telamon was eventually razed by L. Cornelius Sulla."
+    }
+   ]
+  },
+  {
+   "item": "p5",
+   "name": "ἀρίσβη",
+   "forms": [
+    "Ἀρίσβη",
+    "Ἀρίσβῃ"
+   ],
+   "passages": "1",
+   "examples": [
+    "6.12: Ἄξυλον δʼ ἄρʼ ἔπεφνε βοὴν ἀγαθὸς Διομήδης Τευθρανίδην , ὃς ἔναιεν ἐϋκτιμένῃ ἐν Ἀρίσβῃ ἀφνειὸς βιότοιο , φίλος δʼ ἦν ἀνθρώποισι . | And Diomedes good at the war cry slew Axylus, son of Teuthras, who dwelt in well-built Arisbe, a man rich in substance, [and who] was dear to men as a host to all, for he dwelt by the roadside and gave welcome to all."
+   ],
+   "candidates": [
+    {
+     "place": "pleiades:501359",
+     "title": "Arisbe",
+     "type": "settlement",
+     "at": "40.19429, 26.53576",
+     "description": "Arisbe was an ancient city of the Troad, possibly to be identified with modern Musakoy in Turkey. It was a colony of Miletus, according to Anaximenes of Lampsacus."
+    }
+   ]
+  },
+  {
+   "item": "p6",
+   "name": "εὐρύαλος",
+   "forms": [
+    "Εὐρύαλος"
+   ],
+   "passages": "1",
+   "examples": [
+    "6.20: Δρῆσον δʼ Εὐρύαλος καὶ Ὀφέλτιον ἐξενάριξε · | And Euryalus slew Dresus and Opheltius;"
+   ],
+   "candidates": [
+    {
+     "place": "pleiades:462204",
+     "title": "Euryelos",
+     "type": "city-wall",
+     "at": "37.09152, 15.22351",
+     "description": "A fortress built by Dionysius the Elder 9 km west of Syracuse, in the modern hamlet of Belvedere (Sicily)."
+    }
+   ]
+  },
+  {
+   "item": "p7",
+   "name": "αἴσηπος",
+   "forms": [
+    "Αἴσηπος",
+    "Αἴσηπον"
+   ],
+   "passages": "1",
+   "examples": [
+    "6.21: βῆ δὲ μετʼ Αἴσηπον καὶ Πήδασον , οὕς ποτε νύμφη νηῒς Ἀβαρβαρέη τέκʼ ἀμύμονι Βουκολίωνι . | He went after Aesepus and Pedasus, whom the nymph Abarbarea, a water-nymph, once bore to blameless Bucolion."
+   ],
+   "candidates": [
+    {
+     "place": "pleiades:511141",
+     "title": "Aisepos (river)",
+     "type": "river",
+     "at": "40.01658, 27.45986",
+     "description": "The Aisepos river was located in Mysia in northwest Turkey. It is the modern Gönen Çayı."
+    }
+   ]
+  },
+  {
+   "item": "p8",
+   "name": "πήδασος",
+   "forms": [
+    "Πήδασος",
+    "Πήδασον"
+   ],
+   "passages": "2",
+   "examples": [
+    "6.21: βῆ δὲ μετʼ Αἴσηπον καὶ Πήδασον , οὕς ποτε νύμφη νηῒς Ἀβαρβαρέη τέκʼ ἀμύμονι Βουκολίωνι . | He went after Aesepus and Pedasus, whom the nymph Abarbarea, a water-nymph, once bore to blameless Bucolion.",
+    "6.34: ναῖε δὲ Σατνιόεντος ἐϋρρείταο παρʼ ὄχθας Πήδασον αἰπεινήν . | He dwelt by the banks of the fair-flowing Satnioeis, in steep Pedasus."
+   ],
+   "candidates": [
+    {
+     "place": "pleiades:554307",
+     "title": "Pedasos",
+     "type": "unlocated",
+     "at": "39.54776, 26.19393",
+     "description": "An ancient place, cited: BAtlas 56 unlocated Pedasos"
+    }
+   ]
+  },
+  {
+   "item": "p9",
+   "name": "βουκολίων",
+   "forms": [
+    "Βουκολίων",
+    "Βουκολίωνι"
+   ],
+   "passages": "1",
+   "examples": [
+    "6.21: βῆ δὲ μετʼ Αἴσηπον καὶ Πήδασον , οὕς ποτε νύμφη νηῒς Ἀβαρβαρέη τέκʼ ἀμύμονι Βουκολίωνι . | He went after Aesepus and Pedasus, whom the nymph Abarbarea, a water-nymph, once bore to blameless Bucolion."
+   ],
+   "candidates": [
+    {
+     "place": "pleiades:550487",
+     "title": "Boukolion",
+     "type": "settlement",
+     "at": "38.1362, 27.71473",
+     "description": "An ancient place, cited: BAtlas 56 F5 Boukolion"
+    }
+   ]
+  },
+  {
+   "item": "p10",
+   "name": "ἔλατος",
+   "forms": [
+    "Ἔλατος",
+    "Ἔλατον"
+   ],
+   "passages": "1",
+   "examples": [
+    "6.32: Ἀντίλοχος δʼ Ἄβληρον ἐνήρατο δουρὶ φαεινῷ Νεστορίδης , Ἔλατον δὲ ἄναξ ἀνδρῶν Ἀγαμέμνων · | Antilochus, son of Nestor, slew Ableros with his shining spear, and Agamemnon, lord of men, [slew] Elatos."
+   ],
+   "candidates": [
+    {
+     "place": "pleiades:530858",
+     "title": "Elatus (mountain)",
+     "type": "mountain",
+     "at": "37.81451, 20.70889",
+     "description": "Vrakhionas."
+    }
+   ]
+  },
+  {
+   "item": "p11",
+   "name": "σατνιόεις",
+   "forms": [
+    "Σατνιόεις",
+    "Σατνιόεντος"
+   ],
+   "passages": "1",
+   "examples": [
+    "6.34: ναῖε δὲ Σατνιόεντος ἐϋρρείταο παρʼ ὄχθας Πήδασον αἰπεινήν . | He dwelt by the banks of the fair-flowing Satnioeis, in steep Pedasus."
+   ],
+   "candidates": [
+    {
+     "place": "pleiades:550870",
+     "title": "Satnioeis (river)",
+     "type": "river",
+     "at": "39.54345, 26.20048",
+     "description": "A minor river of the southern Troad."
+    }
+   ]
+  },
+  {
+   "item": "p12",
+   "name": "μελάνθιος",
+   "forms": [
+    "Μελάνθιος",
+    "Μελάνθιον"
+   ],
+   "passages": "1",
+   "examples": [
+    "6.36: Εὐρύπυλος δὲ Μελάνθιον ἐξενάριξεν . | And Eurypylus slew Melanthius."
+   ],
+   "candidates": [
+    {
+     "place": "pleiades:857232",
+     "title": "Melanthios (river)",
+     "type": "river",
+     "at": "40.63231, 37.83664",
+     "description": "A river that flows into the Black Sea: the modern Melet in northern Turkey."
+    }
+   ]
+  },
+  {
+   "item": "p13",
+   "name": "μενέλαος",
+   "forms": [
+    "Μενέλαος",
+    "Μενέλαε"
+   ],
+   "passages": "3",
+   "examples": [
+    "6.37: Ἄδρηστον δʼ ἄρʼ ἔπειτα βοὴν ἀγαθὸς Μενέλαος ζωὸν ἕλʼ · | Then Menelaus, good at the war cry, took Adrestus alive.",
+    "6.43: πὰρ δέ οἱ ἔστη Ἀτρεΐδης Μενέλαος ἔχων δολιχόσκιον ἔγχος . | And Menelaus son of Atreus stood by him, holding his long-shadowed spear.",
+    "6.55: ὦ πέπον ὦ Μενέλαε , τί ἢ δὲ σὺ κήδεαι οὕτως ἀνδρῶν ; | \"My dear Menelaus, why do you care so much for men like this?\""
+   ],
+   "candidates": [
+    {
+     "place": "pleiades:716599",
+     "title": "Menelaos",
+     "type": "settlement",
+     "at": "31.96738, 24.89277",
+     "description": "An ancient place, cited: None"
+    }
+   ]
+  },
+  {
+   "item": "p14",
+   "name": "ἴλιον",
+   "forms": [
+    "Ἴλιον",
+    "Ἰλίου"
+   ],
+   "passages": "6",
+   "examples": [
+    "6.57: τῶν μή τις ὑπεκφύγοι αἰπὺν ὄλεθρον χεῖράς θʼ ἡμετέρας , μη δʼ ὅν τινα γαστέρι μήτηρ κοῦρον ἐόντα φέροι , μη δʼ ὃς φύγοι , ἀλλʼ ἅμα πάντες Ἰλίου ἐξαπολοίατʼ ἀκήδεστοι καὶ ἄφαντοι . | So that none of them may escape sheer destruction and our hands, not even the one whom his mother carries in her womb being a male child, not even he might escape — not even he who might flee — but let all alike perish from Ilion, uncared-for and unseen.",
+    "6.87: ἣ δὲ ξυνάγουσα γεραιὰς νηὸν Ἀθηναίης γλαυκώπιδος ἐν πόλει ἄκρῃ οἴξασα κληῗδι θύρας ἱεροῖο δόμοιο πέπλον , ὅς οἱ δοκέει χαριέστατος ἠδὲ μέγιστος εἶναι ἐνὶ μεγάρῳ καί οἱ πολὺ φίλτατος αὐτῇ , θεῖναι Ἀθηναίης ἐπὶ γούνασιν ἠϋκόμοιο , καί οἱ ὑποσχέσθαι δυοκαίδεκα βοῦς ἐνὶ νηῷ ἤνις ἠκέστας ἱερευσέμεν , αἴ κʼ ἐλεήσῃ ἄστύ τε καὶ Τρώων ἀλόχους καὶ νήπια τέκνα , ὥς κεν Τυδέος υἱὸν ἀπόσχῃ Ἰλίου ἱρῆς ἄγριον αἰχμητὴν κρατερὸν μήστωρα φόβοιο , ὃν δὴ ἐγὼ κάρτιστον Ἀχαιῶν φημι γενέσθαι . | She, gathering the old women, having opened with the key the doors of the holy house's temple, going to Athena's shining-eyed temple on the citadel in the city, [carrying] the robe that seemed to her the most lovely and the largest in her hall, and far the dearest to her herself, [should] place it on the knees of fair-haired Athena, and promise her that she will sacrifice in the temple twelve yearling heifers, untouched by the goad, if she will take pity on the city and on the wives of the Trojans and their innocent children, if she will hold back the son of Tydeus from sacred Ilium, that savage spearman, mighty deviser of rout, whom I indeed declare to have become the mightiest of the Achaeans.",
+    "6.271: πέπλον δʼ , ὅς τίς τοι χαριέστατος ἠδὲ μέγιστος ἔστιν ἐνὶ μεγάρῳ καί τοι πολὺ φίλτατος αὐτῇ , τὸν θὲς Ἀθηναίης ἐπὶ γούνασιν ἠϋκόμοιο , καί οἱ ὑποσχέσθαι δυοκαίδεκα βοῦς ἐνὶ νηῷ ἤνις ἠκέστας ἱερευσέμεν , αἴ κʼ ἐλεήσῃ ἄστύ τε καὶ Τρώων ἀλόχους καὶ νήπια τέκνα , αἴ κεν Τυδέος υἱὸν ἀπόσχῃ Ἰλίου ἱρῆς ἄγριον αἰχμητὴν κρατερὸν μήστωρα φόβοιο . | And take the robe, whichever is most lovely and largest in the palace, and is far dearest to yourself, and place it on the knees of Athena of the lovely hair, and [also] promise to vow to her twelve yearling heifers, untouched by the goad, to sacrifice in her temple, if she will have pity on the city and the wives of the Trojans and their innocent children, if she will keep back the son of Tydeus from sacred Ilion, that savage spearman, mighty deviser of rout."
+   ],
+   "candidates": [
+    {
+     "place": "pleiades:550595",
+     "title": "Ilium/Troia",
+     "type": "settlement",
+     "at": "39.95743, 26.23851",
+     "description": "An ancient city of northwest Anatolia with occupation ranging from the Bronze Age to the Roman period. Troy features as the central setting of Homer's Iliad."
+    },
+    {
+     "place": "pleiades:530898",
+     "title": "Ilion?",
+     "type": "settlement",
+     "at": "39.74089, 20.5529",
+     "description": "An ancient place, cited: BAtlas 54 C2 Ilion?"
+    }
+   ]
+  },
+  {
+   "item": "p15",
+   "name": "ἄρης",
+   "forms": [
+    "Ἄρης",
+    "Ἄρηος"
+   ],
+   "passages": "2",
+   "examples": [
+    "6.67: ὦ φίλοι ἥρωες Δαναοὶ θεράποντες Ἄρηος μή τις νῦν ἐνάρων ἐπιβαλλόμενος μετόπισθε μιμνέτω ὥς κε πλεῖστα φέρων ἐπὶ νῆας ἵκηται , ἀλλʼ ἄνδρας κτείνωμεν · | \"O friends, Danaan heroes, henchmen of Ares, let no one now hang back, intent on bringing the most spoils to the ships, but let us kill men.\"",
+    "6.203: Ἴσανδρον δέ οἱ υἱὸν Ἄρης ἆτος πολέμοιο μαρνάμενον Σολύμοισι κατέκτανε κυδαλίμοισι · | And Ares, insatiate of war, killed Isander, his son, as he fought against the glorious Solymi."
+   ],
+   "candidates": [
+    {
+     "place": "pleiades:589707",
+     "title": "Ares, Aphrodite, T.",
+     "type": "sanctuary",
+     "at": "35.25, 25.75",
+     "description": "An ancient place, cited: BAtlas 60 E2 Ares, Aphrodite, T."
+    }
+   ]
+  },
+  {
+   "item": "p16",
+   "name": "ἴλιος",
+   "forms": [
+    "Ἴλιος",
+    "Ἴλιον"
+   ],
+   "passages": "5",
+   "examples": [
+    "6.73: ἔνθά κεν αὖτε Τρῶες ἀρηϊφίλων ὑπʼ Ἀχαιῶν Ἴλιον εἰσανέβησαν ἀναλκείῃσι δαμέντες , εἰ μὴ ἄρʼ Αἰνείᾳ τε καὶ Ἕκτορι εἶπε παραστὰς Πριαμίδης Ἕλενος οἰωνοπόλων ὄχʼ ἄριστος · | Then the Trojans would again have climbed up into Ilios, overcome by the cowardice of the Achaeans' beloved-of-Ares sons, had not Helenus, son of Priam, by far the best of the bird-diviners, come and stood beside Aeneas and Hector and spoken to [them].",
+    "6.111: Τρῶες ὑπέρθυμοι τηλεκλειτοί τʼ ἐπίκουροι ἀνέρες ἔστε φίλοι , μνήσασθε δὲ θούριδος ἀλκῆς , ὄφρʼ ἂν ἐγὼ βείω προτὶ Ἴλιον , ἠδὲ γέρουσιν εἴπω βουλευτῇσι καὶ ἡμετέρῃς ἀλόχοισι δαίμοσιν ἀρήσασθαι , ὑποσχέσθαι δʼ ἑκατόμβας . | Trojans high of heart, and far-famed allies, be men, my friends, and be mindful of your furious valor, while I go to Ilios and tell the elders and our wives to pray to the gods and to promise them hecatombs.",
+    "6.403: οἶος γὰρ ἐρύετο Ἴλιον Ἕκτωρ . | For Hector alone held out in defense of Ilion."
+   ],
+   "candidates": [
+    {
+     "place": "pleiades:550595",
+     "title": "Ilium/Troia",
+     "type": "settlement",
+     "at": "39.95743, 26.23851",
+     "description": "An ancient city of northwest Anatolia with occupation ranging from the Bronze Age to the Roman period. Troy features as the central setting of Homer's Iliad."
+    }
+   ]
+  },
+  {
+   "item": "p17",
+   "name": "ἀθήνη",
+   "forms": [
+    "Ἀθήνη",
+    "Ἀθηναίη",
+    "Ἀθηναίης"
+   ],
+   "passages": "13",
+   "examples": [
+    "6.87: ἣ δὲ ξυνάγουσα γεραιὰς νηὸν Ἀθηναίης γλαυκώπιδος ἐν πόλει ἄκρῃ οἴξασα κληῗδι θύρας ἱεροῖο δόμοιο πέπλον , ὅς οἱ δοκέει χαριέστατος ἠδὲ μέγιστος εἶναι ἐνὶ μεγάρῳ καί οἱ πολὺ φίλτατος αὐτῇ , θεῖναι Ἀθηναίης ἐπὶ γούνασιν ἠϋκόμοιο , καί οἱ ὑποσχέσθαι δυοκαίδεκα βοῦς ἐνὶ νηῷ ἤνις ἠκέστας ἱερευσέμεν , αἴ κʼ ἐλεήσῃ ἄστύ τε καὶ Τρώων ἀλόχους καὶ νήπια τέκνα , ὥς κεν Τυδέος υἱὸν ἀπόσχῃ Ἰλίου ἱρῆς ἄγριον αἰχμητὴν κρατερὸν μήστωρα φόβοιο , ὃν δὴ ἐγὼ κάρτιστον Ἀχαιῶν φημι γενέσθαι . | She, gathering the old women, having opened with the key the doors of the holy house's temple, going to Athena's shining-eyed temple on the citadel in the city, [carrying] the robe that seemed to her the most lovely and the largest in her hall, and far the dearest to her herself, [should] place it on the knees of fair-haired Athena, and promise her that she will sacrifice in the temple twelve yearling heifers, untouched by the goad, if she will take pity on the city and on the wives of the Trojans and their innocent children, if she will hold back the son of Tydeus from sacred Ilium, that savage spearman, mighty deviser of rout, whom I indeed declare to have become the mightiest of the Achaeans.",
+    "6.269: ἀλλὰ σὺ μὲν πρὸς νηὸν Ἀθηναίης ἀγελείης ἔρχεο σὺν θυέεσσιν ἀολλίσσασα γεραιάς · | But go you to the temple of Athena, driver of spoil, gathering together the old women with offerings;",
+    "6.271: πέπλον δʼ , ὅς τίς τοι χαριέστατος ἠδὲ μέγιστος ἔστιν ἐνὶ μεγάρῳ καί τοι πολὺ φίλτατος αὐτῇ , τὸν θὲς Ἀθηναίης ἐπὶ γούνασιν ἠϋκόμοιο , καί οἱ ὑποσχέσθαι δυοκαίδεκα βοῦς ἐνὶ νηῷ ἤνις ἠκέστας ἱερευσέμεν , αἴ κʼ ἐλεήσῃ ἄστύ τε καὶ Τρώων ἀλόχους καὶ νήπια τέκνα , αἴ κεν Τυδέος υἱὸν ἀπόσχῃ Ἰλίου ἱρῆς ἄγριον αἰχμητὴν κρατερὸν μήστωρα φόβοιο . | And take the robe, whichever is most lovely and largest in the palace, and is far dearest to yourself, and place it on the knees of Athena of the lovely hair, and [also] promise to vow to her twelve yearling heifers, untouched by the goad, to sacrifice in her temple, if she will have pity on the city and the wives of the Trojans and their innocent children, if she will keep back the son of Tydeus from sacred Ilion, that savage spearman, mighty deviser of rout."
+   ],
+   "candidates": [
+    {
+     "place": "pleiades:570085",
+     "title": "A(n)thene",
+     "type": "settlement",
+     "at": "37.45039, 22.6695",
+     "description": "An ancient place, cited: BAtlas 58 D3 A(n)thene"
+    },
+    {
+     "place": "pleiades:579883",
+     "title": "Atene",
+     "type": "fort-2",
+     "at": "37.67534, 23.96641",
+     "description": "Atene was a paralia (coastal) deme of Attica and belonged to the phyle Antiochis."
+    },
+    {
+     "place": "pleiades:932438",
+     "title": "Attene/Chattenia",
+     "type": "region",
+     "at": "25.42548, 50.05638",
+     "description": "An ancient place, cited: BAtlas 95 B4 Attene/Chattenia"
+    }
+   ]
+  },
+  {
+   "item": "p18",
+   "name": "διόνυσος",
+   "forms": [
+    "Διόνυσος",
+    "Διωνύσοιο"
+   ],
+   "passages": "1",
+   "examples": [
+    "6.132: ὅς ποτε μαινομένοιο Διωνύσοιο τιθήνας σεῦε κατʼ ἠγάθεον Νυσήϊον · | who once drove the nurses of raging Dionysus down over the holy Nysaean mountain;"
+   ],
+   "candidates": [
+    {
+     "place": "pleiades:373781",
+     "title": "Dionysos",
+     "type": "settlement",
+     "at": "32.51514, 23.09799",
+     "description": "An ancient place, cited: BAtlas 38 E1 Dionysos"
+    },
+    {
+     "place": "pleiades:540735",
+     "title": "Dionysos, T.",
+     "type": "temple-2",
+     "at": "38.52368, 22.95317",
+     "description": "An ancient place, cited: BAtlas 55 D3 Dionysos, T."
+    }
+   ]
+  },
+  {
+   "item": "p19",
+   "name": "ἐφύρα",
+   "forms": [
+    "Ἐφύρη"
+   ],
+   "passages": "1",
+   "examples": [
+    "6.152: ἔστι πόλις Ἐφύρη μυχῷ Ἄργεος ἱπποβότοιο , ἔνθα δὲ Σίσυφος ἔσκεν , ὃ κέρδιστος γένετʼ ἀνδρῶν , Σίσυφος Αἰολίδης · | There is a city Ephyre in a corner of horse-pasturing Argos, where Sisyphus lived, who was the craftiest of men, Sisyphus son of Aeolus;"
+   ],
+   "candidates": [
+    {
+     "place": "pleiades:540886",
+     "title": "Krannon/Ephyra",
+     "type": "settlement",
+     "at": "39.49911, 22.30413",
+     "description": "An ancient Thessalian settlement, with evidence of occupation in the area stretching back to the Neolithic."
+    },
+    {
+     "place": "pleiades:573208",
+     "title": "Ephyra (Elis)",
+     "type": "settlement",
+     "at": "37.60654, 21.82155",
+     "description": "An ancient settlement in Elis on the Selleis river, between Pylos and Lasion. Its precise location cannot be determined today."
+    },
+    {
+     "place": "pleiades:530870",
+     "title": "Ephyra/Kichyros",
+     "type": "settlement",
+     "at": "39.24348, 20.53068",
+     "description": "An ancient settlement located on the hill immediately north of modern Mesopotamo in the modern Greek regional unit of Preveza (Epirus)."
+    },
+    {
+     "place": "pleiades:570227",
+     "title": "Ephyra? (island)",
+     "type": "island",
+     "at": "36.78891, 24.2385",
+     "description": "An ancient place, cited: BAtlas 58 G4 Ephyra? Ins."
+    }
+   ]
+  },
+  {
+   "item": "p20",
+   "name": "ἄργος",
+   "forms": [
+    "Ἄργος",
+    "Ἄργεος",
+    "Ἄργεϊ",
+    "Ἄργει"
+   ],
+   "passages": "3",
+   "examples": [
+    "6.152: ἔστι πόλις Ἐφύρη μυχῷ Ἄργεος ἱπποβότοιο , ἔνθα δὲ Σίσυφος ἔσκεν , ὃ κέρδιστος γένετʼ ἀνδρῶν , Σίσυφος Αἰολίδης · | There is a city Ephyre in a corner of horse-pasturing Argos, where Sisyphus lived, who was the craftiest of men, Sisyphus son of Aeolus;",
+    "6.224: τὼ νῦν σοὶ μὲν ἐγὼ ξεῖνος φίλος Ἄργεϊ μέσσῳ εἰμί , σὺ δʼ ἐν Λυκίῃ ὅτε κεν τῶν δῆμον ἵκωμαι . | So now I am a friend and host to you in the middle of Argos, and you [are a friend and host to me] in Lycia, whenever I come to the people of that land.",
+    "6.456: καί κεν ἐν Ἄργει ἐοῦσα πρὸς ἄλλης ἱστὸν ὑφαίνοις , καί κεν ὕδωρ φορέοις Μεσσηΐδος ἢ Ὑπερείης πόλλʼ ἀεκαζομένη , κρατερὴ δʼ ἐπικείσετʼ ἀνάγκη · | and being in Argos you might weave at another woman's loom, and you might carry water from Messeis or Hyperia, much against your will, under heavy compulsion;"
+   ],
+   "candidates": [
+    {
+     "place": "pleiades:570106",
+     "title": "Argos",
+     "type": "settlement",
+     "at": "37.63087, 22.72043",
+     "description": "Argos was a city of ancient Greece that reached its cultural highpoint under Pheidon in the seventh century BC."
+    },
+    {
+     "place": "pleiades:589708",
+     "title": "Argos?",
+     "type": "unknown",
+     "at": "34.75, 26.75",
+     "description": "An ancient place, cited: BAtlas 60 G3 Argos?"
+    },
+    {
+     "place": "pleiades:599516",
+     "title": "Argos",
+     "type": "settlement",
+     "at": "36.5794, 27.13944",
+     "description": "An ancient place, cited: BAtlas 61 E4 Argos"
+    },
+    {
+     "place": "pleiades:491527",
+     "title": "Argos",
+     "type": "settlement",
+     "at": "41.58135, 21.88507",
+     "description": "An ancient place, cited: BAtlas 50 A1 Argos"
+    }
+   ]
+  },
+  {
+   "item": "p21",
+   "name": "γλαῦκος",
+   "forms": [
+    "Γλαῦκος",
+    "Γλαῦκον",
+    "Γλαύκῳ"
+   ],
+   "passages": "2",
+   "examples": [
+    "6.154: ὃ δʼ ἄρα Γλαῦκον τέκεθʼ υἱόν , αὐτὰρ Γλαῦκος τίκτεν ἀμύμονα Βελλεροφόντην · | He begot Glaucus as a son, and Glaucus in turn begot blameless Bellerophon.",
+    "6.234: ἔνθʼ αὖτε Γλαύκῳ Κρονίδης φρένας ἐξέλετο Ζεύς , ὃς πρὸς Τυδεΐδην Διομήδεα τεύχεʼ ἄμειβε χρύσεα χαλκείων , ἑκατόμβοιʼ ἐννεαβοίων . | There in turn the son of Cronus, Zeus, took away the wits of Glaucus, who exchanged armor with Diomedes son of Tydeus, [giving] gold for bronze, [armor] worth a hundred oxen for [armor worth] nine oxen."
+   ],
+   "candidates": [
+    {
+     "place": "pleiades:638843",
+     "title": "Glaucus (river)",
+     "type": "river",
+     "at": "36.75, 29.25",
+     "description": "An ancient place, cited: BAtlas 65 B4 Glaucus fl."
+    },
+    {
+     "place": "pleiades:638844",
+     "title": "Glaukos/Telmessicus Sinus",
+     "type": "water-open",
+     "at": "36.65966, 28.96367",
+     "description": "An ancient place, cited: BAtlas 65 A4 Glaukos/Telmessicus Sinus"
+    },
+    {
+     "place": "pleiades:716565",
+     "title": "Glaukos",
+     "type": "station",
+     "at": "30.81671, 29.18761",
+     "description": "An ancient place, cited: None"
+    },
+    {
+     "place": "pleiades:550552",
+     "title": "Glaukos (river)",
+     "type": "river",
+     "at": "38.75, 27.75",
+     "description": "An ancient place, cited: BAtlas 56 F4 Glaukos fl."
+    },
+    {
+     "place": "pleiades:857138",
+     "title": "Glaukos (river)",
+     "type": "river",
+     "at": "40.57433, 41.96895",
+     "description": "An ancient place, cited: BAtlas 87 G4 Glaukos fl."
+    },
+    {
+     "place": "pleiades:857139",
+     "title": "Glaukos/Dokonos?/Kyaneos? (river)",
+     "type": "river",
+     "at": "42.24849, 42.10428",
+     "description": "An ancient place, cited: BAtlas 87 H2 Glaukos/Dokonos?/Kyaneos? fl."
+    }
+   ]
+  },
+  {
+   "item": "p22",
+   "name": "ἄντεια",
+   "forms": [
+    "Ἄντεια"
+   ],
+   "passages": "1",
+   "examples": [
+    "6.160: τῷ δὲ γυνὴ Προίτου ἐπεμήνατο δῖʼ Ἄντεια κρυπταδίῃ φιλότητι μιγήμεναι · | for him the divine Anteia, wife of Proetus, became mad with desire to be joined with him in secret love"
+   ],
+   "candidates": [
+    {
+     "place": "pleiades:570756",
+     "title": "Troizen",
+     "type": "settlement",
+     "at": "37.50311, 23.34848",
+     "description": "An ancient settlement, located in the Peloponnese."
+    }
+   ]
+  },
+  {
+   "item": "p23",
+   "name": "λυκία",
+   "forms": [
+    "Λυκία",
+    "Λυκίην"
+   ],
+   "passages": "6",
+   "examples": [
+    "6.167: κτεῖναι μέν ῥʼ ἀλέεινε , σεβάσσατο γὰρ τό γε θυμῷ , πέμπε δέ μιν Λυκίην δέ , πόρεν δʼ ὅ γε σήματα λυγρὰ γράψας ἐν πίνακι πτυκτῷ θυμοφθόρα πολλά , δεῖξαι δʼ ἠνώγειν ᾧ πενθερῷ ὄφρʼ ἀπόλοιτο . | He did not wish to kill him, but rather shrank from it in his heart, and he sent him to Lycia, and he gave him baneful tokens, having inscribed many soul-destroying things on a folded tablet, and he bade him show them to his father-in-law, so that he might perish.",
+    "6.171: αὐτὰρ ὁ βῆ Λυκίην δὲ θεῶν ὑπʼ ἀμύμονι πομπῇ . | But he went to Lycia under the blameless escort of the gods.",
+    "6.172: ἀλλʼ ὅτε δὴ Λυκίην ἷξε Ξάνθόν τε ῥέοντα , προφρονέως μιν τῖεν ἄναξ Λυκίης εὐρείης · | But when he had come to Lycia and the Xanthus flowing with its yellow stream, the lord of broad Lycia honored him heartily."
+   ],
+   "candidates": [
+    {
+     "place": "pleiades:638965",
+     "title": "Lycia",
+     "type": "region",
+     "at": "36.63412, 29.57513",
+     "description": "Lycia was a region of southwestern Asia Minor."
+    },
+    {
+     "place": "pleiades:1001914",
+     "title": "Lykia",
+     "type": "province",
+     "at": "37.5, 27.5",
+     "description": "The Late antique province of Lykia (BAtlas 102 E4 no. 28)"
+    }
+   ]
+  },
+  {
+   "item": "p24",
+   "name": "ἠώς",
+   "forms": [
+    "Ἠὼς"
+   ],
+   "passages": "1",
+   "examples": [
+    "6.175: ἀλλʼ ὅτε δὴ δεκάτη ἐφάνη ῥοδοδάκτυλος Ἠὼς καὶ τότε μιν ἐρέεινε καὶ ᾔτεε σῆμα ἰδέσθαι ὅττί ῥά οἱ γαμβροῖο πάρα Προίτοιο φέροιτο . | But when rosy-fingered Dawn appeared on the tenth day, then indeed he questioned her and asked to see the token, whatever it was that she was carrying from her son-in-law Proetus."
+   ],
+   "candidates": [
+    {
+     "place": "pleiades:912845",
+     "title": "Eridu",
+     "type": "settlement",
+     "at": "30.81999, 45.99564",
+     "description": "Eridu was an ancient city of Sumeria and perhaps one of the first true cities. The site is settled from ca. 5300 B.C. onward. Eridu was located approximately 12 km southwest of Ur and was the southernmost of a conglomeration of Sumerian cities that grew up around temple complexes."
+    },
+    {
+     "place": "pleiades:816619466",
+     "title": "Eridu Ur Survey",
+     "type": "settlement",
+     "at": "30.5, 46.5",
+     "description": "A place from the TAVO Index"
+    }
+   ]
+  },
+  {
+   "item": "p25",
+   "name": "χίμαιρα",
+   "forms": [
+    "Χίμαιρα",
+    "Χίμαιραν"
+   ],
+   "passages": "1",
+   "examples": [
+    "6.178: αὐτὰρ ἐπεὶ δὴ σῆμα κακὸν παρεδέξατο γαμβροῦ , πρῶτον μέν ῥα Χίμαιραν ἀμαιμακέτην ἐκέλευσε πεφνέμεν · | But when he had accepted the evil token of his father-in-law, first of all he bade him slay the invincible Chimaera."
+   ],
+   "candidates": [
+    {
+     "place": "pleiades:638801",
+     "title": "Chimaira",
+     "type": "valley",
+     "at": "36.42524, 29.17607",
+     "description": "Strabo places the myth of the Lycian monster Chimaira in the Kragos mountains, noting a nearby chasm or ravine (φάραγξ) named after the monster that he says extends up from the shore. BAtlas 65 places the label \"Chimaera\" along the low pass between the Kragos and Antikragos, i.e., from the modern Sancaklık Koyu (where the ancient settlement of Kalabantia was located) to roughly the area of the modern village of Boğaziçi in Turkey's Seydikemer district (Muğla Province). A western neighborhood of that village, Avlan, preserves the modern name of the ravine identified in RE Kragos 1, \"Tal von Alwan\" (sic) and in BAtlDir: \"Avlan valley\"."
+    },
+    {
+     "place": "pleiades:638802",
+     "title": "Chimaera (mountain)",
+     "type": "mountain",
+     "at": "36.43189, 30.45555",
+     "description": "Yanar Taş."
+    },
+    {
+     "place": "pleiades:481789",
+     "title": "Chimaira",
+     "type": "settlement",
+     "at": "40.11666, 19.73334",
+     "description": "An ancient place, cited: BAtlas 49 B3 Chimaira"
+    }
+   ]
+  },
+  {
+   "item": "p26",
+   "name": "ζεύς",
+   "forms": [
+    "Ζεὺς",
+    "Ζεύς"
+   ],
+   "passages": "12",
+   "examples": [
+    "6.198: Λαοδαμείῃ μὲν παρελέξατο μητίετα Ζεύς , ἣ δʼ ἔτεκʼ ἀντίθεον Σαρπηδόνα χαλκοκορυστήν . | Wise Zeus lay with Laodameia, and she bore godlike Sarpedon, armored in bronze.",
+    "6.234: ἔνθʼ αὖτε Γλαύκῳ Κρονίδης φρένας ἐξέλετο Ζεύς , ὃς πρὸς Τυδεΐδην Διομήδεα τεύχεʼ ἄμειβε χρύσεα χαλκείων , ἑκατόμβοιʼ ἐννεαβοίων . | There in turn the son of Cronus, Zeus, took away the wits of Glaucus, who exchanged armor with Diomedes son of Tydeus, [giving] gold for bronze, [armor] worth a hundred oxen for [armor worth] nine oxen.",
+    "6.256: σὲ δʼ ἐνθάδε θυμὸς ἀνῆκεν ἐλθόντʼ ἐξ ἄκρης πόλιος Διὶ χεῖρας ἀνασχεῖν . | But your heart urged you to come here from the city's height and lift up your hands in prayer to Zeus."
+   ],
+   "candidates": [
+    {
+     "place": "pleiades:599541",
+     "title": "Athena, Zeus?, T.",
+     "type": "sanctuary",
+     "at": "36.432, 25.418",
+     "description": "An ancient place, cited: BAtlas 61 A5 Athena, Zeus?, T."
+    },
+    {
+     "place": "pleiades:570763",
+     "title": "Zeus, T.",
+     "type": "temple-2",
+     "at": "37.62103, 24.35907",
+     "description": "The temple of Zeus Ikmaios on Keos."
+    }
+   ]
+  },
+  {
+   "item": "p27",
+   "name": "ἄρτεμις",
+   "forms": [
+    "Ἄρτεμις"
+   ],
+   "passages": "2",
+   "examples": [
+    "6.205: τὴν δὲ χολωσαμένη χρυσήνιος Ἄρτεμις ἔκτα . | But her, angered, gold-reined Artemis killed.",
+    "6.425: μητέρα δʼ , ἣ βασίλευεν ὑπὸ Πλάκῳ ὑληέσσῃ , τὴν ἐπεὶ ἂρ δεῦρʼ ἤγαγʼ ἅμʼ ἄλλοισι κτεάτεσσιν , ἂψ ὅ γε τὴν ἀπέλυσε λαβὼν ἀπερείσιʼ ἄποινα , πατρὸς δʼ ἐν μεγάροισι βάλʼ Ἄρτεμις ἰοχέαιρα . | [Hector's] mother, who ruled under wooded Placus, in Thebe-under-Placus, whom, when he had brought her here along with the rest of the possessions, he then released again, taking countless ransoms, and in the halls Artemis the archeress struck [her] down with her father."
+   ],
+   "candidates": [
+    {
+     "place": "pleiades:707486",
+     "title": "Achna",
+     "type": "sanctuary",
+     "at": "35.05708, 33.79148",
+     "description": "Achna is a modern village on Cyprus where evidence exists for an ancient sanctuary dedicated to a goddess perhaps associated with Artemis."
+    },
+    {
+     "place": "pleiades:579878",
+     "title": "Artemis Tauropolos temple",
+     "type": "sanctuary",
+     "at": "37.97975, 24.00891",
+     "description": "Near Artemida/Loutsa in modern Attiki, the archaeological remains of a temple in the Doric order were first identified in 1956. Excavators identified the sanctuary as belonging to Artemis Tauropolos. The compilers of the Barrington Atlas, in keeping with the discussion offered in PECS by C.W.J. Eliot, associate the temple site with the deme of Halai Araphenides."
+    },
+    {
+     "place": "pleiades:511163",
+     "title": "Artemis",
+     "type": "station",
+     "at": "40.28635, 30.5933",
+     "description": "An ancient place, cited: BAtlas 52 H4 Artemis"
+    }
+   ]
+  },
+  {
+   "item": "p28",
+   "name": "τροία",
+   "forms": [
+    "Τροία",
+    "Τροίην",
+    "Τροίῃ",
+    "Τροίης"
+   ],
+   "passages": "3",
+   "examples": [
+    "6.207: πέμπε δέ μʼ ἐς Τροίην , καί μοι μάλα πόλλʼ ἐπέτελλεν αἰὲν ἀριστεύειν καὶ ὑπείροχον ἔμμεναι ἄλλων , μη δὲ γένος πατέρων αἰσχυνέμεν , οἳ μέγʼ ἄριστοι ἔν τʼ Ἐφύρῃ ἐγένοντο καὶ ἐν Λυκίῃ εὐρείῃ . | He sent me to Troy, and he earnestly enjoined much upon me: always to be best and preeminent above others, and not to shame the lineage of my fathers, who were by far the best men both in Ephyre and in wide Lycia.",
+    "6.312: ὣς αἳ μέν ῥʼ εὔχοντο Διὸς κούρῃ μεγάλοιο , Ἕκτωρ δὲ πρὸς δώματʼ Ἀλεξάνδροιο βεβήκει καλά , τά ῥʼ αὐτὸς ἔτευξε σὺν ἀνδράσιν οἳ τότʼ ἄριστοι ἦσαν ἐνὶ Τροίῃ ἐριβώλακι τέκτονες ἄνδρες , οἵ οἱ ἐποίησαν θάλαμον καὶ δῶμα καὶ αὐλὴν ἐγγύθι τε Πριάμοιο καὶ Ἕκτορος ἐν πόλει ἄκρῃ . | So they prayed to the daughter of great Zeus, but Hector went to the house of Alexander, the beautiful house which he himself had built with the men who were then the best craftsmen in fertile Troy, [and] [they] made [him] a bedchamber and a hall and a courtyard, near Priam and Hector, on the citadel.",
+    "6.526~2: τὰ δʼ ὄπισθεν ἀρεσσόμεθʼ , αἴ κέ ποθι Ζεὺς δώῃ ἐπουρανίοισι θεοῖς αἰειγενέτῃσι κρητῆρα στήσασθαι ἐλεύθερον ἐν μεγάροισιν ἐκ Τροίης ἐλάσαντας ἐϋκνήμιδας Ἀχαιούς . | \"But we will make amends for those things hereafter, if ever Zeus grants that we set up a bowl of freedom in our halls, having driven the well-greaved Achaeans out of Troy.\""
+   ],
+   "candidates": [
+    {
+     "place": "pleiades:550595",
+     "title": "Ilium/Troia",
+     "type": "settlement",
+     "at": "39.95743, 26.23851",
+     "description": "An ancient city of northwest Anatolia with occupation ranging from the Bronze Age to the Roman period. Troy features as the central setting of Homer's Iliad."
+    },
+    {
+     "place": "pleiades:727252",
+     "title": "Troia",
+     "type": "settlement",
+     "at": "30.25, 31.25",
+     "description": "An ancient place, cited: BAtlas 74 E4 Troia"
+    },
+    {
+     "place": "pleiades:423107",
+     "title": "Troia?",
+     "type": "settlement",
+     "at": "41.64991, 12.4399",
+     "description": "A place in Latium where tradition holds that Aeneas disembarked."
+    }
+   ]
+  },
+  {
+   "item": "p29",
+   "name": "θήβη",
+   "forms": [
+    "Θήβη",
+    "Θήβῃσιν",
+    "Θήβῃ",
+    "Θήβην"
+   ],
+   "passages": "3",
+   "examples": [
+    "6.222: Τυδέα δʼ οὐ μέμνημαι , ἐπεί μʼ ἔτι τυτθὸν ἐόντα κάλλιφʼ , ὅτʼ ἐν Θήβῃσιν ἀπώλετο λαὸς Ἀχαιῶν . | But I do not remember Tydeus at all, since he left me still but a small child, when at Thebes the host of the Achaeans perished.",
+    "6.392: εὖτε πύλας ἵκανε διερχόμενος μέγα ἄστυ Σκαιάς , τῇ ἄρʼ ἔμελλε διεξίμεναι πεδίον δέ , ἔνθʼ ἄλοχος πολύδωρος ἐναντίη ἦλθε θέουσα Ἀνδρομάχη θυγάτηρ μεγαλήτορος Ἠετίωνος Ἠετίων ὃς ἔναιεν ὑπὸ Πλάκῳ ὑληέσσῃ Θήβῃ Ὑποπλακίῃ Κιλίκεσσʼ ἄνδρεσσιν ἀνάσσων · | When, passing through the great city, he reached the Scaean gates - for there he was about to go out onto the plain - there his richly-dowered wife came running to meet him, Andromache, daughter of great-hearted Eëtion, Eëtion who dwelt below wooded Placus in Thebe under Placus, ruling over the men of Cilicia;",
+    "6.414: ἤτοι γὰρ πατέρʼ ἁμὸν ἀπέκτανε δῖος Ἀχιλλεύς , ἐκ δὲ πόλιν πέρσεν Κιλίκων εὖ ναιετάουσαν Θήβην ὑψίπυλον · | For indeed shining Achilles slew our father, and sacked the city of the Cilicians, well-situated Thebe of the high gates."
+   ],
+   "candidates": [
+    {
+     "place": "pleiades:550919",
+     "title": "Thebe",
+     "type": "settlement",
+     "at": "39.59743, 27.02017",
+     "description": "An ancient place, cited: BAtlas 56 E2 Thebe"
+    }
+   ]
+  },
+  {
+   "item": "p30",
+   "name": "κρονίων",
+   "forms": [
+    "Κρονίων",
+    "Κρονίωνι"
+   ],
+   "passages": "1",
+   "examples": [
+    "6.267: οὐδέ πῃ ἔστι κελαινεφέϊ Κρονίωνι αἵματι καὶ λύθρῳ πεπαλαγμένον εὐχετάασθαι . | Nor is it in any way fitting to pray to the dark-clouded son of Cronus [while] defiled with blood and gore."
+   ],
+   "candidates": [
+    {
+     "place": "pleiades:573311",
+     "title": "Kronios/Kronion",
+     "type": "hill",
+     "at": "37.64084, 21.6311",
+     "description": "An ancient place, cited: BAtlas 58 unlocated Kronios/Kronion"
+    }
+   ]
+  },
+  {
+   "item": "p31",
+   "name": "πάρις",
+   "forms": [
+    "Πάρις",
+    "Πάριν"
+   ],
+   "passages": "3",
+   "examples": [
+    "6.279: ἀλλὰ σὺ μὲν πρὸς νηὸν Ἀθηναίης ἀγελείης ἔρχευ , ἐγὼ δὲ Πάριν μετελεύσομαι ὄφρα καλέσσω αἴ κʼ ἐθέλῃσʼ εἰπόντος ἀκουέμεν · | But go you to the temple of Athena, driver of the spoil, while I go after Paris, to call him, if he is willing to listen to what I say.",
+    "6.503: οὐ δὲ Πάρις δήθυνεν ἐν ὑψηλοῖσι δόμοισιν , ἀλλʼ ὅ γʼ , ἐπεὶ κατέδυ κλυτὰ τεύχεα ποικίλα χαλκῷ , σεύατʼ ἔπειτʼ ἀνὰ ἄστυ ποσὶ κραιπνοῖσι πεποιθώς . | Paris did not linger long in his high halls, but once he had put on his glorious armor, elaborate with bronze, he then rushed through the city, trusting in his swift feet.",
+    "6.512: ὣς υἱὸς Πριάμοιο Πάρις κατὰ Περγάμου ἄκρης τεύχεσι παμφαίνων ὥς τʼ ἠλέκτωρ ἐβεβήκει καγχαλόων , ταχέες δὲ πόδες φέρον · | So Paris, the son of Priam, [came down] from the height of Pergamos, shining all over in his armor, like the gleaming sun, laughing aloud, and his swift feet carried him on."
+   ],
+   "candidates": [
+    {
+     "place": "pleiades:109126",
+     "title": "Lutetia",
+     "type": "settlement",
+     "at": "48.8544, 2.34616",
+     "description": "Lutetia (modern Paris) was the capital of the Parisii, a tribe of ancient Gaul."
+    }
+   ]
+  },
+  {
+   "item": "p32",
+   "name": "ἀίδης",
+   "forms": [
+    "Ἀίδης",
+    "Ἄϊδος",
+    "Ἄϊδι"
+   ],
+   "passages": "3",
+   "examples": [
+    "6.284: εἰ κεῖνόν γε ἴδοιμι κατελθόντʼ Ἄϊδος εἴσω φαίην κε φρένʼ ἀτέρπου ὀϊζύος ἐκλελαθέσθαι . | If I could see that man gone down into the house of Hades, I would say that I had forgotten my heart's joyless misery.",
+    "6.421: οἳ δέ μοι ἑπτὰ κασίγνητοι ἔσαν ἐν μεγάροισιν οἳ μὲν πάντες ἰῷ κίον ἤματι Ἄϊδος εἴσω · | I had seven brothers in the halls, and of these, all of them, on one day went within [the house] of Hades.",
+    "6.487: οὐ γάρ τίς μʼ ὑπὲρ αἶσαν ἀνὴρ Ἄϊδι προϊάψει · | For no man will send me to Hades beyond [my] fate;"
+   ],
+   "candidates": [
+    {
+     "place": "pleiades:192818177",
+     "title": "Temple of Magna Mater",
+     "type": "sanctuary",
+     "at": "41.88949, 12.48497",
+     "description": "The Temple of Magna Mater, also known as the Temple of Cybele, was dedicated near the Clivus Victoriae on the Palatine Hill on 11 April 191 BCE. The original temple was destroyed by fire in 111 BCE. Following another series of destructive fires, Augustus restored the temple, as he records in his Res Gestae Divi Augusti."
+    }
+   ]
+  },
+  {
+   "item": "p33",
+   "name": "ἀλέξανδρος",
+   "forms": [
+    "Ἀλέξανδρος",
+    "Ἀλεξάνδροιο"
+   ],
+   "passages": "5",
+   "examples": [
+    "6.288: αὐτὴ δʼ ἐς θάλαμον κατεβήσετο κηώεντα , ἔνθʼ ἔσάν οἱ πέπλοι παμποίκιλα ἔργα γυναικῶν Σιδονίων , τὰς αὐτὸς Ἀλέξανδρος θεοειδὴς ἤγαγε Σιδονίηθεν ἐπιπλὼς εὐρέα πόντον , τὴν ὁδὸν ἣν Ἑλένην περ ἀνήγαγεν εὐπατέρειαν · | She herself went down into the fragrant chamber, where were her robes, richly embroidered garments, the work of Sidonian women, whom godlike Alexander himself had brought from Sidon, sailing over the wide sea on that voyage on which he brought back high-born Helen.",
+    "6.312: ὣς αἳ μέν ῥʼ εὔχοντο Διὸς κούρῃ μεγάλοιο , Ἕκτωρ δὲ πρὸς δώματʼ Ἀλεξάνδροιο βεβήκει καλά , τά ῥʼ αὐτὸς ἔτευξε σὺν ἀνδράσιν οἳ τότʼ ἄριστοι ἦσαν ἐνὶ Τροίῃ ἐριβώλακι τέκτονες ἄνδρες , οἵ οἱ ἐποίησαν θάλαμον καὶ δῶμα καὶ αὐλὴν ἐγγύθι τε Πριάμοιο καὶ Ἕκτορος ἐν πόλει ἄκρῃ . | So they prayed to the daughter of great Zeus, but Hector went to the house of Alexander, the beautiful house which he himself had built with the men who were then the best craftsmen in fertile Troy, [and] [they] made [him] a bedchamber and a hall and a courtyard, near Priam and Hector, on the citadel.",
+    "6.332: τὸν δʼ αὖτε προσέειπεν Ἀλέξανδρος θεοειδής · | Godlike Alexander answered him in turn:"
+   ],
+   "candidates": [
+    {
+     "place": "pleiades:658372",
+     "title": "Alexandros, Mon.",
+     "type": "basilica",
+     "at": "36.21276, 38.1284",
+     "description": "Monastery founded by  Alexander the Acoemete in 782 CE on the left bank of the Euphrates, near the modern village of Halawa."
+    }
+   ]
+  },
+  {
+   "item": "p34",
+   "name": "θεανώ",
+   "forms": [
+    "Θεανὼ"
+   ],
+   "passages": "2",
+   "examples": [
+    "6.297: αἱ δʼ ὅτε νηὸν ἵκανον Ἀθήνης ἐν πόλει ἄκρῃ , τῇσι θύρας ὤϊξε Θεανὼ καλλιπάρῃος Κισσηῒς ἄλοχος Ἀντήνορος ἱπποδάμοιο · | But when they reached the temple of Athena in the high city, fair-cheeked Theano, daughter of Cisseus and wife of horse-taming Antenor, opened the doors for them.",
+    "6.302: ἣ δʼ ἄρα πέπλον ἑλοῦσα Θεανὼ καλλιπάρῃος θῆκεν Ἀθηναίης ἐπὶ γούνασιν ἠϋκόμοιο , εὐχομένη δʼ ἠρᾶτο Διὸς κούρῃ μεγάλοιο · | She, taking the robe, fair-cheeked Theano laid it upon the knees of lovely-haired Athena, and prayed, praying to the daughter of great Zeus."
+   ],
+   "candidates": [
+    {
+     "place": "pleiades:433146",
+     "title": "Teanum Sidicinum",
+     "type": "settlement",
+     "at": "41.25027, 14.07007",
+     "description": "Teanum Sidicinum (modern Teano) was the capital of the Oscan-speaking Sidicini tribe. The city likely submitted to Rome after 334 B.C."
+    }
+   ]
+  },
+  {
+   "item": "p35",
+   "name": "παλλάς",
+   "forms": [
+    "Παλλὰς"
+   ],
+   "passages": "1",
+   "examples": [
+    "6.311: ὣς ἔφατʼ εὐχομένη , ἀνένευε δὲ Παλλὰς Ἀθήνη . | So she spoke, praying, but Pallas Athena shook her head in refusal."
+   ],
+   "candidates": [
+    {
+     "place": "pleiades:786081",
+     "title": "Pallas",
+     "type": "settlement",
+     "at": "25.95849, 32.7287",
+     "description": "An ancient place, cited: BAtlas 80 B1 Pallas"
+    }
+   ]
+  },
+  {
+   "item": "p36",
+   "name": "αἴας",
+   "forms": [
+    "Αἴας",
+    "Αἴαντε"
+   ],
+   "passages": "1",
+   "examples": [
+    "6.435: τρὶς γὰρ τῇ γʼ ἐλθόντες ἐπειρήσανθʼ οἱ ἄριστοι ἀμφʼ Αἴαντε δύω καὶ ἀγακλυτὸν Ἰδομενῆα ἠδʼ ἀμφʼ Ἀτρεΐδας καὶ Τυδέος ἄλκιμον υἱόν · | For three times the best of them came there and made trial of it, around the two Aeantes and glorious Idomeneus, and around the sons of Atreus and the valiant son of Tydeus;"
+   ],
+   "candidates": [
+    {
+     "place": "pleiades:481726",
+     "title": "Aous (river)",
+     "type": "river",
+     "at": "40.23998, 20.28908",
+     "description": "A river that flows from the Pindus mountains to the Adriatic Sea; the modern Vjosë or Aoös."
+    }
+   ]
+  },
+  {
+   "item": "p37",
+   "name": "τρῳάς",
+   "forms": [
+    "Τρῳάς",
+    "Τρῳάδας"
+   ],
+   "passages": "1",
+   "examples": [
+    "6.441~2: ἀλλὰ μάλʼ αἰνῶς αἰδέομαι Τρῶας καὶ Τρῳάδας ἑλκεσιπέπλους , αἴ κε κακὸς ὣς νόσφιν ἀλυσκάζω πολέμοιο · | But I feel terribly ashamed before the Trojans and the Trojan women with trailing robes, if like [a coward] I should skulk away from the war, shrinking aside;"
+   ],
+   "candidates": [
+    {
+     "place": "pleiades:550944",
+     "title": "Troas (region)",
+     "type": "region",
+     "at": "39.89048, 26.29769",
+     "description": "Troas (or the Troad) is an historical region that occupies the Biga peninsula in northwestern Asia Minor."
+    }
+   ]
+  },
+  {
+   "item": "p38",
+   "name": "πέργαμον",
+   "forms": [
+    "Πέργαμον",
+    "Περγάμου"
+   ],
+   "passages": "1",
+   "examples": [
+    "6.512: ὣς υἱὸς Πριάμοιο Πάρις κατὰ Περγάμου ἄκρης τεύχεσι παμφαίνων ὥς τʼ ἠλέκτωρ ἐβεβήκει καγχαλόων , ταχέες δὲ πόδες φέρον · | So Paris, the son of Priam, [came down] from the height of Pergamos, shining all over in his armor, like the gleaming sun, laughing aloud, and his swift feet carried him on."
+   ],
+   "candidates": [
+    {
+     "place": "pleiades:550812",
+     "title": "Pergamum",
+     "type": "settlement",
+     "at": "39.1325, 27.18416",
+     "description": "An important ancient settlement, located at modern Bergama in Turkey. It was first described in Xenophon's Anabasis and was later used as a treasury under Lysimachus. Pergamum became the administrative capital and principal city of the Attalid kingdom and dynasty (282-133 BCE) and was briefly the first capital of the Roman province of Asia. It later was a seat of a Christian bishopric and is listed in Revelation as one of the seven churches of Asia. It was inscribed as a UNESCO World Heritage Site in 2014 under \"Pergamon and its Multi-Layered Cultural Landscape\"."
+    },
+    {
+     "place": "pleiades:507447",
+     "title": "Pergamon",
+     "type": "unlocated",
+     "at": "38.94164, 27.05525",
+     "description": "An ancient place, cited: BAtlas 51 unlocated Pergamon"
+    },
+    {
+     "place": "pleiades:235505945",
+     "title": "Kybele Sanctuary at Kapikaya",
+     "type": "sanctuary",
+     "at": "39.16432, 27.14356",
+     "description": "The Kybele Sanctuary at Kapikaya is a rock-cut sanctuary sacred to Kybele, approximately 6 km from Pergamon, and is included in the UNESCO World Heritage site \"Pergamon and its Multi-Layered Cultural Landscape\"."
+    }
+   ]
+  }
+ ],
+ "decisions": [
+  {
+   "item": "p1",
+   "place": null,
+   "lemma": "ἀχαιός",
+   "greek": "Ἀχαιοί",
+   "confidence": "certain",
+   "note": "Refers to the Achaean people (Greeks), not the river Achaious; it's an ethnonym, not a place reference."
+  },
+  {
+   "item": "p2",
+   "place": "pleiades:550883",
+   "lemma": "σιμόεις",
+   "greek": "Σιμόεις",
+   "confidence": "certain",
+   "note": "The Simoeis river of the Troad, named alongside the Xanthus in the battle description."
+  },
+  {
+   "item": "p3",
+   "place": "pleiades:550951",
+   "lemma": "ξάνθος",
+   "greek": "Ξάνθος",
+   "confidence": "probable",
+   "note": "6.2 names the Trojan river Xanthus beside the Simoeis; a second passage (6.172) refers to a different, Lycian Xanthus not covered by this choice."
+  },
+  {
+   "item": "p4",
+   "place": null,
+   "lemma": "τελαμών",
+   "greek": "Τελαμώνιος",
+   "confidence": "certain",
+   "note": "Patronymic adjective meaning 'son of Telamon' (Ajax), not a reference to the Etruscan city Telamon."
+  },
+  {
+   "item": "p5",
+   "place": "pleiades:501359",
+   "lemma": "ἀρίσβη",
+   "greek": "Ἀρίσβη",
+   "confidence": "certain",
+   "note": "Arisbe, the Trojan town where Axylus dwelt."
+  },
+  {
+   "item": "p6",
+   "place": null,
+   "lemma": "εὐρύαλος",
+   "greek": "Εὐρύαλος",
+   "confidence": "certain",
+   "note": "Euryalus is a Greek warrior here, not the Sicilian fortress Euryelos."
+  },
+  {
+   "item": "p7",
+   "place": null,
+   "lemma": "αἴσηπος",
+   "greek": "Αἴσηπος",
+   "confidence": "certain",
+   "note": "In this passage Aesepus is the name of a person (son of Bucolion), not the river itself."
+  },
+  {
+   "item": "p8",
+   "place": "pleiades:554307",
+   "lemma": "πήδασος",
+   "greek": "Πήδασος",
+   "confidence": "probable",
+   "note": "6.34 refers to the town Pedasus where a man dwelt; the other occurrence (6.21) is a person's name."
+  },
+  {
+   "item": "p9",
+   "place": null,
+   "lemma": "βουκολίων",
+   "greek": "Βουκολίων",
+   "confidence": "certain",
+   "note": "Bucolion is a person (father of Aesepus and Pedasus), not the settlement Boukolion."
+  },
+  {
+   "item": "p10",
+   "place": null,
+   "lemma": "ἔλατος",
+   "greek": "Ἔλατος",
+   "confidence": "certain",
+   "note": "Elatos here is a warrior slain by Agamemnon, not the mountain Elatus."
+  },
+  {
+   "item": "p11",
+   "place": "pleiades:550870",
+   "lemma": "σατνιόεις",
+   "greek": "Σατνιόεις",
+   "confidence": "certain",
+   "note": "The Satnioeis river of the southern Troad, by whose banks Pedasus lay."
+  },
+  {
+   "item": "p12",
+   "place": null,
+   "lemma": "μελάνθιος",
+   "greek": "Μελάνθιος",
+   "confidence": "certain",
+   "note": "Melanthius is a Trojan warrior slain by Eurypylus, not the Black Sea river Melanthios."
+  },
+  {
+   "item": "p13",
+   "place": null,
+   "lemma": "μενέλαος",
+   "greek": "Μενέλαος",
+   "confidence": "certain",
+   "note": "Menelaus is the Greek hero, a person, not the obscure settlement 'Menelaos'."
+  },
+  {
+   "item": "p14",
+   "place": "pleiades:550595",
+   "lemma": "ἴλιον",
+   "greek": "Ἴλιον",
+   "confidence": "certain",
+   "note": "Ilion/Troy, the besieged city, matches the well-attested site at Hisarlik."
+  },
+  {
+   "item": "p15",
+   "place": null,
+   "lemma": "ἄρης",
+   "greek": "Ἄρης",
+   "confidence": "certain",
+   "note": "Ares is the god of war invoked/acting here, not the Cretan sanctuary of Ares and Aphrodite."
+  },
+  {
+   "item": "p16",
+   "place": "pleiades:550595",
+   "lemma": "ἴλιος",
+   "greek": "Ἴλιος",
+   "confidence": "certain",
+   "note": "Ilios/Troy, same city as Ilion, the besieged Trojan citadel."
+  },
+  {
+   "item": "p17",
+   "place": null,
+   "lemma": "ἀθήνη",
+   "greek": "Ἀθήνη",
+   "confidence": "certain",
+   "note": "Athena is the goddess invoked and whose temple is described; the name denotes the deity, not any of the listed settlements."
+  },
+  {
+   "item": "p18",
+   "place": null,
+   "lemma": "διόνυσος",
+   "greek": "Διόνυσος",
+   "confidence": "certain",
+   "note": "Dionysus is the god referenced via his nurses, not a settlement or temple named Dionysos."
+  },
+  {
+   "item": "p19",
+   "place": null,
+   "lemma": "ἐφύρα",
+   "greek": "Ἐφύρη",
+   "confidence": "possible",
+   "note": "Homer's Ephyre, home of Sisyphus, is traditionally identified with Corinth, which is not among the listed candidates."
+  },
+  {
+   "item": "p20",
+   "place": "pleiades:570106",
+   "lemma": "ἄργος",
+   "greek": "Ἄργος",
+   "confidence": "certain",
+   "note": "The horse-pasturing Argos of the Peloponnese, the well-known Greek city/region, referenced across all three passages."
+  },
+  {
+   "item": "p21",
+   "place": null,
+   "lemma": null,
+   "greek": "Γλαῦκος",
+   "confidence": "certain",
+   "note": "Glaucus is a hero (grandson of Sisyphus), a person, not a place."
+  },
+  {
+   "item": "p22",
+   "place": null,
+   "lemma": null,
+   "greek": "Ἄντεια",
+   "confidence": "certain",
+   "note": "Anteia is a person (wife of Proetus), not a place; Troizen candidate is unrelated."
+  },
+  {
+   "item": "p23",
+   "place": "pleiades:638965",
+   "lemma": null,
+   "greek": "Λυκία",
+   "confidence": "certain",
+   "note": "The region of Lycia in southwest Asia Minor, to which Bellerophon is sent."
+  },
+  {
+   "item": "p24",
+   "place": null,
+   "lemma": null,
+   "greek": "Ἠώς",
+   "confidence": "certain",
+   "note": "Eos/Dawn is a goddess/personification, not a place; the candidates are unrelated."
+  },
+  {
+   "item": "p25",
+   "place": null,
+   "lemma": null,
+   "greek": "Χίμαιρα",
+   "confidence": "certain",
+   "note": "Here the Chimaera is the mythical monster slain by Bellerophon, not a place."
+  },
+  {
+   "item": "p26",
+   "place": null,
+   "lemma": null,
+   "greek": "Ζεύς",
+   "confidence": "certain",
+   "note": "Zeus is a deity, not a place."
+  },
+  {
+   "item": "p27",
+   "place": null,
+   "lemma": null,
+   "greek": "Ἄρτεμις",
+   "confidence": "certain",
+   "note": "Artemis is a goddess, not a place."
+  },
+  {
+   "item": "p28",
+   "place": "pleiades:550595",
+   "lemma": null,
+   "greek": "Τροία",
+   "confidence": "certain",
+   "note": "Troy/Ilium, the city of the Trojan War."
+  },
+  {
+   "item": "p29",
+   "place": "pleiades:550919",
+   "lemma": null,
+   "greek": "Θήβη",
+   "confidence": "certain",
+   "note": "Thebe (under Placus), Andromache's home city in the Troad region."
+  },
+  {
+   "item": "p30",
+   "place": null,
+   "lemma": null,
+   "greek": "Κρονίων",
+   "confidence": "certain",
+   "note": "Epithet for Zeus ('son of Cronus'), not a place; unrelated to the Peloponnesian hill Kronion."
+  },
+  {
+   "item": "p31",
+   "place": null,
+   "lemma": null,
+   "greek": "Πάρις",
+   "confidence": "certain",
+   "note": "Paris is a person (son of Priam); the Lutetia/Paris candidate is an unrelated modern namesake."
+  },
+  {
+   "item": "p32",
+   "place": null,
+   "lemma": null,
+   "greek": "Ἀίδης",
+   "confidence": "certain",
+   "note": "Hades here is the god/underworld; no listed candidate corresponds to it."
+  },
+  {
+   "item": "p33",
+   "place": null,
+   "lemma": null,
+   "greek": "Ἀλέξανδρος",
+   "confidence": "certain",
+   "note": "Alexander is Paris, a person, not a place."
+  },
+  {
+   "item": "p34",
+   "place": null,
+   "lemma": null,
+   "greek": "Θεανώ",
+   "confidence": "certain",
+   "note": "Theano is a person (wife of Antenor), not a place."
+  },
+  {
+   "item": "p35",
+   "place": null,
+   "lemma": null,
+   "greek": "Παλλάς",
+   "confidence": "certain",
+   "note": "Pallas is an epithet of Athena, a goddess, not a place."
+  },
+  {
+   "item": "p36",
+   "place": null,
+   "lemma": null,
+   "greek": "Αἴας",
+   "confidence": "certain",
+   "note": "Ajax (the two Aeantes) is a person, not a place."
+  },
+  {
+   "item": "p37",
+   "place": null,
+   "lemma": null,
+   "greek": "Τρῳάς",
+   "confidence": "certain",
+   "note": "Here an ethnic adjective meaning 'Trojan women,' not the region Troas."
+  },
+  {
+   "item": "p38",
+   "place": null,
+   "lemma": null,
+   "greek": "Πέργαμον",
+   "confidence": "possible",
+   "note": "Refers to the citadel of Troy itself, not the later city of Pergamum near Bergama given as candidates."
+  }
+ ]
+}

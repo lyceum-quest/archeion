@@ -1,0 +1,39 @@
+{
+ "work": "lysias1",
+ "source": "pleiades",
+ "decided_by": "claude-sonnet-5",
+ "note": "Candidates are pinax-import's; each decision names the place (or null), the Greek the text uses, and why. Edit a decision to correct it; a rerun with the same candidates keeps it.",
+ "items": [
+  {
+   "item": "p1",
+   "name": "ἑλλάς",
+   "forms": [
+    "Ἑλλάς",
+    "Ἑλλάδι"
+   ],
+   "passages": "1",
+   "examples": [
+    "2: καὶ ταῦτα οὐκ ἂν εἴη μόνον παρʼ ὑμῖν οὕτως ἐγνωσμένα , ἀλλʼ ἐν ἁπάσῃ τῇ Ἑλλάδι · περὶ τούτου γὰρ μόνου τοῦ ἀδικήματος καὶ ἐν δημοκρατίᾳ καὶ ὀλιγαρχίᾳ ἡ αὐτὴ τιμωρία τοῖς ἀσθενεστάτοις πρὸς τοὺς τὰ μέγιστα δυναμένους ἀποδέδοται , ὥστε τὸν χείριστον τῶν αὐτῶν τυγχάνειν τῷ βελτίστῳ · οὕτως , ὦ ἄνδρες , ταύτην τὴν ὕβριν ἅπαντες ἄνθρωποι δεινοτάτην ἡγοῦνται . | And this would not be a judgment formed by you alone, but [one held] in this way in the whole of Greece; For concerning this offense alone, both in a democracy and in an oligarchy, the same vengeance has been granted to the weakest against those who are most powerful, so that the worst man gets the same treatment as the best. So outrageous, gentlemen, do all men consider this insolence to be."
+   ],
+   "candidates": [
+    {
+     "place": "pleiades:1001896",
+     "title": "Hellas (Late Roman province)",
+     "type": "province-2",
+     "at": "37.5, 22.5",
+     "description": "Hellas was an administrative region of the Late Roman Empire, included in the prefecture of Illyrikon according to Hierocles."
+    }
+   ]
+  }
+ ],
+ "decisions": [
+  {
+   "item": "p1",
+   "place": "pleiades:1001896",
+   "lemma": "Ἑλλάς",
+   "greek": "Ἑλλάς",
+   "confidence": "probable",
+   "note": "Refers to Greece as a whole; the listed province is the closest Pleiades entry for this region, though the text predates that administrative unit."
+  }
+ ]
+}

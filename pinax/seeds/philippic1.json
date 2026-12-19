@@ -1,0 +1,137 @@
+{
+  "archeion": "philippic1",
+  "places": {
+    "source": "pleiades"
+  },
+  "wikidata": "Q5453516",
+  "greek": "Κατὰ Φιλίππου Α΄",
+  "description": "Demosthenes' first speech against Philip II of Macedon: he tells the Athenian assembly that Philip has grown strong through their neglect and proposes a small standing force of citizens and mercenaries, with fast triremes, to fight him in the north.",
+  "composed": {
+    "from": -352,
+    "to": -350,
+    "label": "c. 351 BCE (352/1–350)",
+    "confidence": "probable",
+    "source": "wikipedia-en",
+    "url": "https://en.wikipedia.org/wiki/First_Philippic",
+    "note": "Wikipedia dates the speech to 351–350 BCE; Wikidata P585 gives 351/350 BCE. Dionysius of Halicarnassus (First Letter to Ammaeus) dated it to the archonship of Aristodemus, 352/1 BCE."
+  },
+  "authors": [
+    {
+      "wikidata": "Q117253",
+      "confidence": "certain",
+      "note": "Delivered by Demosthenes in the Athenian assembly; the first of his speeches against Philip."
+    }
+  ],
+  "composed_at": {
+    "place": "pleiades:579885",
+    "confidence": "certain",
+    "note": "Spoken before the Athenian assembly, which met on the Pnyx in Athens.",
+    "source": "wikipedia-en",
+    "url": "https://en.wikipedia.org/wiki/Demosthenes"
+  },
+  "timeline": [
+    {
+      "wikidata": "Q117253",
+      "kind": "person",
+      "note": "The speaker, then about thirty-three, offering his first plan of war against Philip (1)."
+    },
+    {
+      "wikidata": "Q130650",
+      "kind": "person",
+      "note": "The king of Macedon whose conquests and sudden expeditions the speech describes, and whom the Athenians keep rumouring dead or ill (10-11)."
+    },
+    {
+      "wikidata": "Q387020",
+      "kind": "event",
+      "note": "Athens' war with its rebellious allies tied up its fleet and funds in the years when Philip began taking its cities in the north."
+    },
+    {
+      "wikidata": "Q4337354",
+      "kind": "event",
+      "note": "Philip's capture of Amphipolis in 357 began the formal state of war with Athens; Demosthenes says the city would not even take Amphipolis if it were offered (12)."
+    },
+    {
+      "wikidata": "Q18406981",
+      "kind": "event",
+      "note": "Methone, with Pydna and Potidaea, is one of the places Athens once held and Philip took (4, 35)."
+    },
+    {
+      "wikidata": "Q1887681",
+      "kind": "event",
+      "note": "After this victory in Thessaly Philip marched on Thermopylae, where the Athenians stopped him in 352; the speech's quick force is to meet him at Thermopylae, the Chersonese or Olynthus (17, 41)."
+    },
+    {
+      "wikidata": "Q1249270",
+      "kind": "event",
+      "note": "The war over Delphi that drew Philip south into Thessaly and towards Thermopylae, and ended with his entry into central Greece in 346."
+    },
+    {
+      "wikidata": "Q133734377",
+      "kind": "event",
+      "note": "Olynthus, which the speech names as a target of Philip's raids (17), fell to him in 348 despite Demosthenes' Olynthiac speeches."
+    },
+    {
+      "wikidata": "Q200716",
+      "kind": "event",
+      "note": "Philip's victory over Athens and Thebes ended the struggle Demosthenes began here; Demosthenes fought in the battle as a hoplite."
+    },
+    {
+      "id": "pinax:aldine-demosthenes",
+      "kind": "event",
+      "label": "Aldus prints Demosthenes",
+      "when": {
+        "from": 1504,
+        "to": 1504,
+        "label": "1504"
+      },
+      "source": "wikipedia-en",
+      "url": "https://en.wikipedia.org/wiki/List_of_editiones_principes_in_Greek",
+      "note": "Aldus Manutius' edition (Venice) was the first printed Demosthenes."
+    }
+  ],
+  "art": [
+    {
+      "museum": "met",
+      "object": "330165",
+      "caption": "A silver tetradrachm of Philip II from the first years of his reign (c. 359–355 BCE), when he took Amphipolis, Pydna, Potidaea and Methone from Athens (4)."
+    },
+    {
+      "museum": "met",
+      "object": "257882",
+      "caption": "A Roman copy of the portrait of Demosthenes, the speaker who here first urges Athens to fight Philip."
+    },
+    {
+      "museum": "aic",
+      "object": "147623",
+      "caption": "Aligny's view of the Pnyx, where the assembly met, with the Areopagus and the Acropolis: the 'men of Athens' to whom the speech is addressed (1)."
+    }
+  ],
+  "manuscripts": [
+    {
+      "id": "ms:bnf:grec-2934",
+      "label": "Codex Parisinus graecus 2934",
+      "holder": "Bibliothèque nationale de France, Paris",
+      "shelfmark": "Grec 2934",
+      "date": {
+        "from": 900,
+        "to": 1000,
+        "label": "10th century"
+      },
+      "material": "parchment",
+      "note": "The best and oldest complete manuscript of Demosthenes (editors' siglum S); the First Philippic is on ff. 12r–18v, after the three Olynthiacs.",
+      "image": {
+        "commons": "File:Démosthène - btv1b8468313v (0029 of 1046).jpg",
+        "shows": [
+          "1-3"
+        ]
+      }
+    }
+  ],
+  "review": [
+    "Paris gr. 2934 image (Commons, Gallica scan 29 of 1046, PD-France; folio number 12 visible): the left column ends the Third Olynthiac, with the title ΟΛΥΝΘΙΑΚΟΣ Γ and marginal scholia; the right column has the red-ornamented title ΔΗΜΟΣΘΕΝΟΥΣ ΚΑΤΑ ΦΙΛΙΠΠΟΥ and the text from 1.1 (Εἰ μὲν περὶ καινοῦ τινος πράγματος) to the middle of section 3 (… ἀναμιμνῃσκομένοις). So '1-3', with 3 only partly visible. Scans 30–42 hold the rest of the speech if more images are wanted. The date (10th century) is the usual one; the Commons description gives none, and I could not reach Gallica or the BnF catalogue to confirm it. No Wikidata item found for the manuscript.",
+    "Other witnesses left out: Laurentianus 59.9 (F) has only a small 1911 Britannica facsimile on Commons ('EB1911 Palaeography - Demosthenes (Florence).jpg') whose passage I could not identify; Marcianus gr. 416 (F) and Augustanus (A) have no free images that I found; I found no papyrus of the First Philippic on Commons.",
+    "Dionysius of Halicarnassus' date of 352/1, and his claim that sections 30–51 belong to a later speech, are cited from memory of the First Letter to Ammaeus, not checked against a text; Q26204 could be added to the timeline with that note.",
+    "Q4337354 (Siege of Amphipolis) has no English description; its P585 is 357 BCE, which fits Philip's capture. Eubulus (Q1292981), whose theoric fund the speech is often said to attack, is not named in it, so he is left out.",
+    "Art: met:330165 is one of two near-identical Kelekian tetradrachms (met:330166 is the other); aic:5761 is a later Philip II tetradrachm with the horse-race reverse. No free image of an Athenian trireme of the period turned up; cma:1971.46 (Antimenes Painter dinos with ships) is archaic and decorative, so I left it out. aic:147623 overlaps with cma:1941.317 (the Acropolis from the Pnyx, used for the Apology) but is a different print."
+  ]
+}
