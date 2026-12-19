@@ -161,7 +161,7 @@ Schema :: [].{
 	]
 
 	# Why `id` is not an id in a known scheme. Schemes:
-	#   urn:cts:<namespace>:<textgroup>.<work>   a CTS work URN, as Archeion's works use (no edition)
+	#   urn:cts:<namespace>:<textgroup>.<work>[:<book>]   a CTS work URN, as Archeion's works use (no edition)
 	#   wd:Q<n>            Wikidata               pleiades:<n>     Pleiades place      openbible:<id>  OpenBible.info
 	#   ga:<n>             Gregory-Aland number (P66, 01, 33, L1043)                   tm:<n>          Trismegistos
 	#   diktyon:<n>        Pinakes/Diktyon        ms:<holder>:<shelfmark>  a manuscript with none of those
@@ -253,10 +253,13 @@ two_slugs = |text|
 		Err(_) => Bool.False
 	}
 
-# urn:cts:greekLit:tlg0059.tlg003 without its "urn:": a namespace, then a text group and work and no edition.
+# urn:cts:greekLit:tlg0059.tlg003 without its "urn:": a namespace, then a text group and work and no edition, and
+# optionally a book (urn:cts:greekLit:tlg0012.tlg001:24), for a book Archeion generates as its own work when
+# another book of the same work already holds the whole work's URN.
 cts_work : Str -> Bool
 cts_work = |rest|
 	match Str.split_on(rest, ":") {
+		["cts", namespace, work, book] => book != "" and digits(book) and cts_work("cts:${namespace}:${work}")
 		["cts", namespace, work] =>
 			all_bytes(namespace, |b| (b >= 'a' and b <= 'z') or (b >= 'A' and b <= 'Z'))
 				and List.len(Str.split_on(work, ".")) == 2

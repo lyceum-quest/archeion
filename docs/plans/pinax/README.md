@@ -46,7 +46,7 @@ claim the same one.
 
 | Kind | Schemes, in order of preference | Example |
 |---|---|---|
-| work | CTS work URN, as Archeion's imports use (no edition) | `urn:cts:greekLit:tlg0059.tlg003`; `same_as: ["wd:Q267634"]` |
+| work | CTS work URN, as Archeion's imports use (no edition); a book Archeion generates as its own work, when another book holds the whole work's URN, adds `:<book>` (`urn:cts:greekLit:tlg0012.tlg001:24`) and claims no Wikidata item | `urn:cts:greekLit:tlg0059.tlg003`; `same_as: ["wd:Q267634"]` |
 | person | Wikidata, else `pinax:` | `wd:Q859` |
 | place | Pleiades, OpenBible.info, Wikidata, else `pinax:` | `pleiades:579885`, `openbible:a15257a` |
 | manuscript | Gregory-Aland (NT), Trismegistos, Pinakes/Diktyon, Wikidata, else `ms:<holder>:<shelfmark>` | `ga:P66`, `ga:01`, `tm:<n>`, `ms:bodleian:ms-e-d-clarke-39` |
