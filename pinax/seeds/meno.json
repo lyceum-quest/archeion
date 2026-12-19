@@ -1,0 +1,151 @@
+{
+  "archeion": "meno",
+  "work": "urn:cts:greekLit:tlg0059.tlg024",
+  "places": {
+    "source": "pleiades"
+  },
+  "wikidata": "Q746253",
+  "greek": "Μένων",
+  "description": "A Platonic dialogue in which the young Thessalian Meno asks Socrates whether virtue can be taught; after Meno's definitions fail, Socrates leads a slave boy through a geometry problem to argue that learning is recollection, and Anytus, the future accuser, warns him against slandering Athenian statesmen.",
+  "composed": {
+    "from": -390,
+    "to": -380,
+    "label": "c. 385 BCE",
+    "confidence": "probable",
+    "source": "wikipedia-en",
+    "url": "https://en.wikipedia.org/wiki/Meno",
+    "note": "Usually dated to about 385 BCE, among the transitional dialogues, near the founding of the Academy; the dramatic date is about 402 BCE, shortly before Meno joined Cyrus' expedition. Wikidata gives no date."
+  },
+  "authors": [
+    {
+      "wikidata": "Q859",
+      "confidence": "certain",
+      "note": "Transmitted under Plato's name as the last dialogue of the sixth tetralogy; its authenticity is not doubted."
+    }
+  ],
+  "composed_at": {
+    "place": "pleiades:579885",
+    "confidence": "probable",
+    "note": "Plato lived and taught in Athens, where the dialogue is set.",
+    "source": "wikipedia-en",
+    "url": "https://en.wikipedia.org/wiki/Plato"
+  },
+  "timeline": [
+    {
+      "wikidata": "Q913",
+      "kind": "person",
+      "note": "Socrates, who claims not to know what virtue is and so cannot say whether it is taught (71a-b)."
+    },
+    {
+      "wikidata": "Q859",
+      "kind": "person",
+      "note": "The author."
+    },
+    {
+      "wikidata": "Q179785",
+      "kind": "person",
+      "note": "Meno's teacher, whose definitions of virtue Meno repeats and whose habit of answering any question with confidence Socrates mocks (70b-c, 71c-d)."
+    },
+    {
+      "wikidata": "Q940580",
+      "kind": "person",
+      "note": "The Thessalian aristocrat from Pharsalus who gives the dialogue its name; Xenophon's Anabasis paints him as ruthless and ambitious."
+    },
+    {
+      "wikidata": "Q2082582",
+      "kind": "person",
+      "note": "The democratic politician who joins the conversation and warns Socrates to be careful about speaking ill of people (94e); three years later he was one of his accusers."
+    },
+    {
+      "wikidata": "Q431205",
+      "kind": "event",
+      "note": "Meno led Thessalian mercenaries in Cyrus the Younger's army; after Cunaxa he was seized with the other generals and put to death by the Persians about a year later."
+    },
+    {
+      "wikidata": "Q3110066",
+      "kind": "event",
+      "note": "Anytus' warning at the end of the dialogue looks ahead to the trial in which he was one of the prosecutors."
+    },
+    {
+      "id": "pinax:founding-of-the-academy",
+      "kind": "event",
+      "label": "Plato founds the Academy",
+      "when": {
+        "from": -387,
+        "to": -387,
+        "label": "387 BCE"
+      },
+      "source": "wikidata",
+      "url": "https://www.wikidata.org/wiki/Q193093",
+      "note": "The Meno is usually dated to about the time Plato founded the Academy, where geometry was central to teaching."
+    },
+    {
+      "wikidata": "Q213220",
+      "kind": "person",
+      "note": "Aldus Manutius printed the first Greek edition of Plato's works, the Meno among them, in Venice in 1513."
+    }
+  ],
+  "art": [
+    {
+      "museum": "cma",
+      "object": "1916.988",
+      "caption": "A drachm of Larissa with a horse on the reverse: Socrates opens by recalling that the Thessalians were famed for horsemanship and wealth, and now, thanks to Gorgias, for wisdom too (70a-b)."
+    },
+    {
+      "museum": "met",
+      "object": "739495",
+      "caption": "Geometry drawing a circle, a square and a triangle: the kind of figure Socrates draws for Meno's slave boy, who learns to double a square on its diagonal (82b-85b)."
+    },
+    {
+      "museum": "aic",
+      "object": "111011",
+      "caption": "Persephone on a coin of Syracuse: Socrates quotes Pindar on the souls Persephone sends back to the upper world, the starting point of his account of learning as recollection (81b-c)."
+    }
+  ],
+  "manuscripts": [
+    {
+      "id": "ms:bodleian:ms-e-d-clarke-39",
+      "label": "Clarke Plato",
+      "holder": "Bodleian Library, Oxford",
+      "shelfmark": "MS. E. D. Clarke 39",
+      "wikidata": "Q55342594",
+      "date": {
+        "from": 895,
+        "to": 895,
+        "label": "895 CE"
+      },
+      "material": "parchment",
+      "note": "The codex copied for Arethas holds the first six tetralogies, ending with the Meno; editors' siglum B.",
+      "image": {
+        "commons": "File:Menon beginning. Clarke Plato.jpg",
+        "shows": [
+          "70~1-71~1"
+        ]
+      }
+    },
+    {
+      "id": "ms:onb:suppl-gr-7",
+      "label": "Vindobonensis suppl. gr. 7 (W)",
+      "holder": "Österreichische Nationalbibliothek, Vienna",
+      "shelfmark": "Suppl. gr. 7",
+      "date": {
+        "from": 1000,
+        "to": 1100,
+        "label": "11th century"
+      },
+      "material": "parchment",
+      "note": "One of the three primary witnesses to the first seven tetralogies, with scholia; on fol. 418r the scholia draw the squares of the slave-boy passage.",
+      "image": {
+        "commons": "File:Plato, Meno, Scholia, Vienna, Suppl. graec. 7.jpg"
+      }
+    }
+  ],
+  "review": [
+    "The caller's note said the Clarke Plato lacks the Meno, but it holds tetralogies 1–6 and the Meno closes the sixth; Commons has 'Menon beginning. Clarke Plato.jpg' (fol. 405), which I checked: the end of the Gorgias with its subscription, then the title ΜΕΝΩΝ Η ΠΕΡΙ ΑΡΕΤΗΣ and the text from 70a1 to about 71b3. 71~1 assumes the first unit of page 71 starts near 71a1 (Socrates' long speech that runs over from 70); check once the Meno is generated.",
+    "Vienna W image (fol. 418r): a cropped photo of the text column and three diagrams of doubling the square. I read the visible text as about Meno 84e-85b (γωνίας εἰς γωνίαν ... διάμετρον οἱ σοφισταί), but cannot place the Stephanus break 85a in it, so I gave no 'shows'; once generated, '85~1' is a likely candidate. Commons dates W to the 10th century; I used the usual 11th-century date and noted it here.",
+    "Venetus T (Marc. gr. App. Cl. IV.1) and F (Vindob. suppl. gr. 39) also carry the Meno; no free images found. The Commons 'Menon beginning. Editio princeps.jpg' (Aldine, 1513) is not a manuscript and names no holding copy, so Aldus is on the timeline instead.",
+    "met:739495 is a Tarocchi card (Ferrarese, 1460–70) personifying Geometry, chosen for the figures, not for any link to Plato. aic:111011 is a Syracusan coin; the tie to the Meno is only through Persephone in the Pindar quotation. AIC's image server refused my direct image download (Cloudflare), so I checked aic:111011 by its API description only.",
+    "Meno of Pharsalus (Q940580) has a year of death (400 BCE) but only a decade for his birth, so his timeline entry shows his death only. Aristippus of Larissa, Meno's lover (70b), has no dated Wikidata item and is left out.",
+    "Nothing free shows Socrates with the slave boy; I found no free image of Anytus either."
+  ]
+}

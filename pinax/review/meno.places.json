@@ -1,0 +1,228 @@
+{
+ "work": "meno",
+ "source": "pleiades",
+ "decided_by": "claude-sonnet-5",
+ "note": "Candidates are pinax-import's; each decision names the place (or null), the Greek the text uses, and why. Edit a decision to correct it; a rerun with the same candidates keeps it.",
+ "items": [
+  {
+   "item": "p1",
+   "name": "ἕλλην",
+   "forms": [
+    "Ἕλλην",
+    "Ἕλλησιν",
+    "Ἑλλήνων"
+   ],
+   "passages": "4",
+   "examples": [
+    "70~2: ΣΩ . ὦ Μένων , πρὸ τοῦ μὲν Θετταλοὶ εὐδόκιμοι ἦσαν ἐν τοῖς Ἕλλησιν καὶ ἐθαυμάζοντο ἐφʼ ἱππικῇ τε καὶ πλούτῳ , νῦν δέ , ὡς ἐμοὶ δοκεῖ , καὶ ἐπὶ σοφίᾳ , καὶ οὐχ ἥκιστα οἱ τοῦ σοῦ ἑταίρου Ἀριστίππου πολῖται Λαρισαῖοι . τούτου δὲ ὑμῖν αἴτιός ἐστι Γοργίας · ἀφικόμενος γὰρ εἰς τὴν πόλιν ἐραστὰς ἐπὶ σοφίᾳ εἴληφεν Ἀλευαδῶν τε τοὺς πρώτους , ὧν ὁ σὸς ἐραστής ἐστιν Ἀρίστιππος , καὶ τῶν ἄλλων Θετταλῶν . | Socrates: O Meno, formerly the Thessalians were esteemed among the Greeks and admired for their horsemanship and their wealth, but now, it seems to me, they are so [esteemed] [and admired] also for wisdom, and not least the fellow-citizens of your companion Aristippus, the Larisaeans. Gorgias is responsible for this [condition] in you. For on coming into the city he has gotten lovers for his wisdom among the Aleuadae as well—among whom is your admirer Aristippus—and among the other Thessalians too.",
+    "70~3: καὶ δὴ καὶ τοῦτο τὸ ἔθος ὑμᾶς εἴθικεν , ἀφόβως τε καὶ μεγαλοπρεπῶς ἀποκρίνεσθαι ἐάν τίς τι ἔρηται , ὥσπερ εἰκὸς τοὺς εἰδότας , ἅτε καὶ αὐτὸς παρέχων αὑτὸν ἐρωτᾶν τῶν Ἑλλήνων τῷ βουλομένῳ ὅτι ἄν τις βούληται , καὶ οὐδενὶ ὅτῳ οὐκ ἀποκρινόμενος . | And indeed this custom too has made you accustomed to answer fearlessly and magnificently, if someone asks you something, as is likely for those who know, since you yourself, like Gorgias, offer yourself for any of the Greeks who wishes to ask whatever he wishes, and you answer no one who asks anything.",
+    "91~2: ταύτην οὖν τὴν ἀρετὴν σκόπει παρὰ τίνας ἂν πέμποντες αὐτὸν ὀρθῶς πέμποιΜΕΝ . ἢ δῆλον δὴ κατὰ τὸν ἄρτι λόγον ὅτι παρὰ τούτους τοὺς ὑπισχνουμένους ἀρετῆς διδασκάλους εἶναι καὶ ἀποφήναντας αὑτοὺς κοινοὺς τῶν Ἑλλήνων τῷ βουλομένῳ μανθάνειν , μισθὸν τούτου ταξαμένους τε καὶ πραττομένους ; | So consider this: to whom could we rightly send him off, sending virtue [along with him]? Or is it clear, then, according to the argument just made, that it is because these people, who promise to be teachers of virtue, are proved to show themselves to be common [teachers] of the Greeks for whoever wishes to learn, and to have set a fee for this, and to be paid it?"
+   ],
+   "candidates": [
+    {
+     "place": "pleiades:589801",
+     "title": "Hellen (river)",
+     "type": "river",
+     "at": "35.024, 25.69852",
+     "description": "An ancient river of southeast Crete, possibly to be identified with a modern stream that empties into the Libyan Sea just east of the modern village of Gra Lygia in the Ierapetra municipal region."
+    }
+   ]
+  },
+  {
+   "item": "p2",
+   "name": "λαρισαῖος",
+   "forms": [
+    "Λαρισαῖοι"
+   ],
+   "passages": "1",
+   "examples": [
+    "70~2: ΣΩ . ὦ Μένων , πρὸ τοῦ μὲν Θετταλοὶ εὐδόκιμοι ἦσαν ἐν τοῖς Ἕλλησιν καὶ ἐθαυμάζοντο ἐφʼ ἱππικῇ τε καὶ πλούτῳ , νῦν δέ , ὡς ἐμοὶ δοκεῖ , καὶ ἐπὶ σοφίᾳ , καὶ οὐχ ἥκιστα οἱ τοῦ σοῦ ἑταίρου Ἀριστίππου πολῖται Λαρισαῖοι . τούτου δὲ ὑμῖν αἴτιός ἐστι Γοργίας · ἀφικόμενος γὰρ εἰς τὴν πόλιν ἐραστὰς ἐπὶ σοφίᾳ εἴληφεν Ἀλευαδῶν τε τοὺς πρώτους , ὧν ὁ σὸς ἐραστής ἐστιν Ἀρίστιππος , καὶ τῶν ἄλλων Θετταλῶν . | Socrates: O Meno, formerly the Thessalians were esteemed among the Greeks and admired for their horsemanship and their wealth, but now, it seems to me, they are so [esteemed] [and admired] also for wisdom, and not least the fellow-citizens of your companion Aristippus, the Larisaeans. Gorgias is responsible for this [condition] in you. For on coming into the city he has gotten lovers for his wisdom among the Aleuadae as well—among whom is your admirer Aristippus—and among the other Thessalians too."
+   ],
+   "candidates": [
+    {
+     "place": "pleiades:540904",
+     "title": "Larisa Kremaste/Pelasgia",
+     "type": "settlement",
+     "at": "38.96432, 22.83862",
+     "description": "An ancient settlement of Achaea Phthiotis, located in the area of the modern town of Pelasgia in Greece."
+    }
+   ]
+  },
+  {
+   "item": "p3",
+   "name": "ζεύς",
+   "forms": [
+    "Δία"
+   ],
+   "passages": "10",
+   "examples": [
+    "82~2: ΜΕΝ . οὐ μὰ τὸν Δία , ὦ Σώκρατες , οὐ πρὸς τοῦτο βλέψας εἶπον , ἀλλʼ ὑπὸ τοῦ ἔθους · ἀλλʼ εἴ πώς μοι ἔχεις ἐνδείξασθαι ὅτι ἔχει ὥσπερ λέγεις , ἔνδειξαι . | Meno: No, by Zeus, Socrates, I didn't say that with an eye to that, but out of habit. But if you can somehow show me that it is as you say, show [me].",
+    "83~14: ΠΑΙ . οὐ μὰ Δία . | Boy: No, by Zeus, [I do not].",
+    "84~2: ΠΑΙ . ἀλλὰ μὰ τὸν Δία , ὦ Σώκρατες , ἔγωγε οὐκ οἶδα . | Boy: But by Zeus, Socrates, I certainly don't know."
+   ],
+   "candidates": [
+    {
+     "place": "pleiades:599541",
+     "title": "Athena, Zeus?, T.",
+     "type": "sanctuary",
+     "at": "36.432, 25.418",
+     "description": "An ancient place, cited: BAtlas 61 A5 Athena, Zeus?, T."
+    },
+    {
+     "place": "pleiades:570763",
+     "title": "Zeus, T.",
+     "type": "temple-2",
+     "at": "37.62103, 24.35907",
+     "description": "The temple of Zeus Ikmaios on Keos."
+    }
+   ]
+  },
+  {
+   "item": "p4",
+   "name": "ἑλλάς",
+   "forms": [
+    "Ἑλλάς",
+    "Ἑλλάδα"
+   ],
+   "passages": "1",
+   "examples": [
+    "91~7: καίτοι τέρας λέγεις εἰ οἱ μὲν τὰ ὑποδήματα ἐργαζόμενοι τὰ παλαιὰ καὶ τὰ ἱμάτια ἐξακούμενοι οὐκ ἂν δύναιντο λαθεῖν τριάκονθʼ ἡμέρας μοχθηρότερα ἀποδιδόντες ἢ παρέλαβον τὰ ἱμάτιά τε καὶ ὑποδήματα , ἀλλʼ εἰ τοιαῦτα ποιοῖεν , ταχὺ ἂν τῷ λιμῷ ἀποθάνοιεν , Πρωταγόρας δὲ ἄρα ὅλην τὴν Ἑλλάδα ἐλάνθανεν διαφθείρων τοὺς συγγιγνομένους καὶ μοχθηροτέρους ἀποπέμπων ἢ παρελάμβανεν πλέον ἢ τετταράκοντα ἔτη — οἶμαι γὰρ αὐτὸν ἀποθανεῖν ἐγγὺς καὶ ἑβδομήκοντα ἔτη γεγονότα , τετταράκοντα δὲ ἐν τῇ τέχνῃ ὄντα — | And yet it is a monstrous thing to say, if the men who make shoes—old ones—and mend cloaks could not escape notice for thirty days if they returned the cloaks and shoes in worse condition than they received them, but if they did such things, they would quickly die of starvation, while Protagoras, on the other hand, escaped the notice of the whole of Greece while corrupting those who associated with him and sending them away worse than he received them, for more than forty years—for I think he died at nearly seventy years of age, and had been forty years in the profession—"
+   ],
+   "candidates": [
+    {
+     "place": "pleiades:1001896",
+     "title": "Hellas (Late Roman province)",
+     "type": "province-2",
+     "at": "37.5, 22.5",
+     "description": "Hellas was an administrative region of the Late Roman Empire, included in the prefecture of Illyrikon according to Hierocles."
+    }
+   ]
+  },
+  {
+   "item": "p5",
+   "name": "λάρισα",
+   "forms": [
+    "Λάρισα",
+    "Λάρισαν"
+   ],
+   "passages": "1",
+   "examples": [
+    "97~7: ΣΩ . ἐγὼ ἐρῶ . εἰ εἰδὼς τὴν ὁδὸν τὴν εἰς Λάρισαν ἢ ὅποι βούλει ἄλλοσε βαδίζοι καὶ ἄλλοις ἡγοῖτο , ἄλλο τι ὀρθῶς ἂν καὶ εὖ ἡγοῖτο ; | Socrates: I will tell [you]. If someone, knowing the road to Larisa, or wherever else he wished, were to walk it and lead others as well, would he not lead correctly and well?"
+   ],
+   "candidates": [
+    {
+     "place": "pleiades:540905",
+     "title": "Larissa",
+     "type": "settlement",
+     "at": "39.63485, 22.42097",
+     "description": "The ancient capital of the Thessalian Pelasgiotis, modern Larisa in Greece."
+    },
+    {
+     "place": "pleiades:222103",
+     "title": "Larisa",
+     "type": "settlement",
+     "at": "42.8989, 27.15327",
+     "description": "An ancient settlement, described by Strabo as lying \"on the left of the Pontus, between Naulochus and Odessos, near Mount Haimos\". Its modern location is uncertain, although it may correspond to a fortified settlement on the St. Athanasius Cape near modern Byala in Bulgaria."
+    },
+    {
+     "place": "pleiades:550683",
+     "title": "Buruncuk",
+     "type": "settlement",
+     "at": "38.68906, 27.03341",
+     "description": "An ancient city was located near modern Buruncuk, 28 km north of Smyrna (modern Izmir) in Turkey. Some scholars identify it as the \"Pelasgian\" Laris(s)a in Aeolis mentioned by Homer, Xenophon, Herodotus, and Strabo, but that identification is disputed."
+    },
+    {
+     "place": "pleiades:589895",
+     "title": "Larisa",
+     "type": "settlement",
+     "at": "35.07516, 25.65678",
+     "description": "A city of southeastern Crete, mentioned by Strabo. It may be associated with the \"Kastellos\" at modern Kalamafka."
+    },
+    {
+     "place": "pleiades:599749",
+     "title": "Larisa",
+     "type": "settlement",
+     "at": "37.90553, 27.85355",
+     "description": "An ancient settlement located in mountainous terrain to the north of Tralleis."
+    },
+    {
+     "place": "pleiades:550684",
+     "title": "Larisa",
+     "type": "settlement",
+     "at": "38.15042, 27.69759",
+     "description": "An ancient settlement known to Strabo as a village (formerly a city) in the territory of Ephesus, but closer to Mt. Tmolus than to Ephesus itself. Modern scholars differ as to the precise location of Larisa, but agree in placing it between modern Tire and modern Bayındır in Turkey."
+    }
+   ]
+  },
+  {
+   "item": "p6",
+   "name": "ὅμηρος",
+   "forms": [
+    "Ὅμηρος"
+   ],
+   "passages": "1",
+   "examples": [
+    "100~2: εἰ δὲ εἴη , σχεδὸν ἄν τι οὗτος λέγοιτο τοιοῦτος ἐν τοῖς ζῶσιν οἷον ἔφη Ὅμηρος ἐν τοῖς τεθνεῶσιν τὸν Τειρεσίαν εἶναι , λέγων περὶ αὐτοῦ , ὅτι οἶος πέπνυται τῶν ἐν Ἅιδου , τοὶ δὲ σκιαὶ ἀίσσουσι . τ αὐτὸν ἂν καὶ ἐνθάδε ὁ τοιοῦτος ὥσπερ παρὰ σκιὰς ἀληθὲς ἂν πρᾶγμα εἴη πρὸς ἀρετήν . | But if this were so, such a person would be about the same sort [of man] among the living as Homer said Tiresias was among the dead, speaking of him that \"he alone keeps his wits, while the others flit about as shadows.\" Since even that man here would himself be such a one as [compares] to shadows in relation to virtue, [his would be] a truly real thing."
+   ],
+   "candidates": [
+    {
+     "place": "pleiades:658558",
+     "title": "Omeros?",
+     "type": "settlement",
+     "at": "36.65439, 36.96678",
+     "description": "An ancient place, cited: BAtlas 67 D3 Omeros?"
+    }
+   ]
+  }
+ ],
+ "decisions": [
+  {
+   "item": "p1",
+   "place": null,
+   "lemma": null,
+   "greek": null,
+   "confidence": "certain",
+   "note": "Ἕλλησιν here means 'the Greeks' (a people), not the Cretan river Hellen."
+  },
+  {
+   "item": "p2",
+   "place": null,
+   "lemma": null,
+   "greek": null,
+   "confidence": "certain",
+   "note": "Λαρισαῖοι is a demonym for the people of Larisa, not the place itself."
+  },
+  {
+   "item": "p3",
+   "place": null,
+   "lemma": null,
+   "greek": null,
+   "confidence": "certain",
+   "note": "Δία refers to the god Zeus (in an oath), not a place."
+  },
+  {
+   "item": "p4",
+   "place": "pleiades:1001896",
+   "lemma": "Ἑλλάδα",
+   "greek": "Ἑλλάς",
+   "confidence": "probable",
+   "note": "Ἑλλάδα here denotes the region/country of Greece as a whole."
+  },
+  {
+   "item": "p5",
+   "place": "pleiades:540905",
+   "lemma": null,
+   "greek": "Λάρισα",
+   "confidence": "probable",
+   "note": "The road to Larisa in this famous Meno passage refers to the Thessalian capital, consistent with the earlier mention of Thessalian Larisaeans."
+  },
+  {
+   "item": "p6",
+   "place": null,
+   "lemma": null,
+   "greek": null,
+   "confidence": "certain",
+   "note": "Ὅμηρος is the poet Homer, a person, not the obscure place Omeros."
+  }
+ ]
+}
