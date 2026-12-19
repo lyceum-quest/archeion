@@ -1,0 +1,139 @@
+{
+  "archeion": "anabasis1",
+  "work": "urn:cts:greekLit:tlg0032.tlg006",
+  "places": {
+    "source": "pleiades"
+  },
+  "wikidata": "Q73112",
+  "greek": "Κύρου Ἀνάβασις",
+  "description": "Xenophon's account of the Greek mercenaries who marched inland with Cyrus the Younger against his brother, King Artaxerxes II; Book 1 follows the march from Sardis to Babylonia, the battle of Cunaxa and Cyrus' death, and ends with Xenophon's portrait of Cyrus.",
+  "composed": {
+    "from": -385,
+    "to": -360,
+    "label": "c. 370 BCE, some decades after the march of 401",
+    "confidence": "probable",
+    "source": "wikipedia-en",
+    "url": "https://en.wikipedia.org/wiki/Anabasis_(Xenophon)",
+    "note": "Usually dated around 370 BCE; Xenophon describes his estate at Scillus (5.3.7-13) as if looking back on it. Wikidata P571 gives 370 BCE."
+  },
+  "authors": [
+    {
+      "wikidata": "Q129772",
+      "confidence": "certain",
+      "note": "Xenophon wrote it, though he speaks of himself in the third person and elsewhere (Hellenica 3.1.2) attributes an account of the march to 'Themistogenes of Syracuse'."
+    }
+  ],
+  "composed_at": {
+    "place": "pleiades:570674",
+    "confidence": "possible",
+    "note": "Xenophon lived in exile on his estate at Scillus near Olympia for some twenty years before moving to Corinth; the Anabasis was probably written in one of the two.",
+    "source": "wikipedia-en",
+    "url": "https://en.wikipedia.org/wiki/Xenophon"
+  },
+  "timeline": [
+    {
+      "wikidata": "Q129772",
+      "kind": "person",
+      "note": "The author, an Athenian who joined the expedition at Proxenus' invitation; he takes no part in Book 1 beyond a brief exchange with Cyrus before the battle (1.8.15-17)."
+    },
+    {
+      "wikidata": "Q202236",
+      "kind": "person",
+      "note": "Darius II, whose sickness and death open the work: he summons Cyrus from his province, and Artaxerxes succeeds him (1.1.1-3)."
+    },
+    {
+      "wikidata": "Q188472",
+      "kind": "person",
+      "note": "Artaxerxes II, the elder brother and king against whom Cyrus gathers his army (1.1.3-4)."
+    },
+    {
+      "wikidata": "Q297960",
+      "kind": "person",
+      "note": "Cyrus the Younger, satrap at Sardis, who leads the march and dies at Cunaxa; Xenophon's eulogy of him closes the book (1.9)."
+    },
+    {
+      "wikidata": "Q355727",
+      "kind": "person",
+      "note": "Tissaphernes denounces Cyrus to his brother and rides to warn the king of the expedition (1.1.3, 1.2.4)."
+    },
+    {
+      "wikidata": "Q530532",
+      "kind": "person",
+      "note": "The Spartan exile Clearchus, paid by Cyrus to raise an army, commands the Greek right at Cunaxa (1.1.9, 1.8.4)."
+    },
+    {
+      "wikidata": "Q1283035",
+      "kind": "person",
+      "note": "The Boeotian general Proxenus, Xenophon's friend, recruits troops for Cyrus (1.1.11)."
+    },
+    {
+      "wikidata": "Q940580",
+      "kind": "person",
+      "note": "Meno of Thessaly, who joins at Colossae and leads his men first across the Euphrates (1.2.6, 1.4.13-17); the same Meno is Socrates' interlocutor in Plato's Meno."
+    },
+    {
+      "wikidata": "Q33745",
+      "kind": "event",
+      "note": "Cyrus had funded Sparta's fleet in the last years of the war; now Spartan ships come to Issus to support his march (1.4.2-3)."
+    },
+    {
+      "wikidata": "Q431205",
+      "kind": "event",
+      "note": "The battle near Babylon in which the Greeks rout the king's left while Cyrus charges his brother and is killed (1.8)."
+    },
+    {
+      "id": "pinax:march-of-the-ten-thousand",
+      "kind": "event",
+      "label": "March of the Ten Thousand",
+      "when": {
+        "from": -401,
+        "to": -399,
+        "label": "401–399 BCE"
+      },
+      "source": "wikipedia-en",
+      "url": "https://en.wikipedia.org/wiki/Ten_Thousand_(Greek_mercenaries)",
+      "note": "The whole expedition, from the departure from Sardis in spring 401 to the survivors' arrival on the Black Sea and in Thrace; Book 1 covers the march up country."
+    }
+  ],
+  "art": [
+    {
+      "museum": "met",
+      "object": "324243",
+      "caption": "A gold daric with the Persian king as archer, the coin Cyrus paid his Greeks in: 10,000 darics to Clearchus for an army (1.1.9) and 3,000 to the seer Silanus when his prophecy came true (1.7.18)."
+    },
+    {
+      "museum": "met",
+      "object": "323723",
+      "caption": "An Achaemenid relief of a figure in procession, dated to the reign of Artaxerxes II, the brother whose throne Cyrus marched to take (1.1.3-4)."
+    },
+    {
+      "museum": "cma",
+      "object": "2024.63",
+      "caption": "A bronze Corinthian helmet: Cyrus' hoplites paraded before the Cilician queen 'all with bronze helmets, crimson tunics and greaves' (1.2.16)."
+    }
+  ],
+  "manuscripts": [
+    {
+      "id": "ms:bnf:grec-1640",
+      "label": "Codex Parisinus graecus 1640",
+      "holder": "Bibliothèque nationale de France, Paris",
+      "shelfmark": "grec 1640",
+      "date": {
+        "from": 1320,
+        "to": 1320,
+        "label": "1320 CE"
+      },
+      "material": "parchment",
+      "note": "Editors' C, the dated head of the better family of Anabasis manuscripts."
+    }
+  ],
+  "review": [
+    "Refs: anabasis1 is not generated yet. Its citation file has book.chapter.section units averaging about 44 tokens, so refs will be 1.1.1 etc.; the captions cite sections (1.1.9, 1.2.16, 1.7.18) that the refs file has, but there are no `shows` refs, so nothing is validated against units yet.",
+    "Manuscript: Paris gr. 1640 (C, 1320) is from my knowledge of the editions (Marchant's OCT, Hude); I found no Wikidata item and no free image, and the material (parchment) is unverified. Please check before relying on it. Vaticanus gr. 1335 (A) also carries the Anabasis but I could not confirm its date, so it is left out.",
+    "Commons 'File:Xenophon, Anabasis, Milan, A 78 inf.jpg' (Ambrosiana A 78 inf., fol. 100r, public domain): I read it and it is Book 6 (Cheirisophus, the Thracians, Xenophon's march across the Thynian land, about 6.3), not Book 1, and I do not know the manuscript's date, so it is left out.",
+    "met:323723: the Met dates it 'ca. 405–359 BCE', i.e. the reign of Artaxerxes II; I could not view the image (the Met image server refused my requests), so confirm it on the Met page. met:324243's image was also not viewed; its title is 'Daric with king'.",
+    "cma:2024.63 is an archaic helmet (c. 625–550 BCE), two centuries older than the march; it illustrates the type, not Cyrus' army. The AIC 4th-century bronze helmet aic:52731 is closer in date but of the Macedonian/Phrygian type. cma:1943.279 (a Persepolis guardsman from Xerxes' palace) is a good alternative for the king's army at Cunaxa.",
+    "Parysatis (Q237851), whose favour for Cyrus drives the plot (1.1.4), has no dates on Wikidata, so she is not on the timeline.",
+    "The March of the Ten Thousand has no Wikidata item I could find (the English article is not linked to one), so it is a pinax event."
+  ]
+}

@@ -1,0 +1,2099 @@
+{
+ "work": "anabasis1",
+ "source": "pleiades",
+ "decided_by": "claude-sonnet-5",
+ "note": "Candidates are pinax-import's; each decision names the place (or null), the Greek the text uses, and why. Edit a decision to correct it; a rerun with the same candidates keeps it.",
+ "items": [
+  {
+   "item": "p1",
+   "name": "κῦρος",
+   "forms": [
+    "Κῦρος"
+   ],
+   "passages": "101",
+   "examples": [
+    "1.1.1: Δαρείου καὶ Παρυσάτιδος γίγνονται παῖδες δύο , πρεσβύτερος μὲν Ἀρταξέρξης , νεώτερος δὲ Κῦρος · ἐπεὶ δὲ ἠσθένει Δαρεῖος καὶ ὑπώπτευε τελευτὴν τοῦ βίου , ἐβούλετο τὼ παῖδε ἀμφοτέρω παρεῖναι . | Two sons of Darius and Parysatis were born: the elder was Artaxerxes, and the younger Cyrus. And when Darius was ill and suspected the end of his life, he wished both his sons to be present.",
+    "1.1.2: ὁ μὲν οὖν πρεσβύτερος παρὼν ἐτύγχανε · Κῦρον δὲ μεταπέμπεται ἀπὸ τῆς ἀρχῆς ἧς αὐτὸν σατράπην ἐποίησε , καὶ στρατηγὸν δὲ αὐτὸν ἀπέδειξε πάντων ὅσοι ἐς Καστωλοῦ πεδίον ἁθροίζονται . ἀναβαίνει οὖν ὁ Κῦρος λαβὼν Τισσαφέρνην ὡς φίλον , καὶ τῶν Ἑλλήνων ἔχων ὁπλίτας ἀνέβη τριακοσίους , ἄρχοντα δὲ αὐτῶν Ξενίαν Παρράσιον . | The elder, then, happened to be present. He summons Cyrus from the province of which he had made him satrap, and he appointed him general of all those who muster at the plain of Castolus. So Cyrus took Tissaphernes up with him as a friend, and he went up with three hundred hoplites of the Greeks, [and] Xenias the Parrhasian [went up] as their commander.",
+    "1.1.3: ἐπεὶ δὲ ἐτελεύτησε Δαρεῖος καὶ κατέστη εἰς τὴν βασιλείαν Ἀρταξέρξης , Τισσαφέρνης διαβάλλει τὸν Κῦρον πρὸς τὸν ἀδελφὸν ὡς ἐπιβουλεύοι αὐτῷ . ὁ δὲ πείθεται καὶ συλλαμβάνει Κῦρον ὡς ἀποκτενῶν · ἡ δὲ μήτηρ ἐξαιτησαμένη αὐτὸν ἀποπέμπει πάλιν ἐπὶ τὴν ἀρχήν . | And when Darius died and Artaxerxes was established in the kingdom, Tissaphernes slanders Cyrus to his brother, [saying] that he was plotting against him. He is persuaded, and he seizes Cyrus so as to kill him; His mother, having begged him off, sends him back again to his province."
+   ],
+   "candidates": [
+    {
+     "place": "pleiades:658446",
+     "title": "Cyrrus/Hagioupolis",
+     "type": "settlement",
+     "at": "36.74506, 36.95971",
+     "description": "Seleucid kings (either Seleucus I Nicator or Antiochus I Soter), likely founded Cyrrhus in the first half of the third century B.C."
+    },
+    {
+     "place": "pleiades:884173",
+     "title": "Kyros (river)",
+     "type": "river",
+     "at": "40.80316, 45.93568",
+     "description": "The modern Kura river, which rises in Turkey and then, after flowing through Georgia and Azerbaijan, it empties into the Caspian Sea."
+    },
+    {
+     "place": "pleiades:491647",
+     "title": "Kyrros",
+     "type": "ruin",
+     "at": "40.83177, 22.29852",
+     "description": "An ancient settlement of Macedonia, probably to be located south of the modern village of Aravisos at the site of a now-abandoned small town known in the 19th century as Palaiokastro. Some scholars have also proposed its equation with an attested mutatio Scurio on the Via Egnatia, but the latter, despite a probable relationship with Kyrros, is more likely to be found further south."
+    }
+   ]
+  },
+  {
+   "item": "p2",
+   "name": "καστωλός",
+   "forms": [
+    "Καστωλός",
+    "Καστωλοῦ"
+   ],
+   "passages": "2",
+   "examples": [
+    "1.1.2: ὁ μὲν οὖν πρεσβύτερος παρὼν ἐτύγχανε · Κῦρον δὲ μεταπέμπεται ἀπὸ τῆς ἀρχῆς ἧς αὐτὸν σατράπην ἐποίησε , καὶ στρατηγὸν δὲ αὐτὸν ἀπέδειξε πάντων ὅσοι ἐς Καστωλοῦ πεδίον ἁθροίζονται . ἀναβαίνει οὖν ὁ Κῦρος λαβὼν Τισσαφέρνην ὡς φίλον , καὶ τῶν Ἑλλήνων ἔχων ὁπλίτας ἀνέβη τριακοσίους , ἄρχοντα δὲ αὐτῶν Ξενίαν Παρράσιον . | The elder, then, happened to be present. He summons Cyrus from the province of which he had made him satrap, and he appointed him general of all those who muster at the plain of Castolus. So Cyrus took Tissaphernes up with him as a friend, and he went up with three hundred hoplites of the Greeks, [and] Xenias the Parrhasian [went up] as their commander.",
+    "1.9.7: ἐπεὶ δὲ κατεπέμφθη ὑπὸ τοῦ πατρὸς σατράπης Λυδίας τε καὶ Φρυγίας τῆς μεγάλης καὶ Καππαδοκίας , στρατηγὸς δὲ καὶ πάντων ἀπεδείχθη οἷς καθήκει εἰς Καστωλοῦ πεδίον ἁθροίζεσθαι , πρῶτον μὲν ἐπέδειξεν αὑτόν , ὅτι περὶ πλείστου ποιοῖτο , εἴ τῳ σπείσαιτο καὶ εἴ τῳ συνθοῖτο καὶ εἴ τῳ ὑπόσχοιτό τι , μηδὲν ψεύδεσθαι . | And when he had been sent down by his father as satrap of Lydia, Phrygia the Great, and Cappadocia, and had also been appointed general of all those whose duty it is to muster into the plain of Castolus, he showed first of all that he held it of the greatest importance, if he made a truce with anyone or came to an agreement with anyone or made any promise to anyone, never to break his word."
+   ],
+   "candidates": [
+    {
+     "place": "pleiades:614691",
+     "title": "Kastollos",
+     "type": "unlocated",
+     "at": "38.75, 28.75",
+     "description": "An ancient place, cited: BAtlas 62 unlocated Kastollos"
+    },
+    {
+     "place": "pleiades:609425",
+     "title": "Kastolos? (river)",
+     "type": "river",
+     "at": "38.75, 28.75",
+     "description": "An ancient place, cited: BAtlas 62 A4 Kastolos? fl."
+    }
+   ]
+  },
+  {
+   "item": "p3",
+   "name": "ἕλλην",
+   "forms": [
+    "Ἕλληνες"
+   ],
+   "passages": "47",
+   "examples": [
+    "1.1.2: ὁ μὲν οὖν πρεσβύτερος παρὼν ἐτύγχανε · Κῦρον δὲ μεταπέμπεται ἀπὸ τῆς ἀρχῆς ἧς αὐτὸν σατράπην ἐποίησε , καὶ στρατηγὸν δὲ αὐτὸν ἀπέδειξε πάντων ὅσοι ἐς Καστωλοῦ πεδίον ἁθροίζονται . ἀναβαίνει οὖν ὁ Κῦρος λαβὼν Τισσαφέρνην ὡς φίλον , καὶ τῶν Ἑλλήνων ἔχων ὁπλίτας ἀνέβη τριακοσίους , ἄρχοντα δὲ αὐτῶν Ξενίαν Παρράσιον . | The elder, then, happened to be present. He summons Cyrus from the province of which he had made him satrap, and he appointed him general of all those who muster at the plain of Castolus. So Cyrus took Tissaphernes up with him as a friend, and he went up with three hundred hoplites of the Greeks, [and] Xenias the Parrhasian [went up] as their commander.",
+    "1.1.9: ἄλλο δὲ στράτευμα αὐτῷ συνελέγετο ἐν Χερρονήσῳ τῇ κατʼ ἀντιπέρας Ἀβύδου τόνδε τὸν τρόπον . Κλέαρχος Λακεδαιμόνιος φυγὰς ἦν · τούτῳ συγγενόμενος ὁ Κῦρος ἠγάσθη τε αὐτὸν καὶ δίδωσιν αὐτῷ μυρίους δαρεικούς . ὁ δὲ λαβὼν τὸ χρυσίον στράτευμα συνέλεξεν ἀπὸ τούτων τῶν χρημάτων καὶ ἐπολέμει ἐκ Χερρονήσου ὁρμώμενος τοῖς Θρᾳξὶ τοῖς ὑπὲρ Ἑλλήσποντον οἰκοῦσι καὶ ὠφέλει τοὺς Ἕλληνας · ὥστε καὶ χρήματα συνεβάλλοντο αὐτῷ εἰς τὴν τροφὴν τῶν στρατιωτῶν αἱ Ἑλλησποντιακαὶ πόλεις ἑκοῦσαι . τοῦτο δʼ αὖ οὕτω τρεφόμενον ἐλάνθανεν αὐτῷ τὸ στράτευμα . | Another army, besides, was being collected for him in the Chersonese opposite Abydos, in this way. Clearchus was a Lacedaemonian exile. And Cyrus, having met with him, was so pleased with him that he gives him ten thousand darics. And he, taking the gold, collected an army from this money and made war, setting out from the Chersonese, on the Thracians who live beyond the Hellespont, and so he benefited the Greeks. So the Hellespontine cities too willingly contributed money to him for the soldiers' upkeep. And thus in turn being maintained, this army was growing without his notice.",
+    "1.2.9: ἐνταῦθα Ξέρξης , ὅτε ἐκ τῆς Ἑλλάδος ἡττηθεὶς τῇ μάχῃ ἀπεχώρει , λέγεται οἰκοδομῆσαι ταῦτά τε τὰ βασίλεια καὶ τὴν Κελαινῶν ἀκρόπολιν . ἐνταῦθα ἔμεινε Κῦρος ἡμέρας τριάκοντα · καὶ ἧκε Κλέαρχος ὁ Λακεδαιμόνιος φυγὰς ἔχων ὁπλίτας χιλίους καὶ πελταστὰς Θρᾷκας ὀκτακοσίους καὶ τοξότας Κρῆτας διακοσίους . ἅμα δὲ καὶ Σῶσις παρῆν ὁ Συρακόσιος ἔχων ὁπλίτας τριακοσίους , καὶ Σοφαίνετος Ἀρκάδας ἔχων ὁπλίτας χιλίους . καὶ ἐνταῦθα Κῦρος ἐξέτασιν καὶ ἀριθμὸν τῶν Ἑλλήνων ἐποίησεν ἐν τῷ παραδείσῳ , καὶ ἐγένοντο οἱ σύμπαντες ὁπλῖται μὲν μύριοι χίλιοι , πελτασταὶ δὲ ἀμφὶ τοὺς δισχιλίους . | There it is said that Xerxes, when he was defeated in the battle away from Greece, built both these buildings and the royal palace and the acropolis of Celaenae. There Cyrus remained thirty days. And Clearchus the Lacedaemonian exile came, having one thousand hoplites and eight hundred Thracian peltasts and two hundred Cretan archers. And at the same time Sosis the Syracusan was also present, with three hundred hoplites, and Sophaenetus [was present] with a thousand Arcadian hoplites. And there Cyrus held a review and a count of the Greeks in the park, and the total number of hoplites turned out to be eleven thousand, and peltasts about two thousand."
+   ],
+   "candidates": [
+    {
+     "place": "pleiades:589801",
+     "title": "Hellen (river)",
+     "type": "river",
+     "at": "35.024, 25.69852",
+     "description": "An ancient river of southeast Crete, possibly to be identified with a modern stream that empties into the Libyan Sea just east of the modern village of Gra Lygia in the Ierapetra municipal region."
+    }
+   ]
+  },
+  {
+   "item": "p4",
+   "name": "μίλητος",
+   "forms": [
+    "Μίλητος",
+    "Μιλήτου",
+    "Μιλήτῳ",
+    "Μίλητον"
+   ],
+   "passages": "5",
+   "examples": [
+    "1.1.6: τὴν δὲ Ἑλληνικὴν δύναμιν ἥθροιζεν ὡς μάλιστα ἐδύνατο ἐπικρυπτόμενος , ὅπως ὅτι ἀπαρασκευότατον λάβοι βασιλέα . ὧδε οὖν ἐποιεῖτο τὴν συλλογήν . ὁπόσας εἶχε φυλακὰς ἐν ταῖς πόλεσι παρήγγειλε τοῖς φρουράρχοις ἑκάστοις λαμβάνειν ἄνδρας Πελοποννησίους ὅτι πλείστους καὶ βελτίστους , ὡς ἐπιβουλεύοντος Τισσαφέρνους ταῖς πόλεσι . καὶ γὰρ ἦσαν αἱ Ἰωνικαὶ πόλεις Τισσαφέρνους τὸ ἀρχαῖον ἐκ βασιλέως δεδομέναι , τότε δὲ ἀφειστήκεσαν πρὸς Κῦρον πᾶσαι πλὴν Μιλήτου · | He was collecting the Greek force, concealing it as much as he could, so that he might catch the King as unprepared as possible. In this way, then, he was making the muster. He instructed the garrison commanders in the several cities to take as many guards as he had in the cities, and as many Peloponnesian men as possible, both the most numerous and the best, on the ground that Tissaphernes was plotting against the cities. For the Ionian cities had formerly been given to Tissaphernes by the King, but at that time they had all revolted to Cyrus except Miletus.",
+    "1.1.7: ἐν Μιλήτῳ δὲ Τισσαφέρνης προαισθόμενος τὰ αὐτὰ ταῦτα βουλευομένους ἀποστῆναι πρὸς Κῦρον , τοὺς μὲν αὐτῶν ἀπέκτεινε τοὺς δʼ ἐξέβαλεν . ὁ δὲ Κῦρος ὑπολαβὼν τοὺς φεύγοντας συλλέξας στράτευμα ἐπολιόρκει Μίλητον καὶ κατὰ γῆν καὶ κατὰ θάλατταν καὶ ἐπειρᾶτο κατάγειν τοὺς ἐκπεπτωκότας . καὶ αὕτη αὖ ἄλλη πρόφασις ἦν αὐτῷ τοῦ ἁθροίζειν στράτευμα . | But Tissaphernes, perceiving at Miletus that these same men were planning to revolt to Cyrus, killed some of them and banished others. Cyrus, taking up the exiles and gathering an army, besieged Miletus both by land and by sea, and tried to restore those who had been expelled. And this again was another pretext for him to gather an army.",
+    "1.2.2: ἐκάλεσε δὲ καὶ τοὺς Μίλητον πολιορκοῦντας , καὶ τοὺς φυγάδας ἐκέλευσε σὺν αὐτῷ στρατεύεσθαι , ὑποσχόμενος αὐτοῖς , εἰ καλῶς καταπράξειεν ἐφʼ ἃ ἐστρατεύετο , μὴ πρόσθεν παύσεσθαι πρὶν αὐτοὺς καταγάγοι οἴκαδε . οἱ δὲ ἡδέως ἐπείθοντο · ἐπίστευον γὰρ αὐτῷ · καὶ λαβόντες τὰ ὅπλα παρῆσαν εἰς Σάρδεις . | And he summoned also those who were besieging Miletus, and he ordered the exiles to campaign with him, promising them that, if he should accomplish successfully the things for which he was campaigning, he would not stop beforehand until he had brought them back home. And they obeyed gladly. for they trusted him And having taken up their arms, they came to Sardis."
+   ],
+   "candidates": [
+    {
+     "place": "pleiades:599799",
+     "title": "Miletus",
+     "type": "settlement",
+     "at": "37.53046, 27.2788",
+     "description": "A major ancient city in Ionia."
+    },
+    {
+     "place": "pleiades:550742",
+     "title": "Miletos?",
+     "type": "settlement",
+     "at": "39.52839, 26.97417",
+     "description": "An ancient place, cited: BAtlas 56 D2 Miletos?"
+    }
+   ]
+  },
+  {
+   "item": "p5",
+   "name": "χερσόνησος",
+   "forms": [
+    "Χερσόνησος",
+    "Χερρονήσῳ"
+   ],
+   "passages": "1",
+   "examples": [
+    "1.1.9: ἄλλο δὲ στράτευμα αὐτῷ συνελέγετο ἐν Χερρονήσῳ τῇ κατʼ ἀντιπέρας Ἀβύδου τόνδε τὸν τρόπον . Κλέαρχος Λακεδαιμόνιος φυγὰς ἦν · τούτῳ συγγενόμενος ὁ Κῦρος ἠγάσθη τε αὐτὸν καὶ δίδωσιν αὐτῷ μυρίους δαρεικούς . ὁ δὲ λαβὼν τὸ χρυσίον στράτευμα συνέλεξεν ἀπὸ τούτων τῶν χρημάτων καὶ ἐπολέμει ἐκ Χερρονήσου ὁρμώμενος τοῖς Θρᾳξὶ τοῖς ὑπὲρ Ἑλλήσποντον οἰκοῦσι καὶ ὠφέλει τοὺς Ἕλληνας · ὥστε καὶ χρήματα συνεβάλλοντο αὐτῷ εἰς τὴν τροφὴν τῶν στρατιωτῶν αἱ Ἑλλησποντιακαὶ πόλεις ἑκοῦσαι . τοῦτο δʼ αὖ οὕτω τρεφόμενον ἐλάνθανεν αὐτῷ τὸ στράτευμα . | Another army, besides, was being collected for him in the Chersonese opposite Abydos, in this way. Clearchus was a Lacedaemonian exile. And Cyrus, having met with him, was so pleased with him that he gives him ten thousand darics. And he, taking the gold, collected an army from this money and made war, setting out from the Chersonese, on the Thracians who live beyond the Hellespont, and so he benefited the Greeks. So the Hellespontine cities too willingly contributed money to him for the soldiers' upkeep. And thus in turn being maintained, this army was growing without his notice."
+   ],
+   "candidates": [
+    {
+     "place": "pleiades:501386",
+     "title": "Chersonesus",
+     "type": "peninsula",
+     "at": "40.33662, 26.48797",
+     "description": "Chersonesus, sometimes referred to as the Thracian Chersonese, is the modern-day Gallipoli peninsula."
+    },
+    {
+     "place": "pleiades:226564",
+     "title": "Chersonesos",
+     "type": "settlement",
+     "at": "44.6111, 33.49227",
+     "description": "Chersonesos was an ancient Greek colony founded in the southwestern part of the Crimean Peninsula, ancient Taurica. Settlers from Heraclea Pontica established the site in the sixth century B.C."
+    },
+    {
+     "place": "pleiades:668335",
+     "title": "Pella/Apamea",
+     "type": "settlement",
+     "at": "35.42137, 36.40241",
+     "description": "Pella/Apamea in Syria was an ancient city established by the Seleucids ca. 300 B.C."
+    },
+    {
+     "place": "pleiades:216765",
+     "title": "Chersonesos",
+     "type": "settlement",
+     "at": "42.28009, 27.76981",
+     "description": "An ancient place, cited: BAtlas 22 E6 Chersonesos"
+    },
+    {
+     "place": "pleiades:589745",
+     "title": "Chersonesos",
+     "type": "settlement",
+     "at": "35.37874, 23.53368",
+     "description": "An ancient place, cited: BAtlas 60 A2 Chersonesos"
+    },
+    {
+     "place": "pleiades:599571",
+     "title": "Chersonesos",
+     "type": "peninsula",
+     "at": "36.74421, 28.17047",
+     "description": "Carian Chersonesos was located on what is now known as the Daraçya (or Loryma) Peninsula. According to Cook, this may be the same as the Bybassian Chersonese of Herodotus' account."
+    }
+   ]
+  },
+  {
+   "item": "p6",
+   "name": "ἄβυδος",
+   "forms": [
+    "Ἄβυδος",
+    "Ἀβύδου"
+   ],
+   "passages": "1",
+   "examples": [
+    "1.1.9: ἄλλο δὲ στράτευμα αὐτῷ συνελέγετο ἐν Χερρονήσῳ τῇ κατʼ ἀντιπέρας Ἀβύδου τόνδε τὸν τρόπον . Κλέαρχος Λακεδαιμόνιος φυγὰς ἦν · τούτῳ συγγενόμενος ὁ Κῦρος ἠγάσθη τε αὐτὸν καὶ δίδωσιν αὐτῷ μυρίους δαρεικούς . ὁ δὲ λαβὼν τὸ χρυσίον στράτευμα συνέλεξεν ἀπὸ τούτων τῶν χρημάτων καὶ ἐπολέμει ἐκ Χερρονήσου ὁρμώμενος τοῖς Θρᾳξὶ τοῖς ὑπὲρ Ἑλλήσποντον οἰκοῦσι καὶ ὠφέλει τοὺς Ἕλληνας · ὥστε καὶ χρήματα συνεβάλλοντο αὐτῷ εἰς τὴν τροφὴν τῶν στρατιωτῶν αἱ Ἑλλησποντιακαὶ πόλεις ἑκοῦσαι . τοῦτο δʼ αὖ οὕτω τρεφόμενον ἐλάνθανεν αὐτῷ τὸ στράτευμα . | Another army, besides, was being collected for him in the Chersonese opposite Abydos, in this way. Clearchus was a Lacedaemonian exile. And Cyrus, having met with him, was so pleased with him that he gives him ten thousand darics. And he, taking the gold, collected an army from this money and made war, setting out from the Chersonese, on the Thracians who live beyond the Hellespont, and so he benefited the Greeks. So the Hellespontine cities too willingly contributed money to him for the soldiers' upkeep. And thus in turn being maintained, this army was growing without his notice."
+   ],
+   "candidates": [
+    {
+     "place": "pleiades:501325",
+     "title": "Abydos",
+     "type": "settlement",
+     "at": "40.19421, 26.41131",
+     "description": "A city of Mysia located on the Hellespont."
+    },
+    {
+     "place": "pleiades:756512",
+     "title": "Abydos/Ebot",
+     "type": "sanctuary",
+     "at": "26.18509, 31.91762",
+     "description": "An ancient Egyptian city and the burial place of its first kings. Primary cult place of the god Osiris."
+    }
+   ]
+  },
+  {
+   "item": "p7",
+   "name": "χερρόνησος",
+   "forms": [
+    "Χερρόνησος",
+    "Χερρονήσου"
+   ],
+   "passages": "2",
+   "examples": [
+    "1.1.9: ἄλλο δὲ στράτευμα αὐτῷ συνελέγετο ἐν Χερρονήσῳ τῇ κατʼ ἀντιπέρας Ἀβύδου τόνδε τὸν τρόπον . Κλέαρχος Λακεδαιμόνιος φυγὰς ἦν · τούτῳ συγγενόμενος ὁ Κῦρος ἠγάσθη τε αὐτὸν καὶ δίδωσιν αὐτῷ μυρίους δαρεικούς . ὁ δὲ λαβὼν τὸ χρυσίον στράτευμα συνέλεξεν ἀπὸ τούτων τῶν χρημάτων καὶ ἐπολέμει ἐκ Χερρονήσου ὁρμώμενος τοῖς Θρᾳξὶ τοῖς ὑπὲρ Ἑλλήσποντον οἰκοῦσι καὶ ὠφέλει τοὺς Ἕλληνας · ὥστε καὶ χρήματα συνεβάλλοντο αὐτῷ εἰς τὴν τροφὴν τῶν στρατιωτῶν αἱ Ἑλλησποντιακαὶ πόλεις ἑκοῦσαι . τοῦτο δʼ αὖ οὕτω τρεφόμενον ἐλάνθανεν αὐτῷ τὸ στράτευμα . | Another army, besides, was being collected for him in the Chersonese opposite Abydos, in this way. Clearchus was a Lacedaemonian exile. And Cyrus, having met with him, was so pleased with him that he gives him ten thousand darics. And he, taking the gold, collected an army from this money and made war, setting out from the Chersonese, on the Thracians who live beyond the Hellespont, and so he benefited the Greeks. So the Hellespontine cities too willingly contributed money to him for the soldiers' upkeep. And thus in turn being maintained, this army was growing without his notice.",
+    "1.3.4: καὶ πρῶτον μὲν πρὸς τοὺς Θρᾷκας ἐπολέμησα , καὶ ὑπὲρ τῆς Ἑλλάδος ἐτιμωρούμην μεθʼ ὑμῶν , ἐκ τῆς Χερρονήσου αὐτοὺς ἐξελαύνων βουλομένους ἀφαιρεῖσθαι τοὺς ἐνοικοῦντας Ἕλληνας τὴν γῆν . ἐπειδὴ δὲ Κῦρος ἐκάλει , λαβὼν ὑμᾶς ἐπορευόμην , ἵνα εἴ τι δέοιτο ὠφελοίην αὐτὸν ἀνθʼ ὧν εὖ ἔπαθον ὑπʼ ἐκείνου . | And first I made war on the Thracians, and I took vengeance on their behalf for the sake of Greece, with your help, driving them out of the Chersonese when they wished to take the land away from the Greeks living there. But when Cyrus called [for me], I took you and set out, so that, if he needed anything, I might help him in return for the good I had received from him."
+   ],
+   "candidates": [
+    {
+     "place": "pleiades:226564",
+     "title": "Chersonesos",
+     "type": "settlement",
+     "at": "44.6111, 33.49227",
+     "description": "Chersonesos was an ancient Greek colony founded in the southwestern part of the Crimean Peninsula, ancient Taurica. Settlers from Heraclea Pontica established the site in the sixth century B.C."
+    },
+    {
+     "place": "pleiades:373770",
+     "title": "Cherronesos",
+     "type": "unknown",
+     "at": "32.5, 22.5",
+     "description": "An ancient place, cited: BAtlas 38 D1 Cherronesos"
+    },
+    {
+     "place": "pleiades:501332",
+     "title": "Agora",
+     "type": "settlement",
+     "at": "40.51354, 26.78635",
+     "description": "An ancient place, cited: BAtlas 51 H3 Agora"
+    }
+   ]
+  },
+  {
+   "item": "p8",
+   "name": "ἑλλήσποντος",
+   "forms": [
+    "Ἑλλήσποντος",
+    "Ἑλλήσποντον"
+   ],
+   "passages": "1",
+   "examples": [
+    "1.1.9: ἄλλο δὲ στράτευμα αὐτῷ συνελέγετο ἐν Χερρονήσῳ τῇ κατʼ ἀντιπέρας Ἀβύδου τόνδε τὸν τρόπον . Κλέαρχος Λακεδαιμόνιος φυγὰς ἦν · τούτῳ συγγενόμενος ὁ Κῦρος ἠγάσθη τε αὐτὸν καὶ δίδωσιν αὐτῷ μυρίους δαρεικούς . ὁ δὲ λαβὼν τὸ χρυσίον στράτευμα συνέλεξεν ἀπὸ τούτων τῶν χρημάτων καὶ ἐπολέμει ἐκ Χερρονήσου ὁρμώμενος τοῖς Θρᾳξὶ τοῖς ὑπὲρ Ἑλλήσποντον οἰκοῦσι καὶ ὠφέλει τοὺς Ἕλληνας · ὥστε καὶ χρήματα συνεβάλλοντο αὐτῷ εἰς τὴν τροφὴν τῶν στρατιωτῶν αἱ Ἑλλησποντιακαὶ πόλεις ἑκοῦσαι . τοῦτο δʼ αὖ οὕτω τρεφόμενον ἐλάνθανεν αὐτῷ τὸ στράτευμα . | Another army, besides, was being collected for him in the Chersonese opposite Abydos, in this way. Clearchus was a Lacedaemonian exile. And Cyrus, having met with him, was so pleased with him that he gives him ten thousand darics. And he, taking the gold, collected an army from this money and made war, setting out from the Chersonese, on the Thracians who live beyond the Hellespont, and so he benefited the Greeks. So the Hellespontine cities too willingly contributed money to him for the soldiers' upkeep. And thus in turn being maintained, this army was growing without his notice."
+   ],
+   "candidates": [
+    {
+     "place": "pleiades:501434",
+     "title": "Hellespont (strait)",
+     "type": "water-open",
+     "at": "40.2188, 26.47686",
+     "description": "The Hellespont is a narrow strait of northwestern Turkey that connects the Aegean Sea to the Propontis (Sea of Marmara). It is known today as the Dardanelles. Pseudo-Apollodorus records a myth that seems to have been widespread in antiquity: the Hellespont got its name by being the place where Helle, sister of Phrixus, fell off the flying golden ram."
+    }
+   ]
+  },
+  {
+   "item": "p9",
+   "name": "θεσσαλία",
+   "forms": [
+    "Θεσσαλία",
+    "Θετταλίᾳ"
+   ],
+   "passages": "1",
+   "examples": [
+    "1.1.10: Ἀρίστιππος δὲ ὁ Θετταλὸς ξένος ὢν ἐτύγχανεν αὐτῷ , καὶ πιεζόμενος ὑπὸ τῶν οἴκοι ἀντιστασιωτῶν ἔρχεται πρὸς τὸν Κῦρον καὶ αἰτεῖ αὐτὸν εἰς δισχιλίους ξένους καὶ τριῶν μηνῶν μισθόν , ὡς οὕτως περιγενόμενος ἂν τῶν ἀντιστασιωτῶν . ὁ δὲ Κῦρος δίδωσιν αὐτῷ εἰς τετρακισχιλίους καὶ ἓξ μηνῶν μισθόν , καὶ δεῖται αὐτοῦ μὴ πρόσθεν καταλῦσαι πρὸς τοὺς ἀντιστασιώτας πρὶν ἂν αὐτῷ συμβουλεύσηται . οὕτω δὲ αὖ τὸ ἐν Θετταλίᾳ ἐλάνθανεν αὐτῷ τρεφόμενον στράτευμα . | And Aristippus the Thessalian, happening to be his guest-friend, and being hard pressed by his political opponents at home, comes to Cyrus and asks him for two thousand mercenaries and three months' pay, on the ground that in this way he would get the better of his opponents. Cyrus gives him pay for four thousand six months, and he asks him not to come to terms with his opponents beforehand, until he should take counsel with him. So again in this way an army being maintained in Thessaly was escaping his notice."
+   ],
+   "candidates": [
+    {
+     "place": "pleiades:1332",
+     "title": "Thessalia",
+     "type": "region",
+     "at": "39.44386, 22.29543",
+     "description": "Thessalia (Thessaly) was a region of ancient Greece."
+    }
+   ]
+  },
+  {
+   "item": "p10",
+   "name": "ἀχαιός",
+   "forms": [
+    "Ἀχαιὸς",
+    "Ἀχαιόν"
+   ],
+   "passages": "2",
+   "examples": [
+    "1.1.11: Πρόξενον δὲ τὸν Βοιώτιον ξένον ὄντα ἐκέλευσε λαβόντα ἄνδρας ὅτι πλείστους παραγενέσθαι , ὡς ἐς Πισίδας βουλόμενος στρατεύεσθαι , ὡς πράγματα παρεχόντων τῶν Πισιδῶν τῇ ἑαυτοῦ χώρᾳ . Σοφαίνετον δὲ τὸν Στυμφάλιον καὶ Σωκράτην τὸν Ἀχαιόν , ξένους ὄντας καὶ τούτους , ἐκέλευσεν ἄνδρας λαβόντας ἐλθεῖν ὅτι πλείστους , ὡς πολεμήσων Τισσαφέρνει σὺν τοῖς φυγάσι τοῖς Μιλησίων . καὶ ἐποίουν οὕτως οὗτοι . | And he ordered Proxenus the Boeotian, who was his guest-friend, to come with as many men as he could get, on the pretense that he intended to campaign against the Pisidians, since the Pisidians were causing trouble for his own country. He ordered Sophaenetus the Stymphalian and Socrates the Achaean, these men too being guest-friends, to take men and come, as many as possible, with the intention of making war on Tissaphernes together with the exiles of the Milesians. And these men did so.",
+    "1.2.3: Ξενίας μὲν δὴ τοὺς ἐκ τῶν πόλεων λαβὼν παρεγένετο εἰς Σάρδεις ὁπλίτας εἰς τετρακισχιλίους , Πρόξενος δὲ παρῆν ἔχων ὁπλίτας μὲν εἰς πεντακοσίους καὶ χιλίους , γυμνῆτας δὲ πεντακοσίους , Σοφαίνετος δὲ ὁ Στυμφάλιος ὁπλίτας ἔχων χιλίους , Σωκράτης δὲ ὁ Ἀχαιὸς ὁπλίτας ἔχων ὡς πεντακοσίους , Πασίων δὲ ὁ Μεγαρεὺς τριακοσίους μὲν ὁπλίτας , τριακοσίους δὲ πελταστὰς ἔχων παρεγένετο · ἦν δὲ καὶ οὗτος καὶ ὁ Σωκράτης τῶν ἀμφὶ Μίλητον στρατευομένων . | Xenias, taking the hoplites from the cities, arrived at Sardis with about four thousand; Proxenus was present with hoplites, some five hundred and a thousand, and light-armed troops, five hundred; Sophaenetus the Stymphalian [was present] with hoplites, having a thousand; Socrates the Achaean [was present] with hoplites, having about five hundred; and Pasion the Megarian arrived with three hundred hoplites and three hundred peltasts. And this Socrates too was one of those serving with the campaign around Miletus."
+   ],
+   "candidates": [
+    {
+     "place": "pleiades:857009",
+     "title": "Achaious? (river)",
+     "type": "river",
+     "at": "43.60968, 39.73119",
+     "description": "An ancient place, cited: BAtlas 87 E1 Achaious? fl."
+    }
+   ]
+  },
+  {
+   "item": "p11",
+   "name": "ἀρκάς",
+   "forms": [
+    "Ἀρκὰς",
+    "Ἀρκάδι",
+    "Ἀρκάδας"
+   ],
+   "passages": "4",
+   "examples": [
+    "1.2.1: ἐπεὶ δʼ ἐδόκει ἤδη πορεύεσθαι αὐτῷ ἄνω , τὴν μὲν πρόφασιν ἐποιεῖτο ὡς Πισίδας βουλόμενος ἐκβαλεῖν παντάπασιν ἐκ τῆς χώρας · καὶ ἁθροίζει ὡς ἐπὶ τούτους τό τε βαρβαρικὸν καὶ τὸ Ἑλληνικόν . ἐνταῦθα καὶ παραγγέλλει τῷ τε Κλεάρχῳ λαβόντι ἥκειν ὅσον ἦν αὐτῷ στράτευμα καὶ τῷ Ἀριστίππῳ συναλλαγέντι πρὸς τοὺς οἴκοι ἀποπέμψαι πρὸς ἑαυτὸν ὃ εἶχε στράτευμα · καὶ Ξενίᾳ τῷ Ἀρκάδι , ὃς αὐτῷ προειστήκει τοῦ ἐν ταῖς πόλεσι ξενικοῦ , ἥκειν παραγγέλλει λαβόντα τοὺς ἄλλους πλὴν ὁπόσοι ἱκανοὶ ἦσαν τὰς ἀκροπόλεις φυλάττειν . | And when he now thought it time for him to march up-country, he made the pretext that he wished to expel the Pisidians completely from the land; And he musters [his forces], as if against these, both the barbarian [contingent] and the Greek [contingent]. Thereupon he also instructs Clearchus to come, taking with him as much of the army as he had, and Aristippus, having come to terms with those at home, to send back to him the army which he had. And he gives orders to Xenias the Arcadian, who had been placed in command of the mercenary force in the cities, to come, taking the rest except as many as were sufficient to guard the acropolises.",
+    "1.2.9: ἐνταῦθα Ξέρξης , ὅτε ἐκ τῆς Ἑλλάδος ἡττηθεὶς τῇ μάχῃ ἀπεχώρει , λέγεται οἰκοδομῆσαι ταῦτά τε τὰ βασίλεια καὶ τὴν Κελαινῶν ἀκρόπολιν . ἐνταῦθα ἔμεινε Κῦρος ἡμέρας τριάκοντα · καὶ ἧκε Κλέαρχος ὁ Λακεδαιμόνιος φυγὰς ἔχων ὁπλίτας χιλίους καὶ πελταστὰς Θρᾷκας ὀκτακοσίους καὶ τοξότας Κρῆτας διακοσίους . ἅμα δὲ καὶ Σῶσις παρῆν ὁ Συρακόσιος ἔχων ὁπλίτας τριακοσίους , καὶ Σοφαίνετος Ἀρκάδας ἔχων ὁπλίτας χιλίους . καὶ ἐνταῦθα Κῦρος ἐξέτασιν καὶ ἀριθμὸν τῶν Ἑλλήνων ἐποίησεν ἐν τῷ παραδείσῳ , καὶ ἐγένοντο οἱ σύμπαντες ὁπλῖται μὲν μύριοι χίλιοι , πελτασταὶ δὲ ἀμφὶ τοὺς δισχιλίους . | There it is said that Xerxes, when he was defeated in the battle away from Greece, built both these buildings and the royal palace and the acropolis of Celaenae. There Cyrus remained thirty days. And Clearchus the Lacedaemonian exile came, having one thousand hoplites and eight hundred Thracian peltasts and two hundred Cretan archers. And at the same time Sosis the Syracusan was also present, with three hundred hoplites, and Sophaenetus [was present] with a thousand Arcadian hoplites. And there Cyrus held a review and a count of the Greeks in the park, and the total number of hoplites turned out to be eleven thousand, and peltasts about two thousand.",
+    "1.2.10: ἐντεῦθεν ἐξελαύνει σταθμοὺς δύο παρασάγγας δέκα εἰς Πέλτας , πόλιν οἰκουμένην . ἐνταῦθʼ ἔμεινεν ἡμέρας τρεῖς · ἐν αἷς Ξενίας ὁ Ἀρκὰς τὰ Λύκαια ἔθυσε καὶ ἀγῶνα ἔθηκε · τὰ δὲ ἆθλα ἦσαν στλεγγίδες χρυσαῖ · ἐθεώρει δὲ τὸν ἀγῶνα καὶ Κῦρος . | From there he marches two stages, ten parasangs, to Peltae, an inhabited city. There he remained three days. On which days Xenias the Arcadian sacrificed the Lycaea and held a contest. The prizes were gold strigils. And Cyrus too was watching the contest."
+   ],
+   "candidates": [
+    {
+     "place": "pleiades:805592",
+     "title": "Arca(s)/Arta(s)",
+     "type": "settlement",
+     "at": "18.08441, 30.95035",
+     "description": "An ancient place, cited: BAtlas 82 A3 Arca(s)/Arta(s)"
+    }
+   ]
+  },
+  {
+   "item": "p12",
+   "name": "σάρδεις",
+   "forms": [
+    "Σάρδεις"
+   ],
+   "passages": "5",
+   "examples": [
+    "1.2.2: ἐκάλεσε δὲ καὶ τοὺς Μίλητον πολιορκοῦντας , καὶ τοὺς φυγάδας ἐκέλευσε σὺν αὐτῷ στρατεύεσθαι , ὑποσχόμενος αὐτοῖς , εἰ καλῶς καταπράξειεν ἐφʼ ἃ ἐστρατεύετο , μὴ πρόσθεν παύσεσθαι πρὶν αὐτοὺς καταγάγοι οἴκαδε . οἱ δὲ ἡδέως ἐπείθοντο · ἐπίστευον γὰρ αὐτῷ · καὶ λαβόντες τὰ ὅπλα παρῆσαν εἰς Σάρδεις . | And he summoned also those who were besieging Miletus, and he ordered the exiles to campaign with him, promising them that, if he should accomplish successfully the things for which he was campaigning, he would not stop beforehand until he had brought them back home. And they obeyed gladly. for they trusted him And having taken up their arms, they came to Sardis.",
+    "1.2.3: Ξενίας μὲν δὴ τοὺς ἐκ τῶν πόλεων λαβὼν παρεγένετο εἰς Σάρδεις ὁπλίτας εἰς τετρακισχιλίους , Πρόξενος δὲ παρῆν ἔχων ὁπλίτας μὲν εἰς πεντακοσίους καὶ χιλίους , γυμνῆτας δὲ πεντακοσίους , Σοφαίνετος δὲ ὁ Στυμφάλιος ὁπλίτας ἔχων χιλίους , Σωκράτης δὲ ὁ Ἀχαιὸς ὁπλίτας ἔχων ὡς πεντακοσίους , Πασίων δὲ ὁ Μεγαρεὺς τριακοσίους μὲν ὁπλίτας , τριακοσίους δὲ πελταστὰς ἔχων παρεγένετο · ἦν δὲ καὶ οὗτος καὶ ὁ Σωκράτης τῶν ἀμφὶ Μίλητον στρατευομένων . | Xenias, taking the hoplites from the cities, arrived at Sardis with about four thousand; Proxenus was present with hoplites, some five hundred and a thousand, and light-armed troops, five hundred; Sophaenetus the Stymphalian [was present] with hoplites, having a thousand; Socrates the Achaean [was present] with hoplites, having about five hundred; and Pasion the Megarian arrived with three hundred hoplites and three hundred peltasts. And this Socrates too was one of those serving with the campaign around Miletus.",
+    "1.2.4: οὗτοι μὲν εἰς Σάρδεις αὐτῷ ἀφίκοντο . Τισσαφέρνης δὲ κατανοήσας ταῦτα , καὶ μείζονα ἡγησάμενος εἶναι ἢ ὡς ἐπὶ Πισίδας τὴν παρασκευήν , πορεύεται ὡς βασιλέα ᾗ ἐδύνατο τάχιστα ἱππέας ἔχων ὡς πεντακοσίους . | These men came to Sardis to him. Tissaphernes, having noticed this and having concluded that the preparation was greater than [one directed] against the Pisidians, proceeds to the King as fast as he could, having with him about five hundred horsemen."
+   ],
+   "candidates": [
+    {
+     "place": "pleiades:550867",
+     "title": " Sardis/Hyde?",
+     "type": "settlement",
+     "at": "38.48831, 28.04028",
+     "description": "Sardis was the capital of the Lydian Empire, located in western Turkey. In 188 B.C. Sardis became a part of the Attalid kingdom, and thus it passed with the territory of Attalus III to Rome in 133 B.C."
+    }
+   ]
+  },
+  {
+   "item": "p13",
+   "name": "λυδία",
+   "forms": [
+    "Λυδία",
+    "Λυδίας",
+    "Λυδίᾳ"
+   ],
+   "passages": "3",
+   "examples": [
+    "1.2.5: καὶ βασιλεὺς μὲν δὴ ἐπεὶ ἤκουσε Τισσαφέρνους τὸν Κύρου στόλον , ἀντιπαρεσκευάζετο . Κῦρος δὲ ἔχων οὓς εἴρηκα ὡρμᾶτο ἀπὸ Σάρδεων · καὶ ἐξελαύνει διὰ τῆς Λυδίας σταθμοὺς τρεῖς παρασάγγας εἴκοσι καὶ δύο ἐπὶ τὸν Μαίανδρον ποταμόν . τούτου τὸ εὖρος δύο πλέθρα · γέφυρα δὲ ἐπῆν ἐζευγμένη πλοίοις . | And when the King had indeed heard of Cyrus's expedition from Tissaphernes, he began making counter-preparations. Cyrus, having with him those whom I have mentioned, set out from Sardis. And he marches through Lydia three stages, twenty-two parasangs, to the Maeander River. The width of this [river] [was] two plethra. And a bridge, made fast with boats, was upon it.",
+    "1.5.6: τὸ δὲ στράτευμα ὁ σῖτος ἐπέλιπε , καὶ πρίασθαι οὐκ ἦν εἰ μὴ ἐν τῇ Λυδίᾳ ἀγορᾷ ἐν τῷ Κύρου βαρβαρικῷ , τὴν καπίθην ἀλεύρων ἢ ἀλφίτων τεττάρων σίγλων . ὁ δὲ σίγλος δύναται ἑπτὰ ὀβολοὺς καὶ ἡμιωβέλιον Ἀττικούς · ἡ δὲ καπίθη δύο χοίνικας Ἀττικὰς ἐχώρει . κρέα οὖν ἐσθίοντες οἱ στρατιῶται διεγίγνοντο . | The provisions failed the army, and it was not possible to buy [any], except in the Lydian market in the barbarian camp of Cyrus, [where one could buy] the kapithe of wheat-flour or barley-meal for four sigloi. The siglos is worth seven and a half Attic obols. The capithe held two Attic choenixes. So the soldiers passed the time eating meat.",
+    "1.9.7: ἐπεὶ δὲ κατεπέμφθη ὑπὸ τοῦ πατρὸς σατράπης Λυδίας τε καὶ Φρυγίας τῆς μεγάλης καὶ Καππαδοκίας , στρατηγὸς δὲ καὶ πάντων ἀπεδείχθη οἷς καθήκει εἰς Καστωλοῦ πεδίον ἁθροίζεσθαι , πρῶτον μὲν ἐπέδειξεν αὑτόν , ὅτι περὶ πλείστου ποιοῖτο , εἴ τῳ σπείσαιτο καὶ εἴ τῳ συνθοῖτο καὶ εἴ τῳ ὑπόσχοιτό τι , μηδὲν ψεύδεσθαι . | And when he had been sent down by his father as satrap of Lydia, Phrygia the Great, and Cappadocia, and had also been appointed general of all those whose duty it is to muster into the plain of Castolus, he showed first of all that he held it of the greatest importance, if he made a truce with anyone or came to an agreement with anyone or made any promise to anyone, never to break his word."
+   ],
+   "candidates": [
+    {
+     "place": "pleiades:550701",
+     "title": "Lydia/Maionia (region)",
+     "type": "region",
+     "at": "38.58651, 28.74612",
+     "description": "Lydia was a region in Western Asia Minor, situated between Ionia on the west, Caria on the south, Phrygia on the east, and Mysia on the north. It was home to an Iron Age kingdom (q.v), and gave its name to a succession of administrative areas of the Roman empire and other states."
+    }
+   ]
+  },
+  {
+   "item": "p14",
+   "name": "μαίανδρος",
+   "forms": [
+    "Μαίανδρος",
+    "Μαίανδρον"
+   ],
+   "passages": "3",
+   "examples": [
+    "1.2.5: καὶ βασιλεὺς μὲν δὴ ἐπεὶ ἤκουσε Τισσαφέρνους τὸν Κύρου στόλον , ἀντιπαρεσκευάζετο . Κῦρος δὲ ἔχων οὓς εἴρηκα ὡρμᾶτο ἀπὸ Σάρδεων · καὶ ἐξελαύνει διὰ τῆς Λυδίας σταθμοὺς τρεῖς παρασάγγας εἴκοσι καὶ δύο ἐπὶ τὸν Μαίανδρον ποταμόν . τούτου τὸ εὖρος δύο πλέθρα · γέφυρα δὲ ἐπῆν ἐζευγμένη πλοίοις . | And when the King had indeed heard of Cyrus's expedition from Tissaphernes, he began making counter-preparations. Cyrus, having with him those whom I have mentioned, set out from Sardis. And he marches through Lydia three stages, twenty-two parasangs, to the Maeander River. The width of this [river] [was] two plethra. And a bridge, made fast with boats, was upon it.",
+    "1.2.7: ἐντεῦθεν ἐξελαύνει σταθμοὺς τρεῖς παρασάγγας εἴκοσιν εἰς Κελαινάς , τῆς Φρυγίας πόλιν οἰκουμένην , μεγάλην καὶ εὐδαίμονα . ἐνταῦθα Κύρῳ βασίλεια ἦν καὶ παράδεισος μέγας ἀγρίων θηρίων πλήρης , ἃ ἐκεῖνος ἐθήρευεν ἀπὸ ἵππου , ὁπότε γυμνάσαι βούλοιτο ἑαυτόν τε καὶ τοὺς ἵππους . διὰ μέσου δὲ τοῦ παραδείσου ῥεῖ ὁ Μαίανδρος ποταμός · αἱ δὲ πηγαὶ αὐτοῦ εἰσιν ἐκ τῶν βασιλείων · ῥεῖ δὲ καὶ διὰ τῆς Κελαινῶν πόλεως . | From there he marches three stages, twenty parasangs, to Celaenae, an inhabited city of Phrygia, large and prosperous. There Cyrus had a palace, and a great park full of wild beasts, which he used to hunt from horseback, whenever he wanted to exercise himself and his horses. And through the middle of the park flows the river Maeander. Its sources are in the palace. It flows also through the city of Celaenae.",
+    "1.2.8: ἔστι δὲ καὶ μεγάλου βασιλέως βασίλεια ἐν Κελαιναῖς ἐρυμνὰ ἐπὶ ταῖς πηγαῖς τοῦ Μαρσύου ποταμοῦ ὑπὸ τῇ ἀκροπόλει · ῥεῖ δὲ καὶ οὗτος διὰ τῆς πόλεως καὶ ἐμβάλλει εἰς τὸν Μαίανδρον · τοῦ δὲ Μαρσύου τὸ εὖρός ἐστιν εἴκοσι καὶ πέντε ποδῶν . ἐνταῦθα λέγεται Ἀπόλλων ἐκδεῖραι Μαρσύαν νικήσας ἐρίζοντά οἱ περὶ σοφίας , καὶ τὸ δέρμα κρεμάσαι ἐν τῷ ἄντρῳ ὅθεν αἱ πηγαί · διὰ δὲ τοῦτο ὁ ποταμὸς καλεῖται Μαρσύας . | And there is also a palace of the Great King at Celaenae, strong, upon the springs of the Marsyas river, beneath the acropolis. This river too flows through the city and empties into the Maeander. And the width of the Marsyas is twenty-five feet. There it is said that Apollo flayed Marsyas, after defeating him in a contest with him about wisdom, and hung up his skin in the cave from which the springs [flow]. And because of this the river is called the Marsyas."
+   ],
+   "candidates": [
+    {
+     "place": "pleiades:59904",
+     "title": "Maiandros (mountain)",
+     "type": "mountain",
+     "at": "23.61534, 93.73105",
+     "description": "A mountain chain in Arakan."
+    },
+    {
+     "place": "pleiades:599779",
+     "title": "Maiandros/Maiandroupolis?",
+     "type": "settlement",
+     "at": "37.75185, 27.41027",
+     "description": "An ancient place, cited: BAtlas 61 E2 Maiandros/Maiandroupolis?"
+    }
+   ]
+  },
+  {
+   "item": "p15",
+   "name": "φρυγία",
+   "forms": [
+    "Φρυγία",
+    "Φρυγίας"
+   ],
+   "passages": "4",
+   "examples": [
+    "1.2.6: τοῦτον διαβὰς ἐξελαύνει διὰ Φρυγίας σταθμὸν ἕνα παρασάγγας ὀκτὼ εἰς Κολοσσάς , πόλιν οἰκουμένην καὶ εὐδαίμονα καὶ μεγάλην . ἐνταῦθα ἔμεινεν ἡμέρας ἑπτά · καὶ ἧκε Μένων ὁ Θετταλὸς ὁπλίτας ἔχων χιλίους καὶ πελταστὰς πεντακοσίους , Δόλοπας καὶ Αἰνιᾶνας καὶ Ὀλυνθίους . | Having crossed this, he marches through Phrygia one stage, eight parasangs, to Colossae, an inhabited city, prosperous and large. There he remained seven days. And Menon the Thessalian came, having a thousand hoplites and five hundred peltasts, Dolopians and Aenianians and Olynthians.",
+    "1.2.7: ἐντεῦθεν ἐξελαύνει σταθμοὺς τρεῖς παρασάγγας εἴκοσιν εἰς Κελαινάς , τῆς Φρυγίας πόλιν οἰκουμένην , μεγάλην καὶ εὐδαίμονα . ἐνταῦθα Κύρῳ βασίλεια ἦν καὶ παράδεισος μέγας ἀγρίων θηρίων πλήρης , ἃ ἐκεῖνος ἐθήρευεν ἀπὸ ἵππου , ὁπότε γυμνάσαι βούλοιτο ἑαυτόν τε καὶ τοὺς ἵππους . διὰ μέσου δὲ τοῦ παραδείσου ῥεῖ ὁ Μαίανδρος ποταμός · αἱ δὲ πηγαὶ αὐτοῦ εἰσιν ἐκ τῶν βασιλείων · ῥεῖ δὲ καὶ διὰ τῆς Κελαινῶν πόλεως . | From there he marches three stages, twenty parasangs, to Celaenae, an inhabited city of Phrygia, large and prosperous. There Cyrus had a palace, and a great park full of wild beasts, which he used to hunt from horseback, whenever he wanted to exercise himself and his horses. And through the middle of the park flows the river Maeander. Its sources are in the palace. It flows also through the city of Celaenae.",
+    "1.2.19: ἐντεῦθεν ἐξελαύνει σταθμοὺς τρεῖς παρασάγγας εἴκοσιν εἰς Ἰκόνιον , τῆς Φρυγίας πόλιν ἐσχάτην . ἐνταῦθα ἔμεινε τρεῖς ἡμέρας . ἐντεῦθεν ἐξελαύνει διὰ τῆς Λυκαονίας σταθμοὺς πέντε παρασάγγας τριάκοντα . ταύτην τὴν χώραν ἐπέτρεψε διαρπάσαι τοῖς Ἕλλησιν ὡς πολεμίαν οὖσαν . | From there he marches three stages, twenty parasangs, to Iconium, the last city of Phrygia. There he remained three days. From there he marches through Lycaonia five stages, thirty parasangs. He allowed the Greeks to plunder this territory, since it was hostile."
+   ],
+   "candidates": [
+    {
+     "place": "pleiades:907036116",
+     "title": "Phrygia (kingdom)",
+     "type": "state",
+     "at": "38.39976, 35.35671",
+     "description": "Phrygia was an ancient kingdom of west-central Anatolia, developing around Gordion beginning in the ninth century BCE. According to Strabo, the Cimmerians defeated and overran the Phrygian kingdom in the seventh century BCE."
+    },
+    {
+     "place": "pleiades:609502",
+     "title": "Phrygia",
+     "type": "region",
+     "at": "38.78304, 30.47301",
+     "description": "Phrygia was a region of west-central Anatolia."
+    },
+    {
+     "place": "pleiades:511362",
+     "title": "Phrygia",
+     "type": "region",
+     "at": "40.25848, 28.24892",
+     "description": "An ancient place, cited: BAtlas 52 B4 Phrygia"
+    }
+   ]
+  },
+  {
+   "item": "p16",
+   "name": "κολοσσαί",
+   "forms": [
+    "Κολοσσαί",
+    "Κολοσσάς"
+   ],
+   "passages": "1",
+   "examples": [
+    "1.2.6: τοῦτον διαβὰς ἐξελαύνει διὰ Φρυγίας σταθμὸν ἕνα παρασάγγας ὀκτὼ εἰς Κολοσσάς , πόλιν οἰκουμένην καὶ εὐδαίμονα καὶ μεγάλην . ἐνταῦθα ἔμεινεν ἡμέρας ἑπτά · καὶ ἧκε Μένων ὁ Θετταλὸς ὁπλίτας ἔχων χιλίους καὶ πελταστὰς πεντακοσίους , Δόλοπας καὶ Αἰνιᾶνας καὶ Ὀλυνθίους . | Having crossed this, he marches through Phrygia one stage, eight parasangs, to Colossae, an inhabited city, prosperous and large. There he remained seven days. And Menon the Thessalian came, having a thousand hoplites and five hundred peltasts, Dolopians and Aenianians and Olynthians."
+   ],
+   "candidates": [
+    {
+     "place": "pleiades:638811",
+     "title": "Colossae",
+     "type": "settlement",
+     "at": "37.78679, 29.25992",
+     "description": "An ancient place, cited: BAtlas 65 B2 Colossae"
+    }
+   ]
+  },
+  {
+   "item": "p17",
+   "name": "κελαιναί",
+   "forms": [
+    "Κελαιναί",
+    "Κελαινάς",
+    "Κελαινῶν",
+    "Κελαιναῖς"
+   ],
+   "passages": "3",
+   "examples": [
+    "1.2.7: ἐντεῦθεν ἐξελαύνει σταθμοὺς τρεῖς παρασάγγας εἴκοσιν εἰς Κελαινάς , τῆς Φρυγίας πόλιν οἰκουμένην , μεγάλην καὶ εὐδαίμονα . ἐνταῦθα Κύρῳ βασίλεια ἦν καὶ παράδεισος μέγας ἀγρίων θηρίων πλήρης , ἃ ἐκεῖνος ἐθήρευεν ἀπὸ ἵππου , ὁπότε γυμνάσαι βούλοιτο ἑαυτόν τε καὶ τοὺς ἵππους . διὰ μέσου δὲ τοῦ παραδείσου ῥεῖ ὁ Μαίανδρος ποταμός · αἱ δὲ πηγαὶ αὐτοῦ εἰσιν ἐκ τῶν βασιλείων · ῥεῖ δὲ καὶ διὰ τῆς Κελαινῶν πόλεως . | From there he marches three stages, twenty parasangs, to Celaenae, an inhabited city of Phrygia, large and prosperous. There Cyrus had a palace, and a great park full of wild beasts, which he used to hunt from horseback, whenever he wanted to exercise himself and his horses. And through the middle of the park flows the river Maeander. Its sources are in the palace. It flows also through the city of Celaenae.",
+    "1.2.8: ἔστι δὲ καὶ μεγάλου βασιλέως βασίλεια ἐν Κελαιναῖς ἐρυμνὰ ἐπὶ ταῖς πηγαῖς τοῦ Μαρσύου ποταμοῦ ὑπὸ τῇ ἀκροπόλει · ῥεῖ δὲ καὶ οὗτος διὰ τῆς πόλεως καὶ ἐμβάλλει εἰς τὸν Μαίανδρον · τοῦ δὲ Μαρσύου τὸ εὖρός ἐστιν εἴκοσι καὶ πέντε ποδῶν . ἐνταῦθα λέγεται Ἀπόλλων ἐκδεῖραι Μαρσύαν νικήσας ἐρίζοντά οἱ περὶ σοφίας , καὶ τὸ δέρμα κρεμάσαι ἐν τῷ ἄντρῳ ὅθεν αἱ πηγαί · διὰ δὲ τοῦτο ὁ ποταμὸς καλεῖται Μαρσύας . | And there is also a palace of the Great King at Celaenae, strong, upon the springs of the Marsyas river, beneath the acropolis. This river too flows through the city and empties into the Maeander. And the width of the Marsyas is twenty-five feet. There it is said that Apollo flayed Marsyas, after defeating him in a contest with him about wisdom, and hung up his skin in the cave from which the springs [flow]. And because of this the river is called the Marsyas.",
+    "1.2.9: ἐνταῦθα Ξέρξης , ὅτε ἐκ τῆς Ἑλλάδος ἡττηθεὶς τῇ μάχῃ ἀπεχώρει , λέγεται οἰκοδομῆσαι ταῦτά τε τὰ βασίλεια καὶ τὴν Κελαινῶν ἀκρόπολιν . ἐνταῦθα ἔμεινε Κῦρος ἡμέρας τριάκοντα · καὶ ἧκε Κλέαρχος ὁ Λακεδαιμόνιος φυγὰς ἔχων ὁπλίτας χιλίους καὶ πελταστὰς Θρᾷκας ὀκτακοσίους καὶ τοξότας Κρῆτας διακοσίους . ἅμα δὲ καὶ Σῶσις παρῆν ὁ Συρακόσιος ἔχων ὁπλίτας τριακοσίους , καὶ Σοφαίνετος Ἀρκάδας ἔχων ὁπλίτας χιλίους . καὶ ἐνταῦθα Κῦρος ἐξέτασιν καὶ ἀριθμὸν τῶν Ἑλλήνων ἐποίησεν ἐν τῷ παραδείσῳ , καὶ ἐγένοντο οἱ σύμπαντες ὁπλῖται μὲν μύριοι χίλιοι , πελτασταὶ δὲ ἀμφὶ τοὺς δισχιλίους . | There it is said that Xerxes, when he was defeated in the battle away from Greece, built both these buildings and the royal palace and the acropolis of Celaenae. There Cyrus remained thirty days. And Clearchus the Lacedaemonian exile came, having one thousand hoplites and eight hundred Thracian peltasts and two hundred Cretan archers. And at the same time Sosis the Syracusan was also present, with three hundred hoplites, and Sophaenetus [was present] with a thousand Arcadian hoplites. And there Cyrus held a review and a count of the Greeks in the park, and the total number of hoplites turned out to be eleven thousand, and peltasts about two thousand."
+   ],
+   "candidates": [
+    {
+     "place": "pleiades:638751",
+     "title": "Apamea/Kelainai/Kibotos",
+     "type": "settlement",
+     "at": "38.07007, 30.17162",
+     "description": "Apamea/Kelainai/Kibotos (modern Dinar) was an ancient settlement of Phrygia located at a road junction linking Ionia to the east. In 333 BCE, Alexander the Great installed his general Antigonos as satrap of Phrygia."
+    }
+   ]
+  },
+  {
+   "item": "p18",
+   "name": "μαρσύας",
+   "forms": [
+    "Μαρσύας",
+    "Μαρσύου"
+   ],
+   "passages": "1",
+   "examples": [
+    "1.2.8: ἔστι δὲ καὶ μεγάλου βασιλέως βασίλεια ἐν Κελαιναῖς ἐρυμνὰ ἐπὶ ταῖς πηγαῖς τοῦ Μαρσύου ποταμοῦ ὑπὸ τῇ ἀκροπόλει · ῥεῖ δὲ καὶ οὗτος διὰ τῆς πόλεως καὶ ἐμβάλλει εἰς τὸν Μαίανδρον · τοῦ δὲ Μαρσύου τὸ εὖρός ἐστιν εἴκοσι καὶ πέντε ποδῶν . ἐνταῦθα λέγεται Ἀπόλλων ἐκδεῖραι Μαρσύαν νικήσας ἐρίζοντά οἱ περὶ σοφίας , καὶ τὸ δέρμα κρεμάσαι ἐν τῷ ἄντρῳ ὅθεν αἱ πηγαί · διὰ δὲ τοῦτο ὁ ποταμὸς καλεῖται Μαρσύας . | And there is also a palace of the Great King at Celaenae, strong, upon the springs of the Marsyas river, beneath the acropolis. This river too flows through the city and empties into the Maeander. And the width of the Marsyas is twenty-five feet. There it is said that Apollo flayed Marsyas, after defeating him in a contest with him about wisdom, and hung up his skin in the cave from which the springs [flow]. And because of this the river is called the Marsyas."
+   ],
+   "candidates": [
+    {
+     "place": "pleiades:638986",
+     "title": "Marsyas (river)",
+     "type": "river",
+     "at": "38.08044, 30.16017",
+     "description": "A small stream (modern Dinar Su) that is a right tributary of the Maeander, just north of ancient Apamea/Kelainai/Kobotos (modern Dinar) in Turkey's Afyonkarahisar province."
+    },
+    {
+     "place": "pleiades:599789",
+     "title": "Marsyas (river)",
+     "type": "river",
+     "at": "37.75, 27.75",
+     "description": "An ancient place, cited: BAtlas 61 F2 Marsyas fl."
+    },
+    {
+     "place": "pleiades:658529",
+     "title": "Marsyas (river)",
+     "type": "river",
+     "at": "37.25, 37.75",
+     "description": "An ancient place, cited: BAtlas 67 F2 Marsyas fl."
+    },
+    {
+     "place": "pleiades:668288",
+     "title": "Koile Syria/Massyas",
+     "type": "region",
+     "at": "34.21325, 36.31641",
+     "description": "Koile Syria/Massyas is a Hellenistic name for a region of Syria."
+    },
+    {
+     "place": "pleiades:668310",
+     "title": "Marsyas? (river)",
+     "type": "river",
+     "at": "35.25, 36.25",
+     "description": "An ancient place, cited: BAtlas 68 B3 Marsyas? fl."
+    }
+   ]
+  },
+  {
+   "item": "p19",
+   "name": "μαρσύα",
+   "forms": [
+    "Μαρσύα",
+    "Μαρσύαν"
+   ],
+   "passages": "1",
+   "examples": [
+    "1.2.8: ἔστι δὲ καὶ μεγάλου βασιλέως βασίλεια ἐν Κελαιναῖς ἐρυμνὰ ἐπὶ ταῖς πηγαῖς τοῦ Μαρσύου ποταμοῦ ὑπὸ τῇ ἀκροπόλει · ῥεῖ δὲ καὶ οὗτος διὰ τῆς πόλεως καὶ ἐμβάλλει εἰς τὸν Μαίανδρον · τοῦ δὲ Μαρσύου τὸ εὖρός ἐστιν εἴκοσι καὶ πέντε ποδῶν . ἐνταῦθα λέγεται Ἀπόλλων ἐκδεῖραι Μαρσύαν νικήσας ἐρίζοντά οἱ περὶ σοφίας , καὶ τὸ δέρμα κρεμάσαι ἐν τῷ ἄντρῳ ὅθεν αἱ πηγαί · διὰ δὲ τοῦτο ὁ ποταμὸς καλεῖται Μαρσύας . | And there is also a palace of the Great King at Celaenae, strong, upon the springs of the Marsyas river, beneath the acropolis. This river too flows through the city and empties into the Maeander. And the width of the Marsyas is twenty-five feet. There it is said that Apollo flayed Marsyas, after defeating him in a contest with him about wisdom, and hung up his skin in the cave from which the springs [flow]. And because of this the river is called the Marsyas."
+   ],
+   "candidates": [
+    {
+     "place": "pleiades:668309",
+     "title": "Marsya?",
+     "type": "settlement",
+     "at": "35.07019, 36.33956",
+     "description": "An ancient place, cited: BAtlas 68 B3 Marsya?"
+    }
+   ]
+  },
+  {
+   "item": "p20",
+   "name": "μύσιος",
+   "forms": [
+    "Μύσιος",
+    "Μυσίᾳ"
+   ],
+   "passages": "1",
+   "examples": [
+    "1.2.11: ἐντεῦθεν ἐξελαύνει σταθμοὺς δύο παρασάγγας δώδεκα ἐς Κεράμων ἀγοράν , πόλιν οἰκουμένην , ἐσχάτην πρὸς τῇ Μυσίᾳ χώρᾳ . ἐντεῦθεν ἐξελαύνει σταθμοὺς τρεῖς παρασάγγας τριάκοντα εἰς Καΰστρου πεδίον , πόλιν οἰκουμένην . ἐνταῦθʼ ἔμεινεν ἡμέρας πέντε · καὶ τοῖς στρατιώταις ὠφείλετο μισθὸς πλέον ἢ τριῶν μηνῶν , καὶ πολλάκις ἰόντες ἐπὶ τὰς θύρας ἀπῄτουν . ὁ δὲ ἐλπίδας λέγων διῆγε καὶ δῆλος ἦν ἀνιώμενος · οὐ γὰρ ἦν πρὸς τοῦ Κύρου τρόπου ἔχοντα μὴ ἀποδιδόναι . | From there he marches two stages, twelve parasangs, to the market of Ceramon, a city that is inhabited, the farthest toward the land of Mysia. From there he marches three stages, thirty parasangs, into the plain of the Cayster, to a city that was inhabited. There he remained five days. And pay was owed to the soldiers for more than three [months], and often, going to his doors, they would demand it. He, [on the one hand], passed the time giving hopes, but was clearly distressed. For it was [his] way, being of Cyrus's sort, not to give it back."
+   ],
+   "candidates": [
+    {
+     "place": "pleiades:550761",
+     "title": "Mysios (river)",
+     "type": "river",
+     "at": "39.25, 27.75",
+     "description": "An ancient place, cited: BAtlas 56 F3 Mysios fl."
+    }
+   ]
+  },
+  {
+   "item": "p21",
+   "name": "κάϋστρος",
+   "forms": [
+    "Κάϋστρος",
+    "Καΰστρου"
+   ],
+   "passages": "1",
+   "examples": [
+    "1.2.11: ἐντεῦθεν ἐξελαύνει σταθμοὺς δύο παρασάγγας δώδεκα ἐς Κεράμων ἀγοράν , πόλιν οἰκουμένην , ἐσχάτην πρὸς τῇ Μυσίᾳ χώρᾳ . ἐντεῦθεν ἐξελαύνει σταθμοὺς τρεῖς παρασάγγας τριάκοντα εἰς Καΰστρου πεδίον , πόλιν οἰκουμένην . ἐνταῦθʼ ἔμεινεν ἡμέρας πέντε · καὶ τοῖς στρατιώταις ὠφείλετο μισθὸς πλέον ἢ τριῶν μηνῶν , καὶ πολλάκις ἰόντες ἐπὶ τὰς θύρας ἀπῄτουν . ὁ δὲ ἐλπίδας λέγων διῆγε καὶ δῆλος ἦν ἀνιώμενος · οὐ γὰρ ἦν πρὸς τοῦ Κύρου τρόπου ἔχοντα μὴ ἀποδιδόναι . | From there he marches two stages, twelve parasangs, to the market of Ceramon, a city that is inhabited, the farthest toward the land of Mysia. From there he marches three stages, thirty parasangs, into the plain of the Cayster, to a city that was inhabited. There he remained five days. And pay was owed to the soldiers for more than three [months], and often, going to his doors, they would demand it. He, [on the one hand], passed the time giving hopes, but was clearly distressed. For it was [his] way, being of Cyrus's sort, not to give it back."
+   ],
+   "candidates": [
+    {
+     "place": "pleiades:648665",
+     "title": "Kaystros/Kestros",
+     "type": "settlement",
+     "at": "36.2276, 32.33693",
+     "description": "An ancient place, cited: BAtlas 66 A4 Kaystros/Kestros"
+    },
+    {
+     "place": "pleiades:609430",
+     "title": "Kaystros (river)",
+     "type": "river",
+     "at": "38.75, 30.25",
+     "description": "An ancient place, cited: BAtlas 62 D4 Kaystros fl."
+    }
+   ]
+  },
+  {
+   "item": "p22",
+   "name": "τυριάειον",
+   "forms": [
+    "Τυριάειον"
+   ],
+   "passages": "1",
+   "examples": [
+    "1.2.14: ἐντεῦθεν ἐξελαύνει σταθμοὺς δύο παρασάγγας δέκα εἰς Τυριάειον , πόλιν οἰκουμένην . ἐνταῦθα ἔμεινεν ἡμέρας τρεῖς . καὶ λέγεται δεηθῆναι ἡ Κίλισσα Κύρου ἐπιδεῖξαι τὸ στράτευμα αὐτῇ · βουλόμενος οὖν ἐπιδεῖξαι ἐξέτασιν ποιεῖται ἐν τῷ πεδίῳ τῶν Ἑλλήνων καὶ τῶν βαρβάρων . | From there he marches two stages, ten parasangs, to Tyriaeum, an inhabited city. There he remained three days. And it is also said that the Cilician queen begged Cyrus to show her the army. So wishing to display [it], he makes a review of the Greeks and the barbarians in the plain."
+   ],
+   "candidates": [
+    {
+     "place": "pleiades:639160",
+     "title": "Tyriaion",
+     "type": "settlement",
+     "at": "36.96677, 29.92344",
+     "description": "An ancient place, cited: BAtlas 65 C4 Tyriaion"
+    },
+    {
+     "place": "pleiades:609564",
+     "title": "Tyr(i)aion?",
+     "type": "wall-2",
+     "at": "38.28255, 31.9043",
+     "description": "An ancient place, cited: BAtlas 62 G5 Tyr(i)aion?"
+    }
+   ]
+  },
+  {
+   "item": "p23",
+   "name": "ἰκόνιον",
+   "forms": [
+    "Ἰκόνιον"
+   ],
+   "passages": "1",
+   "examples": [
+    "1.2.19: ἐντεῦθεν ἐξελαύνει σταθμοὺς τρεῖς παρασάγγας εἴκοσιν εἰς Ἰκόνιον , τῆς Φρυγίας πόλιν ἐσχάτην . ἐνταῦθα ἔμεινε τρεῖς ἡμέρας . ἐντεῦθεν ἐξελαύνει διὰ τῆς Λυκαονίας σταθμοὺς πέντε παρασάγγας τριάκοντα . ταύτην τὴν χώραν ἐπέτρεψε διαρπάσαι τοῖς Ἕλλησιν ὡς πολεμίαν οὖσαν . | From there he marches three stages, twenty parasangs, to Iconium, the last city of Phrygia. There he remained three days. From there he marches through Lycaonia five stages, thirty parasangs. He allowed the Greeks to plunder this territory, since it was hostile."
+   ],
+   "candidates": [
+    {
+     "place": "pleiades:648647",
+     "title": "Iconium/Claudiconium",
+     "type": "settlement",
+     "at": "37.87245, 32.49229",
+     "description": "Iconium/Claudiconium (modern Konya) was an important city in Lycaonia that later became part of the Roman province of Galatia."
+    }
+   ]
+  },
+  {
+   "item": "p24",
+   "name": "λυκαονία",
+   "forms": [
+    "Λυκαονία",
+    "Λυκαονίας"
+   ],
+   "passages": "1",
+   "examples": [
+    "1.2.19: ἐντεῦθεν ἐξελαύνει σταθμοὺς τρεῖς παρασάγγας εἴκοσιν εἰς Ἰκόνιον , τῆς Φρυγίας πόλιν ἐσχάτην . ἐνταῦθα ἔμεινε τρεῖς ἡμέρας . ἐντεῦθεν ἐξελαύνει διὰ τῆς Λυκαονίας σταθμοὺς πέντε παρασάγγας τριάκοντα . ταύτην τὴν χώραν ἐπέτρεψε διαρπάσαι τοῖς Ἕλλησιν ὡς πολεμίαν οὖσαν . | From there he marches three stages, twenty parasangs, to Iconium, the last city of Phrygia. There he remained three days. From there he marches through Lycaonia five stages, thirty parasangs. He allowed the Greeks to plunder this territory, since it was hostile."
+   ],
+   "candidates": [
+    {
+     "place": "pleiades:648698",
+     "title": "Lycaonia (region)",
+     "type": "region",
+     "at": "37.63585, 33.32286",
+     "description": "An ancient place, cited: BAtlas 66 B2 Lycaonia"
+    }
+   ]
+  },
+  {
+   "item": "p25",
+   "name": "κιλίκια",
+   "forms": [
+    "Κιλίκια",
+    "Κιλικίαν",
+    "Κιλικίᾳ"
+   ],
+   "passages": "6",
+   "examples": [
+    "1.2.20: ἐντεῦθεν Κῦρος τὴν Κίλισσαν εἰς τὴν Κιλικίαν ἀποπέμπει τὴν ταχίστην ὁδόν · καὶ συνέπεμψεν αὐτῇ στρατιώτας οὓς Μένων εἶχε καὶ αὐτόν . Κῦρος δὲ μετὰ τῶν ἄλλων ἐξελαύνει διὰ Καππαδοκίας σταθμοὺς τέτταρας παρασάγγας εἴκοσι καὶ πέντε πρὸς Δάναν , πόλιν οἰκουμένην , μεγάλην καὶ εὐδαίμονα . ἐνταῦθα ἔμειναν ἡμέρας τρεῖς · ἐν ᾧ Κῦρος ἀπέκτεινεν ἄνδρα Πέρσην Μεγαφέρνην , φοινικιστὴν βασίλειον , καὶ ἕτερόν τινα τῶν ὑπάρχων δυνάστην , αἰτιασάμενος ἐπιβουλεύειν αὐτῷ . | From there Cyrus sends the Cilician woman off into Cilicia by the fastest route. And he also sent along with her the soldiers whom Menon had, and Menon himself. Cyrus, with the others, marches through Cappadocia four stages, twenty-five parasangs, to Dana, an inhabited city, large and prosperous. There they remained three days. In this time Cyrus put to death a Persian man, Megaphernes, a royal secretary, and another man, one of the subordinates in power, accusing them of plotting against him.",
+    "1.2.21: ἐντεῦθεν ἐπειρῶντο εἰσβάλλειν εἰς τὴν Κιλικίαν · ἡ δὲ εἰσβολὴ ἦν ὁδὸς ἁμαξιτὸς ὀρθία ἰσχυρῶς καὶ ἀμήχανος εἰσελθεῖν στρατεύματι , εἴ τις ἐκώλυεν . ἐλέγετο δὲ καὶ Συέννεσις εἶναι ἐπὶ τῶν ἄκρων φυλάττων τὴν εἰσβολήν · διὸ ἔμεινεν ἡμέραν ἐν τῷ πεδίῳ . τῇ δʼ ὑστεραίᾳ ἧκεν ἄγγελος λέγων ὅτι λελοιπὼς εἴη Συέννεσις τὰ ἄκρα , ἐπεὶ ᾔσθετο ὅτι τὸ Μένωνος στράτευμα ἤδη ἐν Κιλικίᾳ ἦν εἴσω τῶν ὀρέων , καὶ ὅτι τριήρεις ἤκουε περιπλεούσας ἀπʼ Ἰωνίας εἰς Κιλικίαν Ταμὼν ἔχοντα τὰς Λακεδαιμονίων καὶ αὐτοῦ Κύρου . | From there they tried to invade Cilicia. The entrance was a wagon road, but steep and extremely difficult, impossible for an army to enter, if anyone opposed it. It was also said that Syennesis was guarding the heights, keeping watch over the pass. Therefore he remained one day in the plain. On the following day a messenger arrived saying that Syennesis had left the heights, since he had perceived that Menon's army was already in Cilicia, inside the mountains, and that he heard that triremes belonging to the Lacedaemonians and to Cyrus himself, with Tamos aboard, were sailing around from Ionia to Cilicia.",
+    "1.2.23: καταβὰς δὲ διὰ τούτου τοῦ πεδίου ἤλασε σταθμοὺς τέτταρας παρασάγγας πέντε καὶ εἴκοσιν εἰς Ταρσούς , τῆς Κιλικίας πόλιν μεγάλην καὶ εὐδαίμονα , οὗ ἦν τὰ Συεννέσιος βασίλεια τοῦ Κιλίκων βασιλέως · διὰ μέσου δὲ τῆς πόλεως ῥεῖ ποταμὸς Κύδνος ὄνομα , εὖρος δύο πλέθρων . | Descending, then, through this plain, he marched four stages, twenty-five parasangs, to Tarsus, a great and prosperous city of Cilicia, where were the palace of Syennesis, king of the Cilicians. Through the middle of the city flows a river called the Cydnus, two plethra in width."
+   ],
+   "candidates": [
+    {
+     "place": "pleiades:658440",
+     "title": "Cilicia (region)",
+     "type": "region",
+     "at": "36.58645, 33.91058",
+     "description": "An ancient region, stretching along the southern coast of Asia Minor as far north as the Taurus mountains and westward from the Amanus mountains to the river Melas or, according to some ancient commentators, all the way to the coastal city of Korakesion (modern Alanya in Turkey)"
+    },
+    {
+     "place": "pleiades:628957",
+     "title": "Cilicia",
+     "type": "region",
+     "at": "38.67449, 35.78865",
+     "description": "An ancient place, cited: BAtlas 64 B4 Cilicia"
+    }
+   ]
+  },
+  {
+   "item": "p26",
+   "name": "καππαδοκία",
+   "forms": [
+    "Καππαδοκία",
+    "Καππαδοκίας"
+   ],
+   "passages": "2",
+   "examples": [
+    "1.2.20: ἐντεῦθεν Κῦρος τὴν Κίλισσαν εἰς τὴν Κιλικίαν ἀποπέμπει τὴν ταχίστην ὁδόν · καὶ συνέπεμψεν αὐτῇ στρατιώτας οὓς Μένων εἶχε καὶ αὐτόν . Κῦρος δὲ μετὰ τῶν ἄλλων ἐξελαύνει διὰ Καππαδοκίας σταθμοὺς τέτταρας παρασάγγας εἴκοσι καὶ πέντε πρὸς Δάναν , πόλιν οἰκουμένην , μεγάλην καὶ εὐδαίμονα . ἐνταῦθα ἔμειναν ἡμέρας τρεῖς · ἐν ᾧ Κῦρος ἀπέκτεινεν ἄνδρα Πέρσην Μεγαφέρνην , φοινικιστὴν βασίλειον , καὶ ἕτερόν τινα τῶν ὑπάρχων δυνάστην , αἰτιασάμενος ἐπιβουλεύειν αὐτῷ . | From there Cyrus sends the Cilician woman off into Cilicia by the fastest route. And he also sent along with her the soldiers whom Menon had, and Menon himself. Cyrus, with the others, marches through Cappadocia four stages, twenty-five parasangs, to Dana, an inhabited city, large and prosperous. There they remained three days. In this time Cyrus put to death a Persian man, Megaphernes, a royal secretary, and another man, one of the subordinates in power, accusing them of plotting against him.",
+    "1.9.7: ἐπεὶ δὲ κατεπέμφθη ὑπὸ τοῦ πατρὸς σατράπης Λυδίας τε καὶ Φρυγίας τῆς μεγάλης καὶ Καππαδοκίας , στρατηγὸς δὲ καὶ πάντων ἀπεδείχθη οἷς καθήκει εἰς Καστωλοῦ πεδίον ἁθροίζεσθαι , πρῶτον μὲν ἐπέδειξεν αὑτόν , ὅτι περὶ πλείστου ποιοῖτο , εἴ τῳ σπείσαιτο καὶ εἴ τῳ συνθοῖτο καὶ εἴ τῳ ὑπόσχοιτό τι , μηδὲν ψεύδεσθαι . | And when he had been sent down by his father as satrap of Lydia, Phrygia the Great, and Cappadocia, and had also been appointed general of all those whose duty it is to muster into the plain of Castolus, he showed first of all that he held it of the greatest importance, if he made a truce with anyone or came to an agreement with anyone or made any promise to anyone, never to break his word."
+   ],
+   "candidates": [
+    {
+     "place": "pleiades:628949",
+     "title": "Cappadocia (region)",
+     "type": "region",
+     "at": "38.63386, 35.84911",
+     "description": "A region that stretched from Lake Tatta in the east to the upper Euphrates River and from the Black Sea southward to Cilicia."
+    }
+   ]
+  },
+  {
+   "item": "p27",
+   "name": "δάνα",
+   "forms": [
+    "Δάνα",
+    "Δάναν"
+   ],
+   "passages": "1",
+   "examples": [
+    "1.2.20: ἐντεῦθεν Κῦρος τὴν Κίλισσαν εἰς τὴν Κιλικίαν ἀποπέμπει τὴν ταχίστην ὁδόν · καὶ συνέπεμψεν αὐτῇ στρατιώτας οὓς Μένων εἶχε καὶ αὐτόν . Κῦρος δὲ μετὰ τῶν ἄλλων ἐξελαύνει διὰ Καππαδοκίας σταθμοὺς τέτταρας παρασάγγας εἴκοσι καὶ πέντε πρὸς Δάναν , πόλιν οἰκουμένην , μεγάλην καὶ εὐδαίμονα . ἐνταῦθα ἔμειναν ἡμέρας τρεῖς · ἐν ᾧ Κῦρος ἀπέκτεινεν ἄνδρα Πέρσην Μεγαφέρνην , φοινικιστὴν βασίλειον , καὶ ἕτερόν τινα τῶν ὑπάρχων δυνάστην , αἰτιασάμενος ἐπιβουλεύειν αὐτῷ . | From there Cyrus sends the Cilician woman off into Cilicia by the fastest route. And he also sent along with her the soldiers whom Menon had, and Menon himself. Cyrus, with the others, marches through Cappadocia four stages, twenty-five parasangs, to Dana, an inhabited city, large and prosperous. There they remained three days. In this time Cyrus put to death a Persian man, Megaphernes, a royal secretary, and another man, one of the subordinates in power, accusing them of plotting against him."
+   ],
+   "candidates": [
+    {
+     "place": "pleiades:648801",
+     "title": "Tyana/Col. Aurelia Antoniniana",
+     "type": "settlement",
+     "at": "37.82315, 34.57222",
+     "description": "An ancient city of Cappadocia that was the capital of the Neo-Hittite kingdom in the first millennium B.C."
+    },
+    {
+     "place": "pleiades:858843277",
+     "title": "Dāna",
+     "type": "settlement",
+     "at": "36.21357, 36.77043",
+     "description": "A town mentioned in Neo-Assyrian sources; the modern site is ad-Dāna."
+    },
+    {
+     "place": "pleiades:648802",
+     "title": "Tynna/Dana?",
+     "type": "station",
+     "at": "37.52092, 34.56416",
+     "description": "An ancient place, cited: BAtlas 66 F1 Tynna/Dana?"
+    }
+   ]
+  },
+  {
+   "item": "p28",
+   "name": "ἰωνία",
+   "forms": [
+    "Ἰωνία",
+    "Ἰωνίας",
+    "Ἰωνίαν"
+   ],
+   "passages": "2",
+   "examples": [
+    "1.2.21: ἐντεῦθεν ἐπειρῶντο εἰσβάλλειν εἰς τὴν Κιλικίαν · ἡ δὲ εἰσβολὴ ἦν ὁδὸς ἁμαξιτὸς ὀρθία ἰσχυρῶς καὶ ἀμήχανος εἰσελθεῖν στρατεύματι , εἴ τις ἐκώλυεν . ἐλέγετο δὲ καὶ Συέννεσις εἶναι ἐπὶ τῶν ἄκρων φυλάττων τὴν εἰσβολήν · διὸ ἔμεινεν ἡμέραν ἐν τῷ πεδίῳ . τῇ δʼ ὑστεραίᾳ ἧκεν ἄγγελος λέγων ὅτι λελοιπὼς εἴη Συέννεσις τὰ ἄκρα , ἐπεὶ ᾔσθετο ὅτι τὸ Μένωνος στράτευμα ἤδη ἐν Κιλικίᾳ ἦν εἴσω τῶν ὀρέων , καὶ ὅτι τριήρεις ἤκουε περιπλεούσας ἀπʼ Ἰωνίας εἰς Κιλικίαν Ταμὼν ἔχοντα τὰς Λακεδαιμονίων καὶ αὐτοῦ Κύρου . | From there they tried to invade Cilicia. The entrance was a wagon road, but steep and extremely difficult, impossible for an army to enter, if anyone opposed it. It was also said that Syennesis was guarding the heights, keeping watch over the pass. Therefore he remained one day in the plain. On the following day a messenger arrived saying that Syennesis had left the heights, since he had perceived that Menon's army was already in Cilicia, inside the mountains, and that he heard that triremes belonging to the Lacedaemonians and to Cyrus himself, with Tamos aboard, were sailing around from Ionia to Cilicia.",
+    "1.4.13: ταῦτα οἱ στρατηγοὶ Κύρῳ ἀπήγγελλον · ὁ δʼ ὑπέσχετο ἀνδρὶ ἑκάστῳ δώσειν πέντε ἀργυρίου μνᾶς , ἐπὰν εἰς Βαβυλῶνα ἥκωσι , καὶ τὸν μισθὸν ἐντελῆ μέχρι ἂν καταστήσῃ τοὺς Ἕλληνας εἰς Ἰωνίαν πάλιν . τὸ μὲν δὴ πολὺ τοῦ Ἑλληνικοῦ οὕτως ἐπείσθη . Μένων δὲ πρὶν δῆλον εἶναι τί ποιήσουσιν οἱ ἄλλοι στρατιῶται , πότερον ἕψονται Κύρῳ ἢ οὔ , συνέλεξε τὸ αὑτοῦ στράτευμα χωρὶς τῶν ἄλλων καὶ ἔλεξε τάδε . | The generals were reporting these things to Cyrus. He promised to give each man five minas of silver when they arrived at Babylon, and [to give] the full pay until he reestablished the Greeks back in Ionia. Indeed, a great part of the Greek force was thus persuaded. But Menon, before it was clear what the other soldiers would do, whether they would follow Cyrus or not, gathered his own army apart from the others and said this:"
+   ],
+   "candidates": [
+    {
+     "place": "pleiades:550597",
+     "title": "Ionia (region)",
+     "type": "region",
+     "at": "38.29906, 26.80156",
+     "description": "The coast of Asia Minor between Aeolis and Caria, known as Jaena/Jaman in Akkadian sources."
+    }
+   ]
+  },
+  {
+   "item": "p29",
+   "name": "ταρσός",
+   "forms": [
+    "Ταρσός",
+    "Ταρσούς",
+    "Ταρσοὺς"
+   ],
+   "passages": "3",
+   "examples": [
+    "1.2.23: καταβὰς δὲ διὰ τούτου τοῦ πεδίου ἤλασε σταθμοὺς τέτταρας παρασάγγας πέντε καὶ εἴκοσιν εἰς Ταρσούς , τῆς Κιλικίας πόλιν μεγάλην καὶ εὐδαίμονα , οὗ ἦν τὰ Συεννέσιος βασίλεια τοῦ Κιλίκων βασιλέως · διὰ μέσου δὲ τῆς πόλεως ῥεῖ ποταμὸς Κύδνος ὄνομα , εὖρος δύο πλέθρων . | Descending, then, through this plain, he marched four stages, twenty-five parasangs, to Tarsus, a great and prosperous city of Cilicia, where were the palace of Syennesis, king of the Cilicians. Through the middle of the city flows a river called the Cydnus, two plethra in width.",
+    "1.2.25: Ἐπύαξα δὲ ἡ Συεννέσιος γυνὴ προτέρα Κύρου πέντε ἡμέραις εἰς Ταρσοὺς ἀφίκετο · ἐν δὲ τῇ ὑπερβολῇ τῶν ὀρέων τῇ εἰς τὸ πεδίον δύο λόχοι τοῦ Μένωνος στρατεύματος ἀπώλοντο · οἱ μὲν ἔφασαν ἁρπάζοντάς τι κατακοπῆναι ὑπὸ τῶν Κιλίκων , οἱ δὲ ὑπολειφθέντας καὶ οὐ δυναμένους εὑρεῖν τὸ ἄλλο στράτευμα οὐ δὲ τὰς ὁδοὺς εἶτα πλανωμένους ἀπολέσθαι · ἦσαν δʼ οὖν οὗτοι ἑκατὸν ὁπλῖται . | Epyaxa, the wife of Syennesis, arrived at Tarsus five days before Cyrus. And on account of the extreme [height] of the mountains, at the [place where the pass led] into the plain, two companies of Menon's army perished. Some said that they had been cut to pieces by the Cilicians while plundering something, while others said that [those] who had been left behind, being unable to find the rest of the army, then wandered about and perished. These were, then, a hundred hoplites.",
+    "1.2.26: οἱ δʼ ἄλλοι ἐπεὶ ἧκον , τήν τε πόλιν τοὺς Ταρσοὺς διήρπασαν , διὰ τὸν ὄλεθρον τῶν συστρατιωτῶν ὀργιζόμενοι , καὶ τὰ βασίλεια τὰ ἐν αὐτῇ . Κῦρος δʼ ἐπεὶ εἰσήλασεν εἰς τὴν πόλιν , μετεπέμπετο τὸν Συέννεσιν πρὸς ἑαυτόν · ὁ δʼ οὔ τε πρότερον οὐδενί πω κρείττονι ἑαυτοῦ εἰς χεῖρας ἐλθεῖν ἔφη οὔ τε τότε Κύρῳ ἰέναι ἤθελε , πρὶν ἡ γυνὴ αὐτὸν ἔπεισε καὶ πίστεις ἔλαβε . | But the others, when they arrived, being angry on account of the destruction of their fellow soldiers, plundered the city and Tarsus, and the palace that was in it. But when Cyrus had marched into the city, he sent for Syennesis to come to him; He himself, however, said that he had never before fallen into anyone's hands more powerful than his own, and at that time he was unwilling to go to Cyrus, until his wife persuaded him and he received pledges of good faith."
+   ],
+   "candidates": [
+    {
+     "place": "pleiades:648789",
+     "title": "Tarsus/Antiochia ad Cydnum",
+     "type": "city-center",
+     "at": "36.91404, 34.89646",
+     "description": "An important city and river port on the Cydnus river located in Cilicia Pedias."
+    },
+    {
+     "place": "pleiades:511429",
+     "title": "Tarsos",
+     "type": "labeled feature",
+     "at": "40.75, 30.25",
+     "description": "An ancient place, cited: BAtlas 52 G3 Tarsos"
+    }
+   ]
+  },
+  {
+   "item": "p30",
+   "name": "κύδνος",
+   "forms": [
+    "Κύδνος"
+   ],
+   "passages": "1",
+   "examples": [
+    "1.2.23: καταβὰς δὲ διὰ τούτου τοῦ πεδίου ἤλασε σταθμοὺς τέτταρας παρασάγγας πέντε καὶ εἴκοσιν εἰς Ταρσούς , τῆς Κιλικίας πόλιν μεγάλην καὶ εὐδαίμονα , οὗ ἦν τὰ Συεννέσιος βασίλεια τοῦ Κιλίκων βασιλέως · διὰ μέσου δὲ τῆς πόλεως ῥεῖ ποταμὸς Κύδνος ὄνομα , εὖρος δύο πλέθρων . | Descending, then, through this plain, he marched four stages, twenty-five parasangs, to Tarsus, a great and prosperous city of Cilicia, where were the palace of Syennesis, king of the Cilicians. Through the middle of the city flows a river called the Cydnus, two plethra in width."
+   ],
+   "candidates": [
+    {
+     "place": "pleiades:648615",
+     "title": "Cydnus (river)",
+     "type": "river",
+     "at": "36.96181, 34.86229",
+     "description": "A river of ancient Cilicia."
+    }
+   ]
+  },
+  {
+   "item": "p31",
+   "name": "σόλοι",
+   "forms": [
+    "Σόλοι",
+    "Σόλοις"
+   ],
+   "passages": "1",
+   "examples": [
+    "1.2.24: ταύτην τὴν πόλιν ἐξέλιπον οἱ ἐνοικοῦντες μετὰ Συεννέσιος εἰς χωρίον ὀχυρὸν ἐπὶ τὰ ὄρη πλὴν οἱ τὰ καπηλεῖα ἔχοντες · ἔμειναν δὲ καὶ οἱ παρὰ τὴν θάλατταν οἰκοῦντες ἐν Σόλοις καὶ ἐν Ἰσσοῖς . | The inhabitants of this city abandoned it along with [the people] of Syennesis, [fleeing] into a fortified place on the mountains, except for those who kept the inns. And those who lived by the sea remained [there], both those in Soli and those in Issus."
+   ],
+   "candidates": [
+    {
+     "place": "pleiades:707624",
+     "title": "Soloi/Aipeia?",
+     "type": "settlement",
+     "at": "35.13822, 32.81306",
+     "description": "An ancient place, cited: BAtlas 72 B2 Soloi/Aipeia?"
+    },
+    {
+     "place": "pleiades:648781",
+     "title": "Soloi/Pompeiopolis",
+     "type": "settlement",
+     "at": "36.74005, 34.53922",
+     "description": "An ancient place, cited: BAtlas 66 F3 Soloi/Pompeiopolis"
+    }
+   ]
+  },
+  {
+   "item": "p32",
+   "name": "ἰσσός",
+   "forms": [
+    "Ἰσσός",
+    "Ἰσσοῖς",
+    "Ἰσσούς"
+   ],
+   "passages": "2",
+   "examples": [
+    "1.2.24: ταύτην τὴν πόλιν ἐξέλιπον οἱ ἐνοικοῦντες μετὰ Συεννέσιος εἰς χωρίον ὀχυρὸν ἐπὶ τὰ ὄρη πλὴν οἱ τὰ καπηλεῖα ἔχοντες · ἔμειναν δὲ καὶ οἱ παρὰ τὴν θάλατταν οἰκοῦντες ἐν Σόλοις καὶ ἐν Ἰσσοῖς . | The inhabitants of this city abandoned it along with [the people] of Syennesis, [fleeing] into a fortified place on the mountains, except for those who kept the inns. And those who lived by the sea remained [there], both those in Soli and those in Issus.",
+    "1.4.1: ἐντεῦθεν ἐξελαύνει σταθμοὺς δύο παρασάγγας δέκα ἐπὶ τὸν Ψάρον ποταμόν , οὗ ἦν τὸ εὖρος τρία πλέθρα . ἐντεῦθεν ἐξελαύνει σταθμὸν ἕνα παρασάγγας πέντε ἐπὶ τὸν Πύραμον ποταμόν , οὗ ἦν τὸ εὖρος στάδιον . ἐντεῦθεν ἐξελαύνει σταθμοὺς δύο παρασάγγας πεντεκαίδεκα εἰς Ἰσσούς , τῆς Κιλικίας ἐσχάτην πόλιν ἐπὶ τῇ θαλάττῃ οἰκουμένην , μεγάλην καὶ εὐδαίμονα . | From there he marches two stages, ten parasangs, to the Psarus river, whose width was three plethra. From there he marches one stage, five parasangs, to the Pyramus river, whose width was a stade. From there he marches two stages, fifteen parasangs, to Issus, the last city of Cilicia, situated on the sea, a great and prosperous one."
+   ],
+   "candidates": [
+    {
+     "place": "pleiades:658490",
+     "title": "Issus/Nikopolis",
+     "type": "settlement",
+     "at": "36.85366, 36.15703",
+     "description": "An ancient port city of Cilicia at the apex of the gulf that bore its name (Issicus Sinus)."
+    },
+    {
+     "place": "pleiades:540839",
+     "title": "Isos",
+     "type": "settlement",
+     "at": "38.47387, 23.38492",
+     "description": "An ancient place, cited: BAtlas 55 E4 Isos"
+    }
+   ]
+  },
+  {
+   "item": "p33",
+   "name": "εὐφράτης",
+   "forms": [
+    "Εὐφράτης",
+    "Εὐφράτῃ",
+    "Εὐφράτην"
+   ],
+   "passages": "8",
+   "examples": [
+    "1.3.20: ἔδοξε ταῦτα , καὶ ἄνδρας ἑλόμενοι σὺν Κλεάρχῳ πέμπουσιν οἳ ἠρώτων Κῦρον τὰ δόξαντα τῇ στρατιᾷ . ὁ δʼ ἀπεκρίνατο ὅτι ἀκούει Ἀβροκόμαν ἐχθρὸν ἄνδρα ἐπὶ τῷ Εὐφράτῃ ποταμῷ εἶναι , ἀπέχοντα δώδεκα σταθμούς · πρὸς τοῦτον οὖν ἔφη βούλεσθαι ἐλθεῖν · κ ἂν μὲν ᾖ ἐκεῖ , τὴν δίκην ἔφη χρῄζειν ἐπιθεῖναι αὐτῷ , ἢν δὲ φύγῃ , ἡμεῖς ἐκεῖ πρὸς ταῦτα βουλευσόμεθα . | This resolved, they chose men and sent them with Clearchus to ask Cyrus what had seemed [good] to the army. He replied that he heard that Abrocomas, a man hostile to him, was at the Euphrates river, twelve stages away. He said, then, that he wanted to go to him. He said that if he were there, he would wish to inflict the penalty on him, but if he fled, we would deliberate there about that.",
+    "1.4.11: ἐντεῦθεν ἐξελαύνει σταθμοὺς τρεῖς παρασάγγας πεντεκαίδεκα ἐπὶ τὸν Εὐφράτην ποταμόν , ὄντα τὸ εὖρος τεττάρων σταδίων · καὶ πόλις αὐτόθι ᾠκεῖτο μεγάλη καὶ εὐδαίμων Θάψακος ὄνομα . ἐνταῦθα ἔμεινεν ἡμέρας πέντε . καὶ Κῦρος μεταπεμψάμενος τοὺς στρατηγοὺς τῶν Ἑλλήνων ἔλεγεν ὅτι ἡ ὁδὸς ἔσοιτο πρὸς βασιλέα μέγαν εἰς Βαβυλῶνα · καὶ κελεύει αὐτοὺς λέγειν ταῦτα τοῖς στρατιώταις καὶ ἀναπείθειν ἕπεσθαι . | From there he marches three stages, fifteen parasangs, to the Euphrates river, which is four stades in width. And there a great and prosperous city was inhabited, Thapsacus by name. There he remained five days. And Cyrus, having summoned the generals of the Greeks, said that the march would be against the great king, to Babylon. And he orders them to say this to the soldiers, and to persuade [them] to follow.",
+    "1.4.14: ἄνδρες , ἐάν μοι πεισθῆτε , οὔ τε κινδυνεύσαντες οὔ τε πονήσαντες τῶν ἄλλων πλέον προτιμήσεσθε στρατιωτῶν ὑπὸ Κύρου . τί οὖν κελεύω ποιῆσαι ; νῦν δεῖται Κῦρος ἕπεσθαι τοὺς Ἕλληνας ἐπὶ βασιλέα · ἐγὼ οὖν φημι ὑμᾶς χρῆναι διαβῆναι τὸν Εὐφράτην ποταμὸν πρὶν δῆλον εἶναι ὅ τι οἱ ἄλλοι Ἕλληνες ἀποκρινοῦνται Κύρῳ . | Men, if you are persuaded by me, you will be honored by Cyrus no more than the other soldiers, though you have run no risks and taken no pains. What, then, am I bidding [him] to do? Now Cyrus needs the Greeks to follow him against the King; I, then, say that you must cross the Euphrates river before it becomes clear what the rest of the Greeks will answer Cyrus."
+   ],
+   "candidates": [
+    {
+     "place": "pleiades:912849",
+     "title": "Euphrates (river)",
+     "type": "river",
+     "at": "35.66004, 39.37385",
+     "description": "The longest river of Western Asia, the Euphrates flows from the Kara Su and the Murat Su to the confluence with the Tigris river."
+    }
+   ]
+  },
+  {
+   "item": "p34",
+   "name": "ψάρος",
+   "forms": [
+    "Ψάρος",
+    "Ψάρον"
+   ],
+   "passages": "1",
+   "examples": [
+    "1.4.1: ἐντεῦθεν ἐξελαύνει σταθμοὺς δύο παρασάγγας δέκα ἐπὶ τὸν Ψάρον ποταμόν , οὗ ἦν τὸ εὖρος τρία πλέθρα . ἐντεῦθεν ἐξελαύνει σταθμὸν ἕνα παρασάγγας πέντε ἐπὶ τὸν Πύραμον ποταμόν , οὗ ἦν τὸ εὖρος στάδιον . ἐντεῦθεν ἐξελαύνει σταθμοὺς δύο παρασάγγας πεντεκαίδεκα εἰς Ἰσσούς , τῆς Κιλικίας ἐσχάτην πόλιν ἐπὶ τῇ θαλάττῃ οἰκουμένην , μεγάλην καὶ εὐδαίμονα . | From there he marches two stages, ten parasangs, to the Psarus river, whose width was three plethra. From there he marches one stage, five parasangs, to the Pyramus river, whose width was a stade. From there he marches two stages, fifteen parasangs, to Issus, the last city of Cilicia, situated on the sea, a great and prosperous one."
+   ],
+   "candidates": [
+    {
+     "place": "pleiades:648748",
+     "title": "(P)Saros/Sinarus/Koiranos (river)",
+     "type": "river",
+     "at": "37.10277, 35.30548",
+     "description": "(P)Saros/Sinarus/Koiranos fl. (Seyhan River)"
+    }
+   ]
+  },
+  {
+   "item": "p35",
+   "name": "πύραμος",
+   "forms": [
+    "Πύραμος",
+    "Πύραμον"
+   ],
+   "passages": "1",
+   "examples": [
+    "1.4.1: ἐντεῦθεν ἐξελαύνει σταθμοὺς δύο παρασάγγας δέκα ἐπὶ τὸν Ψάρον ποταμόν , οὗ ἦν τὸ εὖρος τρία πλέθρα . ἐντεῦθεν ἐξελαύνει σταθμὸν ἕνα παρασάγγας πέντε ἐπὶ τὸν Πύραμον ποταμόν , οὗ ἦν τὸ εὖρος στάδιον . ἐντεῦθεν ἐξελαύνει σταθμοὺς δύο παρασάγγας πεντεκαίδεκα εἰς Ἰσσούς , τῆς Κιλικίας ἐσχάτην πόλιν ἐπὶ τῇ θαλάττῃ οἰκουμένην , μεγάλην καὶ εὐδαίμονα . | From there he marches two stages, ten parasangs, to the Psarus river, whose width was three plethra. From there he marches one stage, five parasangs, to the Pyramus river, whose width was a stade. From there he marches two stages, fifteen parasangs, to Issus, the last city of Cilicia, situated on the sea, a great and prosperous one."
+   ],
+   "candidates": [
+    {
+     "place": "pleiades:658576",
+     "title": "Pyramos (river)",
+     "type": "river",
+     "at": "37.37881, 36.30212",
+     "description": "The modern Ceyhan River in southern Turkey. Its modern mouth is well to the east of its ancient location, which was to the west of Magarsa and much inland from the modern coast."
+    }
+   ]
+  },
+  {
+   "item": "p36",
+   "name": "πελοπόννησος",
+   "forms": [
+    "Πελοπόννησος",
+    "Πελοποννήσου"
+   ],
+   "passages": "1",
+   "examples": [
+    "1.4.2: ἐνταῦθα ἔμειναν ἡμέρας τρεῖς · καὶ Κύρῳ παρῆσαν αἱ ἐκ Πελοποννήσου νῆες τριάκοντα καὶ πέντε καὶ ἐπʼ αὐταῖς ναύαρχος Πυθαγόρας Λακεδαιμόνιος . ἡγεῖτο δʼ αὐταῖς Ταμὼς Αἰγύπτιος ἐξ Ἐφέσου , ἔχων ναῦς ἑτέρας Κύρου πέντε καὶ εἴκοσιν , αἷς ἐπολιόρκει Μίλητον , ὅτε Τισσαφέρνει φίλη ἦν , καὶ συνεπολέμει Κύρῳ πρὸς αὐτόν . | There they remained three days. And thirty-five ships from the Peloponnese were present for Cyrus, and in command of them [was] the admiral Pythagoras, a Lacedaemonian. Tamos, an Egyptian, commanded them from Ephesus, having twenty-five other ships of Cyrus, with which he was blockading Miletus, when it was friendly to Tissaphernes, and was joining in the war against it on Cyrus' side."
+   ],
+   "candidates": [
+    {
+     "place": "pleiades:570577",
+     "title": "Peloponnesus/Peloponnesos/Peloponnese",
+     "type": "peninsula",
+     "at": "37.01181, 22.47886",
+     "description": "The large peninsula protuding into the Mediterranean Sea that constitutes the southern part of Greece. It is largely separated from mainland Greece on the north by the Corinthian Gulf, joining it only in the northeast via the narrow Isthmus of Corinth."
+    }
+   ]
+  },
+  {
+   "item": "p37",
+   "name": "ταμῶς",
+   "forms": [
+    "Ταμὼς"
+   ],
+   "passages": "1",
+   "examples": [
+    "1.4.2: ἐνταῦθα ἔμειναν ἡμέρας τρεῖς · καὶ Κύρῳ παρῆσαν αἱ ἐκ Πελοποννήσου νῆες τριάκοντα καὶ πέντε καὶ ἐπʼ αὐταῖς ναύαρχος Πυθαγόρας Λακεδαιμόνιος . ἡγεῖτο δʼ αὐταῖς Ταμὼς Αἰγύπτιος ἐξ Ἐφέσου , ἔχων ναῦς ἑτέρας Κύρου πέντε καὶ εἴκοσιν , αἷς ἐπολιόρκει Μίλητον , ὅτε Τισσαφέρνει φίλη ἦν , καὶ συνεπολέμει Κύρῳ πρὸς αὐτόν . | There they remained three days. And thirty-five ships from the Peloponnese were present for Cyrus, and in command of them [was] the admiral Pythagoras, a Lacedaemonian. Tamos, an Egyptian, commanded them from Ephesus, having twenty-five other ships of Cyrus, with which he was blockading Miletus, when it was friendly to Tissaphernes, and was joining in the war against it on Cyrus' side."
+   ],
+   "candidates": [
+    {
+     "place": "pleiades:79450",
+     "title": "‘Eltavori’ (river)",
+     "type": "river",
+     "at": "52.5, -1.5",
+     "description": "An ancient place, cited: BAtlas 8 F2 ‘Eltavori’ fl."
+    }
+   ]
+  },
+  {
+   "item": "p38",
+   "name": "ἔφεσος",
+   "forms": [
+    "Ἔφεσος",
+    "Ἐφέσου"
+   ],
+   "passages": "1",
+   "examples": [
+    "1.4.2: ἐνταῦθα ἔμειναν ἡμέρας τρεῖς · καὶ Κύρῳ παρῆσαν αἱ ἐκ Πελοποννήσου νῆες τριάκοντα καὶ πέντε καὶ ἐπʼ αὐταῖς ναύαρχος Πυθαγόρας Λακεδαιμόνιος . ἡγεῖτο δʼ αὐταῖς Ταμὼς Αἰγύπτιος ἐξ Ἐφέσου , ἔχων ναῦς ἑτέρας Κύρου πέντε καὶ εἴκοσιν , αἷς ἐπολιόρκει Μίλητον , ὅτε Τισσαφέρνει φίλη ἦν , καὶ συνεπολέμει Κύρῳ πρὸς αὐτόν . | There they remained three days. And thirty-five ships from the Peloponnese were present for Cyrus, and in command of them [was] the admiral Pythagoras, a Lacedaemonian. Tamos, an Egyptian, commanded them from Ephesus, having twenty-five other ships of Cyrus, with which he was blockading Miletus, when it was friendly to Tissaphernes, and was joining in the war against it on Cyrus' side."
+   ],
+   "candidates": [
+    {
+     "place": "pleiades:599612",
+     "title": "Ephesus/Arsinoe(ia)",
+     "type": "settlement",
+     "at": "37.94016, 27.3424",
+     "description": "Ephesus/Arsinoe(ia) was the most important ancient metropolis of Ionian Asia Minor."
+    }
+   ]
+  },
+  {
+   "item": "p39",
+   "name": "συρία",
+   "forms": [
+    "Συρία",
+    "Συρίας"
+   ],
+   "passages": "4",
+   "examples": [
+    "1.4.4: ἐντεῦθεν ἐξελαύνει σταθμὸν ἕνα παρασάγγας πέντε ἐπὶ πύλας τῆς Κιλικίας καὶ τῆς Συρίας . ἦσαν δὲ ταῦτα δύο τείχη , καὶ τὸ μὲν ἔσωθεν τὸ πρὸ τῆς Κιλικίας Συέννεσις εἶχε καὶ Κιλίκων φυλακή , τὸ δὲ ἔξω τὸ πρὸ τῆς Συρίας βασιλέως ἐλέγετο φυλακὴ φυλάττειν . διὰ μέσου δὲ ῥεῖ τούτων ποταμὸς Κάρσος ὄνομα , εὖρος πλέθρου . ἅπαν δὲ τὸ μέσον τῶν τειχῶν ἦσαν στάδιοι τρεῖς · καὶ παρελθεῖν οὐκ ἦν βίᾳ · ἦν γὰρ ἡ πάροδος στενὴ καὶ τὰ τείχη εἰς τὴν θάλατταν καθήκοντα , ὕπερθεν δʼ ἦσαν πέτραι ἠλίβατοι · ἐπὶ δὲ τοῖς τείχεσιν ἀμφοτέροις ἐφειστήκεσαν πύλαι . | From there he marches one stage, five parasangs, to the gates of Cilicia and Syria. These were two walls; and Syennesis held the one on the inside, the one in front of Cilicia, with a garrison of Cilicians, while the one outside, in front of Syria, was said to be guarded by a garrison of the King's. Between them flows a river named the Carsus, a plethrum in width. The whole space between the walls was three stades. And it was not possible to pass by force. For the passage was narrow, and the walls [0] reached down to the sea, and above were sheer cliffs. And gates had been set over both walls.",
+    "1.4.6: ἐντεῦθεν ἐξελαύνει διὰ Συρίας σταθμὸν ἕνα παρασάγγας πέντε εἰς Μυρίανδον , πόλιν οἰκουμένην ὑπὸ Φοινίκων ἐπὶ τῇ θαλάττῃ · ἐμπόριον δʼ ἦν τὸ χωρίον καὶ ὥρμουν αὐτόθι ὁλκάδες πολλαί . ἐνταῦθʼ ἔμεινεν ἡμέρας ἑπτά · | From there he marches through Syria one stage, five parasangs, to Myriandus, a city inhabited by Phoenicians on the sea. The place was a trading-post, and many merchant vessels lay at anchor there. There he remained seven days.",
+    "1.4.10: ἐντεῦθεν ἐξελαύνει σταθμοὺς πέντε παρασάγγας τριάκοντα ἐπὶ τὰς πηγὰς τοῦ Δάρδατος ποταμοῦ , οὗ τὸ εὖρος πλέθρου . ἐνταῦθα ἦσαν τὰ Βελέσυος βασίλεια τοῦ Συρίας ἄρξαντος , καὶ παράδεισος πάνυ μέγας καὶ καλός , ἔχων πάντα ὅσα ὧραι φύουσι . Κῦρος δʼ αὐτὸν ἐξέκοψε καὶ τὰ βασίλεια κατέκαυσεν . | From there he marches five stages, thirty parasangs, to the sources of the river Dardas, whose width is [that] of a plethron. There were the palace of Belesys, the one who had ruled Syria, and a very large and beautiful park, having everything that the seasons produce. Cyrus cut him down and burned the palace."
+   ],
+   "candidates": [
+    {
+     "place": "pleiades:29492",
+     "title": "Assyria (kingdom)",
+     "type": "region",
+     "at": "36.20599, 43.2705",
+     "description": "Aššur, later Māt Aššur ('the land of the god Aššur'), grew from a small city-state and important trading center to a powerful, wide-spread empire. At is zenith in the seventh century BC, the Assyrian Empire (883-609 BC) dominated much of the Middle East and the Eastern Mediterranean, stretching from the Persian Gulf in the south to the Mediterranean Sea in the west. Assyria's heartland, an area also referred to as Subartu, roughly corresponds to northern Iraq (Nineveh Governorate) and includes the numerous important cities, especially Aššur (Assyria's traditional religious and administrative capital), Kalhu, Dur-Šarrukin, and Nineveh (the capital of the Assyrian Empire)."
+    },
+    {
+     "place": "pleiades:569131178",
+     "title": "(As)Syria (region) ",
+     "type": "region",
+     "at": "36.10511, 43.24518",
+     "description": "The long-lived, ancient region of Assyria, which originated with ancient Aššur and its empire in the early first millennium BCE. Understanding of its extent shifted with time and the perspectives of ancient writers. For Herodotus, Pliny, and Strabo (whose individual understanding seems to have differed), it was a broad region, centered on Mesopotamia. For the Assyrian kings and subsequent imperial powers of the region (as well as Biblical authors), it was confined to a more specific area along the Tigris, corresponding to what is now sometimes referred to as the \"Assyrian Homeland\". It seems likely that this tighter definition also applied to the ephemeral Roman province of Assyria that is reported to have been established during Trajan's short-lived incursion into Mesopotamia."
+    },
+    {
+     "place": "pleiades:1306",
+     "title": "Syria",
+     "type": "region",
+     "at": "37.5, 37.5",
+     "description": "An ancient place, cited: BAtlas 1 K3 Syria"
+    }
+   ]
+  },
+  {
+   "item": "p40",
+   "name": "φοινίκη",
+   "forms": [
+    "Φοινίκη",
+    "Φοινίκης"
+   ],
+   "passages": "2",
+   "examples": [
+    "1.4.5: ταύτης ἕνεκα τῆς παρόδου Κῦρος τὰς ναῦς μετεπέμψατο , ὅπως ὁπλίτας ἀποβιβάσειεν εἴσω καὶ ἔξω τῶν πυλῶν , καὶ βιασόμενος τοὺς πολεμίους εἰ φυλάττοιεν ἐπὶ ταῖς Συρίαις πύλαις , ὅπερ ᾤετο ποιήσειν ὁ Κῦρος τὸν Ἀβροκόμαν , ἔχοντα πολὺ στράτευμα . Ἀβροκόμας δὲ οὐ τοῦτʼ ἐποίησεν , ἀλλʼ ἐπεὶ ἤκουσε Κῦρον ἐν Κιλικίᾳ ὄντα , ἀναστρέψας ἐκ Φοινίκης παρὰ βασιλέα ἀπήλαυνεν , ἔχων , ὡς ἐλέγετο , τριάκοντα μυριάδας στρατιᾶς . | For the sake of this passage, Cyrus sent for the ships, so that he might land hoplites both inside and outside the gates, and so force the enemy, if they should try to guard the Syrian gates—which was just what he thought Cyrus would do—Abrocomas having a very large army. Abrocomas, however, did not do this, but when he heard that Cyrus was in Cilicia, he turned back from Phoenicia and marched away to join the King, having, as it was said, three hundred thousand of an army.",
+    "1.7.12: τοῦ δὲ βασιλέως στρατεύματος ἦσαν ἄρχοντες καὶ στρατηγοὶ καὶ ἡγεμόνες τέτταρες , τριάκοντα μυριάδων ἕκαστος , Ἀβροκόμας , Τισσαφέρνης , Γωβρύας , Ἀρβάκης . τούτων δὲ παρεγένοντο ἐν τῇ μάχῃ ἐνενήκοντα μυριάδες καὶ ἅρματα δρεπανηφόρα ἑκατὸν καὶ πεντήκοντα · Ἀβροκόμας δὲ ὑστέρησε τῆς μάχης ἡμέραις πέντε , ἐκ Φοινίκης ἐλαύνων . | Of the King's army, there were commanders and generals and leaders, four in number, each in command of thirty myriads: Abrocomas, Tissaphernes, Gobryas, and Arbaces. Of these, there were present in the battle nine hundred thousand, and a hundred and fifty scythe-bearing chariots. Abrocomas, marching from Phoenicia, arrived too late for the battle by five days."
+   ],
+   "candidates": [
+    {
+     "place": "pleiades:678334",
+     "title": "Phoenice (region)",
+     "type": "region",
+     "at": "33.25, 35.25",
+     "description": "Ancient Phoenicia."
+    },
+    {
+     "place": "pleiades:531061",
+     "title": "Phoinike/Finiq",
+     "type": "settlement",
+     "at": "39.91343, 20.0588",
+     "description": "Phoinike (modern Finiq in Albania) was an ancient Greek city of Epirus and the location of the Treaty of Phoenice which ended the First Macedonian War."
+    },
+    {
+     "place": "pleiades:639053",
+     "title": "Phoinike",
+     "type": "settlement",
+     "at": "36.26458, 29.42122",
+     "description": "An ancient place, cited: BAtlas 65 B5 Phoinike"
+    },
+    {
+     "place": "pleiades:531062",
+     "title": "Phoinike (Mesopotam)",
+     "type": "settlement",
+     "at": "39.91208, 20.11964",
+     "description": "An ancient place, cited: BAtlas 54 B2 Phoinike 2"
+    }
+   ]
+  },
+  {
+   "item": "p41",
+   "name": "μυρίανδος",
+   "forms": [
+    "Μυρίανδος",
+    "Μυρίανδον"
+   ],
+   "passages": "1",
+   "examples": [
+    "1.4.6: ἐντεῦθεν ἐξελαύνει διὰ Συρίας σταθμὸν ἕνα παρασάγγας πέντε εἰς Μυρίανδον , πόλιν οἰκουμένην ὑπὸ Φοινίκων ἐπὶ τῇ θαλάττῃ · ἐμπόριον δʼ ἦν τὸ χωρίον καὶ ὥρμουν αὐτόθι ὁλκάδες πολλαί . ἐνταῦθʼ ἔμεινεν ἡμέρας ἑπτά · | From there he marches through Syria one stage, five parasangs, to Myriandus, a city inhabited by Phoenicians on the sea. The place was a trading-post, and many merchant vessels lay at anchor there. There he remained seven days."
+   ],
+   "candidates": [
+    {
+     "place": "pleiades:658541",
+     "title": "Myriand(r)os",
+     "type": "settlement",
+     "at": "36.56584, 36.11035",
+     "description": "Myriand(r)os was an ancient Phoenician port near modern İskenderun, Turkey."
+    }
+   ]
+  },
+  {
+   "item": "p42",
+   "name": "φοῖνιξ",
+   "forms": [
+    "Φοῖνιξ",
+    "Φοινίκων"
+   ],
+   "passages": "1",
+   "examples": [
+    "1.4.6: ἐντεῦθεν ἐξελαύνει διὰ Συρίας σταθμὸν ἕνα παρασάγγας πέντε εἰς Μυρίανδον , πόλιν οἰκουμένην ὑπὸ Φοινίκων ἐπὶ τῇ θαλάττῃ · ἐμπόριον δʼ ἦν τὸ χωρίον καὶ ὥρμουν αὐτόθι ὁλκάδες πολλαί . ἐνταῦθʼ ἔμεινεν ἡμέρας ἑπτά · | From there he marches through Syria one stage, five parasangs, to Myriandus, a city inhabited by Phoenicians on the sea. The place was a trading-post, and many merchant vessels lay at anchor there. There he remained seven days."
+   ],
+   "candidates": [
+    {
+     "place": "pleiades:570606",
+     "title": "Phoinix (river)",
+     "type": "river",
+     "at": "38.30322, 22.01099",
+     "description": "An ancient place, cited: BAtlas 58 B1 Phoinix fl."
+    },
+    {
+     "place": "pleiades:639056",
+     "title": "Phoinix",
+     "type": "settlement",
+     "at": "36.29295, 30.13901",
+     "description": "An ancient place, cited: BAtlas 65 D5 Phoinix"
+    },
+    {
+     "place": "pleiades:639057",
+     "title": "[Phoinix] (river)",
+     "type": "river",
+     "at": "36.25, 30.25",
+     "description": "An ancient place, cited: BAtlas 65 D5 [Phoinix] fl."
+    },
+    {
+     "place": "pleiades:589993",
+     "title": "Phoinix",
+     "type": "settlement",
+     "at": "35.19919, 24.07828",
+     "description": "Phoinix was an ancient coastal city of western Crete that served as the port of inland Anopolis and also of later Aradena."
+    },
+    {
+     "place": "pleiades:589994",
+     "title": "Phoinix?",
+     "type": "settlement",
+     "at": "35.18662, 24.34668",
+     "description": "An ancient place, cited: BAtlas 60 B2 Phoinix?"
+    },
+    {
+     "place": "pleiades:599883",
+     "title": "Phoinix",
+     "type": "settlement",
+     "at": "36.63333, 28.11667",
+     "description": "An ancient city of Caria located on the Loryma peninsula southwest of Marmaris."
+    }
+   ]
+  },
+  {
+   "item": "p43",
+   "name": "τράλλις",
+   "forms": [
+    "Τράλλις",
+    "Τράλλεσι"
+   ],
+   "passages": "1",
+   "examples": [
+    "1.4.8: Κῦρος δὲ συγκαλέσας τοὺς στρατηγοὺς εἶπεν · ἀπολελοίπασιν ἡμᾶς Ξενίας καὶ Πασίων . ἀλλʼ εὖ γε μέντοι ἐπιστάσθων ὅτι οὔ τε ἀποδεδράκασιν · οἶδα γὰρ ὅπῃ οἴχονται · οὔ τε ἀποπεφεύγασιν · ἔχω γὰρ τριήρεις ὥστε ἑλεῖν τὸ ἐκείνων πλοῖον · ἀλλὰ μὰ τοὺς θεοὺς οὐκ ἔγωγε αὐτοὺς διώξω , οὐ δʼ ἐρεῖ οὐδεὶς ὡς ἐγὼ ἕως μὲν ἂν παρῇ τις χρῶμαι , ἐπειδὰν δὲ ἀπιέναι βούληται , συλλαβὼν καὶ αὐτοὺς κακῶς ποιῶ καὶ τὰ χρήματα ἀποσυλῶ . ἀλλὰ ἴτωσαν , εἰδότες ὅτι κακίους εἰσὶ περὶ ἡμᾶς ἢ ἡμεῖς περὶ ἐκείνους . καίτοι ἔχω γε αὐτῶν καὶ τέκνα καὶ γυναῖκας ἐν Τράλλεσι φρουρούμενα · ἀλλʼ οὐ δὲ τούτων στερήσονται , ἀλλʼ ἀπολήψονται τῆς πρόσθεν ἕνεκα περὶ ἐμὲ ἀρετῆς . | And Cyrus, having called together the generals, said: Xenias and Pasion have deserted us. But let them well know, however, that they have not run away. For I know where they have gone. Nor have they escaped. For I have triremes, so as to capture their vessel. But, by the gods, I for my part will not pursue them, and no one shall say that, as long as anyone chose to make use of my services, I did so, but that whenever he wished to go away, I seized him and treated him badly and stripped him of his money. But let them go, knowing that they are worse off with regard to us than we [are] with regard to them. And yet I do have their children and wives too, guarded at Tralles. But they will not be deprived of these things; rather, they will receive in return [the reward] for their former valor on my behalf."
+   ],
+   "candidates": [
+    {
+     "place": "pleiades:599987",
+     "title": "Tralles/Dia/Seleuceia ad Maeandrum/Kaisareia",
+     "type": "settlement",
+     "at": "37.85983, 27.8346",
+     "description": "Tralles/Dia/Seleuceia ad Maeandrum/Kaisareia was an ancient city founded by Argives and Trallians that then fell under the sway of the Persian Empire and, later, Hellenistic kings."
+    }
+   ]
+  },
+  {
+   "item": "p44",
+   "name": "χάλος",
+   "forms": [
+    "Χάλος",
+    "Χάλον"
+   ],
+   "passages": "1",
+   "examples": [
+    "1.4.9: καὶ ὁ μὲν ταῦτα εἶπεν · οἱ δὲ Ἕλληνες , εἴ τις καὶ ἀθυμότερος ἦν πρὸς τὴν ἀνάβασιν , ἀκούοντες τὴν Κύρου ἀρετὴν ἥδιον καὶ προθυμότερον συνεπορεύοντο . μετὰ ταῦτα Κῦρος ἐξελαύνει σταθμοὺς τέτταρας παρασάγγας εἴκοσιν ἐπὶ τὸν Χάλον ποταμόν , ὄντα τὸ εὖρος πλέθρου , πλήρη δʼ ἰχθύων μεγάλων καὶ πραέων , οὓς οἱ Σύροι θεοὺς ἐνόμιζον καὶ ἀδικεῖν οὐκ εἴων , οὐ δὲ τὰς περιστεράς . αἱ δὲ κῶμαι ἐν αἷς ἐσκήνουν Παρυσάτιδος ἦσαν εἰς ζώνην δεδομέναι . | And he said this. The Greeks, even if any of them was somewhat more disheartened at the march up-country, nevertheless, hearing of Cyrus's courage, marched on together both more gladly and more eagerly. After this Cyrus marches four stages, twenty parasangs, to the Chalus River, which is a plethron in width, full of large, tame fish, which the Syrians regarded as gods and did not allow anyone to harm, nor the doves either. The villages in which they were encamped had been given to Parysatis for her girdle-money."
+   ],
+   "candidates": [
+    {
+     "place": "pleiades:658408",
+     "title": "Belus/Chalos? (river)",
+     "type": "river",
+     "at": "36.25, 37.25",
+     "description": "An ancient place, cited: BAtlas 67 E4 Belus/Chalos? fl."
+    }
+   ]
+  },
+  {
+   "item": "p45",
+   "name": "σύρος",
+   "forms": [
+    "Σύροι"
+   ],
+   "passages": "1",
+   "examples": [
+    "1.4.9: καὶ ὁ μὲν ταῦτα εἶπεν · οἱ δὲ Ἕλληνες , εἴ τις καὶ ἀθυμότερος ἦν πρὸς τὴν ἀνάβασιν , ἀκούοντες τὴν Κύρου ἀρετὴν ἥδιον καὶ προθυμότερον συνεπορεύοντο . μετὰ ταῦτα Κῦρος ἐξελαύνει σταθμοὺς τέτταρας παρασάγγας εἴκοσιν ἐπὶ τὸν Χάλον ποταμόν , ὄντα τὸ εὖρος πλέθρου , πλήρη δʼ ἰχθύων μεγάλων καὶ πραέων , οὓς οἱ Σύροι θεοὺς ἐνόμιζον καὶ ἀδικεῖν οὐκ εἴων , οὐ δὲ τὰς περιστεράς . αἱ δὲ κῶμαι ἐν αἷς ἐσκήνουν Παρυσάτιδος ἦσαν εἰς ζώνην δεδομέναι . | And he said this. The Greeks, even if any of them was somewhat more disheartened at the march up-country, nevertheless, hearing of Cyrus's courage, marched on together both more gladly and more eagerly. After this Cyrus marches four stages, twenty parasangs, to the Chalus River, which is a plethron in width, full of large, tame fish, which the Syrians regarded as gods and did not allow anyone to harm, nor the doves either. The villages in which they were encamped had been given to Parysatis for her girdle-money."
+   ],
+   "candidates": [
+    {
+     "place": "pleiades:590067",
+     "title": "Syros (island)",
+     "type": "island",
+     "at": "37.43286, 24.90945",
+     "description": "Syros is an island in the Cyclades in the Aegean Sea. Human settlement on Syros began at least 5,000 years ago with the so-called Kastri culture."
+    },
+    {
+     "place": "pleiades:590066",
+     "title": "Syros",
+     "type": "settlement-modern",
+     "at": "37.44456, 24.94231",
+     "description": "An ancient place, cited: BAtlas 60 A5 Syros"
+    }
+   ]
+  },
+  {
+   "item": "p46",
+   "name": "δάρδας",
+   "forms": [
+    "Δάρδας",
+    "Δάρδατος"
+   ],
+   "passages": "1",
+   "examples": [
+    "1.4.10: ἐντεῦθεν ἐξελαύνει σταθμοὺς πέντε παρασάγγας τριάκοντα ἐπὶ τὰς πηγὰς τοῦ Δάρδατος ποταμοῦ , οὗ τὸ εὖρος πλέθρου . ἐνταῦθα ἦσαν τὰ Βελέσυος βασίλεια τοῦ Συρίας ἄρξαντος , καὶ παράδεισος πάνυ μέγας καὶ καλός , ἔχων πάντα ὅσα ὧραι φύουσι . Κῦρος δʼ αὐτὸν ἐξέκοψε καὶ τὰ βασίλεια κατέκαυσεν . | From there he marches five stages, thirty parasangs, to the sources of the river Dardas, whose width is [that] of a plethron. There were the palace of Belesys, the one who had ruled Syria, and a very large and beautiful park, having everything that the seasons produce. Cyrus cut him down and burned the palace."
+   ],
+   "candidates": [
+    {
+     "place": "pleiades:658451",
+     "title": "Dardas (river)",
+     "type": "river",
+     "at": "36.25, 37.75",
+     "description": "An ancient place, cited: BAtlas 67 F4 Dardas fl."
+    }
+   ]
+  },
+  {
+   "item": "p47",
+   "name": "θάψακος",
+   "forms": [
+    "Θάψακος"
+   ],
+   "passages": "1",
+   "examples": [
+    "1.4.11: ἐντεῦθεν ἐξελαύνει σταθμοὺς τρεῖς παρασάγγας πεντεκαίδεκα ἐπὶ τὸν Εὐφράτην ποταμόν , ὄντα τὸ εὖρος τεττάρων σταδίων · καὶ πόλις αὐτόθι ᾠκεῖτο μεγάλη καὶ εὐδαίμων Θάψακος ὄνομα . ἐνταῦθα ἔμεινεν ἡμέρας πέντε . καὶ Κῦρος μεταπεμψάμενος τοὺς στρατηγοὺς τῶν Ἑλλήνων ἔλεγεν ὅτι ἡ ὁδὸς ἔσοιτο πρὸς βασιλέα μέγαν εἰς Βαβυλῶνα · καὶ κελεύει αὐτοὺς λέγειν ταῦτα τοῖς στρατιώταις καὶ ἀναπείθειν ἕπεσθαι . | From there he marches three stages, fifteen parasangs, to the Euphrates river, which is four stades in width. And there a great and prosperous city was inhabited, Thapsacus by name. There he remained five days. And Cyrus, having summoned the generals of the Greeks, said that the march would be against the great king, to Babylon. And he orders them to say this to the soldiers, and to persuade [them] to follow."
+   ],
+   "candidates": [
+    {
+     "place": "pleiades:674270",
+     "title": "Thapsacus",
+     "type": "unlocated",
+     "at": "31.5, 44.5",
+     "description": "The location of the ancient site of Thapsacus is no longer known, but it lay on the western bank of the Euphrates River."
+    }
+   ]
+  },
+  {
+   "item": "p48",
+   "name": "βαβυλών",
+   "forms": [
+    "Βαβυλών",
+    "Βαβυλῶνα"
+   ],
+   "passages": "3",
+   "examples": [
+    "1.4.11: ἐντεῦθεν ἐξελαύνει σταθμοὺς τρεῖς παρασάγγας πεντεκαίδεκα ἐπὶ τὸν Εὐφράτην ποταμόν , ὄντα τὸ εὖρος τεττάρων σταδίων · καὶ πόλις αὐτόθι ᾠκεῖτο μεγάλη καὶ εὐδαίμων Θάψακος ὄνομα . ἐνταῦθα ἔμεινεν ἡμέρας πέντε . καὶ Κῦρος μεταπεμψάμενος τοὺς στρατηγοὺς τῶν Ἑλλήνων ἔλεγεν ὅτι ἡ ὁδὸς ἔσοιτο πρὸς βασιλέα μέγαν εἰς Βαβυλῶνα · καὶ κελεύει αὐτοὺς λέγειν ταῦτα τοῖς στρατιώταις καὶ ἀναπείθειν ἕπεσθαι . | From there he marches three stages, fifteen parasangs, to the Euphrates river, which is four stades in width. And there a great and prosperous city was inhabited, Thapsacus by name. There he remained five days. And Cyrus, having summoned the generals of the Greeks, said that the march would be against the great king, to Babylon. And he orders them to say this to the soldiers, and to persuade [them] to follow.",
+    "1.4.13: ταῦτα οἱ στρατηγοὶ Κύρῳ ἀπήγγελλον · ὁ δʼ ὑπέσχετο ἀνδρὶ ἑκάστῳ δώσειν πέντε ἀργυρίου μνᾶς , ἐπὰν εἰς Βαβυλῶνα ἥκωσι , καὶ τὸν μισθὸν ἐντελῆ μέχρι ἂν καταστήσῃ τοὺς Ἕλληνας εἰς Ἰωνίαν πάλιν . τὸ μὲν δὴ πολὺ τοῦ Ἑλληνικοῦ οὕτως ἐπείσθη . Μένων δὲ πρὶν δῆλον εἶναι τί ποιήσουσιν οἱ ἄλλοι στρατιῶται , πότερον ἕψονται Κύρῳ ἢ οὔ , συνέλεξε τὸ αὑτοῦ στράτευμα χωρὶς τῶν ἄλλων καὶ ἔλεξε τάδε . | The generals were reporting these things to Cyrus. He promised to give each man five minas of silver when they arrived at Babylon, and [to give] the full pay until he reestablished the Greeks back in Ionia. Indeed, a great part of the Greek force was thus persuaded. But Menon, before it was clear what the other soldiers would do, whether they would follow Cyrus or not, gathered his own army apart from the others and said this:",
+    "1.5.5: ἐνταῦθʼ ἔμειναν ἡμέρας τρεῖς καὶ ἐπεσιτίσαντο . ἐντεῦθεν ἐξελαύνει σταθμοὺς ἐρήμους τρισκαίδεκα παρασάγγας ἐνενήκοντα τὸν Εὐφράτην ποταμὸν ἐν δεξιᾷ ἔχων , καὶ ἀφικνεῖται ἐπὶ Πύλας . ἐν τούτοις τοῖς σταθμοῖς πολλὰ τῶν ὑποζυγίων ἀπώλετο ὑπὸ λιμοῦ · οὐ γὰρ ἦν χόρτος οὐ δὲ ἄλλο οὐδὲν δένδρον , ἀλλὰ ψιλὴ ἦν ἅπασα ἡ χώρα · οἱ δὲ ἐνοικοῦντες ὄνους ἀλέτας παρὰ τὸν ποταμὸν ὀρύττοντες καὶ ποιοῦντες εἰς Βαβυλῶνα ἦγον καὶ ἐπώλουν καὶ ἀνταγοράζοντες σῖτον ἔζων . | There they stayed three days and provisioned themselves. From there he marches thirteen stages, ninety parasangs, keeping the Euphrates river on his right, and arrives at the Gates. During these stages many of the pack animals perished from hunger. For there was no grass, nor any other tree, but the whole country was entirely bare. The inhabitants, digging along the river for donkeys to grind with and making [millstones], brought and sold them into Babylon, and they lived by buying grain in exchange."
+   ],
+   "candidates": [
+    {
+     "place": "pleiades:893951",
+     "title": "Babylon",
+     "type": "urban",
+     "at": "32.53729, 44.42497",
+     "description": "The ancient city of Babylon began as an Akkadian city-state founded by Amorites in 1894 B.C. The city was also the seat of the Neo-Babylonian Empire from 608 to 539 B.C."
+    },
+    {
+     "place": "pleiades:727082",
+     "title": "Babylon/al-Fusṭāṭ/Old Cairo",
+     "type": "fortified-settlement",
+     "at": "30.00578, 31.2301",
+     "description": "An ancient fortified city of the Nile Delta of Egypt, located at Babylon in the area today known as Coptic Cairo. Under the name al-Fusṭāṭ, it became the political center of Egypt following the Arab conquest in the 7th century CE."
+    }
+   ]
+  },
+  {
+   "item": "p49",
+   "name": "ἀράξης",
+   "forms": [
+    "Ἀράξης",
+    "Ἀράξην"
+   ],
+   "passages": "1",
+   "examples": [
+    "1.4.19: ἐντεῦθεν ἐξελαύνει διὰ τῆς Συρίας σταθμοὺς ἐννέα παρασάγγας πεντήκοντα · καὶ ἀφικνοῦνται πρὸς τὸν Ἀράξην ποταμόν . ἐνταῦθα ἦσαν κῶμαι πολλαὶ μεσταὶ σίτου καὶ οἴνου . ἐνταῦθα ἔμειναν ἡμέρας τρεῖς καὶ ἐπεσιτίσαντο . | From there he marches through Syria nine stages, fifty parasangs. And they arrive at the river Araxes. There were many villages there, full of grain and wine. There they remained three days and provisioned themselves."
+   ],
+   "candidates": [
+    {
+     "place": "pleiades:59969",
+     "title": "Oxus (river)",
+     "type": "river",
+     "at": "40.03303, 62.932",
+     "description": "Oxus fl. (modern Amu Darya river) is a major river of central Asia. It flows from the Pamir Mountains to the Aral Sea."
+    },
+    {
+     "place": "pleiades:59844",
+     "title": "Iaxartes/Silis/Tanais (river)",
+     "type": "river",
+     "at": "43.43289, 66.5156",
+     "description": "Iaxartes/Silis/Tanais fl. (Syr Darya river) is a river of Central Asia. It flows from the Tian Shan Mountains in Kyrgyzstan and eastern Uzbekistan to the remains of the Aral Sea."
+    },
+    {
+     "place": "pleiades:922701",
+     "title": "Pulvar/Araxes? (river)",
+     "type": "river",
+     "at": "30.20515, 53.04481",
+     "description": "The modern Pulvar/Sivand river in Iran is a tributary of the Kor river and flows near the site of Pasargadae and through the archaeologically significant Bolaghi Gorge. As such, it is possibly to be identified as the eastern upper course of the ancient Araxes."
+    },
+    {
+     "place": "pleiades:922672",
+     "title": "Kur/Araxes? (river)",
+     "type": "river",
+     "at": "29.85487, 52.87059",
+     "description": "The modern Kor/Kur river in Iran is possibly to be identified as the upper course of the ancient Araxes river in Koile Syria."
+    },
+    {
+     "place": "pleiades:884118",
+     "title": "Araxes (river)",
+     "type": "river",
+     "at": "39.6115, 44.76853",
+     "description": "Araxes fl. is one of the largest rivers of the Caucasus."
+    }
+   ]
+  },
+  {
+   "item": "p50",
+   "name": "ἀραβία",
+   "forms": [
+    "Ἀραβία",
+    "Ἀραβίας"
+   ],
+   "passages": "1",
+   "examples": [
+    "1.5.1: ἐντεῦθεν ἐξελαύνει διὰ τῆς Ἀραβίας τὸν Εὐφράτην ποταμὸν ἐν δεξιᾷ ἔχων σταθμοὺς ἐρήμους πέντε παρασάγγας τριάκοντα καὶ πέντε . ἐν τούτῳ δὲ τῷ τόπῳ ἦν μὲν ἡ γῆ πεδίον ἅπαν ὁμαλὲς ὥσπερ θάλαττα , ἀψινθίου δὲ πλῆρες · εἰ δέ τι καὶ ἄλλο ἐνῆν ὕλης ἢ καλάμου , ἅπαντα ἦσαν εὐώδη ὥσπερ ἀρώματα · | From there he marches through Arabia, keeping the Euphrates river on his right, five desert stages, thirty-five parasangs. In that place, the ground was a plain, all level like the sea, [0] full of wormwood; And if any other wood or reed was also in it, all things were fragrant, as [plants] are [fragrant]."
+   ],
+   "candidates": [
+    {
+     "place": "pleiades:29475",
+     "title": "Arabia (region)",
+     "type": "region",
+     "at": "24.149, 46.55153",
+     "description": "The Arabian peninsula."
+    },
+    {
+     "place": "pleiades:912809",
+     "title": "Arabia",
+     "type": "region",
+     "at": "29.5, 45.5",
+     "description": "An ancient place, cited: BAtlas 93 B4 Arabia"
+    },
+    {
+     "place": "pleiades:756537",
+     "title": "Arabia (region in Egypt)",
+     "type": "region",
+     "at": "27.25, 31.75",
+     "description": "Some ancient documents refer to the desert area east of the Nile at roughly the latitude of Lykopolis/Siout as \"Arabia\"."
+    },
+    {
+     "place": "pleiades:874334",
+     "title": "Arabia (region in Mesopotamia)",
+     "type": "mountain",
+     "at": "37.03006, 39.31985",
+     "description": "Some texts of the late Roman Empire use the name \"Arabia\" for a region in Mesopotamia. The sources and scholarly speculation about origins of the name and the location of the reason are summarized by Dillemann. In BAtlas, T. Sinclair identifies this Arabia with \"Tektek Dağ and district of Viranşehir.\""
+    }
+   ]
+  },
+  {
+   "item": "p51",
+   "name": "ὀρόντης",
+   "forms": [
+    "Ὀρόντας"
+   ],
+   "passages": "6",
+   "examples": [
+    "1.6.3: ὁ δʼ Ὀρόντας νομίσας ἑτοίμους εἶναι αὑτῷ τοὺς ἱππέας γράφει ἐπιστολὴν παρὰ βασιλέα ὅτι ἥξοι ἔχων ἱππέας ὡς ἂν δύνηται πλείστους · ἀλλὰ φράσαι τοῖς αὑτοῦ ἱππεῦσιν ἐκέλευεν ὡς φίλιον αὐτὸν ὑποδέχεσθαι . ἐνῆν δὲ ἐν τῇ ἐπιστολῇ καὶ τῆς πρόσθεν φιλίας ὑπομνήματα καὶ πίστεως . ταύτην τὴν ἐπιστολὴν δίδωσι πιστῷ ἀνδρί , ὡς ᾤετο · ὁ δὲ λαβὼν Κύρῳ δίδωσιν . | But Orontas, thinking that his cavalry were ready for him, writes a letter to the King saying that he would come bringing as many cavalry as he could. But he ordered [him] to tell his own horsemen to receive him as a friend In the letter there were reminders of the former friendship and of good faith. He gives this letter to a trustworthy man, as he thought. And he took him and gave him to Cyrus.",
+    "1.6.5: Κλέαρχον δὲ καὶ εἴσω παρεκάλεσε σύμβουλον , ὅς γε καὶ αὐτῷ καὶ τοῖς ἄλλοις ἐδόκει προτιμηθῆναι μάλιστα τῶν Ἑλλήνων . ἐπεὶ δʼ ἐξῆλθεν , ἀπήγγειλε τοῖς φίλοις τὴν κρίσιν τοῦ Ὀρόντα ὡς ἐγένετο · οὐ γὰρ ἀπόρρητον ἦν . | And he summoned Clearchus also inside as an adviser, who, it seemed, was held in the highest honor both by him and by the others among the Greeks. And when he had gone out, he reported to his friends how the trial of Orontas had turned out. For it was not a secret.",
+    "1.6.6: ἔφη δὲ Κῦρον ἄρχειν τοῦ λόγου ὧδε . παρεκάλεσα ὑμᾶς , ἄνδρες φίλοι , ὅπως σὺν ὑμῖν βουλευόμενος ὅ τι δίκαιόν ἐστι καὶ πρὸς θεῶν καὶ πρὸς ἀνθρώπων , τοῦτο πράξω περὶ Ὀρόντα τουτουί . τοῦτον γὰρ πρῶτον μὲν ὁ ἐμὸς πατὴρ ἔδωκεν ὑπήκοον εἶναι ἐμοί · ἐπεὶ δὲ ταχθείς , ὡς ἔφη αὐτός , ὑπὸ τοῦ ἐμοῦ ἀδελφοῦ οὗτος ἐπολέμησεν ἐμοὶ ἔχων τὴν ἐν Σάρδεσιν ἀκρόπολιν , καὶ ἐγὼ αὐτὸν προσπολεμῶν ἐποίησα ὥστε δόξαι τούτῳ τοῦ πρὸς ἐμὲ πολέμου παύσασθαι , καὶ δεξιὰν ἔλαβον καὶ ἔδωκα , μετὰ ταῦτα , ἔφη , Ὀρόντα , ἔστιν ὅ τι σε ἠδίκησα ; | He said that Cyrus began his speech thus: I have called you together, men and friends, in order that, deliberating with you, I may do whatever is just, both before the gods and before men, in this matter concerning Orontas here. For my father gave this man to me first of all to be obedient. \"When he was arrayed, as he himself said, by my brother, this man made war on me, taking the acropolis at Sardis, and I, making war against him in return, caused him to think it necessary to cease from the war against me, and I took and gave my right hand [on it]; after this,\" he said, \"Orontas, is there anything in which I have wronged you?\""
+   ],
+   "candidates": [
+    {
+     "place": "pleiades:658560",
+     "title": "Orontes (river)",
+     "type": "river",
+     "at": "35.37837, 36.47813",
+     "description": "The Orontes River is one of the chief rivers of the Levant."
+    },
+    {
+     "place": "pleiades:902985",
+     "title": "Alvand/Orontes/Oroandes M.",
+     "type": "mountain",
+     "at": "33.545, 50.20893",
+     "description": "An ancient place, cited: BAtlas 92 D2 Alvand/Orontes/Oroandes M."
+    }
+   ]
+  },
+  {
+   "item": "p52",
+   "name": "ἄρτεμις",
+   "forms": [
+    "Ἄρτεμις",
+    "Ἀρτέμιδος"
+   ],
+   "passages": "1",
+   "examples": [
+    "1.6.7: ἀπεκρίνατο ὅτι οὔ . πάλιν δὲ ὁ Κῦρος ἠρώτα · οὐκοῦν ὕστερον , ὡς αὐτὸς σὺ ὁμολογεῖς , οὐδὲν ὑπʼ ἐμοῦ ἀδικούμενος ἀποστὰς εἰς Μυσοὺς κακῶς ἐποίεις τὴν ἐμὴν χώραν ὅ τι ἐδύνω ; ἔφη Ὀρόντας . οὐκοῦν , ἔφη ὁ Κῦρος , ὁπότʼ αὖ ἔγνως τὴν σαυτοῦ δύναμιν , ἐλθὼν ἐπὶ τὸν τῆς Ἀρτέμιδος βωμὸν μεταμέλειν τέ σοι ἔφησθα καὶ πείσας ἐμὲ πιστὰ πάλιν ἔδωκάς μοι καὶ ἔλαβες παρʼ ἐμοῦ ; καὶ ταῦθʼ ὡμολόγει Ὀρόντας . | He answered that [he would] not [do it]. And Cyrus asked again: Did you not later, then, as you yourself admit, though suffering no wrong from me, revolt to the Mysians and do whatever harm you could to my country? Orontas said [this]. \"Well then,\" said Cyrus, \"when in turn you recognized your own power, and came to the altar of Artemis, didn't you also say to me that you would not repent, and, having persuaded me, did you not again give me pledges, and did you not take pledges from me?\" And Orontas admitted these things."
+   ],
+   "candidates": [
+    {
+     "place": "pleiades:707486",
+     "title": "Achna",
+     "type": "sanctuary",
+     "at": "35.05708, 33.79148",
+     "description": "Achna is a modern village on Cyprus where evidence exists for an ancient sanctuary dedicated to a goddess perhaps associated with Artemis."
+    },
+    {
+     "place": "pleiades:579878",
+     "title": "Artemis Tauropolos temple",
+     "type": "sanctuary",
+     "at": "37.97975, 24.00891",
+     "description": "Near Artemida/Loutsa in modern Attiki, the archaeological remains of a temple in the Doric order were first identified in 1956. Excavators identified the sanctuary as belonging to Artemis Tauropolos. The compilers of the Barrington Atlas, in keeping with the discussion offered in PECS by C.W.J. Eliot, associate the temple site with the deme of Halai Araphenides."
+    },
+    {
+     "place": "pleiades:511163",
+     "title": "Artemis",
+     "type": "station",
+     "at": "40.28635, 30.5933",
+     "description": "An ancient place, cited: BAtlas 52 H4 Artemis"
+    }
+   ]
+  },
+  {
+   "item": "p53",
+   "name": "βαβυλωνία",
+   "forms": [
+    "Βαβυλωνία",
+    "Βαβυλωνίας"
+   ],
+   "passages": "1",
+   "examples": [
+    "1.7.1: ἐντεῦθεν ἐξελαύνει διὰ τῆς Βαβυλωνίας σταθμοὺς τρεῖς παρασάγγας δώδεκα . ἐν δὲ τῷ τρίτῳ σταθμῷ Κῦρος ἐξέτασιν ποιεῖται τῶν Ἑλλήνων καὶ τῶν βαρβάρων ἐν τῷ πεδίῳ περὶ μέσας νύκτας · ἐδόκει γὰρ εἰς τὴν ἐπιοῦσαν ἕω ἥξειν βασιλέα σὺν τῷ στρατεύματι μαχούμενον · καὶ ἐκέλευε Κλέαρχον μὲν τοῦ δεξιοῦ κέρως ἡγεῖσθαι , Μένωνα δὲ τὸν Θετταλὸν τοῦ εὐωνύμου , αὐτὸς δὲ τοὺς ἑαυτοῦ διέταξε . | From there he marches through Babylonia three stages, twelve parasangs. On the third stage Cyrus holds a review of the Greeks and of the barbarians in the plain around midnight; For it seemed that the King would arrive with his army on the coming dawn to fight. And he ordered Clearchus to command the right wing, and Menon the Thessalian [to command] the left, while he himself arrayed his own [troops]."
+   ],
+   "candidates": [
+    {
+     "place": "pleiades:912816",
+     "title": "Babylonia",
+     "type": "region",
+     "at": "31.62834, 45.4954",
+     "description": "An ancient region in Mesopotamia."
+    },
+    {
+     "place": "pleiades:893951",
+     "title": "Babylon",
+     "type": "urban",
+     "at": "32.53729, 44.42497",
+     "description": "The ancient city of Babylon began as an Akkadian city-state founded by Amorites in 1894 B.C. The city was also the seat of the Neo-Babylonian Empire from 608 to 539 B.C."
+    },
+    {
+     "place": "pleiades:727082",
+     "title": "Babylon/al-Fusṭāṭ/Old Cairo",
+     "type": "fortified-settlement",
+     "at": "30.00578, 31.2301",
+     "description": "An ancient fortified city of the Nile Delta of Egypt, located at Babylon in the area today known as Coptic Cairo. Under the name al-Fusṭāṭ, it became the political center of Egypt following the Arab conquest in the 7th century CE."
+    }
+   ]
+  },
+  {
+   "item": "p54",
+   "name": "σάμος",
+   "forms": [
+    "Σάμιος"
+   ],
+   "passages": "1",
+   "examples": [
+    "1.7.5: ἐνταῦθα Γαυλίτης παρών , φυγὰς Σάμιος , πιστὸς δὲ Κύρῳ , εἶπεν · καὶ μήν , ὦ Κῦρε , λέγουσί τινες ὅτι πολλὰ ὑπισχνῇ νῦν διὰ τὸ ἐν τοιούτῳ εἶναι τοῦ κινδύνου προσιόντος , ἂν δὲ εὖ γένηταί τι , οὐ μεμνήσεσθαί σέ φασιν · ἔνιοι δὲ οὐ δʼ εἰ μεμνῇό τε καὶ βούλοιο δύνασθαι ἂν ἀποδοῦναι ὅσα ὑπισχνῇ . | There Gaulites, a Samian exile who was present and was trusted by Cyrus, said: And indeed, O Cyrus, some say that you now promise much because you are so close to danger, but that if things turn out well, they say you will not remember [it]. But some [say] not; but if you should both remember and be willing, you would be able to render whatever you promise."
+   ],
+   "candidates": [
+    {
+     "place": "pleiades:599926",
+     "title": "Samos (island)",
+     "type": "island",
+     "at": "37.73246, 26.83912",
+     "description": "The island of Samos."
+    },
+    {
+     "place": "pleiades:255976",
+     "title": "Anas (river)",
+     "type": "river",
+     "at": "38.69887, -5.97617",
+     "description": "An ancient place, cited: BAtlas 26 C3 Anas fl."
+    },
+    {
+     "place": "pleiades:570653",
+     "title": "Samikon/Samia",
+     "type": "city-wall",
+     "at": "37.52588, 21.59622",
+     "description": "A town of Triphylia in ancient Elis."
+    },
+    {
+     "place": "pleiades:599925",
+     "title": "Samos (settlement)",
+     "type": "settlement",
+     "at": "37.68825, 26.94448",
+     "description": "An ancient place, cited: BAtlas 61 D2 Samos"
+    },
+    {
+     "place": "pleiades:531093",
+     "title": "Same/Samos (settlement)",
+     "type": "settlement",
+     "at": "38.25082, 20.64762",
+     "description": "The primary ancient settlement and port on the island of Samos (modern Sami)."
+    },
+    {
+     "place": "pleiades:207420",
+     "title": "Samus (river)",
+     "type": "river",
+     "at": "47.57198, 23.20413",
+     "description": "The modern Șomeș/Szamos river, which flows through the modern countries of Romania and Hungary"
+    }
+   ]
+  },
+  {
+   "item": "p55",
+   "name": "ζεύς",
+   "forms": [
+    "Ζεύς",
+    "Δίʼ"
+   ],
+   "passages": "1",
+   "examples": [
+    "1.7.9: παρεκελεύοντο δὲ αὐτῷ πάντες ὅσοιπερ διελέγοντο μὴ μάχεσθαι , ἀλλʼ ὄπισθεν ἑαυτῶν τάττεσθαι . ἐν δὲ τῷ καιρῷ τούτῳ Κλέαρχος ὧδέ πως ἤρετο τὸν Κῦρον · οἴει γάρ σοι μαχεῖσθαι , ὦ Κῦρε , τὸν ἀδελφόν ; νὴ Δίʼ , ἔφη ὁ Κῦρος , εἴπερ γε Δαρείου καὶ Παρυσάτιδός ἐστι παῖς , ἐμὸς δὲ ἀδελφός , οὐκ ἀμαχεὶ ταῦτʼ ἐγὼ λήψομαι . | All who were conversing with him kept urging him not to fight but to station themselves behind them. At this moment, then, Clearchus asked Cyrus something like this: For do you think that your brother will fight you, O Cyrus? \"By Zeus,\" said Cyrus, \"if indeed he is the son of Darius and Parysatis, and my brother, I will not get hold of these things without a fight.\""
+   ],
+   "candidates": [
+    {
+     "place": "pleiades:599541",
+     "title": "Athena, Zeus?, T.",
+     "type": "sanctuary",
+     "at": "36.432, 25.418",
+     "description": "An ancient place, cited: BAtlas 61 A5 Athena, Zeus?, T."
+    },
+    {
+     "place": "pleiades:570763",
+     "title": "Zeus, T.",
+     "type": "temple-2",
+     "at": "37.62103, 24.35907",
+     "description": "The temple of Zeus Ikmaios on Keos."
+    }
+   ]
+  },
+  {
+   "item": "p56",
+   "name": "μηδία",
+   "forms": [
+    "Μηδία",
+    "Μηδίας"
+   ],
+   "passages": "1",
+   "examples": [
+    "1.7.15: παρετέτατο δὲ ἡ τάφρος ἄνω διὰ τοῦ πεδίου ἐπὶ δώδεκα παρασάγγας μέχρι τοῦ Μηδίας τείχους . ἦν δὲ παρὰ τὸν Εὐφράτην πάροδος στενὴ μεταξὺ τοῦ ποταμοῦ καὶ τῆς τάφρου ὡς εἴκοσι ποδῶν τὸ εὖρος · | And the ditch stretched up through the plain for twelve parasangs, as far as the wall of Media. There was along the Euphrates a narrow passage between the river and the trench, about twenty feet in width."
+   ],
+   "candidates": [
+    {
+     "place": "pleiades:903080",
+     "title": "Media/Mad(aya) (region)",
+     "type": "region",
+     "at": "35.04824, 48.91933",
+     "description": "Media/Mad(aya) was a region of northwestern Iran."
+    }
+   ]
+  },
+  {
+   "item": "p57",
+   "name": "φώκαια",
+   "forms": [
+    "Φώκαια",
+    "Φωκαΐδα"
+   ],
+   "passages": "1",
+   "examples": [
+    "1.10.2: βασιλεὺς δὲ καὶ οἱ σὺν αὐτῷ τά τε ἄλλα πολλὰ διαρπάζουσι καὶ τὴν Φωκαΐδα τὴν Κύρου παλλακίδα τὴν σοφὴν καὶ καλὴν λεγομένην εἶναι λαμβάνει . | And the King and those with him plunder many other things as well, and he takes the Phocaean, Cyrus's concubine, who was said to be wise and beautiful."
+   ],
+   "candidates": [
+    {
+     "place": "pleiades:550823",
+     "title": "Phocaea",
+     "type": "settlement",
+     "at": "38.6703, 26.75656",
+     "description": "An ancient settlement of Asia Minor, modern Foça in Turkey."
+    }
+   ]
+  }
+ ],
+ "decisions": [
+  {
+   "item": "p1",
+   "place": null,
+   "lemma": "κῦρος",
+   "greek": "Κῦρος",
+   "confidence": "certain",
+   "note": "Κῦρος here is the person (the prince/king), not a place."
+  },
+  {
+   "item": "p2",
+   "place": "pleiades:614691",
+   "lemma": "καστωλός",
+   "greek": "Καστωλός",
+   "confidence": "probable",
+   "note": "The 'plain of Castolus' is named after this unlocated place Kastollos."
+  },
+  {
+   "item": "p3",
+   "place": null,
+   "lemma": "ἕλλην",
+   "greek": "Ἕλληνες",
+   "confidence": "certain",
+   "note": "Ἕλληνες denotes the Greek people, not a place; candidate is an unrelated Cretan river."
+  },
+  {
+   "item": "p4",
+   "place": "pleiades:599799",
+   "lemma": "μίλητος",
+   "greek": "Μίλητος",
+   "confidence": "certain",
+   "note": "Classical Ionian Miletus besieged by Cyrus matches this settlement."
+  },
+  {
+   "item": "p5",
+   "place": "pleiades:501386",
+   "lemma": "χερσόνησος",
+   "greek": "Χερσόνησος",
+   "confidence": "certain",
+   "note": "Thracian Chersonese opposite Abydos, i.e. the Gallipoli peninsula."
+  },
+  {
+   "item": "p6",
+   "place": "pleiades:501325",
+   "lemma": "ἄβυδος",
+   "greek": "Ἄβυδος",
+   "confidence": "certain",
+   "note": "Abydos on the Hellespont, matching the Mysian city, not the Egyptian site."
+  },
+  {
+   "item": "p7",
+   "place": null,
+   "lemma": "χερρόνησος",
+   "greek": "Χερρόνησος",
+   "confidence": "probable",
+   "note": "Refers again to the Thracian Chersonese, but no candidate here represents that peninsula (Crimea, Cyrenaica and an unrelated Agora settlement are offered)."
+  },
+  {
+   "item": "p8",
+   "place": "pleiades:501434",
+   "lemma": "ἑλλήσποντος",
+   "greek": "Ἑλλήσποντος",
+   "confidence": "certain",
+   "note": "The strait between the Aegean and Propontis, as described."
+  },
+  {
+   "item": "p9",
+   "place": "pleiades:1332",
+   "lemma": "θεσσαλία",
+   "greek": "Θεσσαλία",
+   "confidence": "certain",
+   "note": "Region of Greece where Aristippus' mercenaries were maintained."
+  },
+  {
+   "item": "p10",
+   "place": null,
+   "lemma": "ἀχαιός",
+   "greek": "Ἀχαιός",
+   "confidence": "certain",
+   "note": "Ἀχαιός is an ethnic adjective describing Socrates ('the Achaean'), not a place."
+  },
+  {
+   "item": "p11",
+   "place": null,
+   "lemma": "ἀρκάς",
+   "greek": "Ἀρκάς",
+   "confidence": "certain",
+   "note": "Ἀρκάς/Ἀρκάδες designates Arcadian people (Xenias, Sophaenetus' troops), not a place; candidate is an unrelated African site anyway."
+  },
+  {
+   "item": "p12",
+   "place": "pleiades:550867",
+   "lemma": "σάρδεις",
+   "greek": "Σάρδεις",
+   "confidence": "certain",
+   "note": "Sardis, the Lydian capital, Cyrus's mustering point."
+  },
+  {
+   "item": "p13",
+   "place": "pleiades:550701",
+   "lemma": "λυδία",
+   "greek": "Λυδία",
+   "confidence": "certain",
+   "note": "Region of Lydia through which Cyrus marches."
+  },
+  {
+   "item": "p14",
+   "place": "pleiades:599779",
+   "lemma": "μαίανδρος",
+   "greek": "Μαίανδρος",
+   "confidence": "possible",
+   "note": "Only plausible candidate geographically near the historical Maeander, though listed as a settlement rather than the river itself; the other candidate is an unrelated mountain in Myanmar."
+  },
+  {
+   "item": "p15",
+   "place": "pleiades:609502",
+   "lemma": "φρυγία",
+   "greek": "Φρυγία",
+   "confidence": "probable",
+   "note": "Region of Phrygia around Celaenae/Colossae matches this candidate's location best among the three offered."
+  },
+  {
+   "item": "p16",
+   "place": "pleiades:638811",
+   "lemma": "κολοσσαί",
+   "greek": "Κολοσσαί",
+   "confidence": "certain",
+   "note": "Colossae in Phrygia, visited by Cyrus's army."
+  },
+  {
+   "item": "p17",
+   "place": "pleiades:638751",
+   "lemma": "κελαιναί",
+   "greek": "Κελαιναί",
+   "confidence": "certain",
+   "note": "Celaenae/Apamea, Cyrus's Phrygian residence with the park and river sources."
+  },
+  {
+   "item": "p18",
+   "place": "pleiades:638986",
+   "lemma": "μαρσύας",
+   "greek": "Μαρσύας",
+   "confidence": "certain",
+   "note": "The small Marsyas river near Celaenae/Apamea, matching location exactly."
+  },
+  {
+   "item": "p19",
+   "place": null,
+   "lemma": "μαρσύα",
+   "greek": "Μαρσύας",
+   "confidence": "certain",
+   "note": "Here Marsyas is the mythological satyr flayed by Apollo, a person, not the river/place."
+  },
+  {
+   "item": "p20",
+   "place": null,
+   "lemma": "μύσιος",
+   "greek": "Μύσιος",
+   "confidence": "possible",
+   "note": "Refers to the Mysian land/region (χώρα), but the only candidate offered is an unrelated Mysios river, not matching the region meant."
+  },
+  {
+   "item": "p21",
+   "place": "pleiades:609430",
+   "lemma": null,
+   "greek": "Κάϋστρος",
+   "confidence": "certain",
+   "note": "The 'plain of the Cayster' is named for the river Cayster, not a settlement."
+  },
+  {
+   "item": "p22",
+   "place": "pleiades:609564",
+   "lemma": null,
+   "greek": "Τυριάειον",
+   "confidence": "probable",
+   "note": "This Tyriaion (BAtlas 62 G5) lies near Iconium/Lycaonia, matching the march route, unlike the Lycian/Pisidian Tyriaion."
+  },
+  {
+   "item": "p23",
+   "place": "pleiades:648647",
+   "lemma": null,
+   "greek": "Ἰκόνιον",
+   "confidence": "certain",
+   "note": "Iconium (modern Konya), the city on the Phrygia/Lycaonia border mentioned."
+  },
+  {
+   "item": "p24",
+   "place": "pleiades:648698",
+   "lemma": null,
+   "greek": "Λυκαονία",
+   "confidence": "certain",
+   "note": "The region traversed after Iconium."
+  },
+  {
+   "item": "p25",
+   "place": "pleiades:658440",
+   "lemma": null,
+   "greek": "Κιλικία",
+   "confidence": "certain",
+   "note": "The Cilicia region on the south Anatolian coast matches the narrative's geography."
+  },
+  {
+   "item": "p26",
+   "place": "pleiades:628949",
+   "lemma": null,
+   "greek": "Καππαδοκία",
+   "confidence": "certain",
+   "note": "The region crossed en route to Dana."
+  },
+  {
+   "item": "p27",
+   "place": "pleiades:648801",
+   "lemma": null,
+   "greek": "Δάνα",
+   "confidence": "probable",
+   "note": "Dana, a large inhabited city of Cappadocia, is commonly identified with Tyana."
+  },
+  {
+   "item": "p28",
+   "place": "pleiades:550597",
+   "lemma": null,
+   "greek": "Ἰωνία",
+   "confidence": "certain",
+   "note": "The Greek coastal region referenced twice."
+  },
+  {
+   "item": "p29",
+   "place": "pleiades:648789",
+   "lemma": null,
+   "greek": "Ταρσός",
+   "confidence": "certain",
+   "note": "Tarsus in Cilicia on the Cydnus, matching the text's description."
+  },
+  {
+   "item": "p30",
+   "place": "pleiades:648615",
+   "lemma": null,
+   "greek": "Κύδνος",
+   "confidence": "certain",
+   "note": "The river flowing through Tarsus."
+  },
+  {
+   "item": "p31",
+   "place": "pleiades:648781",
+   "lemma": null,
+   "greek": "Σόλοι",
+   "confidence": "probable",
+   "note": "The Cilician Soloi on the coast, consistent with the Issus/Tarsus context, not the Cypriot city."
+  },
+  {
+   "item": "p32",
+   "place": "pleiades:658490",
+   "lemma": null,
+   "greek": "Ἰσσός",
+   "confidence": "certain",
+   "note": "Issus, the last coastal city of Cilicia."
+  },
+  {
+   "item": "p33",
+   "place": "pleiades:912849",
+   "lemma": null,
+   "greek": "Εὐφράτης",
+   "confidence": "certain",
+   "note": "The river Euphrates, crossed on the march."
+  },
+  {
+   "item": "p34",
+   "place": "pleiades:648748",
+   "lemma": null,
+   "greek": "Ψάρος",
+   "confidence": "certain",
+   "note": "The river Psarus crossed before the Pyramus."
+  },
+  {
+   "item": "p35",
+   "place": "pleiades:658576",
+   "lemma": null,
+   "greek": "Πύραμος",
+   "confidence": "certain",
+   "note": "The river Pyramus (modern Ceyhan) in Cilicia."
+  },
+  {
+   "item": "p36",
+   "place": "pleiades:570577",
+   "lemma": null,
+   "greek": "Πελοπόννησος",
+   "confidence": "certain",
+   "note": "The ships came from the Peloponnese."
+  },
+  {
+   "item": "p37",
+   "place": null,
+   "lemma": null,
+   "greek": "Ταμώς",
+   "confidence": "certain",
+   "note": "Tamos is a person (Egyptian admiral), not a place; the sole candidate (a British river) is unrelated."
+  },
+  {
+   "item": "p38",
+   "place": "pleiades:599612",
+   "lemma": null,
+   "greek": "Ἔφεσος",
+   "confidence": "certain",
+   "note": "Ephesus, the Ionian city from which Tamos commanded ships."
+  },
+  {
+   "item": "p39",
+   "place": "pleiades:1306",
+   "lemma": null,
+   "greek": "Συρία",
+   "confidence": "probable",
+   "note": "The Levantine region of Syria west of the Euphrates, not the Mesopotamian Assyria."
+  },
+  {
+   "item": "p40",
+   "place": "pleiades:678334",
+   "lemma": null,
+   "greek": "Φοινίκη",
+   "confidence": "certain",
+   "note": "Phoenicia on the Levantine coast, from which Abrocomas marched."
+  },
+  {
+   "item": "p41",
+   "place": "pleiades:658541",
+   "lemma": "μυρίανδος",
+   "greek": "Μυρίανδος",
+   "confidence": "certain",
+   "note": "The text names this Phoenician port city Myriandus, matching the Pleiades settlement."
+  },
+  {
+   "item": "p42",
+   "place": null,
+   "lemma": "φοῖνιξ",
+   "greek": "Φοῖνιξ",
+   "confidence": "certain",
+   "note": "Φοινίκων here denotes the Phoenicians (a people), not a place name."
+  },
+  {
+   "item": "p43",
+   "place": "pleiades:599987",
+   "lemma": "τράλλις",
+   "greek": "Τράλλις",
+   "confidence": "probable",
+   "note": "Tralles where Xenias' and Pasion's families were held, identified with the city in Caria/Lydia."
+  },
+  {
+   "item": "p44",
+   "place": "pleiades:658408",
+   "lemma": "χάλος",
+   "greek": "Χάλος",
+   "confidence": "probable",
+   "note": "The Chalus river is tentatively identified with the Belus/Chalos river in Syria."
+  },
+  {
+   "item": "p45",
+   "place": null,
+   "lemma": "σύρος",
+   "greek": "Σύροι",
+   "confidence": "certain",
+   "note": "Σύροι refers to the Syrian people, not a place."
+  },
+  {
+   "item": "p46",
+   "place": "pleiades:658451",
+   "lemma": "δάρδας",
+   "greek": "Δάρδας",
+   "confidence": "certain",
+   "note": "The river Dardas matches the Pleiades river of that name in Syria."
+  },
+  {
+   "item": "p47",
+   "place": "pleiades:674270",
+   "lemma": "θάψακος",
+   "greek": "Θάψακος",
+   "confidence": "certain",
+   "note": "Thapsacus on the Euphrates matches the Pleiades unlocated site of that name."
+  },
+  {
+   "item": "p48",
+   "place": "pleiades:893951",
+   "lemma": "βαβυλών",
+   "greek": "Βαβυλών",
+   "confidence": "certain",
+   "note": "Babylon here is the Mesopotamian capital city, not the Egyptian fortress of the same name."
+  },
+  {
+   "item": "p49",
+   "place": null,
+   "lemma": "ἀράξης",
+   "greek": "Ἀράξης",
+   "confidence": "possible",
+   "note": "This Syrian river Araxes does not match any of the listed candidates (Oxus, Iaxartes, Persian or Armenian rivers)."
+  },
+  {
+   "item": "p50",
+   "place": "pleiades:912809",
+   "lemma": "ἀραβία",
+   "greek": "Ἀραβία",
+   "confidence": "probable",
+   "note": "The desert region along the Euphrates matches the Mesopotamian 'Arabia' region rather than the full Arabian peninsula."
+  },
+  {
+   "item": "p51",
+   "place": null,
+   "lemma": "ὀρόντης",
+   "greek": "Ὀρόντας",
+   "confidence": "certain",
+   "note": "Ὀρόντας here is the personal name of a satrap, not the Orontes river."
+  },
+  {
+   "item": "p52",
+   "place": null,
+   "lemma": "ἄρτεμις",
+   "greek": "Ἄρτεμις",
+   "confidence": "certain",
+   "note": "Ἄρτεμις is the goddess at whose altar Orontas swore, not a place."
+  },
+  {
+   "item": "p53",
+   "place": "pleiades:912816",
+   "lemma": "βαβυλωνία",
+   "greek": "Βαβυλωνία",
+   "confidence": "certain",
+   "note": "Babylonia here is the Mesopotamian region matching the Pleiades region of that name."
+  },
+  {
+   "item": "p54",
+   "place": null,
+   "lemma": "σάμος",
+   "greek": "Σάμιος",
+   "confidence": "certain",
+   "note": "Σάμιος is an ethnic adjective describing Gaulites' origin, not the place itself."
+  },
+  {
+   "item": "p55",
+   "place": null,
+   "lemma": "ζεύς",
+   "greek": "Ζεύς",
+   "confidence": "certain",
+   "note": "Ζεύς is invoked as a god in an oath, not a place."
+  },
+  {
+   "item": "p56",
+   "place": "pleiades:903080",
+   "lemma": "μηδία",
+   "greek": "Μηδία",
+   "confidence": "certain",
+   "note": "The wall of Media matches the Pleiades region of Media."
+  },
+  {
+   "item": "p57",
+   "place": null,
+   "lemma": "φώκαια",
+   "greek": "Φωκαΐδα",
+   "confidence": "certain",
+   "note": "Φωκαΐδα here is an epithet for Cyrus's concubine ('the Phocaean woman'), referring to a person, not the city."
+  }
+ ]
+}
