@@ -1,0 +1,36 @@
+{
+  "archeion": "1clement",
+  "places": {
+    "source": "none"
+  },
+  "wikidata": "Q10993949",
+  "greek": "Κλήμεντος πρὸς Κορινθίους",
+  "description": "A letter from the church at Rome to the church at Corinth, traditionally written by Clement of Rome, urging the Corinthians to restore the elders they had deposed and to end their strife with humility and order.",
+  "composed": {
+    "from": 95,
+    "to": 97,
+    "label": "c. 96 CE",
+    "confidence": "probable",
+    "source": "wikipedia-en",
+    "url": "https://en.wikipedia.org/wiki/First_Epistle_of_Clement",
+    "note": "Traditionally dated to about 96 CE, at the end of Domitian's reign; some scholars argue for any time between about 70 and 140."
+  },
+  "authors": [
+    {
+      "wikidata": "Q42887",
+      "confidence": "probable",
+      "note": "The letter is sent in the name of the church at Rome; from the second century on it was attributed to Clement, its leader."
+    }
+  ],
+  "composed_at": {
+    "place": "pleiades:423025",
+    "confidence": "certain",
+    "note": "It is written by the church 'sojourning at Rome' to the church at Corinth.",
+    "source": "wikipedia-en",
+    "url": "https://en.wikipedia.org/wiki/First_Epistle_of_Clement"
+  },
+  "timeline": [],
+  "review": [
+    "Places in the text are not matched yet (places.source none); set it to pleiades and run kai run pinax-context -- 1clement --ai to add them."
+  ]
+}
