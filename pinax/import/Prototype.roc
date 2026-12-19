@@ -144,10 +144,13 @@ entry = |bundle| {
 		),
 	)
 
-	# Timeline: when it was written, its people's births and deaths, its events and periods.
+	# Timeline: when it was written, its people's births and deaths, its events and periods. A composition
+	# date, a birth or a death given as a range is uncertain, so it sorts by its middle year when the range is short ("c. 385 BCE",
+	# 390-380, comes after a death in 388); an event or period that lasts (a war, a reign) sorts by its start; a composition
+	# comes after what happened in its year.
 	composition = if composed == [] [] else [
 		(
-			I64.from_str(Raw.get(composed, "from") ?? "0") ?? 0,
+			middle(composed) * 2 + 1,
 			object([
 				("label", Raw.string("${text(work, "label")} written")),
 				("from", Raw.get(composed, "from") ?? "0"),
@@ -169,7 +172,7 @@ entry = |bundle| {
 					if d == [] {
 						[]
 					} else {
-						[(I64.from_str(Raw.get(d, "from") ?? "0") ?? 0, event_json(if what == "" text(p, "label") else "${what} of ${text(p, "label")}", d, "event", List.first(provenance(p)) ?? [], note))]
+						[(middle(d) * 2, event_json(if what == "" text(p, "label") else "${what} of ${text(p, "label")}", d, "event", List.first(provenance(p)) ?? [], note))]
 					}
 				}
 				List.concat(List.concat(life("born", "Birth"), life("died", "Death")), life("floruit", ""))
@@ -181,7 +184,7 @@ entry = |bundle| {
 		|l| {
 			r = Dict.get(by_id, text(l, "to")) ? |_| Missing
 			when = Raw.members(Raw.get(r, "when") ? |_| Missing) ? |_| Missing
-			Ok((I64.from_str(Raw.get(when, "from") ?? "0") ?? 0, event_json(text(r, "label"), when, if Str.contains(text(l, "to"), "period") "period" else "event", List.first(provenance(r)) ?? [], text(l, "note"))))
+			Ok(((I64.from_str(Raw.get(when, "from") ?? "0") ?? 0) * 2, event_json(text(r, "label"), when, if Str.contains(text(l, "to"), "period") "period" else "event", List.first(provenance(r)) ?? [], text(l, "note"))))
 		},
 	)
 	timeline = List.map(List.sort_with(List.concat(composition, List.concat(lives, happenings)), |(x, _), (y, _)| if x < y Before else if x > y After else Same), |(_, j)| j)
@@ -461,3 +464,12 @@ insert_after = |m, key, pair| List.fold(m, [], |acc, (k, v)| if k == key List.co
 
 dedupe_pairs : List((Str, Str)) -> List((Str, Str))
 dedupe_pairs = |items| List.fold(items, [], |acc, (a, b)| if List.any(acc, |(x, _)| x == a) acc else List.append(acc, (a, b)))
+
+# Where an uncertain date ({from, to}) sorts: a short range (15 years or less, a "c.") by its middle year, a wider one
+# (a tradition and its doubters: Ignatius c. 105-135) by its start.
+middle : List((Str, Str)) -> I64
+middle = |d| {
+	from = I64.from_str(Raw.get(d, "from") ?? "0") ?? 0
+	to = I64.from_str(Raw.get(d, "to") ?? "") ?? from
+	if to >= from and to - from <= 15 (from + to) // 2 else from
+}

@@ -105,7 +105,9 @@ places! = |work, ai| {
 		}
 		"pleiades" => {
 			g = Match.gazetteer(read!("${cache_dir}/pleiades-names.csv")?, read!("${cache_dir}/pleiades-places.csv")?)
-			named = Match.pleiades(g, text_)
+			composed = Raw.members(Raw.get(seed, "composed") ?? "{}") ?? []
+			written_by = I64.from_str(Raw.get(composed, "to") ?? "") ?? 9999
+			named = Match.pleiades(g, text_, written_by)
 			(List.map_with_index(named, |n, i| pleiades_item(text_, n, i)), List.map_with_index(named, |n, i| pleiades_auto(n, i)))
 		}
 		"none" => ([], [])

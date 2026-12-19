@@ -152,15 +152,18 @@ Match :: [].{
 	}
 
 	# Each name of `text` that names a located Pleiades place: the places bearing it in Greek first, then those whose
-	# romanised name has its Latin key; at most 6, best connected first.
-	pleiades : Gazetteer, Work.Text -> List(Named)
-	pleiades = |g, text| {
+	# romanised name has its Latin key; at most 6, best connected first. A Roman administrative unit (a province, a
+	# diocese) is no candidate for a work written before it existed (`written_by`, the latest year the work may have been
+	# written): Ἑλλάς in the Meno (c. 385 BCE) is not "Hellas (Late Roman province)". Pleiades' own dates cannot say so:
+	# they span every attestation of the name, classical ones included.
+	pleiades : Gazetteer, Work.Text, I64 -> List(Named)
+	pleiades = |g, text, written_by| {
 		var $out = []
 		for n in text.names {
 			k = Greek.key(n.lemma)
 			greek_ids = Dict.get(g.by_greek, Greek.fold(n.lemma)) ?? []
 			key_ids = if Str.count_utf8_bytes(k) >= 3 Dict.get(g.by_key, k) ?? [] else []
-			located = |ids| List.sort_with(List.keep_oks(dedupe(ids), |id| Dict.get(g.places, id)), |a, b| if a.weight > b.weight Before else if a.weight < b.weight After else Same)
+			located = |ids| List.sort_with(List.keep_if(List.keep_oks(dedupe(ids), |id| Dict.get(g.places, id)), |p| in_time(p, written_by)), |a, b| if a.weight > b.weight Before else if a.weight < b.weight After else Same)
 			first = located(greek_ids)
 			rest = List.keep_if(located(key_ids), |p| !List.any(first, |q| q.id == p.id))
 			candidates = List.take_first(List.concat(first, rest), 6)
@@ -170,6 +173,15 @@ Match :: [].{
 		}
 		$out
 	}
+}
+
+# Whether a place can be meant by a work written by `written_by`: a Roman province or diocese exists from the first
+# provinces in the Greek East (Macedonia and Achaea, 146 BCE), a Late Roman one from Diocletian's reforms (c. 293 CE).
+in_time : Match.Place, I64 -> Bool
+in_time = |p, written_by| {
+	administrative = List.any(["province", "diocese", "regio-augusti", "conventus", "admin-place"], |t| Str.starts_with(p.place_type, t))
+	from = if Str.contains(p.label, "Late Roman") 293 else -146
+	!administrative or written_by >= from
 }
 
 openbible_place : List((Str, Str)) -> Match.Place
