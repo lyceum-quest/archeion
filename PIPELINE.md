@@ -153,7 +153,8 @@ otherwise) and records the Greek the text uses. Records are only added, never re
 kai run pinax-sources                      # OpenBible.info and Pleiades dumps into pinax/cache/ (git-ignored)
 kai run pinax-context -- <work> --ai       # seed, then places; --ai: claude -p (Claude Code login) reviews the matches
 kai run pinax-validate && kai run pinax-build
-kai run pinax-prototype -- ~/src/lyceum-prototype/data/context.json iliad=iliad-1 truehistory=true-history-1 jonah=lxx-jonah
+kai run pinax-prototype -- ~/src/lyceum-prototype/data/context.json iliad=iliad-1 truehistory=true-history-1 jonah=lxx-jonah \
+  martpolycarp=mart-polycarp
 ```
 
 The model's place decisions, with a note each, are kept in `pinax/review/<work>.places.json`; edit one to correct it, and
