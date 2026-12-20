@@ -1,3 +1,21 @@
+Archeion (https://github.com/lyceum-quest/archeion) and the data it generates are
+licensed under the Creative Commons Attribution-ShareAlike 4.0 International
+licence (CC BY-SA 4.0), whose text follows, unless marked otherwise.
+
+pinax records (pinax/data/) and third-party files (the vendored sources in data/,
+the imported treebanks in conllu/) keep their own licences, stated in each record,
+file header or README.
+
+Not covered by this licence, because the licences of the data they were built
+from are not confirmed (a clean rebuild from CC BY-SA sources is pending):
+
+- morph.db in the v2026.04.09, v2026.10.20 and v2026.11.04 releases, built from
+  Diogenes' Greek morphological analyses (https://github.com/pjheslin/diogenes).
+- lsj.db in the v2026.04.09 release, whose shortdefs table holds Logeion's short
+  definitions (https://github.com/helmadik/shortdefs).
+
+=======================================================================
+
 Attribution-ShareAlike 4.0 International
 
 =======================================================================

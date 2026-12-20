@@ -9,8 +9,9 @@ Much of it is indeed a mere synchronization of work standing on the shoulders of
 - [First1KGreek](https://github.com/OpenGreekAndLatin/First1KGreek)
 - [Opera Graeca Adnotata (OGA)](https://github.com/OperaGraecaAdnotata/OGA)
 - [The Diorisis Ancient Greek Corpus](https://figshare.com/articles/dataset/The_Diorisis_Ancient_Greek_Corpus/6187256)
-- [Diogenes](https://github.com/pjheslin/diogenes) (its Greek morphological analyses, in `morph.db`)
-- The Liddell-Scott-Jones lexicon from the [Perseus lexica](https://github.com/PerseusDL/lexica), with short definitions from [Logeion](https://logeion.uchicago.edu/) (in `lsj.db`)
+- The Liddell-Scott-Jones lexicon from the [Perseus lexica](https://github.com/PerseusDL/lexica) (in `lsj.db`, glosses and short definitions)
+
+The `morph.db` of the releases so far was built from [Diogenes](https://github.com/pjheslin/diogenes)' Greek morphological analyses, and the `lsj.db` of `v2026.04.09` also carried [Logeion](https://logeion.uchicago.edu/)'s short definitions. Neither licence is confirmed, so they are outside Archeion's licence (see [Licence](#licence)) until rebuilt from the Perseus LSJ and OGA (`kai run build-lsj`, `kai run build-morph`).
 
 Plus a handful of other open editions (among them an INTF New Testament text and the American Standard Version).
 
@@ -69,3 +70,16 @@ vYYYY.MM.DD
 ```
 
 A second release on the same day takes a counter, set with `ARCHEION_VERSION` (`vYYYY.MM.DD.2`), and a staging rehearsal of a release is tagged `vYYYY.MM.DD-staging`. Each release tags the commit holding its CoNLL-U snapshot and manifest. Preload releases are tagged `preload-vYYYY.MM.DD` and `conllu-viz-vYYYY.MM.DD`, and `release-YYYY.MM.DD` marks each production release in [`CHANGELOG.md`](CHANGELOG.md).
+
+## Licence
+
+The repository and the data it generates (the generated works, Lyceum Editions, treebanks, preloads, difficulty and the databases built here) are licensed under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) ([`LICENSE`](LICENSE)) unless marked otherwise. They adapt CC BY-SA sources (Perseus Digital Library, First1KGreek, Opera Graeca Adnotata, the Perseus LSJ, GLAUx), which every release names with their commits.
+
+pinax records (`pinax/data/`) and third-party files (the vendored sources in `data/`, the imported treebanks in `conllu/`) keep their own licences, stated in each record, file header or README.
+
+Exceptions, not covered by Archeion's licence:
+
+- **`morph.db`** in the `v2026.04.09`, `v2026.10.20` and `v2026.11.04` releases: built from Diogenes' Greek morphological analyses (`greek-analyses.txt`), whose data licence is not confirmed (Diogenes' code is GPL-3; its Greek word list draws on the TLG). Its `definition` column comes with that data.
+- **`lsj.db`** in the `v2026.04.09` release: its `shortdefs` table holds Logeion's short definitions ([helmadik/shortdefs](https://github.com/helmadik/shortdefs)), which carry no licence. Later releases' `lsj.db` has no `shortdefs` table.
+
+A clean rebuild of both from CC BY-SA sources (`kai run build-lsj` from the Perseus LSJ, `kai run build-morph` from OGA) is pending; until a release ships it, treat these files as unlicensed.
