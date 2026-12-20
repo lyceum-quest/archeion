@@ -1,0 +1,36 @@
+# Corrections for Clouds (kai run fix-tokens; lost crases and split elisions are joined by the tool).
+token	form	lemma	upos	xpos	feats	head	deprel	gloss	note
+t_238	=	μέλε	n	n-s---mv-	Case=v|Gender=m|Number=s	=	=	=	ὦ μέλε, "my good man" (lemma was μέλω)
+t_3171	=	ὄνομα	=	=	=	=	=	=	τὠνόματʼ, the crasis τὰ ὀνόματα (lemma was ὀνομάζω)
+t_5623	=	ἐμβάς	=	=	=	=	=	=	ἐμβάς, the shoe (lemma was ἐμβαίνω)
+t_7060	=	κρίνον	n	n-p---nd-	Case=d|Gender=n|Number=p	=	=	=	κρίνεσι, dative plural of κρίνον, lily (lemma was κρίνω)
+t_7586	=	=	v	v3spsa---	Mood=s|Number=s|Person=3|Tense=p|Voice=a	=	=	=	ἀμελῇ, present subjunctive of ἀμελέω after ὅταν (was a dative noun)
+t_7690	=	=	i	i--------	_	=	AuxZ	O-(in-address)	ὦ μειράκιον: the address particle (was tagged a verb)
+t_9059	=	βλέπος	=	=	=	=	=	=	βλέπος, look, the noun (lemma was βλέπω)
+t_9103	=	=	v	v-papamn-	Case=n|Gender=m|Mood=p|Number=p|Tense=a|Voice=a	=	=	=	οἱ θέντες, aorist participle of τίθημι (was a noun)
+t_10428	=	=	v	v-sppama-	Case=a|Gender=m|Mood=p|Number=s|Tense=p|Voice=a	=	=	=	πίνοντʼ, present participle of πίνω (was a noun)
+t_11258	=	νεφέλη	=	=	=	=	=	=	Νεθέλαι, as the edition prints it, the Clouds (lemma was ἐθέλω)
+t_11665	=	=	v	v2spma---	Mood=m|Number=s|Person=2|Tense=p|Voice=a	=	=	=	βάλλε, present imperative (was an adjective)
+t_3220	=	=	n	n-s---mv-	Case=v|Gender=m|Number=s	=	=	=	βεκκεσέληνε, a vocative noun (was tagged a verb)
+t_3690	=	=	n	n-s---mn-	Case=n|Gender=m|Number=s	=	=	=	ἀλαζών, the noun (was tagged a verb)
+t_7732	=	=	a	a-s---ng-	Case=g|Gender=n|Number=s	=	=	=	the comic compound adjective (was tagged a verb)
+t_8426	=	εὐρύπρωκτος	a	a-p---mg-	Case=g|Gender=m|Number=p	=	=	=	εὐρυπρώκτων, the adjective (was tagged a verb, lemma misspelt)
+t_8438	=	εὐρύπρωκτος	a	a-p---mg-	Case=g|Gender=m|Number=p	=	=	=	εὐρυπρώκτων, the adjective (was tagged a verb, lemma misspelt)
+t_8449	=	εὐρύπρωκτος	a	a-p---mg-	Case=g|Gender=m|Number=p	=	=	=	εὐρυπρώκτων, the adjective (was tagged a verb, lemma misspelt)
+t_8932	=	ὀβολοστάτης	n	n-p---mv-	Case=v|Gender=m|Number=p	=	=	=	ʼβολοστάται, (ὀ)βολοστάται with prodelision, vocative (was tagged a verb)
+t_10185	=	=	n	n-s---mv-	Case=v|Gender=m|Number=s	=	=	=	τοιχωρύχε, a vocative noun (was tagged a verb)
+t_10637	=	=	a	a-s---mv-	Case=v|Gender=m|Number=s	=	=	=	ʼναίσχυντε, vocative adjective with prodelision (was tagged a verb)
+t_11362	=	=	=	=	Mood=i|Number=p|Person=3|Tense=i|Voice=a	=	=	=	ἐξηπάτων, imperfect 3rd plural (the features said a participle)
+t_477	=	χάριππος	=	=	=	=	=	=	the name Charippus (lemma unaccented)
+t_125	=	=	=	=	=	t_124	=	=	παῖ, the vocative, hangs on ἅπτε (was on a comma)
+t_2787	=	=	=	=	=	t_2793	=	=	σύ, the vocative, hangs on φράζε (was on a comma)
+t_11501	=	=	=	=	=	t_11505	=	=	Ξανθία, the vocative, hangs on ἔξελθε (was on a comma)
+t_3138	=	ὅταν	=	=	=	=	=	=	χὤταν, καὶ ὅταν (lemma was οὖς)
+t_3118	=	ὥσπερ	=	=	=	=	=	=	χὤσπερ, καὶ ὥσπερ
+t_5132	=	ὁποῖος	=	=	=	=	=	=	χὠποῖος, καὶ ὁποῖος
+t_251	=	ἕτερος	=	=	=	=	=	=	χἄτεροι, καὶ ἕτεροι
+t_6644	=	ἕτερος	=	=	=	=	=	=	χἄτερα, καὶ ἕτερα
+t_9263	=	προτενθεύω	=	=	=	=	=	=	προὐτένθευσαν, of προτενθεύω (lemma was οὐτένθω)
+t_10687	=	προέχω	=	=	=	=	=	=	προὐσχόμην, of προέχω (lemma was ἔχω)
+lemma:μη	=	μή	=	=	=	=	=	=	the negative's lemma, accented as everywhere else
+lemma:δημ́ητριος	=	δημήτριος	=	=	=	=	=	=	a stray combining accent in the lemma
