@@ -10,6 +10,10 @@
 
 Greek morphology lookup by surface form, normalized form, and lemma.
 
+`kai run build-morph` (`scripts/lexica.roc`) builds it from Opera Graeca Adnotata v0.2.0 (CC BY-SA 4.0): each form,
+lemma and tag OGA gives a word, with the lemma's short definition from `lsj.db`. The `morph.db` of the releases so far
+was built from Diogenes' Greek analyses instead (licence not confirmed; see the README's Licence).
+
 ## Mutability
 
 Read-only at runtime. Regenerate/download rather than editing in place.

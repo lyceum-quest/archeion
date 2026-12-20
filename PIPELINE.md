@@ -226,6 +226,21 @@ and installs the databases into `/var/lib/lyceum/data` owned by `lyceum`) to `LY
 `lyceum-staging`, the tailnet name) or `LYCEUM_PROD_HOST` (default `lyceum-prod`), then checks `<url>/health`.
 Staging needs no public domain.
 
+### Dictionary and morphology
+
+The reader's `lsj.db` and `morph.db` are rebuilt here from CC BY-SA sources, in the schemas of
+[`db/schemas/`](db/schemas/), into `ARCHEION_RELEASE_DIR/lexica/`:
+
+```sh
+kai run lexica-sources   # the Perseus LSJ (PerseusDL/lexica at the commit pinned in scripts/lexica.roc) into data/lexica/
+kai run build-lsj        # lsj.db: every English gloss of each headword (definitions), its first senses (shortdefs)
+kai run build-morph      # morph.db: each form, lemma and tag in OGA's CoNLL-U, with the lemma's short definition
+```
+
+Lemmas and forms are normalized as the website looks them up. Nothing is deployed (`deploy-lyceum-data` installs only
+`texts.db` and `editions.db`): once the website's `data/` and its hosts serve these files, `publish-archeion` releases
+them.
+
 ## Lyceum releases
 
 `publish-archeion` checks that production serves exactly the website's local `texts.db`, `editions.db`, `morph.db`,

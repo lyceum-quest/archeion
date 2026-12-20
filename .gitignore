@@ -34,3 +34,6 @@ conllu/generated/*/.scratch/
 
 # pinax-import: the downloaded OpenBible.info and Pleiades dumps (kai run pinax-sources)
 /pinax/cache/
+
+# lexica: the Perseus LSJ downloaded by `kai run lexica-sources`
+/data/lexica/

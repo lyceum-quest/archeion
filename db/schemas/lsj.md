@@ -9,6 +9,10 @@
 
 Dictionary lookup database containing LSJ definitions and curated/short definitions.
 
+`kai run build-lsj` (`scripts/lexica.roc`) builds it from the Perseus LSJ (PerseusDL/lexica, CC BY-SA 4.0): every
+English gloss of a headword in `definitions`, its first senses in `shortdefs`. The `lsj.db` of the `v2026.04.09`
+release instead had Logeion's short definitions in `shortdefs` (licence not confirmed; see the README's Licence).
+
 ## Mutability
 
 Read-only at runtime. Regenerate/download rather than editing in place.

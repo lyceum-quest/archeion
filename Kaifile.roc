@@ -237,6 +237,18 @@ kaifile = Std.kaifile([
 
 	Task("format-lyceum-data-deploy", [Use("dev"), Run(["roc", "fmt", "scripts/deploy-lyceum-data.roc"])]),
 
+	# The reader's dictionary and morphology databases from CC BY-SA sources (scripts/lexica.roc), into
+	# ARCHEION_RELEASE_DIR/lexica/: lexica-sources downloads the Perseus LSJ at a pinned commit into data/lexica/
+	# (git-ignored); build-lsj writes lsj.db from it (glosses and first-sense short definitions); build-morph writes
+	# morph.db from Opera Graeca Adnotata's CoNLL-U (../OGA), with lsj.db's short definitions. Nothing is deployed.
+	Task("lexica-sources", [Use("dev"), Run(["roc", "scripts/lexica.roc", "fetch"])]),
+
+	Task("build-lsj", [Use("dev"), Run(["roc", "scripts/lexica.roc", "lsj"])]),
+
+	Task("build-morph", [Use("dev"), Run(["roc", "scripts/lexica.roc", "morph"])]),
+
+	Task("check-lexica-tool", [Use("dev"), Run(["roc", "check", "scripts/lexica.roc"])]),
+
 	# Snapshot the served databases and imported works into conllu/lyceum/ and releases/ (commit and tag) and
 	# ARCHEION_RELEASE_DIR (compressed assets); fails unless the host serves the local databases.
 	Task("publish-archeion", [Use("dev"), Run(["roc", "scripts/publish-archeion.roc", "production"])]),
