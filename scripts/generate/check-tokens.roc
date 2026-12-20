@@ -22,6 +22,7 @@ import Greek
 #                  (AGDT hangs what coordinated members share on the comma that joins them).
 #   stray letter   a lone consonant (κ, a crasis whose coronis was lost: κ ἀγώ for κἀγώ; γ; Κ ἂν for κἂν).
 #   roots          a sentence without exactly one root (named on its first token), which the preload refuses.
+#   lemma          a lemma that does not fit its form at all (πεπληροφορημένων as βεβαίως): see Greek.lemma_fits.
 Token : { work : Str, sentence : Str, id : Str, form : Str, lemma : Str, upos : Str, xpos : Str, feats : Str, head : Str, deprel : Str, label : Bool, loose : Bool, roots : Bool }
 
 main! = |args| {
@@ -143,6 +144,9 @@ problems = |t, verbs| {
 	}
 	if Greek.stray(t.form) {
 		$found = List.append($found, "stray letter")
+	}
+	if t.upos != "u" and t.upos != "-" and !Greek.lemma_fits(t.form, t.lemma) {
+		$found = List.append($found, "lemma")
 	}
 	if t.roots {
 		$found = List.append($found, "roots")

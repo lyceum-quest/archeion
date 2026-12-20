@@ -28,8 +28,10 @@ Westcott-Hort prints each book's opening words and inscriptions in unaccented ca
 nominative nouns, lemma `αρχη`), Plato's speaker labels stand as sentences of their own (`ΣΩ .`), and crases have
 lost their coronis (`κ ἀγὼ`, `τ ἀληθῆ`). `kai run check-tokens` names every such token in the generated works:
 words in plain capitals, bare lemmas, capitals or digits inside a word, lone consonants, verbs tagged as nouns or with
-a case outside participles, parts of speech that disagree with their tags, ExD or APOS hung on punctuation, and
-sentences without exactly one root.
+a case outside participles, parts of speech that disagree with their tags, ExD or APOS hung on punctuation,
+sentences without exactly one root, and lemmas that do not fit their form at all (OGA's lemmatiser sometimes picks a
+related word: πεπληροφορημένων as βεβαίως, τήρησον as φυλάσσω; the heuristic and its allowed forms are in
+`scripts/generate/Greek.roc`, `lemma_fits`).
 
 `kai run fix-tokens -- conllu/generated/<work>-<model>` corrects a work in place: it applies
 `conllu/corrections/<work>-<model>.tsv` (one row per token, with a note for the reviewer; the format is at the top of
