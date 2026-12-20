@@ -557,7 +557,7 @@
 9	κενός	κενός	a	a-s---mn-	Case=n|Gender=m|Number=s	2	PNOM	_	t_366|gloss=empty
 10	,	,	u	u--------	_	7	AuxX	_	t_367|gloss=,
 11	ἀλλὰ	ἀλλά	c	c--------	_	7	COORD	_	t_368|gloss=but
-12	μεμεστωμένος	πλήσσω	v	v-srpemn-	Case=n|Gender=m|Mood=p|Number=s|Tense=r|Voice=e	16	PNOM	_	t_369|gloss=filled
+12	μεμεστωμένος	μεστόω	v	v-srpemn-	Case=n|Gender=m|Mood=p|Number=s|Tense=r|Voice=e	16	PNOM	_	t_369|gloss=filled
 13	πράξει	πρᾶξις	v	v3sfia---	Mood=i|Number=s|Person=3|Tense=f|Voice=a	12	OBJ	_	t_370|gloss=with-action
 14	,	,	u	u--------	_	7	AuxX	_	t_371|gloss=,
 15	οὐκ	οὐ	d	d--------	_	16	AuxZ	_	t_372|gloss=not
@@ -811,7 +811,7 @@
 11	φιλάργυρος	φιλάργυρος	a	a-s---mn-	Case=n|Gender=m|Number=s	13	PNOM	_	t_544|gloss=a-lover-of-money
 12	μη	μή	d	d--------	_	14	AuxZ	_	t_545|gloss=not
 13	δὲ	δέ	c	c--------	_	15	COORD	_	t_546|gloss=nor
-14	κενόδοξος	φιλάργυρος	a	a-s---mn-	Case=n|Gender=m|Number=s	13	PNOM	_	t_547|gloss=vainglorious
+14	κενόδοξος	κενόδοξος	a	a-s---mn-	Case=n|Gender=m|Number=s	13	PNOM	_	t_547|gloss=vainglorious
 15	[0]	[0]	-	---------	_	0	PRED	_	e_12
 16	:	:	u	u--------	_	15	AuxK	_	t_548|gloss=:
 
@@ -873,7 +873,7 @@
 12	ἐπεὶ	ἐπεί	c	c--------	_	8	AuxC	_	t_587|gloss=since
 13	οἱ	ὁ	l	l-p---mn-	Case=n|Gender=m|Number=p	14	ATR	_	t_588|gloss=the
 14	πραεῖς	πρᾶος	a	a-p---mn-	Case=n|Gender=m|Number=p	15	SBJ	_	t_589|gloss=meek
-15	κληρονομήσουσι	κτάομαι	v	v3pfia---	Mood=i|Number=p|Person=3|Tense=f|Voice=a	12	ADV	_	t_590|gloss=will-inherit
+15	κληρονομήσουσι	κληρονομέω	v	v3pfia---	Mood=i|Number=p|Person=3|Tense=f|Voice=a	12	ADV	_	t_590|gloss=will-inherit
 16	τὴν	ὁ	l	l-s---fa-	Case=a|Gender=f|Number=s	17	ATR	_	t_591|gloss=the
 17	γῆν	γῆ	n	n-s---fa-	Case=a|Gender=f|Number=s	15	OBJ	_	t_592|gloss=earth
 18	:	:	u	u--------	_	7	AuxK	_	t_593|gloss=:
@@ -1354,7 +1354,7 @@
 12	προσευχήν	προσευχή	n	n-s---fa-	Case=a|Gender=f|Number=s	11	ADV	_	t_926|gloss=prayer
 13	σου	σύ	p	p-s---mg-	Case=g|Gender=m|Number=s	12	ATR	_	t_927|gloss=your
 14	ἐν	ἐν	r	r--------	_	10	AuxP	_	t_928|gloss=with
-15	συνειδήσει	προγίγνομαι	n	n-s---fd-	Case=d|Gender=f|Number=s	14	ADV	_	t_929|gloss=conscience
+15	συνειδήσει	συνείδησις	n	n-s---fd-	Case=d|Gender=f|Number=s	14	ADV	_	t_929|gloss=conscience
 16	πονηρᾷ	πονηρός	a	a-s---fd-	Case=d|Gender=f|Number=s	15	ATR	_	t_930|gloss=evil
 17	:	:	u	u--------	_	7	AuxK	_	t_931|gloss=:
 
@@ -1410,7 +1410,7 @@
 4	,	,	u	u--------	_	2	AuxX	_	t_958|gloss=,
 5	ἐπιθυμίαι	ἐπιθυμία	n	n-p---fn-	Case=n|Gender=f|Number=p	42	SBJ	_	t_959|gloss=lusts
 6	,	,	u	u--------	_	2	AuxX	_	t_960|gloss=,
-7	πορνεῖαι	μοιχεία	n	n-p---fn-	Case=n|Gender=f|Number=p	42	SBJ	_	t_961|gloss=fornications
+7	πορνεῖαι	πορνεία	n	n-p---fn-	Case=n|Gender=f|Number=p	42	SBJ	_	t_961|gloss=fornications
 8	,	,	u	u--------	_	2	AuxX	_	t_962|gloss=,
 9	κλοπαί	κλοπή	n	n-p---fn-	Case=n|Gender=f|Number=p	42	SBJ	_	t_963|gloss=thefts
 10	,	,	u	u--------	_	42	AuxX	_	t_964|gloss=,

@@ -86,7 +86,7 @@
 10	τοῖς	ὁ	l	l-p---nd-	Case=d|Gender=n|Number=p	11	ATR	_	t_78|gloss=the
 11	τοιούτοις	τοιοῦτος	p	p-p---nd-	Case=d|Gender=n|Number=p	14	OBJ	_	t_79|gloss=such-things
 12	τῶν	ὁ	l	l-p---ng-	Case=g|Gender=n|Number=p	13	ATR	_	t_80|gloss=of-the
-13	ἀναγνωσμάτων	ὑπόμνημα	n	n-p---ng-	Case=g|Gender=n|Number=p	11	ATR	_	t_81|gloss=writings
+13	ἀναγνωσμάτων	ἀνάγνωσμα	n	n-p---ng-	Case=g|Gender=n|Number=p	11	ATR	_	t_81|gloss=writings
 14	ὁμιλοῖεν	ὁμιλέω	v	v3ppoa---	Mood=o|Number=p|Person=3|Tense=p|Voice=a	9	ADV	_	t_82|gloss=they-should-engage-with
 15	,	,	u	u--------	_	1	AuxX	_	t_83|gloss=,
 16	ἃ	ὅς	p	p-p---nn-	Case=n|Gender=n|Number=p	30	SBJ	_	t_84|gloss=which
@@ -1137,7 +1137,7 @@
 6	γῆς	γῆ	n	n-s---fg-	Case=g|Gender=f|Number=s	4	ATR	_	t_938|gloss=ground
 7	,	,	u	u--------	_	0	AuxX	_	t_939|gloss=,
 8	ὁ	ὁ	l	l-s---mn-	Case=n|Gender=m|Number=s	9	ATR	_	t_940|gloss=the
-9	στέλεχος	δένδρον	n	n-s---nn-	Case=n|Gender=n|Number=s	40	SBJ	_	t_941|gloss=trunk
+9	στέλεχος	στέλεχος	n	n-s---nn-	Case=n|Gender=n|Number=s	40	SBJ	_	t_941|gloss=trunk
 10	αὐτὸς	αὐτός	p	p-s---mn-	Case=n|Gender=m|Number=s	9	ATR	_	t_942|gloss=itself
 11	εὐερνὴς	εὐερνής	a	a-s---mn-	Case=n|Gender=m|Number=s	12	PNOM	_	t_943|gloss=vigorously-grown
 12	καὶ	καί	c	c--------	_	40	COORD	_	t_944|gloss=and
@@ -1152,7 +1152,7 @@
 21	ὅσον	ὅσος	a	a-s---na-	Case=a|Gender=n|Number=s	26	ADV	_	t_953|gloss=as-far-as
 22	ἐκ	ἐκ	r	r--------	_	26	AuxP	_	t_954|gloss=out-from
 23	τῶν	ὁ	l	l-p---mg-	Case=g|Gender=m|Number=p	24	ATR	_	t_955|gloss=the
-24	λαγόνων	γαστήρ	n	n-p---mg-	Case=g|Gender=m|Number=p	22	ADV	_	t_956|gloss=flanks
+24	λαγόνων	λαγών	n	n-p---mg-	Case=g|Gender=m|Number=p	22	ADV	_	t_956|gloss=flanks
 25	ἅπαντα	ἅπας	a	a-p---na-	Case=a|Gender=n|Number=p	27	ATR	_	t_957|gloss=all
 26	ἔχουσαι	ἔχω	v	v-pppafn-	Case=n|Gender=f|Mood=p|Number=p|Tense=p|Voice=a	19	ADV	_	t_958|gloss=having
 27	τέλεια	τέλειος	a	a-p---na-	Case=a|Gender=n|Number=p	26	OBJ	_	t_959|gloss=complete
@@ -1264,7 +1264,7 @@
 2	δὲ	δέ	d	d--------	_	6	AuxY	_	t_1032|gloss=and
 3	φιληθεὶς	φιλέω	v	v-sappmn-	Case=n|Gender=m|Mood=p|Number=s|Tense=a|Voice=p	6	SBJ	_	t_1033|gloss=having-been-kissed
 4	αὐτίκα	αὐτίκα	d	d--------	_	5	ADV	_	t_1034|gloss=immediately
-5	ἐμέθυεν	ἐνθουσιάω	v	v3siia---	Mood=i|Number=s|Person=3|Tense=i|Voice=a	6	PRED	_	t_1035|gloss=grew-drunk
+5	ἐμέθυεν	μεθύω	v	v3siia---	Mood=i|Number=s|Person=3|Tense=i|Voice=a	6	PRED	_	t_1035|gloss=grew-drunk
 6	καὶ	καί	c	c--------	_	0	COORD	_	t_1036|gloss=and
 7	παράφορος	παράφορος	a	a-s---mn-	Case=n|Gender=m|Number=s	8	PNOM	_	t_1037|gloss=out-of-his-senses
 8	ἦν	εἰμί	v	v3siia---	Mood=i|Number=s|Person=3|Tense=i|Voice=a	6	PRED	_	t_1038|gloss=was
@@ -6206,7 +6206,7 @@
 1	ἐπεὶ	ἐπεί	c	c--------	_	13	AuxC	_	t_4642|gloss=when
 2	δὲ	δέ	d	d--------	_	13	AuxY	_	t_4643|gloss=and
 3	ἤδη	ἤδη	d	d--------	_	7	ADV	_	t_4644|gloss=already
-4	ἐθάδες	ἐχέφρων	n	n-p---mn-	Case=n|Gender=m|Number=p	7	PNOM	_	t_4645|gloss=accustomed
+4	ἐθάδες	ἐθάς	n	n-p---mn-	Case=n|Gender=m|Number=p	7	PNOM	_	t_4645|gloss=accustomed
 5	τῇ	ὁ	l	l-s---fd-	Case=d|Gender=f|Number=s	6	ATR	_	t_4646|gloss=the
 6	διατριβῇ	διατριβή	n	n-s---fd-	Case=d|Gender=f|Number=s	4	ADV	_	t_4647|gloss=sojourn
 7	ἐγενόμεθα	γίγνομαι	v	v1paim---	Mood=i|Number=p|Person=1|Tense=a|Voice=m	1	ADV	_	t_4648|gloss=we-had-become
@@ -6696,7 +6696,7 @@
 53	στόματι	στόμα	n	n-s---nd-	Case=d|Gender=n|Number=s	52	ADV	_	t_5038|gloss=mouth
 54	τοῦ	ὁ	l	l-s---ng-	Case=g|Gender=n|Number=s	55	ATR	_	t_5039|gloss=the
 55	κήτους	κήτους	n	n-s---ng-	Case=g|Gender=n|Number=s	53	ATR	_	t_5040|gloss=whale
-56	διαλελυμένην	συνόχωκα	v	v-srpefa-	Case=a|Gender=f|Mood=p|Number=s|Tense=r|Voice=e	58	OBJ	_	t_5041|gloss=broken-apart
+56	διαλελυμένην	διαλύω	v	v-srpefa-	Case=a|Gender=f|Mood=p|Number=s|Tense=r|Voice=e	58	OBJ	_	t_5041|gloss=broken-apart
 57	ἴσως	ἴσως	d	d--------	_	58	ADV	_	t_5042|gloss=perhaps
 58	ἑωράκατε	ὁράω	v	v2paia---	Mood=i|Number=p|Person=2|Tense=a|Voice=a	48	ATR	_	t_5043|gloss=you-have-seen
 59	.	.	u	u--------	_	11	AuxK	_	t_5044|gloss=.
@@ -6761,7 +6761,7 @@
 6	ναὸν	ναός	n	n-s---ma-	Case=a|Gender=m|Number=s	9	OBJ	_	t_5085|gloss=a-temple
 7	τῷ	ὁ	l	l-s---md-	Case=d|Gender=m|Number=s	8	ATR	_	t_5086|gloss=to-the
 8	Ποσειδῶνι	ποσειδῶν	n	n-s---md-	Case=d|Gender=m|Number=s	9	OBJ	_	t_5087|gloss=Poseidon
-9	δειμάμενοι	κτίζω	v	v-pppemn-	Case=n|Gender=m|Mood=p|Number=p|Tense=p|Voice=e	5	ADV	_	t_5088|gloss=having-built
+9	δειμάμενοι	δέμω	v	v-pppemn-	Case=n|Gender=m|Mood=p|Number=p|Tense=p|Voice=e	5	ADV	_	t_5088|gloss=having-built
 10	τουτονὶ	οὗτος	p	p-s---ma-	Case=a|Gender=m|Number=s	12	ATR	_	t_5089|gloss=this
 11	τὸν	ὁ	l	l-s---ma-	Case=a|Gender=m|Number=s	12	ATR	_	t_5090|gloss=the
 12	βίον	βίος	n	n-s---ma-	Case=a|Gender=m|Number=s	13	OBJ	_	t_5091|gloss=life
@@ -7840,7 +7840,7 @@
 52	ἠκούετο	ἀκούω	v	v3siie---	Mood=i|Number=s|Person=3|Tense=i|Voice=e	23	PRED	_	t_5891|gloss=was-heard
 53	καὶ	καί	c	c--------	_	52	COORD	_	t_5892|gloss=and
 54	ὥσπερ	ὥσπερ	c	c--------	_	53	AuxC	_	t_5893|gloss=as-it-were
-55	κελεύσματα	πρόσταγμα	n	n-p---nn-	Case=n|Gender=n|Number=p	56	SBJ	_	t_5894|gloss=commands
+55	κελεύσματα	κέλευσμα	n	n-p---nn-	Case=n|Gender=n|Number=p	56	SBJ	_	t_5894|gloss=commands
 56	καὶ	καί	c	c--------	_	58	COORD	_	t_5895|gloss=and
 57	εἰρεσίαι	εἰρεσία	n	n-p---fn-	Case=n|Gender=f|Number=p	56	SBJ	_	t_5896|gloss=oar-strokes
 58	[0]	[0]	-	---------	_	54	ADV	_	e_70
@@ -7966,8 +7966,8 @@
 8	νήσου	νῆσος	n	n-s---fg-	Case=g|Gender=f|Number=s	6	ATR	_	t_5984|gloss=island
 9	καθήμενοι	κάθημαι	v	v-prpmmn-	Case=n|Gender=m|Mood=p|Number=p|Tense=r|Voice=m	11	ADV	_	t_5985|gloss=sitting
 10	ἐφεξῆς	ἐφεξῆς	d	d--------	_	11	ADV	_	t_5986|gloss=in-a-row
-11	ἐκωπηλάτουν	τραχηλάω	v	v3piia---	Mood=i|Number=p|Person=3|Tense=i|Voice=a	21	PRED	_	t_5987|gloss=rowed
-12	κυπαρίττοις	δρῦς	n	n-p---fd-	Case=d|Gender=f|Number=p	11	ADV	_	t_5988|gloss=cypress-trees
+11	ἐκωπηλάτουν	κωπηλατέω	v	v3piia---	Mood=i|Number=p|Person=3|Tense=i|Voice=a	21	PRED	_	t_5987|gloss=rowed
+12	κυπαρίττοις	κυπάριττος	n	n-p---fd-	Case=d|Gender=f|Number=p	11	ADV	_	t_5988|gloss=cypress-trees
 13	μεγάλαις	μέγας	a	a-p---fd-	Case=d|Gender=f|Number=p	12	ATR	_	t_5989|gloss=huge
 14	αὐτοκλάδοις	αὐτόκλητος	a	a-p---fd-	Case=d|Gender=f|Number=p	15	ADV	_	t_5990|gloss=self-grown-branched
 15	καὶ	καί	c	c--------	_	12	COORD	_	t_5991|gloss=and

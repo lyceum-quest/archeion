@@ -121,7 +121,7 @@
 # literal_translation = In which you rejoice, a little now, if it is necessary, having been grieved in various trials, in order that the tested-genuineness of you of the faith, more precious than gold, the perishing [gold], but through fire being tested, may be found unto praise and glory and honor in [the] revelation of Jesus Christ.
 1	ἐν	ἐν	r	r--------	_	3	AuxP	_	t_99|gloss=in
 2	ᾧ	ὅς	p	p-s---nd-	Case=d|Gender=n|Number=s	1	ADV	_	t_100|gloss=which
-3	ἀγαλλιᾶσθε	εὐφραίνω	v	v2ppme---	Mood=m|Number=p|Person=2|Tense=p|Voice=e	8	ADV	_	t_101|gloss=you-rejoice
+3	ἀγαλλιᾶσθε	ἀγαλλιάω	v	v2ppme---	Mood=m|Number=p|Person=2|Tense=p|Voice=e	8	ADV	_	t_101|gloss=you-rejoice
 4	,	,	u	u--------	_	8	AuxX	_	t_102|gloss=,
 5	ὀλίγον	ὀλίγος	a	a-s---na-	Case=a|Gender=n|Number=s	8	ADV	_	t_103|gloss=a-little
 6	ἄρτι	ἄρτι	d	d--------	_	8	ADV	_	t_104|gloss=now
@@ -177,9 +177,9 @@
 10	ὁρῶντες	ὁράω	v	v-pppamn-	Case=n|Gender=m|Mood=p|Number=p|Tense=p|Voice=a	12	ADV	_	t_147|gloss=seeing-[him]
 11	πιστεύοντες	πιστεύω	v	v-pppamn-	Case=n|Gender=m|Mood=p|Number=p|Tense=p|Voice=a	12	ADV	_	t_148|gloss=believing-[in-him]
 12	δὲ	δέ	c	c--------	_	4	COORD	_	t_149|gloss=but
-13	ἀγαλλιᾶτε	εὐφραίνω	v	v2ppia---	Mood=i|Number=p|Person=2|Tense=p|Voice=a	12	ADV	_	t_150|gloss=you-exult
+13	ἀγαλλιᾶτε	ἀγαλλιάω	v	v2ppia---	Mood=i|Number=p|Person=2|Tense=p|Voice=a	12	ADV	_	t_150|gloss=you-exult
 14	χαρᾷ	χαρά	n	n-s---fd-	Case=d|Gender=f|Number=s	11	OBJ	_	t_151|gloss=with-joy
-15	ἀνεκλαλήτῳ	ἀπέραντος	a	a-s---fd-	Case=d|Gender=f|Number=s	16	ATR	_	t_152|gloss=inexpressible
+15	ἀνεκλαλήτῳ	ἀνεκλάλητος	a	a-s---fd-	Case=d|Gender=f|Number=s	16	ATR	_	t_152|gloss=inexpressible
 16	καὶ	καί	c	c--------	_	14	COORD	_	t_153|gloss=and
 17	δεδοξασμένῃ	δεδοξάζω	v	v-srpefd-	Case=d|Gender=f|Mood=p|Number=s|Tense=r|Voice=e	16	ATR	_	t_154|gloss=glorified
 18	,	,	u	u--------	_	4	AuxX	_	t_155|gloss=,
@@ -796,7 +796,7 @@
 9	,	,	u	u--------	_	6	AuxX	_	t_631|gloss=,
 10	οἱ	ὁ	p	p-p---mn-	Case=n|Gender=m|Number=p	14	SBJ	_	t_632|gloss=you-who
 11	οὐκ	οὐ	d	d--------	_	12	AuxZ	_	t_633|gloss=not
-12	ἠλεημένοι	ἐλεύθω	v	v-prpemn-	Case=n|Gender=m|Mood=p|Number=p|Tense=r|Voice=e	14	SBJ	_	t_634|gloss=having-been-shown-mercy
+12	ἠλεημένοι	ἐλεέω	v	v-prpemn-	Case=n|Gender=m|Mood=p|Number=p|Tense=r|Voice=e	14	SBJ	_	t_634|gloss=having-been-shown-mercy
 13	νῦν	νῦν	d	d--------	_	17	ADV	_	t_635|gloss=now
 14	δὲ	δέ	g	g--------	_	6	COORD	_	t_636|gloss=but
 15	ἐλεηθέντες	ἐλεέω	v	v-pappmn-	Case=n|Gender=m|Mood=p|Number=p|Tense=a|Voice=p	17	ADV	_	t_637|gloss=having-been-shown-mercy
@@ -1317,7 +1317,7 @@
 6	μὴ	μή	d	d--------	_	7	AuxZ	_	t_1014|gloss=not
 7	φοβούμεναι	φοβέω	v	v-pppefn-	Case=n|Gender=f|Mood=p|Number=p|Tense=p|Voice=e	5	ADV	_	t_1015|gloss=fearing
 8	μηδεμίαν	μηδείς	a	a-s---fa-	Case=a|Gender=f|Number=s	9	ATR	_	t_1016|gloss=no
-9	πτόησιν	ἔκπληξις	n	n-s---fa-	Case=a|Gender=f|Number=s	7	OBJ	_	t_1017|gloss=terror
+9	πτόησιν	πτόησις	n	n-s---fa-	Case=a|Gender=f|Number=s	7	OBJ	_	t_1017|gloss=terror
 10	.	.	u	u--------	_	2	AuxK	_	t_1018|gloss=.
 
 

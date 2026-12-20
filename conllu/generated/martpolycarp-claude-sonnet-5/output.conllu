@@ -184,7 +184,7 @@
 # translation_lang = en
 # prose_translation = [they] who [were tortured] with scourges:
 1	οἳ	ὅς	p	p-p---mn-	Case=n|Gender=m|Number=p	3	SBJ	_	t_138|gloss=who
-2	μάστιξιν	βάσανος	n	n-s---fa-	Case=a|Gender=f|Number=s	3	OBJ	_	t_139|gloss=with-scourges
+2	μάστιξιν	μάστιξ	n	n-s---fa-	Case=a|Gender=f|Number=s	3	OBJ	_	t_139|gloss=with-scourges
 3	[0]	[0]	-	---------	_	0	PRED	_	e_3
 4	:	:	u	u--------	_	3	AuxK	_	t_140|gloss=:
 
@@ -295,7 +295,7 @@
 15	τὴν	ὁ	l	l-s---fa-	Case=a|Gender=f|Number=s	17	ATR	_	t_227|gloss=the
 16	αἰώνιον	αἰώνιος	a	a-s---fa-	Case=a|Gender=f|Number=s	17	ATR	_	t_228|gloss=eternal
 17	ζωὴν	ζωή	n	n-s---fa-	Case=a|Gender=f|Number=s	18	OBJ	_	t_229|gloss=life
-18	ἐξαγοραζόμενοι	ὑπομιμνήσκω	v	v-pppemn-	Case=n|Gender=m|Mood=p|Number=p|Tense=p|Voice=e	9	ADV	_	t_230|gloss=buying-for-themselves
+18	ἐξαγοραζόμενοι	ἐξαγοράζω	v	v-pppemn-	Case=n|Gender=m|Mood=p|Number=p|Tense=p|Voice=e	9	ADV	_	t_230|gloss=buying-for-themselves
 19	.	.	u	u--------	_	9	AuxK	_	t_231|gloss=.
 
 
@@ -3133,7 +3133,7 @@
 4	ἡμῖν	ἐγώ	p	p1p---md-	Case=d|Gender=m|Number=p|Person=1	10	OBJ	_	t_2316|gloss=for-us
 5	συναγομένοις	συνάγω	v	v-pppemd-	Case=d|Gender=m|Mood=p|Number=p|Tense=p|Voice=e	4	ATR	_	t_2317|gloss=gathering-together
 6	ἐν	ἐν	r	r--------	_	10	AuxP	_	t_2318|gloss=in
-7	ἀγαλλιάσει	χαρά	n	n-s---fd-	Case=d|Gender=f|Number=s	8	ADV	_	t_2319|gloss=gladness
+7	ἀγαλλιάσει	ἀγαλλίασις	n	n-s---fd-	Case=d|Gender=f|Number=s	8	ADV	_	t_2319|gloss=gladness
 8	καὶ	καί	c	c--------	_	6	COORD	_	t_2320|gloss=and
 9	χαρᾷ	χαρά	n	n-s---fd-	Case=d|Gender=f|Number=s	8	ADV	_	t_2321|gloss=joy
 10	παρέξει	παρέχω	v	v3sfia---	Mood=i|Number=s|Person=3|Tense=f|Voice=a	0	PRED	_	t_2322|gloss=will-grant

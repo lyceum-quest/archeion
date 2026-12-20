@@ -1413,7 +1413,7 @@
 20	σου	σύ	p	p-s---mg-	Case=g|Gender=m|Number=s	24	ATR	_	t_1122|gloss=your
 21	τὼ	ὁ	l	l-d---mn-	Case=n|Gender=m|Number=d	22	ATR	_	t_1123|gloss=the
 22	ὑεῖ	υἱός	n	n-d---mn-	Case=n|Gender=m|Number=d	26	PNOM	_	t_1124|gloss=sons
-23	πώλω	λωφάω	a	a-d---mn-	Case=n|Gender=m|Number=d	24	PNOM	_	t_1125|gloss=colts
+23	πώλω	πῶλος	a	a-d---mn-	Case=n|Gender=m|Number=d	24	PNOM	_	t_1125|gloss=colts
 24	ἢ	ἤ1	c	c--------	_	26	COORD	_	t_1126|gloss=or
 25	μόσχω	μόσχος	a	a-d---mn-	Case=n|Gender=m|Number=d	24	PNOM	_	t_1127|gloss=calves
 26	ἐγενέσθην	γίγνομαι	v	v3daim---	Mood=i|Number=d|Person=3|Tense=a|Voice=m	18	ADV	_	t_1128|gloss=had-been-born
@@ -1606,7 +1606,7 @@
 2	γοῦν	γοῦν	d	d--------	_	7	AuxY	_	t_1258|gloss=at-any-rate
 3	καὶ	καί	c	c--------	_	7	AuxY	_	t_1259|gloss=also
 4	αὐτὸς	αὐτός	a	a-s---mn-	Case=n|Gender=m|Number=s	1	ATV	_	t_1260|gloss=myself
-5	ἐκαλλυνόμην	φαιδρύνω	v	v1siie---	Mood=i|Number=s|Person=1|Tense=i|Voice=e	7	PRED	_	t_1261|gloss=would-be-preening
+5	ἐκαλλυνόμην	καλλύνω	v	v1siie---	Mood=i|Number=s|Person=1|Tense=i|Voice=e	7	PRED	_	t_1261|gloss=would-be-preening
 6	τε	τε	d	d--------	_	7	AuxY	_	t_1262|gloss=and
 7	καὶ	καί	c	c--------	_	0	COORD	_	t_1263|gloss=and
 8	ἡβρυνόμην	ἀρέσκω	v	v1siie---	Mood=i|Number=s|Person=1|Tense=i|Voice=e	7	PRED	_	t_1264|gloss=would-be-priding
@@ -3071,7 +3071,7 @@
 2	ταυτησὶ	οὗτος	a	a-s---fg-	Case=g|Gender=f|Number=s	5	ATR	_	t_2343|gloss=this
 3	δὴ	δή	d	d--------	_	15	AuxY	_	t_2344|gloss=indeed
 4	τῆς	ὁ	l	l-s---fg-	Case=g|Gender=f|Number=s	5	ATR	_	t_2345|gloss=the
-5	ἐξετάσεως	ἀκρίβεια	n	n-s---fg-	Case=g|Gender=f|Number=s	1	ADV	_	t_2346|gloss=precise-inquiry
+5	ἐξετάσεως	ἐξέτασις	n	n-s---fg-	Case=g|Gender=f|Number=s	1	ADV	_	t_2346|gloss=precise-inquiry
 6	,	,	u	u--------	_	15	AuxX	_	t_2347|gloss=,
 7	ὦ	ὦ	i	i--------	_	8	AuxZ	_	t_2348|gloss=O-(in-address)
 8	ἄνδρες	ἀνήρ	n	n-p---mv-	Case=v|Gender=m|Number=p	15	ExD	_	t_2349|gloss=men
@@ -12620,7 +12620,7 @@
 92	τὸν	ὁ	l	l-s---ma-	Case=a|Gender=m|Number=s	94	ATR	_	t_9696|gloss=the
 93	μέγαν	μέγας	a	a-s---ma-	Case=a|Gender=m|Number=s	94	ATR	_	t_9697|gloss=great
 94	βασιλέα	βασιλεύς	n	n-s---ma-	Case=a|Gender=m|Number=s	97	SBJ	_	t_9698|gloss=king
-95	εὐαριθμήτους	ὀλίγιστος	a	a-p---ma-	Case=a|Gender=m|Number=p	97	OCOMP	_	t_9699|gloss=easy-to-count
+95	εὐαριθμήτους	εὐαρίθμητος	a	a-p---ma-	Case=a|Gender=m|Number=p	97	OCOMP	_	t_9699|gloss=easy-to-count
 96	ἂν	ἄν	d	d--------	_	97	AuxY	_	t_9700|gloss=would
 97	εὑρεῖν	εὑρίσκω	v	v--ana---	Mood=n|Tense=a|Voice=a	8	SBJ	_	t_9701|gloss=find
 98	αὐτὸν	αὐτός	a	a-s---ma-	Case=a|Gender=m|Number=s	94	ATR	_	t_9702|gloss=him
