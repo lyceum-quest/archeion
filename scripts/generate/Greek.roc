@@ -81,6 +81,13 @@ Greek :: [].{
 		[] => Bool.False
 	}
 
+	# Whether a word starts with a vowel (with or without breathing and accents), as the second word of a crasis does.
+	vowel_start : Str -> Bool
+	vowel_start = |form| match points(Str.to_utf8(form)) {
+		[c, ..] => List.contains([0x3B1, 0x3B5, 0x3B7, 0x3B9, 0x3BF, 0x3C5, 0x3C9, 0x391, 0x395, 0x397, 0x399, 0x39F, 0x3A5, 0x3A9], c) or (c >= 0x3AC and c <= 0x3AF) or (c >= 0x3CC and c <= 0x3CE) or (c >= 0x1F00 and c <= 0x1FFC and c != 0x1FE4 and c != 0x1FE5 and c != 0x1FEC)
+		[] => Bool.False
+	}
+
 	breathed = |c| ((c >= 0x1F00 and c <= 0x1F6F) or (c >= 0x1F80 and c <= 0x1FAF)) and c % 2 == 0
 
 	# A token of one consonant and nothing else (no elision mark): never a word.

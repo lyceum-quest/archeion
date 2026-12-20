@@ -340,8 +340,9 @@ put : Row, U64, Str -> Row
 put = |row, i, value| List.map_with_index(row, |x, j| if j == i value else x)
 
 # A crasis whose coronis the source lost: a lone κ or τ before a word that starts with a smoothly breathed vowel
-# (κ ἀγὼ, τ ἀληθῆ) becomes that word (κἀγὼ, τἀληθῆ), keeping its lemma and tags (κ ἂν becomes κἂν, lemma κἄν);
-# the lone letter goes.
+# (κ ἀγὼ, τ ἀληθῆ), or a lone χ, θ or πρ before any vowel (χ ὤταν, θ οἰμάτιον, πρ οὐσχόμην: καί or the article
+# before a rough breathing, πρό), becomes that word (κἀγὼ, τἀληθῆ, χὤταν, θοἰμάτιον, προὐσχόμην), keeping its lemma
+# and tags (κ ἂν becomes κἂν, lemma κἄν); the lone letter goes.
 crasis = |rows, deleted| {
 	var $out = []
 	var $gone = []
@@ -350,7 +351,9 @@ crasis = |rows, deleted| {
 	while $i < n {
 		row = List.get(rows, $i) ?? []
 		next = List.get(rows, $i + 1) ?? []
-		if List.contains(["κ", "Κ", "τ", "Τ"], col(row, 1)) and !List.contains(deleted, col(row, 0)) and !List.contains(deleted, col(next, 0)) and Greek.smooth(col(next, 1)) {
+		smooth_crasis = List.contains(["κ", "Κ", "τ", "Τ"], col(row, 1)) and Greek.smooth(col(next, 1))
+		aspirate_crasis = List.contains(["χ", "Χ", "θ", "Θ", "πρ", "Πρ"], col(row, 1)) and Greek.vowel_start(col(next, 1))
+		if (smooth_crasis or aspirate_crasis) and !List.contains(deleted, col(row, 0)) and !List.contains(deleted, col(next, 0)) {
 			form = "${col(row, 1)}${col(next, 1)}"
 			lemma = if (col(row, 1) == "κ" or col(row, 1) == "Κ") and col(next, 2) == "ἄν" "κἄν" else col(next, 2)
 			$gone = List.append($gone, (col(row, 0), col(row, 6), row_id(row)))
