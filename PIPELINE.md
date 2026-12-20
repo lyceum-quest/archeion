@@ -33,8 +33,9 @@ sentences without exactly one root.
 
 `kai run fix-tokens -- conllu/generated/<work>-<model>` corrects a work in place: it applies
 `conllu/corrections/<work>-<model>.tsv` (one row per token, with a note for the reviewer; the format is at the top of
-`scripts/generate/fix-tokens.roc`), joins crases (κ ἀγὼ → κἀγὼ), and folds speaker labels into `# speaker = ΣΩ` and
-`# speaker_name = Socrates` on the sentences they introduce. Run it after `adopt-apo` (which brings the labels back
+`scripts/generate/fix-tokens.roc`), joins crases (κ ἀγὼ → κἀγὼ), rejoins elision marks the source split off as
+words (τέκν ’ → τέκνʼ), and folds speaker labels into `# speaker = ΣΩ` and `# speaker_name = Socrates` on the
+sentences they introduce. Words split at a line break (ἀνθρώ - πων) are joined by correction rows. Run it after `adopt-apo` (which brings the labels back
 from OGA) and before releasing; a second run changes nothing. The corrections are machine-made from context, like the
 glosses, and want human review.
 

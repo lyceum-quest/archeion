@@ -70,7 +70,7 @@ Greek :: [].{
 		(List.len(cs) >= 2 and plain) or List.last(cs) == Ok(0x3C3)
 	}
 
-	enclitics = ["τις", "τε", "γε", "μιν", "πως", "πω", "πη", "πῃ", "τοι", "ποι", "ποθι", "ποτε", "ποθεν", "που", "περ", "νυν", "νυ", "κε", "κεν", "θην", "ρα", "σφι", "σφιν", "σφισι"]
+	enclitics = ["τις", "τε", "γε", "μιν", "νιν", "πως", "πω", "πη", "πῃ", "τοι", "ποι", "ποθι", "ποτε", "ποθεν", "που", "περ", "νυν", "νυ", "κε", "κεν", "θην", "ρα", "σφι", "σφιν", "σφισι"]
 
 	# Whether a word starts with a vowel with smooth breathing (ἀ, ἐ, ᾐ, Ἀ…), as the second word of a crasis does; in a
 	# diphthong (αὐ, εἰ) the breathing is on its second vowel.

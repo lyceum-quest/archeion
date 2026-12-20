@@ -12,10 +12,13 @@ import Greek
 #
 #    `token` is a token's ID (t_N), or `lemma:<lemma>` for every token with that lemma. `=` keeps a field. `head` is
 #    the ID of the head token in the same sentence (t_N or e_N), or 0. `form` DELETE removes the token (its
-#    dependents go to its head, and it leaves its passage in units.jsonl). `note` says why, for the reviewer.
+#    dependents go to its head, or to `head` if one is given: the word a split word is joined into; it leaves its
+#    passage in units.jsonl). `note` says why, for the reviewer.
 #    A sentence whose forms change gets its `# text` again.
 # 2. Glosses read as English: the pronoun I is a capital ("i-say" was "i say" in the reader), and the address particle
 #    ὦ glossed o or O is "O (in address)" (a lone lowercase "o" read as a letter; a recording of Lyceum, 2026-12-19).
+#    Crases whose coronis the source lost are joined (κ ἀγὼ → κἀγὼ), and an elision mark the source split off as a
+#    word of its own (Euripides: τέκν ’, which OGA tags as a word, not punctuation) rejoins its word as ʼ (τέκνʼ).
 # 3. A dialogue's speaker labels, sentences of one word in capitals (`ΣΩ .`, which OGA keeps from the edition), are
 #    folded into the sentences they introduce as `# speaker = ΣΩ` and `# speaker_name = Socrates` (the label's
 #    gloss), and leave their passages; the sentences are numbered again.
@@ -159,7 +162,8 @@ fix_block = |block, fixes| {
 		match Dict.get(fixes.tokens, row_id(row)) {
 			Ok(fix) => {
 				if fix.form == "DELETE" {
-					$deleted = List.append($deleted, (col(row, 0), col(row, 6), row_id(row)))
+					heir = if fix.head == "=" or fix.head == "" col(row, 6) else if fix.head == "0" "0" else Dict.get(ids, fix.head) ? |_| UnknownHead(row_id(row), fix.head)
+					$deleted = List.append($deleted, (col(row, 0), heir, row_id(row)))
 					$rows = List.append($rows, row)
 				} else {
 					head = if fix.head == "=" or fix.head == "" col(row, 6) else if fix.head == "0" "0" else Dict.get(ids, fix.head) ? |_| UnknownHead(row_id(row), fix.head)
@@ -173,8 +177,9 @@ fix_block = |block, fixes| {
 	}
 	$rows = List.map($rows, english_gloss)
 	merged = crasis($rows, List.map($deleted, |(n, _, _)| n))
-	all_deleted = List.concat($deleted, merged.deleted)
-	rows = if List.is_empty(all_deleted) merged.rows else delete_rows(merged.rows, all_deleted)
+	elided = elide(merged.rows, List.concat(List.map($deleted, |(n, _, _)| n), List.map(merged.deleted, |(n, _, _)| n)))
+	all_deleted = List.concat(List.concat($deleted, merged.deleted), elided.deleted)
+	rows = if List.is_empty(all_deleted) elided.rows else delete_rows(elided.rows, all_deleted)
 	if rows != block.rows {
 		$changed = Bool.True
 	}
@@ -355,6 +360,24 @@ crasis = |rows, deleted| {
 		} else {
 			$out = List.append($out, row)
 			$i = $i + 1
+		}
+	}
+	{ rows: $out, deleted: $gone }
+}
+
+# An elision mark the source split off (Euripides' "τέκν ’"), which OGA tags as a word rather than punctuation:
+# it rejoins the word before it as ʼ, the mark the other works use, and goes. A quotation mark (tagged u) stays.
+elide = |rows, deleted| {
+	var $out = []
+	var $gone = []
+	for row in rows {
+		mark = col(row, 1) == "’" or col(row, 1) == "ʼ" or col(row, 1) == "'"
+		previous = List.last($out) ?? []
+		if mark and col(row, 3) != "u" and !List.contains(deleted, col(row, 0)) and previous != [] and !List.contains(deleted, col(previous, 0)) and col(previous, 3) != "u" and !Str.ends_with(col(previous, 1), "ʼ") {
+			$out = List.append(List.drop_last($out, 1), put(previous, 1, "${col(previous, 1)}ʼ"))
+			$gone = List.append($gone, (col(row, 0), col(row, 6), row_id(row)))
+		} else {
+			$out = List.append($out, row)
 		}
 	}
 	{ rows: $out, deleted: $gone }
