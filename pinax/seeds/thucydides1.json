@@ -1,0 +1,194 @@
+{
+  "archeion": "thucydides1",
+  "work": "urn:cts:greekLit:tlg0003.tlg001",
+  "places": {
+    "source": "pleiades"
+  },
+  "wikidata": "Q639493",
+  "greek": "Ἱστορίαι",
+  "description": "Thucydides' history of the war between Athens and Sparta; Book 1 sets out his method, sketches early Greece, narrates the quarrels over Corcyra and Potidaea and the growth of Athenian power since the Persian Wars, and ends with the debates at Sparta and Pericles' advice to refuse Sparta's demands.",
+  "composed": {
+    "from": -431,
+    "to": -395,
+    "label": "begun in 431 BCE, worked on until after 404 and left unfinished",
+    "confidence": "probable",
+    "source": "wikipedia-en",
+    "url": "https://en.wikipedia.org/wiki/History_of_the_Peloponnesian_War",
+    "note": "Thucydides says he began writing as soon as the war broke out (1.1.1); parts of Book 1 assume the war's end in 404, and the work breaks off in 411. He died around 400 or soon after. Wikidata P571 gives only the 5th century BCE."
+  },
+  "authors": [
+    {
+      "wikidata": "Q41683",
+      "confidence": "certain",
+      "note": "Thucydides names himself as the author in the first sentence (1.1.1)."
+    }
+  ],
+  "composed_at": {
+    "place": "pleiades:579885",
+    "confidence": "possible",
+    "note": "Thucydides was an Athenian, but he spent twenty years in exile after 424 (5.26.5), probably partly on his family's estates in Thrace, and returned to Athens after 404; where he wrote is unknown.",
+    "source": "wikipedia-en",
+    "url": "https://en.wikipedia.org/wiki/Thucydides"
+  },
+  "timeline": [
+    {
+      "wikidata": "Q41683",
+      "kind": "person",
+      "note": "The author, an Athenian general who wrote the war's history from its outbreak (1.1.1)."
+    },
+    {
+      "wikidata": "Q76026",
+      "kind": "event",
+      "note": "The Persian War, the greatest war before his own, was decided in two sea battles and two land battles (1.23.1); its end begins the growth of Athenian power (1.89)."
+    },
+    {
+      "wikidata": "Q179552",
+      "kind": "person",
+      "note": "Themistocles tricks Sparta while Athens rebuilds its walls (1.90-93); his flight to Persia and his death close the digression on him (1.135-138)."
+    },
+    {
+      "wikidata": "Q314518",
+      "kind": "person",
+      "note": "The Spartan regent Pausanias, whose arrogance after Plataea drives the allies to Athens (1.94-95) and whose treason and death are told at 1.128-134."
+    },
+    {
+      "wikidata": "Q193235",
+      "kind": "event",
+      "note": "The allies' league under Athenian leadership, with its tribute fixed at 460 talents (1.96)."
+    },
+    {
+      "wikidata": "Q1974221",
+      "kind": "period",
+      "label": "Pentecontaetia",
+      "when": {
+        "from": -479,
+        "to": -432,
+        "label": "479–432 BCE"
+      },
+      "source": "wikipedia-en",
+      "url": "https://en.wikipedia.org/wiki/Pentecontaetia",
+      "note": "The fifty years between the Persian and Peloponnesian wars, which Thucydides surveys to show how Athens' power grew (1.89-118)."
+    },
+    {
+      "wikidata": "Q787429",
+      "kind": "event",
+      "note": "The Thirty Years' Peace between Athens and Sparta, made after the recovery of Euboea (1.115.1), which the war broke."
+    },
+    {
+      "id": "pinax:epidamnus-affair",
+      "kind": "event",
+      "label": "The quarrel over Epidamnus between Corcyra and Corinth",
+      "when": {
+        "from": -435,
+        "to": -433,
+        "label": "435–433 BCE"
+      },
+      "source": "wikipedia-en",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Sybota",
+      "note": "Civil strife at Epidamnus draws in Corcyra and its mother city Corinth, and Corcyra seeks alliance with Athens: the first of the 'grievances' (1.24-55)."
+    },
+    {
+      "wikidata": "Q951932",
+      "kind": "event",
+      "note": "The sea battle between Corinth and Corcyra in which Athenian ships took part (1.46-55)."
+    },
+    {
+      "wikidata": "Q1356189",
+      "kind": "event",
+      "note": "The revolt of Potidaea and the battle before it, the second grievance (1.56-66)."
+    },
+    {
+      "wikidata": "Q2586944",
+      "kind": "event",
+      "note": "The Megarians complain of being shut out of Athenian harbours and markets (1.67.4), and Sparta later demands that the decree be revoked (1.139.1)."
+    },
+    {
+      "wikidata": "Q313731",
+      "kind": "person",
+      "note": "The Spartan king who urges caution in the assembly at Sparta (1.79-85)."
+    },
+    {
+      "wikidata": "Q80398",
+      "kind": "person",
+      "note": "Pericles, the leading man of Athens, persuades the Athenians to reject Sparta's demands (1.139-145)."
+    },
+    {
+      "wikidata": "Q33745",
+      "kind": "event",
+      "note": "The war Thucydides set out to record, 'the greatest upheaval among the Greeks' (1.1.1-2)."
+    },
+    {
+      "wikidata": "Q214115",
+      "kind": "person",
+      "note": "Lorenzo Valla's Latin translation (completed about 1452 for Pope Nicholas V) brought Thucydides to Western readers."
+    },
+    {
+      "id": "pinax:aldine-thucydides",
+      "kind": "event",
+      "label": "Aldus Manutius prints the first Greek Thucydides",
+      "when": {
+        "from": 1502,
+        "to": 1502,
+        "label": "1502"
+      },
+      "source": "wikipedia-en",
+      "url": "https://en.wikipedia.org/wiki/Editio_princeps",
+      "note": "The editio princeps of the Greek text, printed in Venice."
+    },
+    {
+      "wikidata": "Q37621",
+      "kind": "person",
+      "note": "Thomas Hobbes published the first English translation from the Greek, 'Eight Bookes of the Peloponnesian Warre', in 1629."
+    }
+  ],
+  "art": [
+    {
+      "museum": "aic",
+      "object": "5755",
+      "caption": "A silver stater with Pegasus, the coin type of Corinth and its colonies: Corinth's wealth as a trading city (1.13.5) and the pride of its colony Corcyra, which refused it the honours due a mother city (1.25.3-4)."
+    },
+    {
+      "museum": "met",
+      "object": "669401",
+      "caption": "Schäufelein's woodcut for a 1533 German Thucydides: envoys of Athens and Corinth before King Archidamus at Sparta, the debate of 1.67-88."
+    },
+    {
+      "museum": "cma",
+      "object": "1941.296",
+      "caption": "An Athenian silver tetradrachm of 449–440 BCE: the money Pericles counts on when he tells the Athenians that wars are won by reserves of wealth, which the Peloponnesians lack (1.141.2-5)."
+    },
+    {
+      "museum": "met",
+      "object": "198601",
+      "caption": "A nineteenth-century onyx cameo of Pericles, whose speech closes Book 1 (1.140-144)."
+    }
+  ],
+  "manuscripts": [
+    {
+      "id": "ms:bml:plut-69.2",
+      "label": "Codex Laurentianus 69.2",
+      "holder": "Biblioteca Medicea Laurenziana, Florence",
+      "shelfmark": "Plut. 69.2",
+      "date": {
+        "from": 901,
+        "to": 1000,
+        "label": "10th century"
+      },
+      "material": "parchment",
+      "note": "Editors' C, the oldest complete manuscript of Thucydides and a classic example of early minuscule. The image shows its last page, the end of Book 8.",
+      "image": {
+        "commons": "File:Thucydides, Florence, Plut. 69.2.jpg"
+      }
+    }
+  ],
+  "review": [
+    "Refs: thucydides1 is not generated yet. Its citation file has book.chapter.section units averaging about 47 tokens, so refs will be 1.1.1 etc. The captions cite sections that the refs file has (1.13.5, 1.25.4, 1.141.2, etc.), but no `shows` refs are given.",
+    "Laurentianus 69.2 image (Commons, public domain, fol. 513v): I viewed it; it is the end of the History (8.109, with Tissaphernes, Pharnabazus and Antandros) and a later subscription, not Book 1, so it has no `shows` refs. Keep it as a picture of the manuscript or drop it. 'File:Thucydides Manuscript.jpg' (Thompson's facsimile of the same codex) shows 4.88-89, and P.Oxy. 16 (Penn Museum, on Commons) is 4.36-41; neither covers Book 1.",
+    "No Wikidata item found for Laurentianus 69.2. Vaticanus gr. 126 (B, 11th century), Palatinus gr. 252 (E), Monacensis gr. 430 (M) and the Book 1 papyri (e.g. from Oxyrhynchus) have no free image on Commons that I could find, so they are left out.",
+    "aic:5755: AIC calls it 'minted in Corinth' but gives Levkás (Leucas, a Corinthian colony that struck the same Pegasus type) as place of origin; the caption says 'Corinth and its colonies' to cover both. aic:9673 is a sure Corinthian stater but dated 350–338 BCE.",
+    "met:198601 and met:669401: their images were not viewed (the Met image server refused my requests); the titles are 'Head of Pericles' (onyx and gold, 19th century) and 'Representatives of Athens and Corinth at the Court of Archidamas, King of Sparta, from the History of the Peloponnesian War by Thucydides' (Hans Schäufelein, woodcut, 1533).",
+    "The Pentecontaetia has a Wikidata item but no dates, so it carries its own 'when'. The Epidamnus affair and the Aldine edition have no Wikidata items and are pinax events; the Aldine date (Venice, May 1502) is from the editio princeps literature, cited here via Wikipedia's list.",
+    "Thucydides' birth year on Wikidata is decade precision, so only his death (c. 395) will import. Archidamus II's birth is century precision.",
+    "Possible additions: AIC's Acropolis etching aic:158217 for 1.10.2 (if Athens were deserted its buildings would make its power seem double)."
+  ]
+}
