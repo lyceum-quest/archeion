@@ -25,3 +25,12 @@ t_5101	=	=	n	n-s---nn-	Case=n|Gender=n|Number=s	t_5102	SBJ	=	subject of θίγ�
 t_5102	=	=	v	v3sasa---	Mood=s|Number=s|Person=3|Tense=a|Voice=a	t_5099	ADV	=	aorist subjunctive of θιγγάνω (was a noun)
 t_5213	=	=	v	=	=	=	=	=	verb (part of speech was a pronoun)
 lemma:μη	=	μή	=	=	=	=	=	=	μή, accented like its other tokens
+t_935	παραπικρασμῷ	παραπικρασμός	n	n-s---md-	Case=d|Gender=m|Number=s	t_933	ADV	rebellion	παρα - πικρασμῷ: a word split at a line break, joined
+t_4786	ἁμαρτωλῶν	ἁμαρτωλός	a	a-p---mg-	Case=g|Gender=m|Number=p	t_4784	ADV	sinners	ἁμαρτω - λῶν: a word split at a line break, joined; ὑπὸ τῶν ἁμαρτωλῶν
+t_4963	παραλελυμένα	παραλύω	v	v-prpena-	Case=a|Gender=n|Mood=p|Number=p|Tense=r|Voice=e	t_4966	ATR	weakened	παραλελυ - μένα: a word split at a line break, joined
+t_936	DELETE	=	=	=	=	t_935	=	=	the line-break hyphen of παραπικρασμῷ
+t_937	DELETE	=	=	=	=	t_935	=	=	the second half of παραπικρασμῷ, joined into t_935
+t_4787	DELETE	=	=	=	=	t_4786	=	=	the line-break hyphen of ἁμαρτωλῶν
+t_4788	DELETE	=	=	=	=	t_4786	=	=	the second half of ἁμαρτωλῶν, joined into t_4786
+t_4964	DELETE	=	=	=	=	t_4963	=	=	the line-break hyphen of παραλελυμένα
+t_4965	DELETE	=	=	=	=	t_4963	=	=	the second half of παραλελυμένα, joined into t_4963

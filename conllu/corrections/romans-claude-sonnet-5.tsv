@@ -30,3 +30,9 @@ t_7311	=	=	v	v3sfim---	Mood=i|Number=s|Person=3|Tense=f|Voice=m	t_7310	OBJ	=	fut
 t_7313	=	=	=	=	=	t_7311	SBJ	=	subject of ἔσται
 t_7965	=	πατροβᾶς	=	=	=	=	=	=	lemma accented
 lemma:μη	=	μή	=	=	=	=	=	=	μή, accented like its other tokens
+t_1730	ἐπεκαλύφθησαν	ἐπικαλύπτω	v	v3paip---	Mood=i|Number=p|Person=3|Tense=a|Voice=p	=	ATR	were-covered	ἐπεκα - λύφθησαν: a word split at a line break, joined
+t_1743	ἁμαρτίαν	ἁμαρτία	n	n-s---fa-	Case=a|Gender=f|Number=s	e_32	OBJ	sin	ἁμαρ - τίαν: a word split at a line break, joined
+t_1731	DELETE	=	=	=	=	t_1730	=	=	the line-break hyphen of ἐπεκαλύφθησαν
+t_1732	DELETE	=	=	=	=	t_1730	=	=	the second half of ἐπεκαλύφθησαν, joined into t_1730
+t_1744	DELETE	=	=	=	=	t_1743	=	=	the line-break hyphen of ἁμαρτίαν
+t_1745	DELETE	=	=	=	=	t_1743	=	=	the second half of ἁμαρτίαν, joined into t_1743

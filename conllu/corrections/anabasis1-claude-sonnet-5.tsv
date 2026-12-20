@@ -1,3 +1,5 @@
 # Corrections for conllu/generated/anabasis1-claude-sonnet-5 (kai run fix-tokens); see scripts/generate/fix-tokens.roc.
 token	form	lemma	upos	xpos	feats	head	deprel	gloss	note
 t_2511	=	εἰμί	=	=	=	=	=	I-may-be	ὦ, present subjunctive of εἰμί, "I may be" (lemma was the particle ὦ)
+t_1770	=	=	=	=	Case=g|Gender=m|Mood=p|Number=p|Tense=p|Voice=a	=	=	=	ὑπάρχων, a participle (the features lacked Mood)
+lemma:μη	=	μή	=	=	=	=	=	=	the negative's lemma, accented as everywhere else

@@ -423,7 +423,7 @@
 5	.	.	u	u--------	_	4	AuxK	_	t_6681|gloss=.
 
 
-# text = 286 . F. 11 ) Ἀλώπηξ εἰς οἰκίαν ἐλθοῦσα ὑποκριτοῦ , καὶ ἕκαστα τῶν αὐτοῦ σκευῶν διερευνωμένη , εὗρε καὶ κεφαλὴν μορμολυκείου εὐφυῶς κατεσκευασμένην , ἣν καὶ ἀνα - λαβοῦσα ταῖς χερσὶν ἔφη ·
+# text = 286 . F. 11 ) Ἀλώπηξ εἰς οἰκίαν ἐλθοῦσα ὑποκριτοῦ , καὶ ἕκαστα τῶν αὐτοῦ σκευῶν διερευνωμένη , εὗρε καὶ κεφαλὴν μορμολυκείου εὐφυῶς κατεσκευασμένην , ἣν καὶ ἀναλαβοῦσα ταῖς χερσὶν ἔφη ·
 # sentence_id = 32
 # translation_lang = en
 # prose_translation = 286. ( F. 11 ) A fox, having gone into an actor's house and rummaging through each of his belongings, found also the head of a mask skillfully fashioned, which, taking up also in her hands, she said:
@@ -451,16 +451,14 @@
 22	μορμολυκείου	μορμολυκεῖον	a	a-s---fg-	Case=g|Gender=n|Number=s	21	ATR	_	t_6703|gloss=of-a-mask
 23	εὐφυῶς	εὐφυῶς	d	d--------	_	24	ADV	_	t_6704|gloss=skillfully
 24	κατεσκευασμένην	κατασκευάζω	v	v-srpefa-	Case=a|Gender=f|Mood=p|Number=s|Tense=r|Voice=e	21	ATR	_	t_6705|gloss=fashioned
-25	,	,	u	u--------	_	33	AuxX	_	t_6706|gloss=,
-26	ἣν	ὅς	p	p-s---fa-	Case=a|Gender=f|Number=s	30	OBJ	_	t_6707|gloss=which
+25	,	,	u	u--------	_	31	AuxX	_	t_6706|gloss=,
+26	ἣν	ὅς	p	p-s---fa-	Case=a|Gender=f|Number=s	28	OBJ	_	t_6707|gloss=which
 27	καὶ	καί	d	d--------	_	28	AuxZ	_	t_6708|gloss=also
-28	ἀνα	ἀνά	r	r--------	_	30	ADV	_	t_6709|gloss=up
-29	-	-	u	u--------	_	19	AuxG	_	t_6710|gloss=-
-30	λαβοῦσα	λαμβάνω	v	v-sapafn-	Case=n|Gender=f|Mood=p|Number=s|Tense=a|Voice=a	33	ADV	_	t_6711|gloss=taking
-31	ταῖς	ὁ	l	l-p---fd-	Case=d|Gender=f|Number=p	32	ATR	_	t_6712|gloss=the
-32	χερσὶν	χείρ	n	n-p---fd-	Case=d|Gender=f|Number=p	30	ADV	_	t_6713|gloss=in-her-hands
-33	ἔφη	φημί	v	v3siia---	Mood=i|Number=s|Person=3|Tense=i|Voice=a	21	ATR	_	t_6714|gloss=said
-34	·	·	u	u--------	_	19	AuxK	_	t_6715|gloss=·
+28	ἀναλαβοῦσα	ἀναλαμβάνω	v	v-sapafn-	Case=n|Gender=f|Mood=p|Number=s|Tense=a|Voice=a	31	ADV	_	t_6709|gloss=taking-up
+29	ταῖς	ὁ	l	l-p---fd-	Case=d|Gender=f|Number=p	30	ATR	_	t_6712|gloss=the
+30	χερσὶν	χείρ	n	n-p---fd-	Case=d|Gender=f|Number=p	28	ADV	_	t_6713|gloss=in-her-hands
+31	ἔφη	φημί	v	v3siia---	Mood=i|Number=s|Person=3|Tense=i|Voice=a	21	ATR	_	t_6714|gloss=said
+32	·	·	u	u--------	_	19	AuxK	_	t_6715|gloss=·
 
 
 # text = , , ὦ οἵα κεφαλὴ , καὶ ἐγκέφαλον οὐκ ἔχει .
@@ -3493,7 +3491,7 @@
 7	·	·	u	u--------	_	2	AuxK	_	t_44194|gloss=·
 
 
-# text = , , ἀνάστα καὶ ἄπελθε ἐντεῦθεν , μή πως κάτω τοῦ φρέατος πέσῃς , καὶ ἐμὲ τὴν Τύχην κατα - μέμψωνται πάντες .
+# text = , , ἀνάστα καὶ ἄπελθε ἐντεῦθεν , μή πως κάτω τοῦ φρέατος πέσῃς , καὶ ἐμὲ τὴν Τύχην καταμέμψωνται πάντες .
 # sentence_id = 252
 # translation_lang = en
 # prose_translation = ", "Get up and go away from here, lest you somehow fall down into the well, and everyone blame me, Fortune."
@@ -3512,14 +3510,12 @@
 13	πέσῃς	πίπτω	v	v2sasa---	Mood=s|Number=s|Person=2|Tense=a|Voice=a	15	ADV	_	t_44207|gloss=you-fall
 14	,	,	u	u--------	_	2	AuxX	_	t_44208|gloss=,
 15	καὶ	καί	c	c--------	_	8	COORD	_	t_44209|gloss=and
-16	ἐμὲ	ἐγώ	p	p1s---ca-	Case=a|Gender=c|Number=s|Person=1	21	OBJ	_	t_44210|gloss=me
+16	ἐμὲ	ἐγώ	p	p1s---ca-	Case=a|Gender=c|Number=s|Person=1	19	OBJ	_	t_44210|gloss=me
 17	τὴν	ὁ	l	l-s---fa-	Case=a|Gender=f|Number=s	18	ATR	_	t_44211|gloss=the
 18	Τύχην	τύχη	n	n-s---fa-	Case=a|Gender=f|Number=s	16	APOS	_	t_44212|gloss=Fortune
-19	κατα	κατά	r	r--------	_	21	AuxP	_	t_44213|gloss=against
-20	-	-	u	u--------	_	21	AuxG	_	t_44214|gloss=-
-21	μέμψωνται	μέμφομαι	v	v3pasm---	Mood=s|Number=p|Person=3|Tense=a|Voice=m	15	ADV	_	t_44215|gloss=blame
-22	πάντες	πᾶς	a	a-p---mn-	Case=n|Gender=m|Number=p	21	SBJ	_	t_44216|gloss=all
-23	.	.	u	u--------	_	2	AuxK	_	t_44217|gloss=.
+19	καταμέμψωνται	καταμέμφομαι	v	v3pasm---	Mood=s|Number=p|Person=3|Tense=a|Voice=m	15	ADV	_	t_44213|gloss=blame
+20	πάντες	πᾶς	a	a-p---mn-	Case=n|Gender=m|Number=p	19	SBJ	_	t_44216|gloss=all
+21	.	.	u	u--------	_	2	AuxK	_	t_44217|gloss=.
 
 
 # text = “ Ὁ μῦθος δηλοῖ , ὅτι πολλάκις σφαλλόμενοι [ πράττοντες κακῶς ] περιπίπτομεν κινδύνοις καὶ μεμφόμεθα τὴν τύχην .

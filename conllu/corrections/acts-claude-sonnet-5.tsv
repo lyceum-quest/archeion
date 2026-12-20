@@ -113,3 +113,10 @@ t_20361	=	=	=	=	=	t_20360	=	=	πρὸς τὸν λαόν goes with πορεύθ�
 lemma:μη	=	μή	=	=	=	=	=	=	μή, accented like its other tokens
 t_9604	σήμερον	σήμερον	d	d--------	_	t_9606	ADV	today	σήμ + ν: σήμερον split by the source (Ps 2:7)
 t_9605	DELETE	=	=	=	=	=	=	=	the rest of σήμερον
+t_10814	πεπτωκυῖαν	πίπτω	v	v-srpafa-	Case=a|Gender=f|Mood=p|Number=s|Tense=r|Voice=a	t_10811	ATR	fallen	πεπτω - κυῖαν: a word split at a line break, joined
+t_10832	ἀνθρώπων	ἄνθρωπος	n	n-p---mg-	Case=g|Gender=m|Number=p	=	ATR	men	ἀνθρώ - πων: a word split at a line break, joined
+t_16216	=	=	v	v2sama---	Mood=m|Number=s|Person=2|Tense=a|Voice=a	=	=	=	Σπεῦσον, aorist imperative of σπεύδω (was a noun)
+t_10815	DELETE	=	=	=	=	t_10814	=	=	the line-break hyphen of πεπτωκυῖαν
+t_10816	DELETE	=	=	=	=	t_10814	=	=	the second half of πεπτωκυῖαν, joined into t_10814
+t_10833	DELETE	=	=	=	=	t_10832	=	=	the line-break hyphen of ἀνθρώπων
+t_10834	DELETE	=	=	=	=	t_10832	=	=	the second half of ἀνθρώπων, joined into t_10832

@@ -1,0 +1,35 @@
+token	form	lemma	upos	xpos	feats	head	deprel	gloss	note
+t_4590	μόχθων	μόχθος	n	n-p---mg-	Case=g|Gender=m|Number=p	t_4596	ATR	of-toils	μό - χθων: a word split at a line break, joined
+t_4634	ἀνοίξαντα	ἀνοίγνυμι	v	v-sapama-	Case=a|Gender=m|Mood=p|Number=s|Tense=a|Voice=a	t_4625	ADV	having-opened	ἀνοί - ξαντα: a word split at a line break, joined
+t_8823	κάτειργε	κατείργω	v	v2spma---	Mood=m|Number=s|Person=2|Tense=p|Voice=a	=	PRED	restrain	κάτειρ - γε: a word split at a line break, joined
+t_8874	μιάσματα	μίασμα	n	n-p---nn-	Case=n|Gender=n|Number=p	t_8869	SBJ	defilements	μιά - σματα: a word split at a line break, joined
+t_8880	ξυνῳδὰ	ξυνῳδός	a	a-p---nn-	Case=n|Gender=n|Number=p	t_8888	ATR	in-tune-with	ξυνῳ - δὰ: a word split at a line break, joined (ξυνῳδὰ ἄχη)
+t_8969	σίδαρος	σίδηρος	n	n-s---mn-	Case=n|Gender=m|Number=s	t_8966	PNOM	iron	σίδα - ρος: a word split at a line break, joined (Doric σίδαρος)
+t_8033	προὐκαλύψατʼ	προκαλύπτω	=	=	=	=	=	=	πρ + οὐκαλύψατʼ: the crasis προὐκαλύψατʼ, split by the source
+t_8032	DELETE	=	=	=	=	t_8033	=	=	the πρ of προὐκαλύψατʼ
+t_1012	=	=	v	v3saoa---	Mood=o|Number=s|Person=3|Tense=a|Voice=a	=	=	=	βαίη, aorist optative of βαίνω (was an adjective)
+t_5651	=	ἐργαστέος	=	=	=	=	=	=	verbal adjective in -τέος: its own lemma
+t_7378	=	τολμητέος	=	=	=	=	=	=	verbal adjective in -τέος: its own lemma
+t_7542	=	=	v	=	=	=	=	=	εὐδαιμονοῖτον, optative dual: a verb, as its tag says
+t_8879	=	=	n	n-p---md-	Case=d|Gender=m|Number=p	=	=	=	αὐτοφόνταις, the noun αὐτοφόντης (was a verb)
+t_3464	=	=	=	v1prie---	Mood=i|Number=p|Person=1|Tense=r|Voice=e	=	=	=	κεχρῴσμεθα, perfect indicative (the features said a genitive)
+t_661	=	=	=	=	=	t_651	=	=	τέκνα, the vocative, hangs on ἴτʼ (was on a comma)
+t_9303	=	=	=	=	=	t_9298	=	=	γύναι, in apposition to ὦ μῖσος (was on a comma)
+lemma:σ	=	σύ	=	=	=	=	=	=	σʼ, elided σε
+lemma:δ	=	δέ	=	=	=	=	=	=	δʼ, elided δέ
+lemma:θ	=	τε	=	=	=	=	=	=	θʼ, elided τε before a rough breathing
+lemma:γ	=	γε	=	=	=	=	=	=	γʼ, elided γε
+lemma:μ	=	ἐγώ	=	=	=	=	=	=	μʼ, elided με
+lemma:μη	=	μή	=	=	=	=	=	=	the negative's lemma, accented as everywhere else
+t_4591	DELETE	=	=	=	=	t_4590	=	=	the line-break hyphen of μόχθων
+t_4592	DELETE	=	=	=	=	t_4590	=	=	the second half of μόχθων, joined into t_4590
+t_4635	DELETE	=	=	=	=	t_4634	=	=	the line-break hyphen of ἀνοίξαντα
+t_4636	DELETE	=	=	=	=	t_4634	=	=	the second half of ἀνοίξαντα, joined into t_4634
+t_8824	DELETE	=	=	=	=	t_8823	=	=	the line-break hyphen of κάτειργε
+t_8825	DELETE	=	=	=	=	t_8823	=	=	the second half of κάτειργε, joined into t_8823
+t_8875	DELETE	=	=	=	=	t_8874	=	=	the line-break hyphen of μιάσματα
+t_8876	DELETE	=	=	=	=	t_8874	=	=	the second half of μιάσματα, joined into t_8874
+t_8881	DELETE	=	=	=	=	t_8880	=	=	the line-break hyphen of ξυνῳδὰ
+t_8882	DELETE	=	=	=	=	t_8880	=	=	the second half of ξυνῳδὰ, joined into t_8880
+t_8970	DELETE	=	=	=	=	t_8969	=	=	the line-break hyphen of σίδαρος
+t_8971	DELETE	=	=	=	=	t_8969	=	=	the second half of σίδαρος, joined into t_8969

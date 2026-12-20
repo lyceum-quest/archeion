@@ -1179,7 +1179,7 @@
 2	δὲ	δέ	d	d--------	_	6	AuxY	_	t_877|gloss=and
 3	ἔχων	ἔχω	v	v-sppamn-	Case=n|Gender=m|Mood=p|Number=s|Tense=p|Voice=a	6	ADV	_	t_878|gloss=having-with-him
 4	οὓς	ὅς	p	p-p---ma-	Case=a|Gender=m|Number=p	5	OBJ	_	t_879|gloss=whom
-5	εἴρηκα	ἐρῶ	v	v1sria---	Mood=i|Number=s|Person=1|Tense=r|Voice=a	3	OBJ	_	t_880|gloss=i-have-mentioned
+5	εἴρηκα	ἐρῶ	v	v1sria---	Mood=i|Number=s|Person=1|Tense=r|Voice=a	3	OBJ	_	t_880|gloss=I-have-mentioned
 6	ὡρμᾶτο	ὁρμάω	v	v3siie---	Mood=i|Number=s|Person=3|Tense=i|Voice=e	0	PRED	_	t_881|gloss=set-out
 7	ἀπὸ	ἀπό	r	r--------	_	6	AuxP	_	t_882|gloss=from
 8	Σάρδεων	σάρδεις	n	n-p---fg-	Case=g|Gender=f|Number=p	7	OBJ	_	t_883|gloss=Sardis
@@ -2473,7 +2473,7 @@
 13	ἕτερόν	ἕτερος	a	a-s---ma-	Case=a|Gender=m|Number=s	17	ATR	_	t_1767|gloss=another
 14	τινα	τις	a	a-s---ma-	Case=a|Gender=m|Number=s	17	ATR	_	t_1768|gloss=certain
 15	τῶν	ὁ	l	l-p---mg-	Case=g|Gender=m|Number=p	16	ATR	_	t_1769|gloss=of-the
-16	ὑπάρχων	ὑπάρχω	v	v-sppamn-	Case=g|Gender=m|Number=p	17	ATR	_	t_1770|gloss=subordinates
+16	ὑπάρχων	ὑπάρχω	v	v-sppamn-	Case=g|Gender=m|Mood=p|Number=p|Tense=p|Voice=a	17	ATR	_	t_1770|gloss=subordinates
 17	δυνάστην	δυνάστης	n	n-s---ma-	Case=a|Gender=m|Number=s	12	OBJ	_	t_1771|gloss=man-in-power
 18	,	,	u	u--------	_	4	AuxX	_	t_1772|gloss=,
 19	αἰτιασάμενος	αἰτιάομαι	v	v-sapmmn-	Case=n|Gender=m|Mood=p|Number=s|Tense=a|Voice=m	4	ADV	_	t_1773|gloss=accusing
@@ -3213,7 +3213,7 @@
 5	θαυμάζετε	θαυμάζω	v	v2ppia---	Mood=i|Number=p|Person=2|Tense=p|Voice=a	0	PRED	_	t_2306|gloss=be-surprised
 6	ὅτι	ὅτι	c	c--------	_	5	AuxC	_	t_2307|gloss=that
 7	χαλεπῶς	χαλεπός	d	d--------	_	8	ADV	_	t_2308|gloss=hard
-8	φέρω	φέρω	v	v1spia---	Mood=i|Number=s|Person=1|Tense=p|Voice=a	6	OBJ	_	t_2309|gloss=i-take
+8	φέρω	φέρω	v	v1spia---	Mood=i|Number=s|Person=1|Tense=p|Voice=a	6	OBJ	_	t_2309|gloss=I-take
 9	τοῖς	ὁ	l	l-p---nd-	Case=d|Gender=n|Number=p	11	ATR	_	t_2310|gloss=the
 10	παροῦσι	πάρειμι1	v	v-pppand-	Case=d|Gender=n|Mood=p|Number=p|Tense=p|Voice=a	11	ATR	_	t_2311|gloss=present
 11	πράγμασιν	πρᾶγμα	n	n-p---nd-	Case=d|Gender=n|Number=p	8	OBJ	_	t_2312|gloss=situation
@@ -3251,7 +3251,7 @@
 # translation_lang = en
 # prose_translation = Taking these, I did not lay them away for my own private use, nor did I live luxuriously on them, but I spent them on you.
 1	οὓς	ὅς	p	p-p---ma-	Case=a|Gender=m|Number=p	3	OBJ	_	t_2334|gloss=which
-2	ἐγὼ	ἐγώ	p	p1s---mn-	Case=n|Gender=m|Number=s|Person=1	14	SBJ	_	t_2335|gloss=i
+2	ἐγὼ	ἐγώ	p	p1s---mn-	Case=n|Gender=m|Number=s|Person=1	14	SBJ	_	t_2335|gloss=I
 3	λαβὼν	λαμβάνω	v	v-sapamn-	Case=n|Gender=m|Mood=p|Number=s|Tense=a|Voice=a	11	ADV	_	t_2336|gloss=taking
 4	οὐκ	οὐ	d	d--------	_	8	AuxZ	_	t_2337|gloss=not
 5	εἰς	εἰς	r	r--------	_	8	AuxP	_	t_2338|gloss=for
@@ -3280,13 +3280,13 @@
 4	πρὸς	πρός	r	r--------	_	7	AuxP	_	t_2355|gloss=against
 5	τοὺς	ὁ	l	l-p---ma-	Case=a|Gender=m|Number=p	6	ATR	_	t_2356|gloss=the
 6	Θρᾷκας	θρᾷξ	n	n-p---ma-	Case=a|Gender=m|Number=p	4	OBJ	_	t_2357|gloss=Thracians
-7	ἐπολέμησα	πολεμέω	v	v1saia---	Mood=i|Number=s|Person=1|Tense=a|Voice=a	9	PRED	_	t_2358|gloss=i-made-war
+7	ἐπολέμησα	πολεμέω	v	v1saia---	Mood=i|Number=s|Person=1|Tense=a|Voice=a	9	PRED	_	t_2358|gloss=I-made-war
 8	,	,	u	u--------	_	0	AuxX	_	t_2359|gloss=,
 9	καὶ	καί	c	c--------	_	8	COORD	_	t_2360|gloss=and
 10	ὑπὲρ	ὑπέρ	r	r--------	_	13	AuxP	_	t_2361|gloss=on-behalf-of
 11	τῆς	ὁ	l	l-s---fg-	Case=g|Gender=f|Number=s	12	ATR	_	t_2362|gloss=the
 12	Ἑλλάδος	ἑλλάς	n	n-s---fg-	Case=g|Gender=f|Number=s	10	ADV	_	t_2363|gloss=Greece
-13	ἐτιμωρούμην	τιμωρέω	v	v1siie---	Mood=i|Number=s|Person=1|Tense=i|Voice=e	9	PRED	_	t_2364|gloss=i-took-vengeance
+13	ἐτιμωρούμην	τιμωρέω	v	v1siie---	Mood=i|Number=s|Person=1|Tense=i|Voice=e	9	PRED	_	t_2364|gloss=I-took-vengeance
 14	μεθʼ	μετά	r	r--------	_	13	AuxP	_	t_2365|gloss=with
 15	ὑμῶν	σύ	p	p-p---mg-	Case=g|Gender=m|Number=p	14	ADV	_	t_2366|gloss=you
 16	,	,	u	u--------	_	8	AuxX	_	t_2367|gloss=,
@@ -3316,18 +3316,18 @@
 5	,	,	u	u--------	_	8	AuxX	_	t_2385|gloss=,
 6	λαβὼν	λαμβάνω	v	v-sapamn-	Case=n|Gender=m|Mood=p|Number=s|Tense=a|Voice=a	8	ADV	_	t_2386|gloss=taking
 7	ὑμᾶς	σύ	p	p-p---ma-	Case=a|Gender=m|Number=p	6	OBJ	_	t_2387|gloss=you
-8	ἐπορευόμην	πορεύω	v	v1siie---	Mood=i|Number=s|Person=1|Tense=i|Voice=e	0	PRED	_	t_2388|gloss=i-set-out
+8	ἐπορευόμην	πορεύω	v	v1siie---	Mood=i|Number=s|Person=1|Tense=i|Voice=e	0	PRED	_	t_2388|gloss=I-set-out
 9	,	,	u	u--------	_	8	AuxX	_	t_2389|gloss=,
 10	ἵνα	ἵνα	c	c--------	_	8	AuxC	_	t_2390|gloss=so-that
 11	εἴ	εἰ	c	c--------	_	14	AuxC	_	t_2391|gloss=if
 12	τι	τις	p	p-s---na-	Case=a|Gender=n|Number=s	13	OBJ	_	t_2392|gloss=anything
 13	δέοιτο	δέω2	v	v3spoe---	Mood=o|Number=s|Person=3|Tense=p|Voice=e	11	ADV	_	t_2393|gloss=he-should-need
-14	ὠφελοίην	ὠφελέω	v	v1spoa---	Mood=o|Number=s|Person=1|Tense=p|Voice=a	10	ADV	_	t_2394|gloss=i-might-help
+14	ὠφελοίην	ὠφελέω	v	v1spoa---	Mood=o|Number=s|Person=1|Tense=p|Voice=a	10	ADV	_	t_2394|gloss=I-might-help
 15	αὐτὸν	αὐτός	p	p-s---ma-	Case=a|Gender=m|Number=s	14	OBJ	_	t_2395|gloss=him
 16	ἀνθʼ	ἀντί	r	r--------	_	19	AuxP	_	t_2396|gloss=in-return-for
 17	ὧν	ὅς	p	p-p---ng-	Case=g|Gender=n|Number=p	16	ADV	_	t_2397|gloss=which
 18	εὖ	εὖ	d	d--------	_	19	ADV	_	t_2398|gloss=well
-19	ἔπαθον	πάσχω	v	v1saia---	Mood=i|Number=s|Person=1|Tense=a|Voice=a	14	OBJ	_	t_2399|gloss=i-was-treated
+19	ἔπαθον	πάσχω	v	v1saia---	Mood=i|Number=s|Person=1|Tense=a|Voice=a	14	OBJ	_	t_2399|gloss=I-was-treated
 20	ὑπʼ	ὑπό	r	r--------	_	19	AuxP	_	t_2400|gloss=by
 21	ἐκείνου	ἐκεῖνος	p	p-s---mg-	Case=g|Gender=m|Number=s	20	OBJ	_	t_2401|gloss=that-man
 22	.	.	u	u--------	_	8	AuxK	_	t_2402|gloss=.
@@ -3373,11 +3373,11 @@
 2	μὲν	μέν	d	d--------	_	10	AuxY	_	t_2429|gloss=indeed
 3	δὴ	δή	d	d--------	_	10	AuxY	_	t_2430|gloss=then
 4	δίκαια	δίκαιος	a	a-p---na-	Case=a|Gender=n|Number=p	5	OBJ	_	t_2431|gloss=just-things
-5	ποιήσω	ποιέω	v	v1sasa---	Mood=s|Number=s|Person=1|Tense=a|Voice=a	1	OBJ	_	t_2432|gloss=i-shall-do
+5	ποιήσω	ποιέω	v	v1sasa---	Mood=s|Number=s|Person=1|Tense=a|Voice=a	1	OBJ	_	t_2432|gloss=I-shall-do
 6	οὐκ	οὐ	d	d--------	_	7	AuxZ	_	t_2433|gloss=not
-7	οἶδα	οἶδα	v	v1sria---	Mood=i|Number=s|Person=1|Tense=r|Voice=a	10	PRED	_	t_2434|gloss=i-know
+7	οἶδα	οἶδα	v	v1sria---	Mood=i|Number=s|Person=1|Tense=r|Voice=a	10	PRED	_	t_2434|gloss=I-know
 8	,	,	u	u--------	_	0	AuxX	_	t_2435|gloss=,
-9	αἱρήσομαι	αἱρέω	v	v1sfim---	Mood=i|Number=s|Person=1|Tense=f|Voice=m	13	PRED	_	t_2436|gloss=i-will-choose
+9	αἱρήσομαι	αἱρέω	v	v1sfim---	Mood=i|Number=s|Person=1|Tense=f|Voice=m	13	PRED	_	t_2436|gloss=I-will-choose
 10	δʼ	δέ	c	c--------	_	8	COORD	_	t_2437|gloss=but
 11	οὖν	οὖν	d	d--------	_	13	AuxY	_	t_2438|gloss=then
 12	ὑμᾶς	σύ	p	p-p---ma-	Case=a|Gender=m|Number=p	9	OBJ	_	t_2439|gloss=you
@@ -3388,7 +3388,7 @@
 17	τι	τις	a	a-s---nn-	Case=n|Gender=n|Number=s	16	ATR	_	t_2444|gloss=thing
 18	ἂν	ἄν	d	d--------	_	19	AuxY	_	t_2445|gloss=ever
 19	δέῃ	δέω	v	v3spsa---	Mood=s|Number=s|Person=3|Tense=p|Voice=a	20	OBJ	_	t_2446|gloss=may-be-necessary
-20	πείσομαι	πείθω	v	v1sfim---	Mood=i|Number=s|Person=1|Tense=f|Voice=m	13	PRED	_	t_2447|gloss=i-will-suffer
+20	πείσομαι	πείθω	v	v1sfim---	Mood=i|Number=s|Person=1|Tense=f|Voice=m	13	PRED	_	t_2447|gloss=I-will-suffer
 21	.	.	u	u--------	_	8	AuxK	_	t_2448|gloss=.
 
 
@@ -3442,7 +3442,7 @@
 # sentence_id = 156
 # translation_lang = en
 # prose_translation = For I think that you are to me both fatherland and friends and allies, and that while I am with you I would be honored wherever I may be, but being deprived of you I think I would not be able either to help a friend or to ward off an enemy.
-1	νομίζω	νομίζω	v	v1spia---	Mood=i|Number=s|Person=1|Tense=p|Voice=a	13	PRED	_	t_2489|gloss=i-think
+1	νομίζω	νομίζω	v	v1spia---	Mood=i|Number=s|Person=1|Tense=p|Voice=a	13	PRED	_	t_2489|gloss=I-think
 2	γὰρ	γάρ	d	d--------	_	13	AuxY	_	t_2490|gloss=for
 3	ὑμᾶς	σύ	p	p-p---ma-	Case=a|Gender=m|Number=p	5	SBJ	_	t_2491|gloss=you
 4	ἐμοὶ	ἐγώ	p	p-s---md-	Case=d|Gender=m|Number=s	10	ATR	_	t_2492|gloss=to-me
@@ -3459,12 +3459,12 @@
 15	ὑμῖν	σύ	p	p-p---md-	Case=d|Gender=m|Number=p	14	ADV	_	t_2503|gloss=you
 16	μὲν	μέν	d	d--------	_	26	AuxY	_	t_2504|gloss=on-the-one-hand
 17	ἂν	ἄν	d	d--------	_	18	AuxY	_	t_2505|gloss=would
-18	οἶμαι	οἴομαι	v	v1spie---	Mood=i|Number=s|Person=1|Tense=p|Voice=e	26	PRED	_	t_2506|gloss=i-think
+18	οἶμαι	οἴομαι	v	v1spie---	Mood=i|Number=s|Person=1|Tense=p|Voice=e	26	PRED	_	t_2506|gloss=I-think
 19	εἶναι	εἰμί	v	v--pna---	Mood=n|Tense=p|Voice=a	18	OBJ	_	t_2507|gloss=to-be
 20	τίμιος	τίμιος	a	a-s---mn-	Case=n|Gender=m|Number=s	19	PNOM	_	t_2508|gloss=honored
 21	ὅπου	ὅπου	d	d--------	_	23	PNOM	_	t_2509|gloss=wherever
 22	ἂν	ἄν	c	c--------	_	19	AuxC	_	t_2510|gloss=-ever
-23	ὦ	ὦ	v	v1spsa---	Mood=s|Number=s|Person=1|Tense=p|Voice=a	22	ADV	_	t_2511|gloss=i-may-be
+23	ὦ	εἰμί	v	v1spsa---	Mood=s|Number=s|Person=1|Tense=p|Voice=a	22	ADV	_	t_2511|gloss=I-may-be
 24	,	,	u	u--------	_	12	AuxX	_	t_2512|gloss=,
 25	ὑμῶν	σύ	p	p-p---mg-	Case=g|Gender=m|Number=p	27	ADV	_	t_2513|gloss=of-you
 26	δὲ	δέ	c	c--------	_	13	COORD	_	t_2514|gloss=but
@@ -3473,7 +3473,7 @@
 29	οὐκ	οὐ	d	d--------	_	31	AuxZ	_	t_2517|gloss=not
 30	ἂν	ἄν	d	d--------	_	33	AuxY	_	t_2518|gloss=would
 31	ἱκανὸς	ἱκανός	a	a-s---mn-	Case=n|Gender=m|Number=s	33	PNOM	_	t_2519|gloss=able
-32	οἶμαι	οἴομαι	v	v1spie---	Mood=i|Number=s|Person=1|Tense=p|Voice=e	26	PRED	_	t_2520|gloss=i-think
+32	οἶμαι	οἴομαι	v	v1spie---	Mood=i|Number=s|Person=1|Tense=p|Voice=e	26	PRED	_	t_2520|gloss=I-think
 33	εἶναι	εἰμί	v	v--pna---	Mood=n|Tense=p|Voice=a	32	OBJ	_	t_2521|gloss=to-be
 34	οὔ	οὐ	d	d--------	_	38	AuxZ	_	t_2522|gloss=not
 35	τʼ	τε	d	d--------	_	40	AuxY	_	t_2523|gloss=either
@@ -3742,7 +3742,7 @@
 3	μεταπεμπομένου	μεταπέμπω	v	v-sppemg-	Case=g|Gender=m|Mood=p|Number=s|Tense=p|Voice=e	6	ADV	_	t_2703|gloss=summoning
 4	αὐτοῦ	αὐτός	p	p-s---mg-	Case=g|Gender=m|Number=s	3	SBJ	_	t_2704|gloss=he
 5	οὐκ	οὐ	d	d--------	_	6	AuxZ	_	t_2705|gloss=not
-6	ἐθέλω	ἐθέλω	v	v1spia---	Mood=i|Number=s|Person=1|Tense=p|Voice=a	0	PRED	_	t_2706|gloss=i-wish
+6	ἐθέλω	ἐθέλω	v	v1spia---	Mood=i|Number=s|Person=1|Tense=p|Voice=a	0	PRED	_	t_2706|gloss=I-wish
 7	ἐλθεῖν	ἔρχομαι	v	v--ana---	Mood=n|Tense=a|Voice=a	6	OBJ	_	t_2707|gloss=to-go
 8	,	,	u	u--------	_	6	AuxX	_	t_2708|gloss=,
 9	τὸ	ὁ	l	l-s---na-	Case=a|Gender=n|Number=s	11	ATR	_	t_2709|gloss=the
@@ -3750,7 +3750,7 @@
 11	μέγιστον	μέγας	a	a-s---nas	Case=a|Degree=s|Gender=n|Number=s	12	ADV	_	t_2711|gloss=greatest-thing
 12	αἰσχυνόμενος	αἰσχύνω	v	v-sppemn-	Case=n|Gender=m|Mood=p|Number=s|Tense=p|Voice=e	21	ADV	_	t_2712|gloss=being-ashamed
 13	ὅτι	ὅτι	c	c--------	_	12	AuxC	_	t_2713|gloss=that
-14	σύνοιδα	σύνοιδα	v	v1sria---	Mood=i|Number=s|Person=1|Tense=r|Voice=a	13	OBJ	_	t_2714|gloss=i-am-conscious
+14	σύνοιδα	σύνοιδα	v	v1sria---	Mood=i|Number=s|Person=1|Tense=r|Voice=a	13	OBJ	_	t_2714|gloss=I-am-conscious
 15	ἐμαυτῷ	ἐμαυτοῦ	p	p-s---md-	Case=d|Gender=m|Number=s	14	OBJ	_	t_2715|gloss=to-myself
 16	πάντα	πᾶς	a	a-p---na-	Case=a|Gender=n|Number=p	17	OBJ	_	t_2716|gloss=everything
 17	ἐψευσμένος	ψεύδω	v	v-srpemn-	Case=n|Gender=m|Mood=p|Number=s|Tense=r|Voice=e	14	ADV	_	t_2717|gloss=having-deceived
@@ -4080,7 +4080,7 @@
 # prose_translation = But if he does not give a guide, [he said] to arrange [the army] as quickly as possible and to send [men] also to seize beforehand the heights, so that neither the Cilicians, having seized them first, might get the better of them, men from whom we hold many captives and many goods that we have plundered.
 1	ἐὰν	ἐάν	c	c--------	_	8	AuxC	_	t_2960|gloss=if
 2	δὲ	δέ	d	d--------	_	13	AuxY	_	t_2961|gloss=but
-3	μη	μη	d	d--------	_	6	AuxZ	_	t_2962|gloss=not
+3	μη	μή	d	d--------	_	6	AuxZ	_	t_2962|gloss=not
 4	δὲ	δέ	d	d--------	_	3	AuxZ	_	t_2963|gloss=and
 5	ἡγεμόνα	ἡγεμών	n	n-s---ma-	Case=a|Gender=m|Number=s	6	OBJ	_	t_2964|gloss=a-guide
 6	διδῷ	δίδωμι	v	v3spsa---	Mood=s|Number=s|Person=3|Tense=p|Voice=a	1	ADV	_	t_2965|gloss=he-gives
@@ -4165,7 +4165,7 @@
 # prose_translation = For I observe many things on account of which this [thing] is not to be done by me:
 1	πολλὰ	πολύς	a	a-p---na-	Case=a|Gender=n|Number=p	3	OBJ	_	t_3021|gloss=many-things
 2	γὰρ	γάρ	d	d--------	_	3	AuxY	_	t_3022|gloss=for
-3	ἐνορῶ	ἐνοράω	v	v1spia---	Mood=i|Number=s|Person=1|Tense=p|Voice=a	0	PRED	_	t_3023|gloss=i-observe
+3	ἐνορῶ	ἐνοράω	v	v1spia---	Mood=i|Number=s|Person=1|Tense=p|Voice=a	0	PRED	_	t_3023|gloss=I-observe
 4	διʼ	διά	r	r--------	_	9	AuxP	_	t_3024|gloss=on-account-of
 5	ἃ	ὅς	p	p-p---na-	Case=a|Gender=n|Number=p	4	ADV	_	t_3025|gloss=which
 6	ἐμοὶ	ἐγώ	p	p-s---md-	Case=d|Gender=m|Number=s	9	OBJ	_	t_3026|gloss=by-me
@@ -4186,7 +4186,7 @@
 5	ὃν	ὅς	p	p-s---ma-	Case=a|Gender=m|Number=s	7	OBJ	_	t_3035|gloss=whom
 6	ἂν	ἄν	d	d--------	_	7	AuxY	_	t_3036|gloss=-
 7	ἕλησθε	αἱρέω	v	v2pasm---	Mood=s|Number=p|Person=2|Tense=a|Voice=m	4	ATR	_	t_3037|gloss=you-choose
-8	πείσομαι	πείθω	v	v1sfim---	Mood=i|Number=s|Person=1|Tense=f|Voice=m	0	PRED	_	t_3038|gloss=i-will-obey
+8	πείσομαι	πείθω	v	v1sfim---	Mood=i|Number=s|Person=1|Tense=f|Voice=m	0	PRED	_	t_3038|gloss=I-will-obey
 9	ᾗ	ὅς	p	p-s---fd-	Case=d|Gender=f|Number=s	25	ADV	_	t_3039|gloss=in-the-way-that
 10	δυνατὸν	δυνατός	a	a-s---nn-	Case=n|Gender=n|Number=s	25	PNOM	_	t_3040|gloss=possible
 11	μάλιστα	μάλιστα	d	d-------s	Degree=s	25	ADV	_	t_3041|gloss=most
@@ -4196,7 +4196,7 @@
 15	ὅτι	ὅτι	c	c--------	_	14	AuxC	_	t_3045|gloss=that
 16	καὶ	καί	d	d--------	_	17	AuxZ	_	t_3046|gloss=also
 17	ἄρχεσθαι	ἄρχω	v	v--pne---	Mood=n|Tense=p|Voice=e	18	OBJ	_	t_3047|gloss=to-be-ruled
-18	ἐπίσταμαι	ἐπίσταμαι	v	v1spie---	Mood=i|Number=s|Person=1|Tense=p|Voice=e	15	OBJ	_	t_3048|gloss=i-understand
+18	ἐπίσταμαι	ἐπίσταμαι	v	v1spie---	Mood=i|Number=s|Person=1|Tense=p|Voice=e	15	OBJ	_	t_3048|gloss=I-understand
 19	ὥς	ὡς	c	c--------	_	17	AuxC	_	t_3049|gloss=just-as
 20	τις	τις	p	p-s---mn-	Case=n|Gender=m|Number=s	26	SBJ	_	t_3050|gloss=anyone
 21	καὶ	καί	d	d--------	_	22	AuxZ	_	t_3051|gloss=also
@@ -4324,7 +4324,7 @@
 # sentence_id = 191
 # translation_lang = en
 # prose_translation = But I should wish, in departing, to escape Cyrus's notice against his will.
-1	βουλοίμην	βούλομαι	v	v1spoe---	Mood=o|Number=s|Person=1|Tense=p|Voice=e	0	PRED	_	t_3149|gloss=i-would-wish
+1	βουλοίμην	βούλομαι	v	v1spoe---	Mood=o|Number=s|Person=1|Tense=p|Voice=e	0	PRED	_	t_3149|gloss=I-would-wish
 2	δʼ	δέ	d	d--------	_	1	AuxY	_	t_3150|gloss=but
 3	ἂν	ἄν	d	d--------	_	1	AuxY	_	t_3151|gloss=would
 4	ἄκοντος	ἀέκων	a	a-s---mg-	Case=g|Gender=m|Number=s	6	ATV	_	t_3152|gloss=unwilling
@@ -4352,7 +4352,7 @@
 # translation_lang = en
 # prose_translation = But I say that this is nonsense;
 1	ἀλλʼ	ἀλλά	d	d--------	_	3	AuxY	_	t_3164|gloss=but
-2	ἐγώ	ἐγώ	p	p-s---mn-	Case=n|Gender=m|Number=s	3	SBJ	_	t_3165|gloss=i
+2	ἐγώ	ἐγώ	p	p-s---mn-	Case=n|Gender=m|Number=s	3	SBJ	_	t_3165|gloss=I
 3	φημι	φημί	v	v1spia---	Mood=i|Number=s|Person=1|Tense=p|Voice=a	0	PRED	_	t_3166|gloss=say
 4	ταῦτα	οὗτος	p	p-p---na-	Case=a|Gender=n|Number=p	7	SBJ	_	t_3167|gloss=these-things
 5	μὲν	μέν	d	d--------	_	7	AuxZ	_	t_3168|gloss=indeed
@@ -4561,33 +4561,32 @@
 7	·	·	u	u--------	_	4	AuxK	_	t_3314|gloss=·
 
 
-# text = κ ἂν μὲν ᾖ ἐκεῖ , τὴν δίκην ἔφη χρῄζειν ἐπιθεῖναι αὐτῷ , ἢν δὲ φύγῃ , ἡμεῖς ἐκεῖ πρὸς ταῦτα βουλευσόμεθα .
+# text = κἂν μὲν ᾖ ἐκεῖ , τὴν δίκην ἔφη χρῄζειν ἐπιθεῖναι αὐτῷ , ἢν δὲ φύγῃ , ἡμεῖς ἐκεῖ πρὸς ταῦτα βουλευσόμεθα .
 # sentence_id = 203
 # translation_lang = en
 # prose_translation = He said that if he were there, he would wish to inflict the penalty on him, but if he fled, we would deliberate there about that.
-1	κ	καί	d	d--------	_	15	AuxY	_	t_3315|gloss=and
-2	ἂν	ἄν	c	c--------	_	10	AuxC	_	t_3316|gloss=if
-3	μὲν	μέν	d	d--------	_	15	AuxY	_	t_3317|gloss=on-one-hand
-4	ᾖ	εἰμί	v	v3spsa---	Mood=s|Number=s|Person=3|Tense=p|Voice=a	2	ADV	_	t_3318|gloss=he-be
-5	ἐκεῖ	ἐκεῖ	d	d--------	_	4	ADV	_	t_3319|gloss=there
-6	,	,	u	u--------	_	9	AuxX	_	t_3320|gloss=,
-7	τὴν	ὁ	l	l-s---fa-	Case=a|Gender=f|Number=s	8	ATR	_	t_3321|gloss=the
-8	δίκην	δίκη	n	n-s---fa-	Case=a|Gender=f|Number=s	11	OBJ	_	t_3322|gloss=penalty
-9	ἔφη	φημί	v	v3siia---	Mood=i|Number=s|Person=3|Tense=i|Voice=a	0	PRED	_	t_3323|gloss=he-said
-10	χρῄζειν	χρῄζω	v	v--pna---	Mood=n|Tense=p|Voice=a	15	OBJ	_	t_3324|gloss=to-wish
-11	ἐπιθεῖναι	ἐπιτίθημι	v	v--ana---	Mood=n|Tense=a|Voice=a	10	OBJ	_	t_3325|gloss=to-inflict
-12	αὐτῷ	αὐτός	p	p-s---md-	Case=d|Gender=m|Number=s	11	OBJ	_	t_3326|gloss=on-him
-13	,	,	u	u--------	_	9	AuxX	_	t_3327|gloss=,
-14	ἢν	ἐάν	c	c--------	_	22	AuxC	_	t_3328|gloss=if
-15	δὲ	δέ	c	c--------	_	9	COORD	_	t_3329|gloss=but
-16	φύγῃ	φεύγω	v	v3sasa---	Mood=s|Number=s|Person=3|Tense=a|Voice=a	14	ADV	_	t_3330|gloss=he-flee
-17	,	,	u	u--------	_	9	AuxX	_	t_3331|gloss=,
-18	ἡμεῖς	ἐγώ	p	p-p---mn-	Case=n|Gender=m|Number=p	22	SBJ	_	t_3332|gloss=we
-19	ἐκεῖ	ἐκεῖ	d	d--------	_	22	ADV	_	t_3333|gloss=there
-20	πρὸς	πρός	r	r--------	_	22	AuxP	_	t_3334|gloss=about
-21	ταῦτα	οὗτος	p	p-p---na-	Case=a|Gender=n|Number=p	20	ADV	_	t_3335|gloss=these-things
-22	βουλευσόμεθα	βουλεύω	v	v1pfim---	Mood=i|Number=p|Person=1|Tense=f|Voice=m	15	OBJ	_	t_3336|gloss=would-deliberate
-23	.	.	u	u--------	_	9	AuxK	_	t_3337|gloss=.
+1	κἂν	κἄν	c	c--------	_	9	AuxC	_	t_3316|gloss=if
+2	μὲν	μέν	d	d--------	_	14	AuxY	_	t_3317|gloss=on-one-hand
+3	ᾖ	εἰμί	v	v3spsa---	Mood=s|Number=s|Person=3|Tense=p|Voice=a	1	ADV	_	t_3318|gloss=he-be
+4	ἐκεῖ	ἐκεῖ	d	d--------	_	3	ADV	_	t_3319|gloss=there
+5	,	,	u	u--------	_	8	AuxX	_	t_3320|gloss=,
+6	τὴν	ὁ	l	l-s---fa-	Case=a|Gender=f|Number=s	7	ATR	_	t_3321|gloss=the
+7	δίκην	δίκη	n	n-s---fa-	Case=a|Gender=f|Number=s	10	OBJ	_	t_3322|gloss=penalty
+8	ἔφη	φημί	v	v3siia---	Mood=i|Number=s|Person=3|Tense=i|Voice=a	0	PRED	_	t_3323|gloss=he-said
+9	χρῄζειν	χρῄζω	v	v--pna---	Mood=n|Tense=p|Voice=a	14	OBJ	_	t_3324|gloss=to-wish
+10	ἐπιθεῖναι	ἐπιτίθημι	v	v--ana---	Mood=n|Tense=a|Voice=a	9	OBJ	_	t_3325|gloss=to-inflict
+11	αὐτῷ	αὐτός	p	p-s---md-	Case=d|Gender=m|Number=s	10	OBJ	_	t_3326|gloss=on-him
+12	,	,	u	u--------	_	8	AuxX	_	t_3327|gloss=,
+13	ἢν	ἐάν	c	c--------	_	21	AuxC	_	t_3328|gloss=if
+14	δὲ	δέ	c	c--------	_	8	COORD	_	t_3329|gloss=but
+15	φύγῃ	φεύγω	v	v3sasa---	Mood=s|Number=s|Person=3|Tense=a|Voice=a	13	ADV	_	t_3330|gloss=he-flee
+16	,	,	u	u--------	_	8	AuxX	_	t_3331|gloss=,
+17	ἡμεῖς	ἐγώ	p	p-p---mn-	Case=n|Gender=m|Number=p	21	SBJ	_	t_3332|gloss=we
+18	ἐκεῖ	ἐκεῖ	d	d--------	_	21	ADV	_	t_3333|gloss=there
+19	πρὸς	πρός	r	r--------	_	21	AuxP	_	t_3334|gloss=about
+20	ταῦτα	οὗτος	p	p-p---na-	Case=a|Gender=n|Number=p	19	ADV	_	t_3335|gloss=these-things
+21	βουλευσόμεθα	βουλεύω	v	v1pfim---	Mood=i|Number=p|Person=1|Tense=f|Voice=m	14	OBJ	_	t_3336|gloss=would-deliberate
+22	.	.	u	u--------	_	8	AuxK	_	t_3337|gloss=.
 
 
 # text = ἀκούσαντες δὲ ταῦτα οἱ αἱρετοὶ ἀγγέλλουσι τοῖς στρατιώταις ·
@@ -5318,7 +5317,7 @@
 # sentence_id = 236
 # translation_lang = en
 # prose_translation = For I know where they have gone.
-1	οἶδα	οἶδα	v	v1sria---	Mood=i|Number=s|Person=1|Tense=r|Voice=a	0	PRED	_	t_3867|gloss=i-know
+1	οἶδα	οἶδα	v	v1sria---	Mood=i|Number=s|Person=1|Tense=r|Voice=a	0	PRED	_	t_3867|gloss=I-know
 2	γὰρ	γάρ	d	d--------	_	1	AuxY	_	t_3868|gloss=for
 3	ὅπῃ	ὅπη	d	d--------	_	4	ADV	_	t_3869|gloss=where
 4	οἴχονται	οἴχομαι	v	v3ppie---	Mood=i|Number=p|Person=3|Tense=p|Voice=e	1	OBJ	_	t_3870|gloss=they-have-gone
@@ -5339,7 +5338,7 @@
 # sentence_id = 238
 # translation_lang = en
 # prose_translation = For I have triremes, so as to capture their vessel.
-1	ἔχω	ἔχω	v	v1spia---	Mood=i|Number=s|Person=1|Tense=p|Voice=a	0	PRED	_	t_3876|gloss=i-have
+1	ἔχω	ἔχω	v	v1spia---	Mood=i|Number=s|Person=1|Tense=p|Voice=a	0	PRED	_	t_3876|gloss=I-have
 2	γὰρ	γάρ	d	d--------	_	1	AuxY	_	t_3877|gloss=for
 3	τριήρεις	τριήρης	n	n-p---fa-	Case=a|Gender=f|Number=p	1	OBJ	_	t_3878|gloss=triremes
 4	ὥστε	ὥστε	c	c--------	_	1	AuxC	_	t_3879|gloss=so-that
@@ -5419,7 +5418,7 @@
 # translation_lang = en
 # prose_translation = And yet I do have their children and wives too, guarded at Tralles.
 1	καίτοι	καίτοι	d	d--------	_	2	AuxY	_	t_3936|gloss=and-yet
-2	ἔχω	ἔχω	v	v1spia---	Mood=i|Number=s|Person=1|Tense=p|Voice=a	0	PRED	_	t_3937|gloss=i-have
+2	ἔχω	ἔχω	v	v1spia---	Mood=i|Number=s|Person=1|Tense=p|Voice=a	0	PRED	_	t_3937|gloss=I-have
 3	γε	γε	d	d--------	_	2	AuxZ	_	t_3938|gloss=indeed
 4	αὐτῶν	αὐτός	p	p-p---mg-	Case=g|Gender=m|Number=p	7	ATR	_	t_3939|gloss=their
 5	καὶ	καί	d	d--------	_	7	AuxY	_	t_3940|gloss=both
@@ -5940,7 +5939,7 @@
 # sentence_id = 264
 # translation_lang = en
 # prose_translation = I, then, say that you must cross the Euphrates river before it becomes clear what the rest of the Greeks will answer Cyrus.
-1	ἐγὼ	ἐγώ	p	p-s---mn-	Case=n|Gender=m|Number=s	3	SBJ	_	t_4317|gloss=i
+1	ἐγὼ	ἐγώ	p	p-s---mn-	Case=n|Gender=m|Number=s	3	SBJ	_	t_4317|gloss=I
 2	οὖν	οὖν	d	d--------	_	3	AuxY	_	t_4318|gloss=then
 3	φημι	φημί	v	v1spia---	Mood=i|Number=s|Person=1|Tense=p|Voice=a	0	PRED	_	t_4319|gloss=say
 4	ὑμᾶς	σύ	p	p-p---ma-	Case=a|Gender=m|Number=p	6	SBJ	_	t_4320|gloss=you
@@ -6007,49 +6006,48 @@
 8	·	·	u	u--------	_	1	AuxK	_	t_4368|gloss=.
 
 
-# text = ἢν δὲ ἀποψηφίσωνται οἱ ἄλλοι , ἄπιμεν μὲν ἅπαντες τ οὔμπαλιν , ὑμῖν δὲ ὡς μόνοις πειθομένοις πιστοτάτοις χρήσεται καὶ εἰς φρούρια καὶ εἰς λοχαγίας , καὶ ἄλλου οὗτινος ἂν δέησθε οἶδα ὅτι ὡς φίλοι τεύξεσθε Κύρου [0] .
+# text = ἢν δὲ ἀποψηφίσωνται οἱ ἄλλοι , ἄπιμεν μὲν ἅπαντες τοὔμπαλιν , ὑμῖν δὲ ὡς μόνοις πειθομένοις πιστοτάτοις χρήσεται καὶ εἰς φρούρια καὶ εἰς λοχαγίας , καὶ ἄλλου οὗτινος ἂν δέησθε οἶδα ὅτι ὡς φίλοι τεύξεσθε Κύρου [0] .
 # sentence_id = 267
 # translation_lang = en
 # prose_translation = But if the rest vote against it, we shall all go back the other way; but you, as the most faithful of those who alone obey, he will employ both in garrisons and in captaincies; and whatever else you may need, I know that as friends of Cyrus you will obtain [it].
-1	ἢν	ἐάν	c	c--------	_	14	AuxC	_	t_4369|gloss=if
-2	δὲ	δέ	d	d--------	_	14	AuxY	_	t_4370|gloss=but
+1	ἢν	ἐάν	c	c--------	_	13	AuxC	_	t_4369|gloss=if
+2	δὲ	δέ	d	d--------	_	13	AuxY	_	t_4370|gloss=but
 3	ἀποψηφίσωνται	ἀποψηφίζομαι	v	v3pasm---	Mood=s|Number=p|Person=3|Tense=a|Voice=m	1	ADV	_	t_4371|gloss=vote-against-it
 4	οἱ	ὁ	l	l-p---mn-	Case=n|Gender=m|Number=p	5	ATR	_	t_4372|gloss=the
 5	ἄλλοι	ἄλλος	p	p-p---mn-	Case=n|Gender=m|Number=p	3	SBJ	_	t_4373|gloss=rest
 6	,	,	u	u--------	_	0	AuxX	_	t_4374|gloss=,
-7	ἄπιμεν	ἄπειμι2	v	v1ppia---	Mood=i|Number=p|Person=1|Tense=p|Voice=a	14	PRED	_	t_4375|gloss=we-shall-go-back
-8	μὲν	μέν	d	d--------	_	14	AuxY	_	t_4376|gloss=on-one-hand
+7	ἄπιμεν	ἄπειμι2	v	v1ppia---	Mood=i|Number=p|Person=1|Tense=p|Voice=a	13	PRED	_	t_4375|gloss=we-shall-go-back
+8	μὲν	μέν	d	d--------	_	13	AuxY	_	t_4376|gloss=on-one-hand
 9	ἅπαντες	ἅπας	a	a-p---mn-	Case=n|Gender=m|Number=p	7	SBJ	_	t_4377|gloss=all
-10	τ	ὁ	l	l-s---na-	Case=a|Gender=n|Number=s	11	ATR	_	t_4378|gloss=the
-11	οὔμπαλιν	ἔμπαλιν	d	d--------	_	7	ADV	_	t_4379|gloss=opposite-way
-12	,	,	u	u--------	_	6	AuxX	_	t_4380|gloss=,
-13	ὑμῖν	σύ	p	p-p---md-	Case=d|Gender=m|Number=p	19	OBJ	_	t_4381|gloss=you
-14	δὲ	δέ	c	c--------	_	6	COORD	_	t_4382|gloss=but
-15	ὡς	ὡς	d	d--------	_	17	AuxZ	_	t_4383|gloss=as
-16	μόνοις	μόνος	a	a-p---md-	Case=d|Gender=m|Number=p	17	AtvV	_	t_4384|gloss=alone
-17	πειθομένοις	πείθω	v	v-pppemd-	Case=d|Gender=m|Mood=p|Number=p|Tense=p|Voice=e	13	ATR	_	t_4385|gloss=obeying
-18	πιστοτάτοις	πιστός	a	a-p---mds	Case=d|Degree=s|Gender=m|Number=p	13	ATV	_	t_4386|gloss=most-faithful
-19	χρήσεται	χράω2	v	v3sfim---	Mood=i|Number=s|Person=3|Tense=f|Voice=m	27	PRED	_	t_4387|gloss=he-will-employ
-20	καὶ	καί	d	d--------	_	23	AuxY	_	t_4388|gloss=both
-21	εἰς	εἰς	r	r--------	_	23	AuxP	_	t_4389|gloss=into
-22	φρούρια	φρούριον	n	n-p---na-	Case=a|Gender=n|Number=p	21	ADV	_	t_4390|gloss=garrisons
-23	καὶ	καί	c	c--------	_	19	COORD	_	t_4391|gloss=and
-24	εἰς	εἰς	r	r--------	_	23	AuxP	_	t_4392|gloss=into
-25	λοχαγίας	λοχαγία	n	n-s---fg-	Case=g|Gender=f|Number=s	24	ADV	_	t_4393|gloss=captaincies
-26	,	,	u	u--------	_	6	AuxX	_	t_4394|gloss=,
-27	καὶ	καί	c	c--------	_	14	COORD	_	t_4395|gloss=and
-28	ἄλλου	ἄλλος	p	p-s---ng-	Case=g|Gender=n|Number=s	36	OBJ	_	t_4396|gloss=other-[thing]
-29	οὗτινος	ὅστις	p	p-s---ng-	Case=g|Gender=n|Number=s	31	OBJ	_	t_4397|gloss=whatever
-30	ἂν	ἄν	d	d--------	_	31	AuxY	_	t_4398|gloss=[particle-marking-indefiniteness]
-31	δέησθε	δέω	v	v2ppsa---	Mood=s|Number=p|Person=2|Tense=p|Voice=a	28	ATR	_	t_4399|gloss=you-need
-32	οἶδα	οἶδα	v	v1sria---	Mood=i|Number=s|Person=1|Tense=r|Voice=a	27	PRED	_	t_4400|gloss=i-know
-33	ὅτι	ὅτι	c	c--------	_	32	AuxC	_	t_4401|gloss=that
-34	ὡς	ὡς	d	d--------	_	38	AuxZ	_	t_4402|gloss=as
-35	φίλοι	φίλος	n	n-p---mn-	Case=n|Gender=m|Number=p	38	PNOM	_	t_4403|gloss=friends
-36	τεύξεσθε	τυγχάνω	v	v2pfim---	Mood=i|Number=p|Person=2|Tense=f|Voice=m	33	OBJ	_	t_4404|gloss=you-will-obtain
-37	Κύρου	κῦρος	n	n-s---mg-	Case=g|Gender=m|Number=s	36	OBJ	_	t_4405|gloss=of-cyrus
-38	[0]	[0]	-	---------	_	36	ADV	_	e_46
-39	.	.	u	u--------	_	6	AuxK	_	t_4406|gloss=.
+10	τοὔμπαλιν	ἔμπαλιν	d	d--------	_	7	ADV	_	t_4379|gloss=opposite-way
+11	,	,	u	u--------	_	6	AuxX	_	t_4380|gloss=,
+12	ὑμῖν	σύ	p	p-p---md-	Case=d|Gender=m|Number=p	18	OBJ	_	t_4381|gloss=you
+13	δὲ	δέ	c	c--------	_	6	COORD	_	t_4382|gloss=but
+14	ὡς	ὡς	d	d--------	_	16	AuxZ	_	t_4383|gloss=as
+15	μόνοις	μόνος	a	a-p---md-	Case=d|Gender=m|Number=p	16	AtvV	_	t_4384|gloss=alone
+16	πειθομένοις	πείθω	v	v-pppemd-	Case=d|Gender=m|Mood=p|Number=p|Tense=p|Voice=e	12	ATR	_	t_4385|gloss=obeying
+17	πιστοτάτοις	πιστός	a	a-p---mds	Case=d|Degree=s|Gender=m|Number=p	12	ATV	_	t_4386|gloss=most-faithful
+18	χρήσεται	χράω2	v	v3sfim---	Mood=i|Number=s|Person=3|Tense=f|Voice=m	26	PRED	_	t_4387|gloss=he-will-employ
+19	καὶ	καί	d	d--------	_	22	AuxY	_	t_4388|gloss=both
+20	εἰς	εἰς	r	r--------	_	22	AuxP	_	t_4389|gloss=into
+21	φρούρια	φρούριον	n	n-p---na-	Case=a|Gender=n|Number=p	20	ADV	_	t_4390|gloss=garrisons
+22	καὶ	καί	c	c--------	_	18	COORD	_	t_4391|gloss=and
+23	εἰς	εἰς	r	r--------	_	22	AuxP	_	t_4392|gloss=into
+24	λοχαγίας	λοχαγία	n	n-s---fg-	Case=g|Gender=f|Number=s	23	ADV	_	t_4393|gloss=captaincies
+25	,	,	u	u--------	_	6	AuxX	_	t_4394|gloss=,
+26	καὶ	καί	c	c--------	_	13	COORD	_	t_4395|gloss=and
+27	ἄλλου	ἄλλος	p	p-s---ng-	Case=g|Gender=n|Number=s	35	OBJ	_	t_4396|gloss=other-[thing]
+28	οὗτινος	ὅστις	p	p-s---ng-	Case=g|Gender=n|Number=s	30	OBJ	_	t_4397|gloss=whatever
+29	ἂν	ἄν	d	d--------	_	30	AuxY	_	t_4398|gloss=[particle-marking-indefiniteness]
+30	δέησθε	δέω	v	v2ppsa---	Mood=s|Number=p|Person=2|Tense=p|Voice=a	27	ATR	_	t_4399|gloss=you-need
+31	οἶδα	οἶδα	v	v1sria---	Mood=i|Number=s|Person=1|Tense=r|Voice=a	26	PRED	_	t_4400|gloss=I-know
+32	ὅτι	ὅτι	c	c--------	_	31	AuxC	_	t_4401|gloss=that
+33	ὡς	ὡς	d	d--------	_	37	AuxZ	_	t_4402|gloss=as
+34	φίλοι	φίλος	n	n-p---mn-	Case=n|Gender=m|Number=p	37	PNOM	_	t_4403|gloss=friends
+35	τεύξεσθε	τυγχάνω	v	v2pfim---	Mood=i|Number=p|Person=2|Tense=f|Voice=m	32	OBJ	_	t_4404|gloss=you-will-obtain
+36	Κύρου	κῦρος	n	n-s---mg-	Case=g|Gender=m|Number=s	35	OBJ	_	t_4405|gloss=of-cyrus
+37	[0]	[0]	-	---------	_	35	ADV	_	e_46
+38	.	.	u	u--------	_	6	AuxK	_	t_4406|gloss=.
 
 
 # text = ἀκούσαντες ταῦτα ἐπείθοντο καὶ διέβησαν πρὶν τοὺς ἄλλους ἀποκρίνασθαι .
@@ -6096,7 +6094,7 @@
 1	ἐγὼ	ἐγώ	p	p-s---mn-	Case=n|Gender=m|Number=s	9	SBJ	_	t_4432|gloss=I
 2	μέν	μέν	d	d--------	_	9	AuxY	_	t_4433|gloss=indeed
 3	,	,	u	u--------	_	9	AuxX	_	t_4434|gloss=,
-4	ὦ	ὦ	i	i--------	_	5	AuxZ	_	t_4435|gloss=o
+4	ὦ	ὦ	i	i--------	_	5	AuxZ	_	t_4435|gloss=O-(in-address)
 5	ἄνδρες	ἀνήρ	n	n-p---mv-	Case=v|Gender=m|Number=p	9	ExD	_	t_4436|gloss=men
 6	,	,	u	u--------	_	9	AuxX	_	t_4437|gloss=,
 7	ἤδη	ἤδη	d	d--------	_	9	ADV	_	t_4438|gloss=already
@@ -6471,35 +6469,34 @@
 7	·	·	u	u--------	_	5	AuxK	_	t_4688|gloss=.
 
 
-# text = καὶ πάλιν , ἐπεὶ πλησιάζοιεν οἱ ἵπποι , τ αὐτὸν ἐποίουν , καὶ οὐκ ἦν λαβεῖν , εἰ μὴ διαστάντες οἱ ἱππεῖς θηρῷεν διαδεχόμενοι .
+# text = καὶ πάλιν , ἐπεὶ πλησιάζοιεν οἱ ἵπποι , ταὐτὸν ἐποίουν , καὶ οὐκ ἦν λαβεῖν , εἰ μὴ διαστάντες οἱ ἱππεῖς θηρῷεν διαδεχόμενοι .
 # sentence_id = 290
 # translation_lang = en
 # prose_translation = And again, whenever the horses drew near, they would do this same thing, and it was not possible to catch [the quarry], unless the horsemen, taking up the chase in relays and spreading out, hunted it down.
-1	καὶ	καί	d	d--------	_	13	AuxY	_	t_4689|gloss=and
-2	πάλιν	πάλιν	d	d--------	_	11	ADV	_	t_4690|gloss=again
+1	καὶ	καί	d	d--------	_	12	AuxY	_	t_4689|gloss=and
+2	πάλιν	πάλιν	d	d--------	_	10	ADV	_	t_4690|gloss=again
 3	,	,	u	u--------	_	0	AuxX	_	t_4691|gloss=,
-4	ἐπεὶ	ἐπεί	c	c--------	_	11	AuxC	_	t_4692|gloss=whenever
+4	ἐπεὶ	ἐπεί	c	c--------	_	10	AuxC	_	t_4692|gloss=whenever
 5	πλησιάζοιεν	πλησιάζω	v	v3ppoa---	Mood=o|Number=p|Person=3|Tense=p|Voice=a	4	ADV	_	t_4693|gloss=drew-near
 6	οἱ	ὁ	l	l-p---mn-	Case=n|Gender=m|Number=p	7	ATR	_	t_4694|gloss=the
 7	ἵπποι	ἵππος	n	n-p---mn-	Case=n|Gender=m|Number=p	5	SBJ	_	t_4695|gloss=horses
 8	,	,	u	u--------	_	3	AuxX	_	t_4696|gloss=,
-9	τ	ὁ	l	l-s---na-	Case=a|Gender=n|Number=s	10	ATR	_	t_4697|gloss=the
-10	αὐτὸν	αὐτός	p	p-s---na-	Case=a|Gender=n|Number=s	11	OBJ	_	t_4698|gloss=same-thing
-11	ἐποίουν	ποιέω	v	v3piia---	Mood=i|Number=p|Person=3|Tense=i|Voice=a	13	PRED	_	t_4699|gloss=they-would-do
-12	,	,	u	u--------	_	3	AuxX	_	t_4700|gloss=,
-13	καὶ	καί	c	c--------	_	3	COORD	_	t_4701|gloss=and
-14	οὐκ	οὐ	d	d--------	_	15	AuxZ	_	t_4702|gloss=not
-15	ἦν	εἰμί	v	v3siia---	Mood=i|Number=s|Person=3|Tense=i|Voice=a	13	PRED	_	t_4703|gloss=it-was
-16	λαβεῖν	λαμβάνω	v	v--ana---	Mood=n|Tense=a|Voice=a	15	SBJ	_	t_4704|gloss=to-catch
-17	,	,	u	u--------	_	3	AuxX	_	t_4705|gloss=,
-18	εἰ	εἰ	c	c--------	_	15	AuxC	_	t_4706|gloss=unless
-19	μὴ	μή	d	d--------	_	23	AuxZ	_	t_4707|gloss=not
-20	διαστάντες	διίστημι	v	v-papamn-	Case=n|Gender=m|Mood=p|Number=p|Tense=a|Voice=a	23	ADV	_	t_4708|gloss=spreading-out
-21	οἱ	ὁ	l	l-p---mn-	Case=n|Gender=m|Number=p	22	ATR	_	t_4709|gloss=the
-22	ἱππεῖς	ἱππεύς	n	n-p---mn-	Case=n|Gender=m|Number=p	23	SBJ	_	t_4710|gloss=horsemen
-23	θηρῷεν	θηράω	v	v3ppoa---	Mood=o|Number=p|Person=3|Tense=p|Voice=a	18	ADV	_	t_4711|gloss=hunted-it-down
-24	διαδεχόμενοι	διαδέχομαι	v	v-pppemn-	Case=n|Gender=m|Mood=p|Number=p|Tense=p|Voice=e	23	ADV	_	t_4712|gloss=taking-up-the-chase-in-relays
-25	.	.	u	u--------	_	3	AuxK	_	t_4713|gloss=.
+9	ταὐτὸν	αὐτός	p	p-s---na-	Case=a|Gender=n|Number=s	10	OBJ	_	t_4698|gloss=same-thing
+10	ἐποίουν	ποιέω	v	v3piia---	Mood=i|Number=p|Person=3|Tense=i|Voice=a	12	PRED	_	t_4699|gloss=they-would-do
+11	,	,	u	u--------	_	3	AuxX	_	t_4700|gloss=,
+12	καὶ	καί	c	c--------	_	3	COORD	_	t_4701|gloss=and
+13	οὐκ	οὐ	d	d--------	_	14	AuxZ	_	t_4702|gloss=not
+14	ἦν	εἰμί	v	v3siia---	Mood=i|Number=s|Person=3|Tense=i|Voice=a	12	PRED	_	t_4703|gloss=it-was
+15	λαβεῖν	λαμβάνω	v	v--ana---	Mood=n|Tense=a|Voice=a	14	SBJ	_	t_4704|gloss=to-catch
+16	,	,	u	u--------	_	3	AuxX	_	t_4705|gloss=,
+17	εἰ	εἰ	c	c--------	_	14	AuxC	_	t_4706|gloss=unless
+18	μὴ	μή	d	d--------	_	22	AuxZ	_	t_4707|gloss=not
+19	διαστάντες	διίστημι	v	v-papamn-	Case=n|Gender=m|Mood=p|Number=p|Tense=a|Voice=a	22	ADV	_	t_4708|gloss=spreading-out
+20	οἱ	ὁ	l	l-p---mn-	Case=n|Gender=m|Number=p	21	ATR	_	t_4709|gloss=the
+21	ἱππεῖς	ἱππεύς	n	n-p---mn-	Case=n|Gender=m|Number=p	22	SBJ	_	t_4710|gloss=horsemen
+22	θηρῷεν	θηράω	v	v3ppoa---	Mood=o|Number=p|Person=3|Tense=p|Voice=a	17	ADV	_	t_4711|gloss=hunted-it-down
+23	διαδεχόμενοι	διαδέχομαι	v	v-pppemn-	Case=n|Gender=m|Mood=p|Number=p|Tense=p|Voice=e	22	ADV	_	t_4712|gloss=taking-up-the-chase-in-relays
+24	.	.	u	u--------	_	3	AuxK	_	t_4713|gloss=.
 
 
 # text = τὰ δὲ κρέα τῶν ἁλισκομένων ἦν παραπλήσια τοῖς ἐλαφείοις , ἁπαλώτερα δέ .
@@ -8123,7 +8120,7 @@
 # sentence_id = 360
 # translation_lang = en
 # prose_translation = I have called you together, men and friends, in order that, deliberating with you, I may do whatever is just, both before the gods and before men, in this matter concerning Orontas here.
-1	παρεκάλεσα	παρακαλέω	v	v1saia---	Mood=i|Number=s|Person=1|Tense=a|Voice=a	0	PRED	_	t_5902|gloss=i-have-called-together
+1	παρεκάλεσα	παρακαλέω	v	v1saia---	Mood=i|Number=s|Person=1|Tense=a|Voice=a	0	PRED	_	t_5902|gloss=I-have-called-together
 2	ὑμᾶς	σύ	p	p-p---ma-	Case=a|Gender=m|Number=p	1	OBJ	_	t_5903|gloss=you
 3	,	,	u	u--------	_	1	AuxX	_	t_5904|gloss=,
 4	ἄνδρες	ἀνήρ	n	n-p---mv-	Case=v|Gender=m|Number=p	1	ExD	_	t_5905|gloss=men
@@ -8145,7 +8142,7 @@
 20	ἀνθρώπων	ἄνθρωπος	n	n-p---mg-	Case=g|Gender=m|Number=p	19	ADV	_	t_5921|gloss=men
 21	,	,	u	u--------	_	1	AuxX	_	t_5922|gloss=,
 22	τοῦτο	οὗτος	p	p-s---na-	Case=a|Gender=n|Number=s	23	OBJ	_	t_5923|gloss=this
-23	πράξω	πράσσω	v	v1sasa---	Mood=s|Number=s|Person=1|Tense=a|Voice=a	7	ADV	_	t_5924|gloss=i-may-do
+23	πράξω	πράσσω	v	v1sasa---	Mood=s|Number=s|Person=1|Tense=a|Voice=a	7	ADV	_	t_5924|gloss=I-may-do
 24	περὶ	περί	r	r--------	_	23	AuxP	_	t_5925|gloss=concerning
 25	Ὀρόντα	ὀρόντης	n	n-s---mg-	Case=g|Gender=m|Number=s	24	ADV	_	t_5926|gloss=Orontas
 26	τουτουί	οὗτος	a	a-s---mg-	Case=g|Gender=m|Number=s	25	ATR	_	t_5927|gloss=here
@@ -8226,7 +8223,7 @@
 50	ὅ	ὅς	p	p-s---na-	Case=a|Gender=n|Number=s	53	OBJ	_	t_5990|gloss=which
 51	τι	τις	a	a-s---na-	Case=a|Gender=n|Number=s	50	ATR	_	t_5991|gloss=anything
 52	σε	σύ	p	p-s---ma-	Case=a|Gender=m|Number=s	53	OBJ	_	t_5992|gloss=you
-53	ἠδίκησα	ἀδικέω	v	v1saia---	Mood=i|Number=s|Person=1|Tense=a|Voice=a	43	ATR	_	t_5993|gloss=i-have-wronged
+53	ἠδίκησα	ἀδικέω	v	v1saia---	Mood=i|Number=s|Person=1|Tense=a|Voice=a	43	ATR	_	t_5993|gloss=I-have-wronged
 54	;	;	u	u--------	_	49	AuxK	_	t_5994|gloss=?
 
 
@@ -8463,7 +8460,7 @@
 7	εἰ	εἰ	c	c--------	_	18	AuxC	_	t_6145|gloss=if
 8	γενοίμην	γίγνομαι	v	v1saom---	Mood=o|Number=s|Person=1|Tense=a|Voice=m	7	ADV	_	t_6146|gloss=he-should-become
 9	,	,	u	u--------	_	3	AuxX	_	t_6147|gloss=,
-10	ὦ	ὦ	i	i--------	_	11	AuxZ	_	t_6148|gloss=o
+10	ὦ	ὦ	i	i--------	_	11	AuxZ	_	t_6148|gloss=O-(in-address)
 11	Κῦρε	κῦρος	n	n-s---mv-	Case=v|Gender=m|Number=s	18	ExD	_	t_6149|gloss=Cyrus
 12	,	,	u	u--------	_	3	AuxX	_	t_6150|gloss=,
 13	σοί	σύ	p	p-s---md-	Case=d|Gender=m|Number=s	18	OBJ	_	t_6151|gloss=to-you
@@ -8514,7 +8511,7 @@
 3	σὺ	σύ	p	p-s---mn-	Case=n|Gender=m|Number=s	9	SBJ	_	t_6178|gloss=you
 4	πρῶτος	πρῶτος	a	a-s---mn-	Case=n|Gender=m|Number=s	3	ATV	_	t_6179|gloss=first
 5	,	,	u	u--------	_	9	AuxX	_	t_6180|gloss=,
-6	ὦ	ὦ	i	i--------	_	7	AuxZ	_	t_6181|gloss=O
+6	ὦ	ὦ	i	i--------	_	7	AuxZ	_	t_6181|gloss=O-(in-address)
 7	Κλέαρχε	κλέαρχος	n	n-s---mv-	Case=v|Gender=m|Number=s	9	ExD	_	t_6182|gloss=Clearchus
 8	,	,	u	u--------	_	9	AuxX	_	t_6183|gloss=,
 9	ἀπόφηναι	ἀποφαίνω	v	v2samm---	Mood=m|Number=s|Person=2|Tense=a|Voice=m	0	PRED	_	t_6184|gloss=declare
@@ -8542,8 +8539,8 @@
 # sentence_id = 380
 # translation_lang = en
 # prose_translation = I advise that we get this man out of the way as quickly as possible, so that we no longer need to be on our guard against him, but may have leisure to treat well those who are willing to be on our side.
-1	συμβουλεύω	συμβουλεύω	v	v1spia---	Mood=i|Number=s|Person=1|Tense=p|Voice=a	0	PRED	_	t_6196|gloss=i-advise
-2	ἐγὼ	ἐγώ	p	p-s---mn-	Case=n|Gender=m|Number=s	1	SBJ	_	t_6197|gloss=i
+1	συμβουλεύω	συμβουλεύω	v	v1spia---	Mood=i|Number=s|Person=1|Tense=p|Voice=a	0	PRED	_	t_6196|gloss=I-advise
+2	ἐγὼ	ἐγώ	p	p-s---mn-	Case=n|Gender=m|Number=s	1	SBJ	_	t_6197|gloss=I
 3	τὸν	ὁ	l	l-s---ma-	Case=a|Gender=m|Number=s	4	ATR	_	t_6198|gloss=the
 4	ἄνδρα	ἀνήρ	n	n-s---ma-	Case=a|Gender=m|Number=s	7	OBJ	_	t_6199|gloss=man
 5	τοῦτον	οὗτος	a	a-s---ma-	Case=a|Gender=m|Number=s	4	ATR	_	t_6200|gloss=this
@@ -8869,7 +8866,7 @@
 # sentence_id = 394
 # translation_lang = en
 # prose_translation = O Greek men, I do not lead you, being at a loss for men, as allies of barbarians, but because I consider you better and stronger than many barbarians, for this reason I took you on besides.
-1	ὦ	ὦ	i	i--------	_	2	AuxZ	_	t_6438|gloss=o
+1	ὦ	ὦ	i	i--------	_	2	AuxZ	_	t_6438|gloss=O-(in-address)
 2	ἄνδρες	ἀνήρ	n	n-p---mv-	Case=v|Gender=m|Number=p	13	ExD	_	t_6439|gloss=men
 3	Ἕλληνες	ἕλλην	a	a-p---mv-	Case=v|Gender=m|Number=p	2	ATR	_	t_6440|gloss=greek
 4	,	,	u	u--------	_	0	AuxX	_	t_6441|gloss=,
@@ -8879,7 +8876,7 @@
 8	βαρβάρων	βάρβαρος	a	a-p---mg-	Case=g|Gender=m|Number=p	6	ATR	_	t_6445|gloss=barbarian
 9	συμμάχους	σύμμαχος	a	a-p---ma-	Case=a|Gender=m|Number=p	11	OCOMP	_	t_6446|gloss=as-allies
 10	ὑμᾶς	σύ	p	p-p---ma-	Case=a|Gender=m|Number=p	11	OBJ	_	t_6447|gloss=you
-11	ἄγω	ἄγω	v	v1spia---	Mood=i|Number=s|Person=1|Tense=p|Voice=a	13	PRED	_	t_6448|gloss=i-lead
+11	ἄγω	ἄγω	v	v1spia---	Mood=i|Number=s|Person=1|Tense=p|Voice=a	13	PRED	_	t_6448|gloss=I-lead
 12	,	,	u	u--------	_	4	AuxX	_	t_6449|gloss=,
 13	ἀλλὰ	ἀλλά	c	c--------	_	4	COORD	_	t_6450|gloss=but
 14	νομίζων	νομίζω	v	v-sppamn-	Case=n|Gender=m|Mood=p|Number=s|Tense=p|Voice=a	25	ADV	_	t_6451|gloss=considering
@@ -8893,7 +8890,7 @@
 22	,	,	u	u--------	_	25	APOS	_	t_6459|gloss=,
 23	διὰ	διά	r	r--------	_	22	AuxP	_	t_6460|gloss=on-account-of
 24	τοῦτο	οὗτος	p	p-s---na-	Case=a|Gender=n|Number=s	23	ADV	_	t_6461|gloss=this
-25	προσέλαβον	προσλαμβάνω	v	v1saia---	Mood=i|Number=s|Person=1|Tense=a|Voice=a	13	PRED	_	t_6462|gloss=i-took-on-besides
+25	προσέλαβον	προσλαμβάνω	v	v1saia---	Mood=i|Number=s|Person=1|Tense=a|Voice=a	13	PRED	_	t_6462|gloss=I-took-on-besides
 26	.	.	u	u--------	_	4	AuxK	_	t_6463|gloss=.
 
 
@@ -8913,7 +8910,7 @@
 10	καὶ	καί	c	c--------	_	5	COORD	_	t_6473|gloss=and
 11	ἧς	ὅς	p	p-s---fg-	Case=g|Gender=f|Number=s	14	OBJ	_	t_6474|gloss=for-which
 12	ὑμᾶς	σύ	p	p-p---ma-	Case=a|Gender=m|Number=p	14	OBJ	_	t_6475|gloss=you
-13	ἐγὼ	ἐγώ	p	p-s---mn-	Case=n|Gender=m|Number=s	14	SBJ	_	t_6476|gloss=i
+13	ἐγὼ	ἐγώ	p	p-s---mn-	Case=n|Gender=m|Number=s	14	SBJ	_	t_6476|gloss=I
 14	εὐδαιμονίζω	εὐδαιμονίζω	v	v1spia---	Mood=i|Number=s|Person=1|Tense=p|Voice=a	10	ATR	_	t_6477|gloss=congratulate
 15	.	.	u	u--------	_	3	AuxK	_	t_6478|gloss=.
 
@@ -8928,11 +8925,11 @@
 4	ὅτι	ὅτι	c	c--------	_	3	AuxC	_	t_6482|gloss=that
 5	τὴν	ὁ	l	l-s---fa-	Case=a|Gender=f|Number=s	6	ATR	_	t_6483|gloss=the
 6	ἐλευθερίαν	ἐλευθερία	n	n-s---fa-	Case=a|Gender=f|Number=s	7	OBJ	_	t_6484|gloss=freedom
-7	ἑλοίμην	αἱρέω	v	v1saom---	Mood=o|Number=s|Person=1|Tense=a|Voice=m	4	OBJ	_	t_6485|gloss=i-would-choose
+7	ἑλοίμην	αἱρέω	v	v1saom---	Mood=o|Number=s|Person=1|Tense=a|Voice=m	4	OBJ	_	t_6485|gloss=I-would-choose
 8	ἂν	ἄν	d	d--------	_	7	AuxY	_	t_6486|gloss=would
 9	ἀντὶ	ἀντί	r	r--------	_	7	AuxP	_	t_6487|gloss=instead-of
 10	ὧν	ὅς	p	p-p---ng-	Case=g|Gender=n|Number=p	11	OBJ	_	t_6488|gloss=what
-11	ἔχω	ἔχω	v	v1spia---	Mood=i|Number=s|Person=1|Tense=p|Voice=a	9	ADV	_	t_6489|gloss=i-have
+11	ἔχω	ἔχω	v	v1spia---	Mood=i|Number=s|Person=1|Tense=p|Voice=a	9	ADV	_	t_6489|gloss=I-have
 12	πάντων	πᾶς	a	a-p---ng-	Case=g|Gender=n|Number=p	13	ATR	_	t_6490|gloss=all
 13	καὶ	καί	c	c--------	_	14	COORD	_	t_6491|gloss=and
 14	ἄλλων	ἄλλος	p	p-p---ng-	Case=g|Gender=n|Number=p	9	ADV	_	t_6492|gloss=other-things
@@ -8955,7 +8952,7 @@
 9	,	,	u	u--------	_	12	AuxX	_	t_6503|gloss=,
 10	ὑμᾶς	σύ	p	p-p---ma-	Case=a|Gender=m|Number=p	12	OBJ	_	t_6504|gloss=you
 11	εἰδὼς	οἶδα	v	v-srpamn-	Case=n|Gender=m|Mood=p|Number=s|Tense=r|Voice=a	12	ADV	_	t_6505|gloss=knowing
-12	διδάξω	διδάσκω	v	v1sfia---	Mood=i|Number=s|Person=1|Tense=f|Voice=a	0	PRED	_	t_6506|gloss=i-will-tell
+12	διδάξω	διδάσκω	v	v1sfia---	Mood=i|Number=s|Person=1|Tense=f|Voice=a	0	PRED	_	t_6506|gloss=I-will-tell
 13	.	.	u	u--------	_	12	AuxK	_	t_6507|gloss=.
 
 
@@ -8990,7 +8987,7 @@
 8	καὶ	καί	c	c--------	_	9	COORD	_	t_6525|gloss=as-well-as
 9	αἰσχύνεσθαί	αἰσχύνω	v	v--pne---	Mood=n|Tense=p|Voice=e	11	OBJ	_	t_6526|gloss=to-be-ashamed
 10	μοι	ἐγώ	p	p-s---md-	Case=d|Gender=m|Number=s	11	OBJ	_	t_6527|gloss=before-me
-11	δοκῶ	δοκέω	v	v1spia---	Mood=i|Number=s|Person=1|Tense=p|Voice=a	0	PRED	_	t_6528|gloss=i-think
+11	δοκῶ	δοκέω	v	v1spia---	Mood=i|Number=s|Person=1|Tense=p|Voice=a	0	PRED	_	t_6528|gloss=I-think
 12	οἵους	οἷος	a	a-p---ma-	Case=a|Gender=m|Number=p	20	ATR	_	t_6529|gloss=what-sort
 13	ἡμῖν	ἐγώ	p	p-p---md-	Case=d|Gender=m|Number=p	14	OBJ	_	t_6530|gloss=to-us
 14	γνώσεσθε	γιγνώσκω	v	v2pfim---	Mood=i|Number=p|Person=2|Tense=f|Voice=m	9	OBJ	_	t_6531|gloss=you-will-show-yourselves
@@ -9017,7 +9014,7 @@
 8	ἐμῶν	ἐμός	a	a-p---mg-	Case=g|Gender=m|Number=p	9	PNOM	_	t_6546|gloss=my
 9	γενομένων	γίγνομαι	v	v-papmmg-	Case=g|Gender=m|Mood=p|Number=p|Tense=a|Voice=m	5	ADV	_	t_6547|gloss=having-gone
 10	,	,	u	u--------	_	0	AuxX	_	t_6548|gloss=,
-11	ἐγὼ	ἐγώ	p	p-s---mn-	Case=n|Gender=m|Number=s	21	SBJ	_	t_6549|gloss=i
+11	ἐγὼ	ἐγώ	p	p-s---mn-	Case=n|Gender=m|Number=s	21	SBJ	_	t_6549|gloss=I
 12	ὑμῶν	σύ	p	p-p---mg-	Case=g|Gender=m|Number=p	13	ATR	_	t_6550|gloss=of-you
 13	τὸν	ὁ	l	l-s---ma-	Case=a|Gender=m|Number=s	16	ATR	_	t_6551|gloss=the-one
 14	μὲν	μέν	d	d--------	_	25	AuxY	_	t_6552|gloss=indeed
@@ -9027,12 +9024,12 @@
 18	τοῖς	ὁ	l	l-p---md-	Case=d|Gender=m|Number=p	20	ADV	_	t_6556|gloss=to-those
 19	οἴκοι	οἴκοι	d	d--------	_	18	ATR	_	t_6557|gloss=at-home
 20	ζηλωτὸν	ζηλωτός	a	a-s---ma-	Case=a|Gender=m|Number=s	21	OCOMP	_	t_6558|gloss=enviable
-21	ποιήσω	ποιέω	v	v1sfia---	Mood=i|Number=s|Person=1|Tense=f|Voice=a	25	PRED	_	t_6559|gloss=i-will-make
+21	ποιήσω	ποιέω	v	v1sfia---	Mood=i|Number=s|Person=1|Tense=f|Voice=a	25	PRED	_	t_6559|gloss=I-will-make
 22	ἀπελθεῖν	ἀπέρχομαι	v	v--ana---	Mood=n|Tense=a|Voice=a	20	ADV	_	t_6560|gloss=to-have-gone-away
 23	,	,	u	u--------	_	10	AuxX	_	t_6561|gloss=,
 24	πολλοὺς	πολύς	a	a-p---ma-	Case=a|Gender=m|Number=p	27	OBJ	_	t_6562|gloss=many
 25	δὲ	δέ	c	c--------	_	10	COORD	_	t_6563|gloss=but
-26	οἶμαι	οἴομαι	v	v1spie---	Mood=i|Number=s|Person=1|Tense=p|Voice=e	25	PRED	_	t_6564|gloss=i-think
+26	οἶμαι	οἴομαι	v	v1spie---	Mood=i|Number=s|Person=1|Tense=p|Voice=e	25	PRED	_	t_6564|gloss=I-think
 27	ποιήσειν	ποιέω	v	v--fna---	Mood=n|Tense=f|Voice=a	26	OBJ	_	t_6565|gloss=will-make
 28	τὰ	ὁ	l	l-p---na-	Case=a|Gender=n|Number=p	31	OBJ	_	t_6566|gloss=the-things
 29	παρʼ	παρά	r	r--------	_	28	AuxP	_	t_6567|gloss=with
@@ -9070,7 +9067,7 @@
 1	καὶ	καί	d	d--------	_	7	AuxY	_	t_6587|gloss=and
 2	μήν	μήν	d	d--------	_	7	AuxY	_	t_6588|gloss=indeed
 3	,	,	u	u--------	_	7	AuxX	_	t_6589|gloss=,
-4	ὦ	ὦ	i	i--------	_	5	AuxZ	_	t_6590|gloss=o
+4	ὦ	ὦ	i	i--------	_	5	AuxZ	_	t_6590|gloss=O-(in-address)
 5	Κῦρε	κῦρος	n	n-s---mv-	Case=v|Gender=m|Number=s	7	ExD	_	t_6591|gloss=Cyrus
 6	,	,	u	u--------	_	7	AuxX	_	t_6592|gloss=,
 7	λέγουσί	λέγω3	v	v3ppia---	Mood=i|Number=p|Person=3|Tense=p|Voice=a	0	PRED	_	t_6593|gloss=say
@@ -9143,7 +9140,7 @@
 3	μὲν	μέν	d	d--------	_	24	AuxY	_	t_6642|gloss=indeed
 4	ἡμῖν	ἐγώ	p	p-p---md-	Case=d|Gender=m|Number=p	9	ATR	_	t_6643|gloss=for-us
 5	,	,	u	u--------	_	0	AuxX	_	t_6644|gloss=,
-6	ὦ	ὦ	i	i--------	_	7	AuxZ	_	t_6645|gloss=o
+6	ὦ	ὦ	i	i--------	_	7	AuxZ	_	t_6645|gloss=O-(in-address)
 7	ἄνδρες	ἀνήρ	n	n-p---mv-	Case=v|Gender=m|Number=p	24	ExD	_	t_6646|gloss=men
 8	,	,	u	u--------	_	5	AuxX	_	t_6647|gloss=,
 9	ἀρχὴ	ἀρχή	n	n-s---fn-	Case=n|Gender=f|Number=s	2	SBJ	_	t_6648|gloss=realm
@@ -9218,14 +9215,14 @@
 1	ὥστε	ὥστε	d	d--------	_	4	AuxY	_	t_6697|gloss=so-that
 2	οὐ	οὐ	d	d--------	_	4	AuxZ	_	t_6698|gloss=not
 3	τοῦτο	οὗτος	p	p-s---na-	Case=a|Gender=n|Number=s	5	OBJ	_	t_6699|gloss=this
-4	δέδοικα	δείδω	v	v1sria---	Mood=i|Number=s|Person=1|Tense=r|Voice=a	0	PRED	_	t_6700|gloss=i-fear
+4	δέδοικα	δείδω	v	v1sria---	Mood=i|Number=s|Person=1|Tense=r|Voice=a	0	PRED	_	t_6700|gloss=I-fear
 5	,	,	u	u--------	_	4	APOS	_	t_6701|gloss=,
 6	μὴ	μή	c	c--------	_	5	AuxC	_	t_6702|gloss=that
 7	οὐκ	οὐ	d	d--------	_	8	AuxZ	_	t_6703|gloss=not
-8	ἔχω	ἔχω	v	v1spia---	Mood=i|Number=s|Person=1|Tense=p|Voice=a	6	OBJ	_	t_6704|gloss=i-have
+8	ἔχω	ἔχω	v	v1spia---	Mood=i|Number=s|Person=1|Tense=p|Voice=a	6	OBJ	_	t_6704|gloss=I-have
 9	ὅ	ὅς	p	p-s---na-	Case=a|Gender=n|Number=s	11	OBJ	_	t_6705|gloss=what
 10	τι	τις	a	a-s---na-	Case=a|Gender=n|Number=s	9	ATR	_	t_6706|gloss=something
-11	δῶ	δῶμα	v	v1sasa---	Mood=s|Number=s|Person=1|Tense=a|Voice=a	8	OBJ	_	t_6707|gloss=i-might-give
+11	δῶ	δῶμα	v	v1sasa---	Mood=s|Number=s|Person=1|Tense=a|Voice=a	8	OBJ	_	t_6707|gloss=I-might-give
 12	ἑκάστῳ	ἕκαστος	a	a-s---md-	Case=d|Gender=m|Number=s	11	OBJ	_	t_6708|gloss=to-each
 13	τῶν	ὁ	l	l-p---mg-	Case=g|Gender=m|Number=p	14	ATR	_	t_6709|gloss=the
 14	φίλων	φίλος	a	a-p---mg-	Case=g|Gender=m|Number=p	12	ATR	_	t_6710|gloss=friends
@@ -9237,10 +9234,10 @@
 20	ἀλλὰ	ἀλλά	c	c--------	_	4	COORD	_	t_6716|gloss=but
 21	μὴ	μή	c	c--------	_	20	AuxC	_	t_6717|gloss=that
 22	οὐκ	οὐ	d	d--------	_	23	AuxZ	_	t_6718|gloss=not
-23	ἔχω	ἔχω	v	v1spia---	Mood=i|Number=s|Person=1|Tense=p|Voice=a	21	OBJ	_	t_6719|gloss=i-have
+23	ἔχω	ἔχω	v	v1spia---	Mood=i|Number=s|Person=1|Tense=p|Voice=a	21	OBJ	_	t_6719|gloss=I-have
 24	ἱκανοὺς	ἱκανός	a	a-p---ma-	Case=a|Gender=m|Number=p	23	OBJ	_	t_6720|gloss=enough-men
 25	οἷς	ὅς	p	p-p---md-	Case=d|Gender=m|Number=p	26	OBJ	_	t_6721|gloss=to-whom
-26	δῶ	δῶμα	v	v1sasa---	Mood=s|Number=s|Person=1|Tense=a|Voice=a	24	ATR	_	t_6722|gloss=i-might-give
+26	δῶ	δῶμα	v	v1sasa---	Mood=s|Number=s|Person=1|Tense=a|Voice=a	24	ATR	_	t_6722|gloss=I-might-give
 27	.	.	u	u--------	_	4	AuxK	_	t_6723|gloss=.
 
 
@@ -9256,7 +9253,7 @@
 6	στέφανον	στέφανος	n	n-s---ma-	Case=a|Gender=m|Number=s	9	OBJ	_	t_6729|gloss=crown
 7	ἑκάστῳ	ἕκαστος	a	a-s---md-	Case=d|Gender=m|Number=s	9	OBJ	_	t_6730|gloss=to-each
 8	χρυσοῦν	χρύσεος	a	a-s---ma-	Case=a|Gender=m|Number=s	6	ATR	_	t_6731|gloss=golden
-9	δώσω	δίδωμι	v	v1sfia---	Mood=i|Number=s|Person=1|Tense=f|Voice=a	0	PRED	_	t_6732|gloss=i-will-give
+9	δώσω	δίδωμι	v	v1sfia---	Mood=i|Number=s|Person=1|Tense=f|Voice=a	0	PRED	_	t_6732|gloss=I-will-give
 10	.	.	u	u--------	_	9	AuxK	_	t_6733|gloss=.
 
 
@@ -9368,7 +9365,7 @@
 3	σοι	σύ	p	p-s---md-	Case=d|Gender=m|Number=s	4	OBJ	_	t_6805|gloss=you
 4	μαχεῖσθαι	μάχομαι	v	v--pne---	Mood=n|Tense=p|Voice=e	1	OBJ	_	t_6806|gloss=to-fight
 5	,	,	u	u--------	_	1	AuxX	_	t_6807|gloss=,
-6	ὦ	ὦ	i	i--------	_	7	AuxZ	_	t_6808|gloss=o
+6	ὦ	ὦ	i	i--------	_	7	AuxZ	_	t_6808|gloss=O-(in-address)
 7	Κῦρε	κῦρος	n	n-s---mv-	Case=v|Gender=m|Number=s	1	ExD	_	t_6809|gloss=Cyrus
 8	,	,	u	u--------	_	1	AuxX	_	t_6810|gloss=,
 9	τὸν	ὁ	l	l-s---ma-	Case=a|Gender=m|Number=s	10	ATR	_	t_6811|gloss=the
@@ -9402,7 +9399,7 @@
 20	οὐκ	οὐ	d	d--------	_	21	AuxZ	_	t_6833|gloss=not
 21	ἀμαχεὶ	ἀμαχεί	d	d--------	_	24	ADV	_	t_6834|gloss=without-a-fight
 22	ταῦτʼ	οὗτος	p	p-p---na-	Case=a|Gender=n|Number=p	24	OBJ	_	t_6835|gloss=these-things
-23	ἐγὼ	ἐγώ	p	p-s---mn-	Case=n|Gender=m|Number=s	24	SBJ	_	t_6836|gloss=i
+23	ἐγὼ	ἐγώ	p	p-s---mn-	Case=n|Gender=m|Number=s	24	SBJ	_	t_6836|gloss=I
 24	λήψομαι	λαμβάνω	v	v1sfim---	Mood=i|Number=s|Person=1|Tense=f|Voice=m	3	OBJ	_	t_6837|gloss=will-get-hold-of
 25	.	.	u	u--------	_	3	AuxK	_	t_6838|gloss=.
 
@@ -9570,7 +9567,7 @@
 12	.	.	u	u--------	_	3	AuxK	_	t_6957|gloss=.
 
 
-# text = ταῦτα δὲ ἤγγελλον πρὸς Κῦρον οἱ αὐτομολήσαντες παρὰ μεγάλου βασιλέως πρὸ τῆς μάχης , καὶ μετὰ τὴν μάχην οἳ ὕστερον ἐλήφθησαν τῶν πολεμίων τ αὐτὰ ἤγγελλον .
+# text = ταῦτα δὲ ἤγγελλον πρὸς Κῦρον οἱ αὐτομολήσαντες παρὰ μεγάλου βασιλέως πρὸ τῆς μάχης , καὶ μετὰ τὴν μάχην οἳ ὕστερον ἐλήφθησαν τῶν πολεμίων ταὐτὰ ἤγγελλον .
 # sentence_id = 424
 # translation_lang = en
 # prose_translation = These things those who had deserted to Cyrus from the great King were reporting before the battle, and after the battle those of the enemy who were taken later were reporting the same things.
@@ -9589,18 +9586,17 @@
 13	μάχης	μάχη	n	n-s---fg-	Case=g|Gender=f|Number=s	11	ADV	_	t_6970|gloss=battle
 14	,	,	u	u--------	_	0	AuxX	_	t_6971|gloss=,
 15	καὶ	καί	c	c--------	_	14	COORD	_	t_6972|gloss=and
-16	μετὰ	μετά	r	r--------	_	26	AuxP	_	t_6973|gloss=after
+16	μετὰ	μετά	r	r--------	_	25	AuxP	_	t_6973|gloss=after
 17	τὴν	ὁ	l	l-s---fa-	Case=a|Gender=f|Number=s	18	ATR	_	t_6974|gloss=the
 18	μάχην	μάχη	n	n-s---fa-	Case=a|Gender=f|Number=s	16	ADV	_	t_6975|gloss=battle
 19	οἳ	ὅς	p	p-p---mn-	Case=n|Gender=m|Number=p	21	SBJ	_	t_6976|gloss=those-who
 20	ὕστερον	ὕστερος	d	d-------c	Degree=c	21	ADV	_	t_6977|gloss=later
-21	ἐλήφθησαν	λαμβάνω	v	v3paip---	Mood=i|Number=p|Person=3|Tense=a|Voice=p	25	ATR	_	t_6978|gloss=were-taken
+21	ἐλήφθησαν	λαμβάνω	v	v3paip---	Mood=i|Number=p|Person=3|Tense=a|Voice=p	24	ATR	_	t_6978|gloss=were-taken
 22	τῶν	ὁ	l	l-p---mg-	Case=g|Gender=m|Number=p	23	ATR	_	t_6979|gloss=of-the
 23	πολεμίων	πολέμιος	n	n-p---mg-	Case=g|Gender=m|Number=p	19	ATR	_	t_6980|gloss=enemy
-24	τ	ὁ	l	l-p---na-	Case=a|Gender=n|Number=p	25	ATR	_	t_6981|gloss=the
-25	αὐτὰ	αὐτός	p	p-p---na-	Case=a|Gender=n|Number=p	26	OBJ	_	t_6982|gloss=same-things
-26	ἤγγελλον	ἀγγέλλω	v	v3paia---	Mood=i|Number=p|Person=3|Tense=a|Voice=a	15	PRED	_	t_6983|gloss=were-reporting
-27	.	.	u	u--------	_	14	AuxK	_	t_6984|gloss=.
+24	ταὐτὰ	αὐτός	p	p-p---na-	Case=a|Gender=n|Number=p	25	OBJ	_	t_6982|gloss=same-things
+25	ἤγγελλον	ἀγγέλλω	v	v3paia---	Mood=i|Number=p|Person=3|Tense=a|Voice=a	15	PRED	_	t_6983|gloss=were-reporting
+26	.	.	u	u--------	_	14	AuxK	_	t_6984|gloss=.
 
 
 # text = ἐντεῦθεν δὲ Κῦρος ἐξελαύνει σταθμὸν ἕνα παρασάγγας τρεῖς συντεταγμένῳ τῷ στρατεύματι παντὶ καὶ τῷ Ἑλληνικῷ καὶ τῷ βαρβαρικῷ ·
@@ -10580,22 +10576,21 @@
 32	·	·	u	u--------	_	18	AuxK	_	t_7715|gloss=·
 
 
-# text = κ ἂν τοῦτʼ , ἔφη , νικῶμεν , πάνθʼ ἡμῖν πεποίηται .
+# text = κἂν τοῦτʼ , ἔφη , νικῶμεν , πάνθʼ ἡμῖν πεποίηται .
 # sentence_id = 464
 # translation_lang = en
 # prose_translation = And he said that if we win this, everything has been accomplished for us.
-1	κ	καί	d	d--------	_	11	AuxY	_	t_7716|gloss=and
-2	ἂν	ἄν	c	c--------	_	11	AuxC	_	t_7717|gloss=if
-3	τοῦτʼ	οὗτος	p	p-s---na-	Case=a|Gender=n|Number=s	7	OBJ	_	t_7718|gloss=this
-4	,	,	u	u--------	_	0	AuxX	_	t_7719|gloss=,
-5	ἔφη	φημί	v	v3siia---	Mood=i|Number=s|Person=3|Tense=i|Voice=a	11	AuxY	_	t_7720|gloss=he-said
-6	,	,	u	u--------	_	4	AuxX	_	t_7721|gloss=,
-7	νικῶμεν	νικάω	v	v1ppia---	Mood=i|Number=p|Person=1|Tense=p|Voice=a	2	ADV	_	t_7722|gloss=we-win
-8	,	,	u	u--------	_	4	AuxX	_	t_7723|gloss=,
-9	πάνθʼ	πᾶς	a	a-p---nn-	Case=n|Gender=n|Number=p	11	SBJ	_	t_7724|gloss=all-things
-10	ἡμῖν	ἐγώ	p	p-p---md-	Case=d|Gender=m|Number=p	11	OBJ	_	t_7725|gloss=for-us
-11	πεποίηται	ποιέω	v	v3srie---	Mood=i|Number=s|Person=3|Tense=r|Voice=e	4	OBJ	_	t_7726|gloss=has-been-accomplished
-12	.	.	u	u--------	_	4	AuxK	_	t_7727|gloss=.
+1	κἂν	κἄν	c	c--------	_	10	AuxC	_	t_7717|gloss=if
+2	τοῦτʼ	οὗτος	p	p-s---na-	Case=a|Gender=n|Number=s	6	OBJ	_	t_7718|gloss=this
+3	,	,	u	u--------	_	0	AuxX	_	t_7719|gloss=,
+4	ἔφη	φημί	v	v3siia---	Mood=i|Number=s|Person=3|Tense=i|Voice=a	10	AuxY	_	t_7720|gloss=he-said
+5	,	,	u	u--------	_	3	AuxX	_	t_7721|gloss=,
+6	νικῶμεν	νικάω	v	v1ppia---	Mood=i|Number=p|Person=1|Tense=p|Voice=a	1	ADV	_	t_7722|gloss=we-win
+7	,	,	u	u--------	_	3	AuxX	_	t_7723|gloss=,
+8	πάνθʼ	πᾶς	a	a-p---nn-	Case=n|Gender=n|Number=p	10	SBJ	_	t_7724|gloss=all-things
+9	ἡμῖν	ἐγώ	p	p-p---md-	Case=d|Gender=m|Number=p	10	OBJ	_	t_7725|gloss=for-us
+10	πεποίηται	ποιέω	v	v3srie---	Mood=i|Number=s|Person=3|Tense=r|Voice=e	3	OBJ	_	t_7726|gloss=has-been-accomplished
+11	.	.	u	u--------	_	3	AuxK	_	t_7727|gloss=.
 
 
 # text = ὁρῶν δὲ ὁ Κλέαρχος τὸ μέσον στῖφος καὶ ἀκούων Κύρου ἔξω ὄντα τοῦ Ἑλληνικοῦ εὐωνύμου βασιλέα ( τοσοῦτον γὰρ πλήθει περιῆν βασιλεὺς ὥστε μέσον τῶν ἑαυτοῦ ἔχων τοῦ Κύρου εὐωνύμου ἔξω ἦν ) ἀλλʼ ὅμως ὁ Κλέαρχος οὐκ ἤθελεν ἀποσπάσαι ἀπὸ τοῦ ποταμοῦ τὸ δεξιὸν κέρας , φοβούμενος μὴ κυκλωθείη ἑκατέρωθεν , τῷ δὲ Κύρῳ ἀπεκρίνατο ὅτι αὐτῷ μέλει ὅπως καλῶς ἔχοι .
@@ -10862,7 +10857,7 @@
 4	ἀκούσας	ἀκούω	v	v-sapamn-	Case=n|Gender=m|Mood=p|Number=s|Tense=a|Voice=a	10	ADV	_	t_7923|gloss=hearing
 5	,	,	u	u--------	_	0	AuxX	_	t_7924|gloss=,
 6	ἀλλὰ	ἀλλά	d	d--------	_	12	AuxY	_	t_7925|gloss=but
-7	δέχομαί	δέχομαι	v	v1spie---	Mood=i|Number=s|Person=1|Tense=p|Voice=e	12	PRED	_	t_7926|gloss=i-accept
+7	δέχομαί	δέχομαι	v	v1spie---	Mood=i|Number=s|Person=1|Tense=p|Voice=e	12	PRED	_	t_7926|gloss=I-accept
 8	τε	τε	d	d--------	_	12	AuxY	_	t_7927|gloss=both
 9	,	,	u	u--------	_	5	AuxX	_	t_7928|gloss=,
 10	ἔφη	φημί	v	v3siia---	Mood=i|Number=s|Person=3|Tense=i|Voice=a	12	AuxY	_	t_7929|gloss=said
@@ -11401,7 +11396,7 @@
 7	εἰπὼν	εἶπον	v	v-sapamn-	Case=n|Gender=m|Mood=p|Number=s|Tense=a|Voice=a	19	ADV	_	t_8332|gloss=saying
 8	τὸν	ὁ	l	l-s---ma-	Case=a|Gender=m|Number=s	9	ATR	_	t_8333|gloss=the
 9	ἄνδρα	ἀνήρ	n	n-s---ma-	Case=a|Gender=m|Number=s	10	OBJ	_	t_8334|gloss=man
-10	ὁρῶ	ὁράω	v	v1spia---	Mood=i|Number=s|Person=1|Tense=p|Voice=a	7	OBJ	_	t_8335|gloss=i-see
+10	ὁρῶ	ὁράω	v	v1spia---	Mood=i|Number=s|Person=1|Tense=p|Voice=a	7	OBJ	_	t_8335|gloss=I-see
 11	ἵετο	ἵημι	v	v3siie---	Mood=i|Number=s|Person=3|Tense=i|Voice=e	19	PRED	_	t_8336|gloss=rushed
 12	ἐπʼ	ἐπί	r	r--------	_	11	AuxP	_	t_8337|gloss=at
 13	αὐτὸν	αὐτός	p	p-s---ma-	Case=a|Gender=m|Number=s	12	OBJ	_	t_8338|gloss=him
@@ -11574,7 +11569,7 @@
 4	·	·	u	u--------	_	1	AuxK	_	t_8462|gloss=;
 
 
-# text = καὶ στρεπτὸν δʼ ἐφόρει καὶ ψέλια καὶ τ ἆλλα ὥσπερ οἱ ἄριστοι Περσῶν [0] ·
+# text = καὶ στρεπτὸν δʼ ἐφόρει καὶ ψέλια καὶ τἆλλα ὥσπερ οἱ ἄριστοι Περσῶν [0] ·
 # sentence_id = 504
 # translation_lang = en
 # prose_translation = And he wore a necklace, and bracelets, and the other things, just as the best of the Persians [wear].
@@ -11585,14 +11580,13 @@
 5	καὶ	καί	d	d--------	_	7	AuxY	_	t_8467|gloss=and
 6	ψέλια	ψέλιον	n	n-p---na-	Case=a|Gender=n|Number=p	7	OBJ	_	t_8468|gloss=bracelets
 7	καὶ	καί	c	c--------	_	4	COORD	_	t_8469|gloss=and
-8	τ	ὁ	l	l-s---na-	Case=a|Gender=n|Number=s	9	ATR	_	t_8470|gloss=the
-9	ἆλλα	ἄλλος	p	p-p---na-	Case=a|Gender=n|Number=p	7	OBJ	_	t_8471|gloss=other-things
-10	ὥσπερ	ὥσπερ	c	c--------	_	4	AuxC	_	t_8472|gloss=just-as
-11	οἱ	ὁ	l	l-p---mn-	Case=n|Gender=m|Number=p	12	ATR	_	t_8473|gloss=the
-12	ἄριστοι	ἄριστος	a	a-p---mns	Case=n|Degree=s|Gender=m|Number=p	14	SBJ	_	t_8474|gloss=best
-13	Περσῶν	πέρσης	n	n-p---mg-	Case=g|Gender=m|Number=p	12	ATR	_	t_8475|gloss=of-the-persians
-14	[0]	[0]	-	---------	_	10	ADV	_	e_97
-15	·	·	u	u--------	_	4	AuxK	_	t_8476|gloss=.
+8	τἆλλα	ἄλλος	p	p-p---na-	Case=a|Gender=n|Number=p	7	OBJ	_	t_8471|gloss=other-things
+9	ὥσπερ	ὥσπερ	c	c--------	_	4	AuxC	_	t_8472|gloss=just-as
+10	οἱ	ὁ	l	l-p---mn-	Case=n|Gender=m|Number=p	11	ATR	_	t_8473|gloss=the
+11	ἄριστοι	ἄριστος	a	a-p---mns	Case=n|Degree=s|Gender=m|Number=p	13	SBJ	_	t_8474|gloss=best
+12	Περσῶν	πέρσης	n	n-p---mg-	Case=g|Gender=m|Number=p	11	ATR	_	t_8475|gloss=of-the-persians
+13	[0]	[0]	-	---------	_	9	ADV	_	e_97
+14	·	·	u	u--------	_	4	AuxK	_	t_8476|gloss=.
 
 
 # text = ἐτετίμητο γὰρ ὑπὸ Κύρου διʼ εὔνοιάν τε καὶ πιστότητα .
@@ -12621,7 +12615,7 @@
 2	δὲ	δέ	d	d--------	_	9	AuxY	_	t_9260|gloss=and
 3	πλεῖστα	πλεῖστος	a	a-p---nas	Case=a|Degree=s|Gender=n|Number=p	1	ATR	_	t_9261|gloss=most
 4	μὲν	μέν	d	d--------	_	9	AuxY	_	t_9262|gloss=on-the-one-hand
-5	οἶμαι	οἴομαι	v	v1spie---	Mood=i|Number=s|Person=1|Tense=p|Voice=e	9	AuxY	_	t_9263|gloss=i-suppose
+5	οἶμαι	οἴομαι	v	v1spie---	Mood=i|Number=s|Person=1|Tense=p|Voice=e	9	AuxY	_	t_9263|gloss=I-suppose
 6	εἷς	εἷς	a	a-s---mn-	Case=n|Gender=m|Number=s	8	ATR	_	t_9264|gloss=one
 7	γε	γε	d	d--------	_	6	AuxZ	_	t_9265|gloss=indeed
 8	ἀνὴρ	ἀνήρ	n	n-s---mn-	Case=n|Gender=m|Number=s	9	SBJ	_	t_9266|gloss=man
@@ -13298,7 +13292,7 @@
 36	·	·	u	u--------	_	23	AuxK	_	t_9775|gloss=·
 
 
-# text = οὐ μὴν ἔφυγόν γε , ἀλλὰ καὶ ταύτην ἔσωσαν καὶ τ ἆλλα , ὁπόσα ἐντὸς αὐτῶν καὶ χρήματα καὶ ἄνθρωποι ἐγένοντο , πάντα ἔσωσαν .
+# text = οὐ μὴν ἔφυγόν γε , ἀλλὰ καὶ ταύτην ἔσωσαν καὶ τἆλλα , ὁπόσα ἐντὸς αὐτῶν καὶ χρήματα καὶ ἄνθρωποι ἐγένοντο , πάντα ἔσωσαν .
 # sentence_id = 571
 # translation_lang = en
 # prose_translation = They did not, however, flee, but also saved this, and the other things too, all that were inside them, both goods and people came to be, they saved everything.
@@ -13312,21 +13306,20 @@
 8	ταύτην	οὗτος	p	p-s---fa-	Case=a|Gender=f|Number=s	9	OBJ	_	t_9783|gloss=this
 9	ἔσωσαν	σῴζω	v	v3paia---	Mood=i|Number=p|Person=3|Tense=a|Voice=a	10	PRED	_	t_9784|gloss=saved
 10	καὶ	καί	c	c--------	_	6	COORD	_	t_9785|gloss=and
-11	τ	ὁ	l	l-p---na-	Case=a|Gender=n|Number=p	12	ATR	_	t_9786|gloss=the
-12	ἆλλα	ἄλλος	p	p-p---na-	Case=a|Gender=n|Number=p	24	OBJ	_	t_9787|gloss=other-things
-13	,	,	u	u--------	_	5	AuxX	_	t_9788|gloss=,
-14	ὁπόσα	ὁπόσος	a	a-p---nn-	Case=n|Gender=n|Number=p	18	ATR	_	t_9789|gloss=as-many-as
-15	ἐντὸς	ἐντός	r	r--------	_	21	AuxP	_	t_9790|gloss=inside
-16	αὐτῶν	αὐτός	p	p-p---mg-	Case=g|Gender=m|Number=p	15	PNOM	_	t_9791|gloss=them
-17	καὶ	καί	d	d--------	_	19	AuxY	_	t_9792|gloss=both
-18	χρήματα	χρῆμα	n	n-p---na-	Case=n|Gender=n|Number=p	19	SBJ	_	t_9793|gloss=goods
-19	καὶ	καί	c	c--------	_	21	COORD	_	t_9794|gloss=and
-20	ἄνθρωποι	ἄνθρωπος	n	n-p---mn-	Case=n|Gender=m|Number=p	19	SBJ	_	t_9795|gloss=people
-21	ἐγένοντο	γίγνομαι	v	v3paim---	Mood=i|Number=p|Person=3|Tense=a|Voice=m	23	ATR	_	t_9796|gloss=came-to-be
-22	,	,	u	u--------	_	5	AuxX	_	t_9797|gloss=,
-23	πάντα	πᾶς	a	a-p---nn-	Case=a|Gender=n|Number=p	24	OBJ	_	t_9798|gloss=everything
-24	ἔσωσαν	σῴζω	v	v3paia---	Mood=i|Number=p|Person=3|Tense=a|Voice=a	10	PRED	_	t_9799|gloss=saved
-25	.	.	u	u--------	_	5	AuxK	_	t_9800|gloss=.
+11	τἆλλα	ἄλλος	p	p-p---na-	Case=a|Gender=n|Number=p	23	OBJ	_	t_9787|gloss=other-things
+12	,	,	u	u--------	_	5	AuxX	_	t_9788|gloss=,
+13	ὁπόσα	ὁπόσος	a	a-p---nn-	Case=n|Gender=n|Number=p	17	ATR	_	t_9789|gloss=as-many-as
+14	ἐντὸς	ἐντός	r	r--------	_	20	AuxP	_	t_9790|gloss=inside
+15	αὐτῶν	αὐτός	p	p-p---mg-	Case=g|Gender=m|Number=p	14	PNOM	_	t_9791|gloss=them
+16	καὶ	καί	d	d--------	_	18	AuxY	_	t_9792|gloss=both
+17	χρήματα	χρῆμα	n	n-p---na-	Case=n|Gender=n|Number=p	18	SBJ	_	t_9793|gloss=goods
+18	καὶ	καί	c	c--------	_	20	COORD	_	t_9794|gloss=and
+19	ἄνθρωποι	ἄνθρωπος	n	n-p---mn-	Case=n|Gender=m|Number=p	18	SBJ	_	t_9795|gloss=people
+20	ἐγένοντο	γίγνομαι	v	v3paim---	Mood=i|Number=p|Person=3|Tense=a|Voice=m	22	ATR	_	t_9796|gloss=came-to-be
+21	,	,	u	u--------	_	5	AuxX	_	t_9797|gloss=,
+22	πάντα	πᾶς	a	a-p---nn-	Case=a|Gender=n|Number=p	23	OBJ	_	t_9798|gloss=everything
+23	ἔσωσαν	σῴζω	v	v3paia---	Mood=i|Number=p|Person=3|Tense=a|Voice=a	10	PRED	_	t_9799|gloss=saved
+24	.	.	u	u--------	_	5	AuxK	_	t_9800|gloss=.
 
 
 # text = ἐνταῦθα διέσχον ἀλλήλων βασιλεύς τε καὶ οἱ Ἕλληνες ὡς τριάκοντα στάδια , οἱ μὲν διώκοντες τοὺς καθʼ αὑτοὺς ὡς πάντας νικῶντες , οἱ δʼ ἁρπάζοντες ὡς ἤδη πάντες νικῶντες [0] [1] .

@@ -13893,7 +13893,7 @@
 15	.	.	u	u--------	_	2	AuxK	_	t_10794|gloss=.
 
 
-# text = καὶ τούτῳ συμφωνοῦσιν οἱ λόγοι τῶν προφητῶν , καθὼς γέγραπται Μετὰ ταῦτα ἀναστρέψω καὶ ἀνοικοδομήσω τὴν σκηνὴν Δαυεὶδ τὴν πεπτω - κυῖαν καὶ τὰ κατεστραμμένα αὐτῆς ἀνοικοδομήσω καὶ ἀνορθώσω αὐτήν , ὅπως ἂν ἐκζητήσωσιν οἱ κατάλοιποι τῶν ἀνθρώ - πων τὸν κύριον , καὶ πάντα τὰ ἔθνη ἐφʼ οὓς ἐπικέκληται τὸ ὄνομά μου ἐπʼ αὐτούς , λέγει Κύριος ποιῶν ταῦτα γνωστὰ ἀπʼ αἰῶνος .
+# text = καὶ τούτῳ συμφωνοῦσιν οἱ λόγοι τῶν προφητῶν , καθὼς γέγραπται Μετὰ ταῦτα ἀναστρέψω καὶ ἀνοικοδομήσω τὴν σκηνὴν Δαυεὶδ τὴν πεπτωκυῖαν καὶ τὰ κατεστραμμένα αὐτῆς ἀνοικοδομήσω καὶ ἀνορθώσω αὐτήν , ὅπως ἂν ἐκζητήσωσιν οἱ κατάλοιποι τῶν ἀνθρώπων τὸν κύριον , καὶ πάντα τὰ ἔθνη ἐφʼ οὓς ἐπικέκληται τὸ ὄνομά μου ἐπʼ αὐτούς , λέγει Κύριος ποιῶν ταῦτα γνωστὰ ἀπʼ αἰῶνος .
 # sentence_id = 515
 # translation_lang = en
 # prose_translation = And with this the words of the prophets agree, just as it is written: 'After these things I will return, and I will rebuild the tabernacle of David that has fallen, and I will rebuild its ruins, and I will set it up again, so that the rest of mankind may seek the Lord, and all the Gentiles upon whom my name has been called,' says the Lord, who makes these things known from of old.
@@ -13916,51 +13916,47 @@
 17	σκηνὴν	σκηνή	n	n-s---fa-	Case=a|Gender=f|Number=s	15	OBJ	_	t_10811|gloss=tabernacle
 18	Δαυεὶδ	δαυείδ	n	n-s---fa-	Case=a|Gender=f|Number=s	17	ATR	_	t_10812|gloss=of-David
 19	τὴν	ὁ	l	l-s---fa-	Case=a|Gender=f|Number=s	17	ATR	_	t_10813|gloss=the
-20	πεπτω	πίπτω	d	d--------	Case=a|Gender=f|Number=s	17	ATR	_	t_10814|gloss=fallen
-21	-	-	u	u--------	_	14	AuxG	_	t_10815|gloss=-
-22	κυῖαν	κίναιδος	v	v-srpafa-	Case=a|Gender=f|Mood=p|Number=s|Tense=r|Voice=a	17	ATR	_	t_10816|gloss=having-fallen
-23	καὶ	καί	d	d--------	_	28	AuxY	_	t_10817|gloss=and
-24	τὰ	ὁ	l	l-p---na-	Case=a|Gender=n|Number=p	25	ATR	_	t_10818|gloss=the
-25	κατεστραμμένα	καταστρέφω	v	v-prpena-	Case=a|Gender=n|Mood=p|Number=p|Tense=r|Voice=e	27	OBJ	_	t_10819|gloss=having-been-torn-down-things
-26	αὐτῆς	αὐτός	p	p-s---fg-	Case=g|Gender=f|Number=s	25	ATR	_	t_10820|gloss=its
-27	ἀνοικοδομήσω	ἀνοικοδομέω	v	v1sfia---	Mood=i|Number=s|Person=1|Tense=f|Voice=a	28	OBJ	_	t_10821|gloss=I-will-rebuild
-28	καὶ	καί	c	c--------	_	44	COORD	_	t_10822|gloss=and
-29	ἀνορθώσω	ἀνορθόω	v	v1sasa---	Mood=s|Number=s|Person=1|Tense=a|Voice=a	28	ADV	_	t_10823|gloss=I-will-set-up
-30	αὐτήν	αὐτός	p	p-s---fa-	Case=a|Gender=f|Number=s	29	OBJ	_	t_10824|gloss=it
-31	,	,	u	u--------	_	3	AuxX	_	t_10825|gloss=,
-32	ὅπως	ὅπως	c	c--------	_	57	AuxC	_	t_10826|gloss=so-that
-33	ἂν	ἄν	d	d--------	_	34	AuxY	_	t_10827|gloss=(indefinite-particle)
-34	ἐκζητήσωσιν	ἐκζητέω	v	v3pasa---	Mood=s|Number=p|Person=3|Tense=a|Voice=a	32	ADV	_	t_10828|gloss=may-seek
-35	οἱ	ὁ	l	l-p---mn-	Case=n|Gender=m|Number=p	36	ATR	_	t_10829|gloss=the
-36	κατάλοιποι	κατάλοιπος	a	a-p---mn-	Case=n|Gender=m|Number=p	34	SBJ	_	t_10830|gloss=rest
-37	τῶν	ὁ	l	l-p---mg-	Case=g|Gender=m|Number=p	38	ATR	_	t_10831|gloss=of-the
-38	ἀνθρώ	ἄνθρωπος	n	n-p---mg-	Case=g|Gender=m|Number=p	36	ATR	_	t_10832|gloss=men
-39	-	-	u	u--------	_	38	ATR	_	t_10833|gloss=-
-40	πων	πούς	a	a-p---ng-	Case=g|Gender=n|Number=p	42	ATR	_	t_10834|gloss=men
-41	τὸν	ὁ	l	l-s---ma-	Case=a|Gender=m|Number=s	42	ATR	_	t_10835|gloss=the
-42	κύριον	κύριος	n	n-s---ma-	Case=a|Gender=m|Number=s	34	OBJ	_	t_10836|gloss=Lord
-43	,	,	u	u--------	_	3	AuxX	_	t_10837|gloss=,
-44	καὶ	καί	c	c--------	_	32	COORD	_	t_10838|gloss=and
-45	πάντα	πᾶς	a	a-p---na-	Case=a|Gender=n|Number=p	47	ATR	_	t_10839|gloss=all
-46	τὰ	ὁ	l	l-p---na-	Case=a|Gender=n|Number=p	47	ATR	_	t_10840|gloss=the
-47	ἔθνη	ἔθνος	n	n-p---na-	Case=a|Gender=n|Number=p	44	OBJ	_	t_10841|gloss=Gentiles
-48	ἐφʼ	ἐπί	r	r--------	_	50	AuxP	_	t_10842|gloss=upon
-49	οὓς	ὅς	p	p-p---ma-	Case=a|Gender=m|Number=p	48	ADV	_	t_10843|gloss=whom
-50	ἐπικέκληται	ἐπικαλέω	v	v3srie---	Mood=i|Number=s|Person=3|Tense=r|Voice=e	47	ATR	_	t_10844|gloss=has-been-called
-51	τὸ	ὁ	l	l-s---nn-	Case=n|Gender=n|Number=s	52	ATR	_	t_10845|gloss=the
-52	ὄνομά	ὄνομα	n	n-s---nn-	Case=n|Gender=n|Number=s	50	SBJ	_	t_10846|gloss=name
-53	μου	ἐγώ	p	p1s---mg-	Case=g|Gender=m|Number=s|Person=1	52	ATR	_	t_10847|gloss=my
-54	ἐπʼ	ἐπί	r	r--------	_	50	AuxP	_	t_10848|gloss=upon
-55	αὐτούς	αὐτός	p	p-p---ma-	Case=a|Gender=m|Number=p	54	ADV	_	t_10849|gloss=them
-56	,	,	u	u--------	_	3	AuxX	_	t_10850|gloss=,
-57	λέγει	λέγω3	v	v3spia---	Mood=i|Number=s|Person=3|Tense=p|Voice=a	3	PRED	_	t_10851|gloss=says
-58	Κύριος	κύριος	n	n-s---mn-	Case=n|Gender=m|Number=s	57	SBJ	_	t_10852|gloss=the-Lord
-59	ποιῶν	ποιέω	v	v-sppamn-	Case=n|Gender=m|Mood=p|Number=s|Tense=p|Voice=a	57	ADV	_	t_10853|gloss=making-known
-60	ταῦτα	οὗτος	p	p-p---na-	Case=a|Gender=n|Number=p	59	OBJ	_	t_10854|gloss=these-things
-61	γνωστὰ	γνωστός	a	a-p---na-	Case=a|Gender=n|Number=p	59	OCOMP	_	t_10855|gloss=known
-62	ἀπʼ	ἀπό	r	r--------	_	59	AuxP	_	t_10856|gloss=from
-63	αἰῶνος	αἰών	n	n-s---mg-	Case=g|Gender=m|Number=s	62	ADV	_	t_10857|gloss=of-old
-64	.	.	u	u--------	_	3	AuxK	_	t_10858|gloss=.
+20	πεπτωκυῖαν	πίπτω	v	v-srpafa-	Case=a|Gender=f|Mood=p|Number=s|Tense=r|Voice=a	17	ATR	_	t_10814|gloss=fallen
+21	καὶ	καί	d	d--------	_	26	AuxY	_	t_10817|gloss=and
+22	τὰ	ὁ	l	l-p---na-	Case=a|Gender=n|Number=p	23	ATR	_	t_10818|gloss=the
+23	κατεστραμμένα	καταστρέφω	v	v-prpena-	Case=a|Gender=n|Mood=p|Number=p|Tense=r|Voice=e	25	OBJ	_	t_10819|gloss=having-been-torn-down-things
+24	αὐτῆς	αὐτός	p	p-s---fg-	Case=g|Gender=f|Number=s	23	ATR	_	t_10820|gloss=its
+25	ἀνοικοδομήσω	ἀνοικοδομέω	v	v1sfia---	Mood=i|Number=s|Person=1|Tense=f|Voice=a	26	OBJ	_	t_10821|gloss=I-will-rebuild
+26	καὶ	καί	c	c--------	_	40	COORD	_	t_10822|gloss=and
+27	ἀνορθώσω	ἀνορθόω	v	v1sasa---	Mood=s|Number=s|Person=1|Tense=a|Voice=a	26	ADV	_	t_10823|gloss=I-will-set-up
+28	αὐτήν	αὐτός	p	p-s---fa-	Case=a|Gender=f|Number=s	27	OBJ	_	t_10824|gloss=it
+29	,	,	u	u--------	_	3	AuxX	_	t_10825|gloss=,
+30	ὅπως	ὅπως	c	c--------	_	53	AuxC	_	t_10826|gloss=so-that
+31	ἂν	ἄν	d	d--------	_	32	AuxY	_	t_10827|gloss=(indefinite-particle)
+32	ἐκζητήσωσιν	ἐκζητέω	v	v3pasa---	Mood=s|Number=p|Person=3|Tense=a|Voice=a	30	ADV	_	t_10828|gloss=may-seek
+33	οἱ	ὁ	l	l-p---mn-	Case=n|Gender=m|Number=p	34	ATR	_	t_10829|gloss=the
+34	κατάλοιποι	κατάλοιπος	a	a-p---mn-	Case=n|Gender=m|Number=p	32	SBJ	_	t_10830|gloss=rest
+35	τῶν	ὁ	l	l-p---mg-	Case=g|Gender=m|Number=p	36	ATR	_	t_10831|gloss=of-the
+36	ἀνθρώπων	ἄνθρωπος	n	n-p---mg-	Case=g|Gender=m|Number=p	34	ATR	_	t_10832|gloss=men
+37	τὸν	ὁ	l	l-s---ma-	Case=a|Gender=m|Number=s	38	ATR	_	t_10835|gloss=the
+38	κύριον	κύριος	n	n-s---ma-	Case=a|Gender=m|Number=s	32	OBJ	_	t_10836|gloss=Lord
+39	,	,	u	u--------	_	3	AuxX	_	t_10837|gloss=,
+40	καὶ	καί	c	c--------	_	30	COORD	_	t_10838|gloss=and
+41	πάντα	πᾶς	a	a-p---na-	Case=a|Gender=n|Number=p	43	ATR	_	t_10839|gloss=all
+42	τὰ	ὁ	l	l-p---na-	Case=a|Gender=n|Number=p	43	ATR	_	t_10840|gloss=the
+43	ἔθνη	ἔθνος	n	n-p---na-	Case=a|Gender=n|Number=p	40	OBJ	_	t_10841|gloss=Gentiles
+44	ἐφʼ	ἐπί	r	r--------	_	46	AuxP	_	t_10842|gloss=upon
+45	οὓς	ὅς	p	p-p---ma-	Case=a|Gender=m|Number=p	44	ADV	_	t_10843|gloss=whom
+46	ἐπικέκληται	ἐπικαλέω	v	v3srie---	Mood=i|Number=s|Person=3|Tense=r|Voice=e	43	ATR	_	t_10844|gloss=has-been-called
+47	τὸ	ὁ	l	l-s---nn-	Case=n|Gender=n|Number=s	48	ATR	_	t_10845|gloss=the
+48	ὄνομά	ὄνομα	n	n-s---nn-	Case=n|Gender=n|Number=s	46	SBJ	_	t_10846|gloss=name
+49	μου	ἐγώ	p	p1s---mg-	Case=g|Gender=m|Number=s|Person=1	48	ATR	_	t_10847|gloss=my
+50	ἐπʼ	ἐπί	r	r--------	_	46	AuxP	_	t_10848|gloss=upon
+51	αὐτούς	αὐτός	p	p-p---ma-	Case=a|Gender=m|Number=p	50	ADV	_	t_10849|gloss=them
+52	,	,	u	u--------	_	3	AuxX	_	t_10850|gloss=,
+53	λέγει	λέγω3	v	v3spia---	Mood=i|Number=s|Person=3|Tense=p|Voice=a	3	PRED	_	t_10851|gloss=says
+54	Κύριος	κύριος	n	n-s---mn-	Case=n|Gender=m|Number=s	53	SBJ	_	t_10852|gloss=the-Lord
+55	ποιῶν	ποιέω	v	v-sppamn-	Case=n|Gender=m|Mood=p|Number=s|Tense=p|Voice=a	53	ADV	_	t_10853|gloss=making-known
+56	ταῦτα	οὗτος	p	p-p---na-	Case=a|Gender=n|Number=p	55	OBJ	_	t_10854|gloss=these-things
+57	γνωστὰ	γνωστός	a	a-p---na-	Case=a|Gender=n|Number=p	55	OCOMP	_	t_10855|gloss=known
+58	ἀπʼ	ἀπό	r	r--------	_	55	AuxP	_	t_10856|gloss=from
+59	αἰῶνος	αἰών	n	n-s---mg-	Case=g|Gender=m|Number=s	58	ADV	_	t_10857|gloss=of-old
+60	.	.	u	u--------	_	3	AuxK	_	t_10858|gloss=.
 
 
 # text = διὸ ἐγὼ κρίνω μὴ παρενοχλεῖν τοῖς ἀπὸ τῶν ἐθνῶν ἐπιστρέφουσιν ἐπὶ τὸν θεόν , ἀλλὰ ἐπιστεῖλαι αὐτοῖς τοῦ ἀπέχεσθαι τῶν ἀλισγημάτων τῶν εἰδώλων καὶ τῆς πορνείας καὶ πνικτοῦ καὶ τοῦ αἵματος ·
@@ -20817,7 +20813,7 @@
 19	αὐτὸν	αὐτός	p	p-s---ma-	Case=a|Gender=m|Number=s	20	SBJ	_	t_16213|gloss=him
 20	λέγοντά	λέγω3	v	v-sppama-	Case=a|Gender=m|Mood=p|Number=s|Tense=p|Voice=a	18	OBJ	_	t_16214|gloss=saying
 21	μοι	ἐγώ	p	p1s---md-	Case=d|Gender=m|Number=s|Person=1	20	OBJ	_	t_16215|gloss=to-me
-22	Σπεῦσον	σπεύδω	n	n-s---ma-	Case=a|Gender=m|Number=s	20	SBJ	_	t_16216|gloss=hurry
+22	Σπεῦσον	σπεύδω	v	v2sama---	Mood=m|Number=s|Person=2|Tense=a|Voice=a	20	SBJ	_	t_16216|gloss=hurry
 23	καὶ	καί	c	c--------	_	1	COORD	_	t_16217|gloss=and
 24	ἔξελθε	ἐξέρχομαι	v	v3saia---	Mood=i|Number=s|Person=3|Tense=a|Voice=a	23	OBJ	_	t_16218|gloss=go-out
 25	ἐν	ἐν	r	r--------	_	24	AuxP	_	t_16219|gloss=in

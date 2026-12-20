@@ -43,3 +43,34 @@ t_5712	DELETE	=	=	=	=	=	=	=	first half of θά-πτεται; merged into t_5714
 t_5713	DELETE	=	=	=	=	=	=	=	line-break hyphen
 t_5714	θάπτεται	θάπτω	=	=	=	=	=	=	θά-πτεται joined
 t_2616	=	=	i	i--------	_	=	AuxZ	=	ὦ κενὲ θεολόγε: the address particle (was a dative pronoun)
+t_403	ἀσωμάτως	ἀσωμάτως	d	d--------	_	e_18	ADV	incorporeally	ἀσω - μάτως: a word split at a line break, joined
+t_796	κτιζόμενον	κτίζω	v	v-sppenn-	Case=n|Gender=n|Mood=p|Number=s|Tense=p|Voice=e	e_50	SBJ	what-is-created	κτιζό - μένον: a word split at a line break, joined (τὸ κτιζόμενον, subject)
+t_2305	διαλεκτικὰς	διαλεκτικός	a	a-p---fa-	Case=a|Gender=f|Number=p	t_2308	ATR	dialectical	δια - λεκτικὰς: a word split at a line break, joined
+t_3634	κοινωνοῦντα	κοινωνέω	v	v-sppama-	Case=a|Gender=m|Mood=p|Number=s|Tense=p|Voice=a	e_242	ADV	sharing	κοινω - νοῦντα: a word split at a line break, joined
+t_3697	θαλάττιον	θαλάττιος	a	a-s---ma-	Case=a|Gender=m|Number=s	=	=	sea-dwelling	θαλάτ - τιον: a word split at a line break, joined (the sea dog)
+t_3947	ἀμφοτέροις	ἀμφότερος	a	a-p---md-	Case=d|Gender=m|Number=p	t_3946	OBJ	to-both	ἀμ - φοτέροις: a word split at a line break, joined
+t_5065	ὑψωθέντι	ὑψόω	v	v-sappmd-	Case=d|Gender=m|Mood=p|Number=s|Tense=a|Voice=p	=	=	exalted	ὑψω - θέντι: a word split at a line break, joined
+t_5094	συνεπαίρῃ	συνεπαίρω	v	v2spse---	Mood=s|Number=s|Person=2|Tense=p|Voice=e	t_5100	ADV	be-raised-together	συν - ἐπαίρῃ: a word split at a line break, joined
+t_5276	ἀποσπαργανοῦται	ἀποσπαργανόω	v	v3spie---	Mood=i|Number=s|Person=3|Tense=p|Voice=e	=	PRED	he-unswaddles	ἀποσπαρ - γανοῦται: a word split at a line break, joined
+t_5495	δαιμόνων	δαίμων	n	n-p---mg-	Case=g|Gender=m|Number=p	t_5494	ADV	demons	δαι - μόνων: a word split at a line break, joined; ὑπὸ δαιμόνων
+t_404	DELETE	=	=	=	=	t_403	=	=	the line-break hyphen of ἀσωμάτως
+t_405	DELETE	=	=	=	=	t_403	=	=	the second half of ἀσωμάτως, joined into t_403
+t_797	DELETE	=	=	=	=	t_796	=	=	the line-break hyphen of κτιζόμενον
+t_798	DELETE	=	=	=	=	t_796	=	=	the second half of κτιζόμενον, joined into t_796
+t_2306	DELETE	=	=	=	=	t_2305	=	=	the line-break hyphen of διαλεκτικὰς
+t_2307	DELETE	=	=	=	=	t_2305	=	=	the second half of διαλεκτικὰς, joined into t_2305
+t_3635	DELETE	=	=	=	=	t_3634	=	=	the line-break hyphen of κοινωνοῦντα
+t_3636	DELETE	=	=	=	=	t_3634	=	=	the second half of κοινωνοῦντα, joined into t_3634
+t_3698	DELETE	=	=	=	=	t_3697	=	=	the line-break hyphen of θαλάττιον
+t_3699	DELETE	=	=	=	=	t_3697	=	=	the second half of θαλάττιον, joined into t_3697
+t_3948	DELETE	=	=	=	=	t_3947	=	=	the line-break hyphen of ἀμφοτέροις
+t_3949	DELETE	=	=	=	=	t_3947	=	=	the second half of ἀμφοτέροις, joined into t_3947
+t_5066	DELETE	=	=	=	=	t_5065	=	=	the line-break hyphen of ὑψωθέντι
+t_5067	DELETE	=	=	=	=	t_5065	=	=	the second half of ὑψωθέντι, joined into t_5065
+t_5095	DELETE	=	=	=	=	t_5094	=	=	the line-break hyphen of συνεπαίρῃ
+t_5096	DELETE	=	=	=	=	t_5094	=	=	the second half of συνεπαίρῃ, joined into t_5094
+t_5277	DELETE	=	=	=	=	t_5276	=	=	the line-break hyphen of ἀποσπαργανοῦται
+t_5278	DELETE	=	=	=	=	t_5276	=	=	the second half of ἀποσπαργανοῦται, joined into t_5276
+t_5496	DELETE	=	=	=	=	t_5495	=	=	the line-break hyphen of δαιμόνων
+t_5497	DELETE	=	=	=	=	t_5495	=	=	the second half of δαιμόνων, joined into t_5495
+t_5275	=	=	=	=	=	0	=	=	ἀλλʼ coordinates the two verbs and is the root (the line-break hyphen of ἀποσπαργανοῦται had been)
