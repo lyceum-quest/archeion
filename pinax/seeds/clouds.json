@@ -1,0 +1,98 @@
+{
+  "archeion": "clouds",
+  "places": {
+    "source": "pleiades"
+  },
+  "wikidata": "Q868447",
+  "greek": "Νεφέλαι",
+  "description": "Aristophanes' comedy of Strepsiades, an Athenian farmer in debt through his son's love of horses, who enrols at Socrates' Thinkery to learn the argument that wins unjust cases, with a chorus of Clouds, the new gods of the sophists; it ends with the son beating his father and the Thinkery set on fire.",
+  "composed": {
+    "from": -423,
+    "to": -416,
+    "label": "staged 423 BCE; surviving text revised c. 420–416 BCE",
+    "confidence": "probable",
+    "source": "wikipedia-en",
+    "url": "https://en.wikipedia.org/wiki/The_Clouds",
+    "note": "First produced at the City Dionysia in 423 BCE, where it came last of three (Cratinus' Pytine won, Ameipsias' Connus came second). The text we have is a partial revision never staged, dated by references in its parabasis to Eupolis' Maricas (421) and to Hyperbolus before his ostracism (416). Wikidata has no inception date."
+  },
+  "authors": [
+    {
+      "wikidata": "Q43353",
+      "confidence": "certain",
+      "note": "Aristophanes wrote it; in the parabasis (518-562) the chorus speaks for him about the play's failure."
+    }
+  ],
+  "composed_at": {
+    "place": "pleiades:579885",
+    "confidence": "probable",
+    "note": "Aristophanes was an Athenian who wrote for the Athenian festivals; the play was staged in Athens and revised there.",
+    "source": "wikipedia-en",
+    "url": "https://en.wikipedia.org/wiki/Aristophanes"
+  },
+  "timeline": [
+    {
+      "wikidata": "Q913",
+      "kind": "person",
+      "note": "The real Socrates, then in his late forties, is the play's head of the Thinkery, mixed with the natural philosophers and sophists."
+    },
+    {
+      "wikidata": "Q33745",
+      "kind": "event",
+      "note": "The play was staged in the war's ninth year, during the lull before the truce of 423."
+    },
+    {
+      "wikidata": "Q1424844",
+      "kind": "event",
+      "note": "The Athenian defeat at Delium came the year before; Socrates fought in the retreat."
+    },
+    {
+      "wikidata": "Q298220",
+      "kind": "person",
+      "note": "The parabasis urges the Athenians to convict Cleon of bribery and theft (581-594), an appeal kept from the first version, since Cleon died in 422."
+    },
+    {
+      "wikidata": "Q3110066",
+      "kind": "event",
+      "note": "At his trial, in Plato's Apology (19c), Socrates names 'a comedy of Aristophanes' with a Socrates swinging about in the air among the old prejudices against him."
+    },
+    {
+      "wikidata": "Q859",
+      "kind": "person",
+      "note": "Plato wrote the Apology's reference to the play and, in the Symposium, sets Aristophanes and Socrates at the same table."
+    }
+  ],
+  "art": [
+    {
+      "museum": "cma",
+      "object": "1989.73",
+      "caption": "A South Italian bell-krater of about 390–380 BCE with comic actors in masks and padded costumes flanking Dionysus, a picture of how Old Comedy like the Clouds was costumed and staged."
+    },
+    {
+      "museum": "met",
+      "object": "244952",
+      "caption": "A Roman-period carnelian gem with the snub-nosed portrait type of Socrates, the face behind the play's master of the Thinkery."
+    }
+  ],
+  "manuscripts": [
+    {
+      "id": "ms:classense:ravenna-429",
+      "label": "Codex Ravennas 429",
+      "holder": "Biblioteca Classense, Ravenna",
+      "shelfmark": "Ravenna 429",
+      "wikidata": "Q98079024",
+      "date": {
+        "from": 950,
+        "to": 1000,
+        "label": "late 10th century"
+      },
+      "material": "parchment",
+      "note": "Editors' R, the only manuscript that carries all eleven surviving comedies of Aristophanes, the Clouds among them."
+    }
+  ],
+  "review": [
+    "No generated units exist yet for clouds, so the captions cite line numbers in words only and there are no 'shows' refs.",
+    "Ravennas 429: Wikidata Q98079024 (P195 Biblioteca Classense, P217 'Ravenna, Biblioteca Classense 429', P571 at century precision, 'the eleven comedies'). The 'late 10th century' range is my narrowing of the usual 'c. 950–1000'; widen to 901–1000 if preferred. No Commons image found; the Venetus Marc. gr. 474 (V) also carries the play but has no free image I could find.",
+    "Art: only two pieces. No free object found showing the play itself (Socrates in his basket, the Clouds chorus) or Aristophanes' portrait. Further options: met:347964 (Rubens, Alcibiades at Plato's Symposium, where Aristophanes is a guest) or a Panathenaic amphora with a chariot race for Pheidippides' horse mania.",
+    "The Symposium note (Aristophanes and Socrates at the same table) and the Delium note (Socrates in the retreat, Symposium 221a) are well known but from memory."
+  ]
+}

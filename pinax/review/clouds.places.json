@@ -1,0 +1,1118 @@
+{
+ "work": "clouds",
+ "source": "pleiades",
+ "decided_by": "claude-sonnet-5",
+ "note": "Candidates are pinax-import's; each decision names the place (or null), the Greek the text uses, and why. Edit a decision to correct it; a rerun with the same candidates keeps it.",
+ "items": [
+  {
+   "item": "p1",
+   "name": "ζεύς",
+   "forms": [
+    "Ζεὺς"
+   ],
+   "passages": "50",
+   "examples": [
+    "2: ὦ Ζεῦ βασιλεῦ τὸ χρῆμα τῶν νυκτῶν ὅσον · | O Zeus and king, what a huge thing the night's [darkness] is!",
+    "135: ἀμαθής γε νὴ Δίʼ ὅστις οὑτωσὶ σφόδρα ἀπεριμερίμνως τὴν θύραν λελάκτικας καὶ φροντίδʼ ἐξήμβλωκας ἐξηυρημένην . | Ignorant indeed, by Zeus, [you are,] whoever you are, who have kicked the door so hard and so carelessly, and have miscarried a thought that was [just] discovered!",
+    "153: ὦ Ζεῦ βασιλεῦ τῆς λεπτότητος τῶν φρενῶν . | O Zeus, king, what [subtlety] of thought's fineness!"
+   ],
+   "candidates": [
+    {
+     "place": "pleiades:599541",
+     "title": "Athena, Zeus?, T.",
+     "type": "sanctuary",
+     "at": "36.432, 25.418",
+     "description": "An ancient place, cited: BAtlas 61 A5 Athena, Zeus?, T."
+    },
+    {
+     "place": "pleiades:570763",
+     "title": "Zeus, T.",
+     "type": "temple-2",
+     "at": "37.62103, 24.35907",
+     "description": "The temple of Zeus Ikmaios on Keos."
+    }
+   ]
+  },
+  {
+   "item": "p2",
+   "name": "ποσειδῶν",
+   "forms": [
+    "Ποσειδῶν",
+    "Ποσειδῶ"
+   ],
+   "passages": "4",
+   "examples": [
+    "83: νὴ τὸν Ποσειδῶ τουτονὶ τὸν ἵππιον . | By this Poseidon of horses here!",
+    "665: νὴ τὸν Ποσειδῶ . | By Poseidon!",
+    "724: νὴ τὸν Ποσειδῶ . | By Poseidon!"
+   ],
+   "candidates": [
+    {
+     "place": "pleiades:845043",
+     "title": "Poseidon, T.",
+     "type": "sanctuary",
+     "at": "41.68679, 32.2507",
+     "description": "An ancient place, cited: BAtlas 86 C2 Poseidon, T."
+    },
+    {
+     "place": "pleiades:590006",
+     "title": "Temple of Poseidon and Amphitrite on Tenos",
+     "type": "temple-2",
+     "at": "37.55168, 25.14288",
+     "description": "A peripteral temple."
+    },
+    {
+     "place": "pleiades:599901",
+     "title": "Poseidon?, T.",
+     "type": "temple-2",
+     "at": "37.14561, 25.2931",
+     "description": "An ancient place, cited: BAtlas 61 A3 Poseidon?, T."
+    },
+    {
+     "place": "pleiades:599902",
+     "title": "Poseidon?, T.",
+     "type": "temple-2",
+     "at": "37.71216, 27.05084",
+     "description": "Poseidon?, T. a sanctuary of Poseidon on the island of Samos."
+    }
+   ]
+  },
+  {
+   "item": "p3",
+   "name": "διόνυσος",
+   "forms": [
+    "Διόνυσος",
+    "Διόνυσον"
+   ],
+   "passages": "5",
+   "examples": [
+    "90c: πείσομαι νὴ τὸν Διόνυσον . | I'll obey, by Dionysus.",
+    "108: οὐκ ἂν μὰ τὸν Διόνυσον , εἰ δοίης γέ μοι τοὺς φασιανοὺς οὓς τρέφει Λεωγόρας . | No, by Dionysus, [I would] not [give them], not even if you were to give me those pheasants that Leogoras breeds!",
+    "518: ὦ θεώμενοι κατερῶ πρὸς ὑμᾶς ἐλευθέρως τ ἀληθῆ νὴ τὸν Διόνυσον τὸν ἐκθρέψαντά με . | Spectators, I will tell you the truth freely, by Dionysus, who raised me!"
+   ],
+   "candidates": [
+    {
+     "place": "pleiades:373781",
+     "title": "Dionysos",
+     "type": "settlement",
+     "at": "32.51514, 23.09799",
+     "description": "An ancient place, cited: BAtlas 38 E1 Dionysos"
+    },
+    {
+     "place": "pleiades:540735",
+     "title": "Dionysos, T.",
+     "type": "temple-2",
+     "at": "38.52368, 22.95317",
+     "description": "An ancient place, cited: BAtlas 55 D3 Dionysos, T."
+    }
+   ]
+  },
+  {
+   "item": "p4",
+   "name": "δημήτηρ",
+   "forms": [
+    "Δημήτηρ",
+    "Δήμητρα",
+    "Δήμητρʼ"
+   ],
+   "passages": "2",
+   "examples": [
+    "121: οὐκ ἄρα μὰ τὴν Δήμητρα τῶν γʼ ἐμῶν ἔδει , οὔ τʼ αὐτὸς οὔ θʼ ὁ ζύγιος οὔ θʼ ὁ σαμφόρας · | No, by Demeter, surely that shouldn't have happened to me, since neither I myself, nor the trace-horse, nor the branded horse, [should have had to go without food]!",
+    "452: ταῦτʼ εἴ με καλοῦσʼ ἁπαντῶντες , δρώντων ἀτεχνῶς ὅ τι χρῄζουσιν , κεἰ βούλονται νὴ τὴν Δήμητρʼ ἔκ μου χορδὴν τοῖς φροντισταῖς παραθέντων . | [I'll say] this, if they call me by, meeting me, doing it absolutely without pretense, [giving] whatever they want — yes by Demeter! — if only they'll serve up to the thinkers a sausage [carved] out of me."
+   ],
+   "candidates": [
+    {
+     "place": "pleiades:579910",
+     "title": "Demeter Sanctuary (Eleusis)",
+     "type": "sanctuary",
+     "at": "38.04144, 23.53759",
+     "description": "The Sanctuary of Demeter at Eleusis in Attica was the site of the celebration of the Eleusinian mysteries, observed from the Archaic period to Late Antiquity."
+    },
+    {
+     "place": "pleiades:226579",
+     "title": "Demeter, T.",
+     "type": "sanctuary",
+     "at": "46.57086, 32.15971",
+     "description": "An ancient place, cited: BAtlas 23 F2 Demeter, T."
+    },
+    {
+     "place": "pleiades:540728",
+     "title": "Demeter, T.",
+     "type": "temple-2",
+     "at": "38.63555, 22.55235",
+     "description": "An ancient place, cited: BAtlas 55 D3 Demeter, T."
+    }
+   ]
+  },
+  {
+   "item": "p5",
+   "name": "ἡρακλέης",
+   "forms": [
+    "Ἡρακλέης",
+    "Ἡράκλεις"
+   ],
+   "passages": "1",
+   "examples": [
+    "184: ὦ Ἡράκλεις ταυτὶ ποδαπὰ τὰ θηρία ; | By Heracles, what on earth [are] these creatures?"
+   ],
+   "candidates": [
+    {
+     "place": "pleiades:550572",
+     "title": "Herakles, T.",
+     "type": "sanctuary",
+     "at": "39.9085, 25.3099",
+     "description": "A sanctuary of Herakles located on the island of Lemnos, active from the Archaic period through to the time of the Roman empire."
+    },
+    {
+     "place": "pleiades:541080",
+     "title": "Pyra",
+     "type": "sanctuary",
+     "at": "38.75196, 22.29911",
+     "description": "Pyra is a place with preserved ruins of a Doric temple dating to the third century B.C. The sources connect Pyra with the pyre of the hero Herakles."
+    }
+   ]
+  },
+  {
+   "item": "p6",
+   "name": "πύλος",
+   "forms": [
+    "Πύλος",
+    "Πύλου"
+   ],
+   "passages": "1",
+   "examples": [
+    "186: τοῖς ἐκ Πύλου ληφθεῖσι τοῖς Λακωνικοῖς . | [So it is] for the Spartan men captured from Pylos."
+   ],
+   "candidates": [
+    {
+     "place": "pleiades:570640",
+     "title": "Pylos/Koryphasion",
+     "type": "settlement",
+     "at": "36.95203, 21.65988",
+     "description": "A Classical settlement, probably the Pylos of Thucydides, on the Koryphasion promontory, (modern Akr. Koryphasiou in Messenia) in the Peloponnese."
+    },
+    {
+     "place": "pleiades:570639",
+     "title": "Pylos",
+     "type": "settlement",
+     "at": "37.89973, 21.51802",
+     "description": "An archaic through Roman settlement located at the Armatova hill, west of Agrapidochori in Ileia in the Peloponnese."
+    },
+    {
+     "place": "pleiades:156116232",
+     "title": "Nestor's Palace",
+     "type": "palace-complex",
+     "at": "37.02713, 21.69496",
+     "description": "A Mycenaean palace complex excavated by the American School of Classical Studies, linked with the Homeric Pylos of Nestor."
+    }
+   ]
+  },
+  {
+   "item": "p7",
+   "name": "τάρταρος",
+   "forms": [
+    "Τάρταρος",
+    "Τάρταρον"
+   ],
+   "passages": "1",
+   "examples": [
+    "192: οὗτοι δʼ ἐρεβοδιφῶσιν ὑπὸ τὸν Τάρταρον . | These men grope about in darkness down under Tartarus."
+   ],
+   "candidates": [
+    {
+     "place": "pleiades:393502",
+     "title": "Tartarus (river)",
+     "type": "river",
+     "at": "45.25, 11.25",
+     "description": "An ancient place, cited: BAtlas 40 A2 Tartarus fl."
+    }
+   ]
+  },
+  {
+   "item": "p8",
+   "name": "ἀθήνη",
+   "forms": [
+    "Ἀθάνα",
+    "Ἀθῆναι"
+   ],
+   "passages": "2",
+   "examples": [
+    "207: αἵδε μὲν Ἀθῆναι . | This here is Athens.",
+    "595: ἀμφί μοι αὖτε Φοῖβʼ ἄναξ Δήλιε Κυνθίαν ἔχων ὑψικέρατα πέτραν , ἥ τʼ Ἐφέσου μάκαιρα πάγχρυσον ἔχεις οἶκον ἐν ᾧ κόραι σε Λυδῶν μεγάλως σέβουσιν , ἥ τʼ ἐπιχώριος ἡμετέρα θεὸς αἰγίδος ἡνίοχος πολιοῦχος Ἀθάνα , Παρνασσίαν θʼ ὃς κατέχων πέτραν σὺν πεύκαις σελαγεῖ Βάκχαις Δελφίσιν ἐμπρέπων , κωμαστὴς Διόνυσος . | Come to me again, as before, Phoebus, lord of Delos, who hold the high-horned Cynthian rock; and you, blessed goddess who hold the all-golden house of Ephesus, in which Lydian maidens greatly revere you; and our own native goddess, holder of the aegis, charioteer, guardian of our city, Athena; and you who, holding the Parnassian rock, shine amid the Bacchants with your pine torches, conspicuous among the Delphic revelers, Dionysus the reveler-god."
+   ],
+   "candidates": [
+    {
+     "place": "pleiades:570085",
+     "title": "A(n)thene",
+     "type": "settlement",
+     "at": "37.45039, 22.6695",
+     "description": "An ancient place, cited: BAtlas 58 D3 A(n)thene"
+    },
+    {
+     "place": "pleiades:579883",
+     "title": "Atene",
+     "type": "fort-2",
+     "at": "37.67534, 23.96641",
+     "description": "Atene was a paralia (coastal) deme of Attica and belonged to the phyle Antiochis."
+    },
+    {
+     "place": "pleiades:932438",
+     "title": "Attene/Chattenia",
+     "type": "region",
+     "at": "25.42548, 50.05638",
+     "description": "An ancient place, cited: BAtlas 95 B4 Attene/Chattenia"
+    }
+   ]
+  },
+  {
+   "item": "p9",
+   "name": "λακεδαίμων",
+   "forms": [
+    "Λακεδαίμων"
+   ],
+   "passages": "1",
+   "examples": [
+    "214: ἀλλʼ ἡ Λακεδαίμων ποῦ ʼσθʼ ; | But where is Sparta?"
+   ],
+   "candidates": [
+    {
+     "place": "pleiades:570406",
+     "title": "Lacedaemon/Laconia",
+     "type": "region",
+     "at": "37.04572, 22.66035",
+     "description": "Lacedaemon/Laconia is a region comprising the south-eastern part of the Peloponnese."
+    }
+   ]
+  },
+  {
+   "item": "p10",
+   "name": "βυζάντιον",
+   "forms": [
+    "Βυζάντιον",
+    "Βυζαντίῳ"
+   ],
+   "passages": "1",
+   "examples": [
+    "248b~2: ἢ σιδαρέοισιν ὥσπερ ἐν Βυζαντίῳ ; | Or [does it owe its weight] to iron weights, as in Byzantium?"
+   ],
+   "candidates": [
+    {
+     "place": "pleiades:520985",
+     "title": "Byzantium",
+     "type": "settlement",
+     "at": "41.0059, 28.97388",
+     "description": "An ancient Greek settlement at the southern end of the Bosphorus, where modern-day Istanbul, Turkey, now stands. It flourished and grew throughout the Greek and Roman periods. The city was renamed Constantinopolis (q.v..) and much expanded by the fourth-century emperor, Constantine, and his successors."
+    },
+    {
+     "place": "pleiades:49929",
+     "title": "Byzantion?",
+     "type": "settlement",
+     "at": "16.50303, 73.33981",
+     "description": "An ancient place, cited: BAtlas 5 C3 Byzantion?"
+    }
+   ]
+  },
+  {
+   "item": "p11",
+   "name": "ἀήρ",
+   "forms": [
+    "Ἀήρ",
+    "Ἀέρα"
+   ],
+   "passages": "4",
+   "examples": [
+    "264: ὦ δέσποτʼ ἄναξ ἀμέτρητʼ Ἀήρ , ὃς ἔχεις τὴν γῆν μετέωρον , λαμπρός τʼ Αἰθὴρ σεμναί τε θεαὶ Νεφέλαι βροντησικέραυνοι , ἄρθητε φάνητʼ ὦ δέσποιναι τῷ φροντιστῇ μετέωροι . | O master and lord, boundless Air, who hold the earth suspended aloft, and shining Ether, and you august goddesses, the Clouds who hurl thunder and lightning, rise up, appear, O mistresses, hovering aloft for your thinker!",
+    "393: τὸν δʼ Ἀέρα τόνδʼ ὄντʼ ἀπέραντον πῶς οὐκ εἰκὸς μέγα βροντᾶν ; | And since this Air here is boundless, how is it not likely that it thunders mightily?",
+    "627: μὰ τὴν Ἀναπνοὴν μὰ τὸ Χάος μὰ τὸν Ἀέρα οὐκ εἶδον οὕτως ἄνδρʼ ἄγροικον οὐδένα οὐ δʼ ἄπορον οὐ δὲ σκαιὸν οὐ δʼ ἐπιλήσμονα · | By Respiration, by Chaos, by Air, I have never seen so boorish a man, so helpless, so stupid, and so forgetful!"
+   ],
+   "candidates": [
+    {
+     "place": "pleiades:464208935",
+     "title": "ar-Riyāḍ",
+     "type": "settlement",
+     "at": "37.5, 47.5",
+     "description": "A place from the TAVO Index"
+    }
+   ]
+  },
+  {
+   "item": "p12",
+   "name": "ὄλυμπος",
+   "forms": [
+    "Ὄλυμπος",
+    "Ὀλύμπου"
+   ],
+   "passages": "1",
+   "examples": [
+    "270: εἴ τʼ ἐπʼ Ὀλύμπου κορυφαῖς ἱεραῖς χιονοβλήτοισι κάθησθε , εἴ τʼ Ὠκεανοῦ πατρὸς ἐν κήποις ἱερὸν χορὸν ἵστατε Νύμφαις , εἴ τʼ ἄρα Νείλου προχοαῖς ὑδάτων χρυσέαις ἀρύτεσθε πρόχοισιν , ἢ Μαιῶτιν λίμνην ἔχετʼ ἢ σκόπελον νιφόεντα Μίμαντος · | Whether you sit on the sacred, snow-beaten peaks of Olympus, or whether you lead the holy dance of the Nymphs in the gardens of father Ocean, or whether you draw up water from the Nile's outpourings in golden pitchers, or whether you dwell by the Maeotic lake or upon the snowy crag of Mimas,"
+   ],
+   "candidates": [
+    {
+     "place": "pleiades:491677",
+     "title": "Olympos (mountain in Greece)",
+     "type": "mountain",
+     "at": "40.08555, 22.35861",
+     "description": "Olympus is the highest mountain in Greece, located in the Olympus Range. In Greek mythology, it is the home of the Olympian gods. The mountain was inscribed as a UNESCO World Heritage site in 2026 under the heading \"The wider area of Mount Olympus\"."
+    },
+    {
+     "place": "pleiades:550786",
+     "title": "Nif/Olympos? (mountain)",
+     "type": "mountain",
+     "at": "38.38786, 27.3565",
+     "description": "A mountain in modern Turkey's İzmir province that was probably known as \"Olympos\" in antiquity."
+    },
+    {
+     "place": "pleiades:707593",
+     "title": "Olympos?",
+     "type": "settlement",
+     "at": "35.68528, 34.5785",
+     "description": "An ancient place, cited: BAtlas 72 F1 Olympos?"
+    },
+    {
+     "place": "pleiades:511343",
+     "title": "Olympus (mountain)",
+     "type": "mountain",
+     "at": "40.06859, 29.21933",
+     "description": "Ulu Dağ."
+    },
+    {
+     "place": "pleiades:550784",
+     "title": "Olympos",
+     "type": "settlement",
+     "at": "38.84354, 27.22671",
+     "description": "An ancient place, cited: BAtlas 56 E4 Olympos"
+    },
+    {
+     "place": "pleiades:550785",
+     "title": "Olympos (mountain)",
+     "type": "mountain",
+     "at": "39.07242, 26.35341",
+     "description": "Ag. Elias, on Lesbos."
+    }
+   ]
+  },
+  {
+   "item": "p13",
+   "name": "νεῖλος",
+   "forms": [
+    "Νεῖλος",
+    "Νείλου"
+   ],
+   "passages": "1",
+   "examples": [
+    "270: εἴ τʼ ἐπʼ Ὀλύμπου κορυφαῖς ἱεραῖς χιονοβλήτοισι κάθησθε , εἴ τʼ Ὠκεανοῦ πατρὸς ἐν κήποις ἱερὸν χορὸν ἵστατε Νύμφαις , εἴ τʼ ἄρα Νείλου προχοαῖς ὑδάτων χρυσέαις ἀρύτεσθε πρόχοισιν , ἢ Μαιῶτιν λίμνην ἔχετʼ ἢ σκόπελον νιφόεντα Μίμαντος · | Whether you sit on the sacred, snow-beaten peaks of Olympus, or whether you lead the holy dance of the Nymphs in the gardens of father Ocean, or whether you draw up water from the Nile's outpourings in golden pitchers, or whether you dwell by the Maeotic lake or upon the snowy crag of Mimas,"
+   ],
+   "candidates": [
+    {
+     "place": "pleiades:727172",
+     "title": "Nilus (river)",
+     "type": "river",
+     "at": "9.90411, 30.65662",
+     "description": "The Nile is a major river of northeastern Africa and is generally acknowledged as the longest river in the world, measuring some 6,650 km (4,130 miles) from source to mouth."
+    }
+   ]
+  },
+  {
+   "item": "p14",
+   "name": "μαιῶτις",
+   "forms": [
+    "Μαιῶτις",
+    "Μαιῶτιν"
+   ],
+   "passages": "1",
+   "examples": [
+    "270: εἴ τʼ ἐπʼ Ὀλύμπου κορυφαῖς ἱεραῖς χιονοβλήτοισι κάθησθε , εἴ τʼ Ὠκεανοῦ πατρὸς ἐν κήποις ἱερὸν χορὸν ἵστατε Νύμφαις , εἴ τʼ ἄρα Νείλου προχοαῖς ὑδάτων χρυσέαις ἀρύτεσθε πρόχοισιν , ἢ Μαιῶτιν λίμνην ἔχετʼ ἢ σκόπελον νιφόεντα Μίμαντος · | Whether you sit on the sacred, snow-beaten peaks of Olympus, or whether you lead the holy dance of the Nymphs in the gardens of father Ocean, or whether you draw up water from the Nile's outpourings in golden pitchers, or whether you dwell by the Maeotic lake or upon the snowy crag of Mimas,"
+   ],
+   "candidates": [
+    {
+     "place": "pleiades:825318",
+     "title": "Maeotis",
+     "type": "water-open",
+     "at": "46.07267, 36.71166",
+     "description": "Maeotis, known in antiquity as a lake, is the modern Sea of Azov and is the shallowest of the world's seas."
+    }
+   ]
+  },
+  {
+   "item": "p15",
+   "name": "μίμας",
+   "forms": [
+    "Μίμας",
+    "Μίμαντος"
+   ],
+   "passages": "1",
+   "examples": [
+    "270: εἴ τʼ ἐπʼ Ὀλύμπου κορυφαῖς ἱεραῖς χιονοβλήτοισι κάθησθε , εἴ τʼ Ὠκεανοῦ πατρὸς ἐν κήποις ἱερὸν χορὸν ἵστατε Νύμφαις , εἴ τʼ ἄρα Νείλου προχοαῖς ὑδάτων χρυσέαις ἀρύτεσθε πρόχοισιν , ἢ Μαιῶτιν λίμνην ἔχετʼ ἢ σκόπελον νιφόεντα Μίμαντος · | Whether you sit on the sacred, snow-beaten peaks of Olympus, or whether you lead the holy dance of the Nymphs in the gardens of father Ocean, or whether you draw up water from the Nile's outpourings in golden pitchers, or whether you dwell by the Maeotic lake or upon the snowy crag of Mimas,"
+   ],
+   "candidates": [
+    {
+     "place": "pleiades:550744",
+     "title": "Mimas (mountain)",
+     "type": "mountain",
+     "at": "38.58854, 26.46951",
+     "description": "Boz Dağ."
+    },
+    {
+     "place": "pleiades:167834",
+     "title": "*Mimas",
+     "type": "settlement",
+     "at": "44.51801, 3.49809",
+     "description": "An ancient place, cited: BAtlas 17 A4 *Mimas"
+    }
+   ]
+  },
+  {
+   "item": "p16",
+   "name": "παλλάς",
+   "forms": [
+    "Παλλὰς",
+    "Παλλάδος",
+    "Παλλάδα"
+   ],
+   "passages": "3",
+   "examples": [
+    "298: παρθένοι ὀμβροφόροι ἔλθωμεν λιπαρὰν χθόνα Παλλάδος , εὔανδρον γᾶν Κέκροπος ὀψόμεναι πολυήρατον · | Let us, rain-bringing maidens, go to behold the rich land of Pallas, the fair-manned and much-beloved land of Cecrops",
+    "966: εἶτʼ αὖ προμαθεῖν ᾆσμʼ ἐδίδασκεν τὼ μηρὼ μὴ ξυνέχοντας , ἢ Παλλάδα περσέπολιν δεινὰν ἢ τηλέπορόν τι βόαμα , ἐντειναμένους τὴν ἁρμονίαν , ἣν οἱ πατέρες παρέδωκαν . | Then again, [would he not] learn beforehand some song that his old teacher taught him — either \"Pallas, terrible sacker of cities\" or some far-reaching twang of the lyre — straining it to the tune their fathers handed down?",
+    "1264: ὦ σκληρὲ δαῖμον , ὦ τύχαι θραυσάντυγες ἵππων ἐμῶν , ὦ Παλλὰς ὥς μʼ ἀπώλεσας . | O harsh spirit, O fortunes that smashed the rims of my horses' wheels, O Pallas, how you have destroyed me!"
+   ],
+   "candidates": [
+    {
+     "place": "pleiades:786081",
+     "title": "Pallas",
+     "type": "settlement",
+     "at": "25.95849, 32.7287",
+     "description": "An ancient place, cited: BAtlas 80 B1 Pallas"
+    }
+   ]
+  },
+  {
+   "item": "p17",
+   "name": "κρονίων",
+   "forms": [
+    "Κρονίων"
+   ],
+   "passages": "1",
+   "examples": [
+    "398: καὶ πῶς ὦ μῶρε σὺ καὶ Κρονίων ὄζων καὶ βεκκεσέληνε , εἴπερ βάλλει τοὺς ἐπιόρκους , δῆτʼ οὐχὶ Σίμωνʼ ἐνέπρησεν οὐ δὲ Κλεώνυμον οὐ δὲ Θέωρον ; | And how, you fool, you Cronus-descendant stinking old relic, you moonstruck dolt, if you really do strike perjurers, did he then not burn Simon, or Cleonymus, or Theorus?"
+   ],
+   "candidates": [
+    {
+     "place": "pleiades:573311",
+     "title": "Kronios/Kronion",
+     "type": "hill",
+     "at": "37.64084, 21.6311",
+     "description": "An ancient place, cited: BAtlas 58 unlocated Kronios/Kronion"
+    }
+   ]
+  },
+  {
+   "item": "p18",
+   "name": "σούνιον",
+   "forms": [
+    "Σούνιον"
+   ],
+   "passages": "1",
+   "examples": [
+    "401: ἀλλὰ τὸν αὑτοῦ γε νεὼν βάλλει καὶ Σούνιον ἄκρον Ἀθηνέων καὶ τὰς δρῦς τὰς μεγάλας · | But he hurls his own thunderbolt even at his own temple, and at Sunium, the headland of Athens, and at the great oaks;"
+   ],
+   "candidates": [
+    {
+     "place": "pleiades:580107",
+     "title": "Sounion (Attica: settlement and deme)",
+     "type": "settlement",
+     "at": "37.65209, 24.02628",
+     "description": "The fortified port settlement at Sounion, a coastal deme of Leontis, served the Athenian grain ships originating in Euboea and was the site of the sanctuary of Poseidon, among others."
+    },
+    {
+     "place": "pleiades:590057",
+     "title": "Sounion? (Siphnos)",
+     "type": "cape",
+     "at": "37.04055, 24.63675",
+     "description": "An ancient cape of the island of Siphnos, mentioned by Stephanus. It is possibly to be identified with the extreme northwest tip of the island, known today as Cape Philippos."
+    }
+   ]
+  },
+  {
+   "item": "p19",
+   "name": "ἕλλην",
+   "forms": [
+    "Ἕλλην",
+    "Ἕλλησι",
+    "Ἑλλήνων"
+   ],
+   "passages": "2",
+   "examples": [
+    "412: ὦ τῆς μεγάλης ἐπιθυμήσας σοφίας ἄνθρωπε παρʼ ἡμῶν , ὡς εὐδαίμων ἐν Ἀθηναίοις καὶ τοῖς Ἕλλησι γενήσει , εἰ μνήμων εἶ καὶ φροντιστὴς καὶ τὸ ταλαίπωρον ἔνεστιν ἐν τῇ ψυχῇ , καὶ μὴ κάμνεις μή θʼ ἑστὼς μή τε βαδίζων , μή τε ῥιγῶν ἄχθει λίαν μή τʼ ἀριστᾶν ἐπιθυμεῖς , οἴνου τʼ ἀπέχει καὶ γυμνασίων καὶ τῶν ἄλλων ἀνοήτων , καὶ βέλτιστον τοῦτο νομίζεις , ὅπερ εἰκὸς δεξιὸν ἄνδρα , νικᾶν πράττων καὶ βουλεύων καὶ τῇ γλώττῃ πολεμίζων . | O man who has desired great wisdom from us, how happy you will become among the Athenians and the Greeks, if you have memory, and are a thinker, and the enduring spirit is present in your soul, and you do not grow weary whether standing still or walking, and you do not suffer too much from feeling the cold, and you do not long to have breakfast, and you keep away from wine and gymnastics and the other foolish pursuits, and you consider this the best thing - just as it's likely a clever man would - to win by acting and by scheming and by doing battle with your tongue.",
+    "429: ὦ δέσποιναι δέομαι τοίνυν ὑμῶν τουτὶ πάνυ μικρόν , τῶν Ἑλλήνων εἶναί με λέγειν ἑκατὸν σταδίοισιν ἄριστον . | O mistresses, I beg you then for this one very small thing: that I be [considered] the best speaker among the Greeks by a hundred stades."
+   ],
+   "candidates": [
+    {
+     "place": "pleiades:589801",
+     "title": "Hellen (river)",
+     "type": "river",
+     "at": "35.024, 25.69852",
+     "description": "An ancient river of southeast Crete, possibly to be identified with a modern stream that empties into the Libyan Sea just east of the modern village of Gra Lygia in the Ierapetra municipal region."
+    }
+   ]
+  },
+  {
+   "item": "p20",
+   "name": "ἠλέκτρα",
+   "forms": [
+    "Ἠλέκτρα",
+    "Ἠλέκτραν"
+   ],
+   "passages": "1",
+   "examples": [
+    "534: νῦν οὖν Ἠλέκτραν κατʼ ἐκείνην ἥδʼ ἡ κωμῳδία ζητοῦσʼ ἦλθʼ , ἤν που ʼπιτύχῃ θεαταῖς οὕτω σοφοῖς · | So now, looking for an Electra in the mold of that one, this comedy has come [to you] too, if perhaps it should chance upon spectators so clever."
+   ],
+   "candidates": [
+    {
+     "place": "pleiades:570215",
+     "title": "Elektra (river of Messenia)",
+     "type": "river",
+     "at": "37.2518, 21.90519",
+     "description": "An ancient river mentioned only by Pausanias who describes it, along with the Koios, as lying between Andania and Kyparissia in Messenia. RE declines to identify it with a specific modern river. BAtlas 58 labels a river stretch corresponding to the middle course of the modern Mavrozoumena river as mapped and named in OpenStreetMap, but in BAtlDir the corresponding modern name / location is given as \"Chouchlotos\", which does not appear in GeoNames, OpenStreetMap, Wikidata, or elsewhere on the web."
+    },
+    {
+     "place": "pleiades:589771",
+     "title": "Elektra (river)",
+     "type": "river",
+     "at": "35.10258, 24.69543",
+     "description": "An ancient place, cited: BAtlas 60 C2 Elektra fl."
+    }
+   ]
+  },
+  {
+   "item": "p21",
+   "name": "δῆλος",
+   "forms": [
+    "Δῆλος",
+    "Δήλιε"
+   ],
+   "passages": "1",
+   "examples": [
+    "595: ἀμφί μοι αὖτε Φοῖβʼ ἄναξ Δήλιε Κυνθίαν ἔχων ὑψικέρατα πέτραν , ἥ τʼ Ἐφέσου μάκαιρα πάγχρυσον ἔχεις οἶκον ἐν ᾧ κόραι σε Λυδῶν μεγάλως σέβουσιν , ἥ τʼ ἐπιχώριος ἡμετέρα θεὸς αἰγίδος ἡνίοχος πολιοῦχος Ἀθάνα , Παρνασσίαν θʼ ὃς κατέχων πέτραν σὺν πεύκαις σελαγεῖ Βάκχαις Δελφίσιν ἐμπρέπων , κωμαστὴς Διόνυσος . | Come to me again, as before, Phoebus, lord of Delos, who hold the high-horned Cynthian rock; and you, blessed goddess who hold the all-golden house of Ephesus, in which Lydian maidens greatly revere you; and our own native goddess, holder of the aegis, charioteer, guardian of our city, Athena; and you who, holding the Parnassian rock, shine amid the Bacchants with your pine torches, conspicuous among the Delphic revelers, Dionysus the reveler-god."
+   ],
+   "candidates": [
+    {
+     "place": "pleiades:599588",
+     "title": "Delos (island)",
+     "type": "island",
+     "at": "37.39202, 25.27023",
+     "description": "The Aegean island of Delos, part of the Cyclades island group."
+    },
+    {
+     "place": "pleiades:599587",
+     "title": "Delos (settlement)",
+     "type": "settlement",
+     "at": "37.39727, 25.26819",
+     "description": "The ancient settlement of Delos, located on the Aegean island of the same name."
+    }
+   ]
+  },
+  {
+   "item": "p22",
+   "name": "ἔφεσος",
+   "forms": [
+    "Ἔφεσος",
+    "Ἐφέσου"
+   ],
+   "passages": "1",
+   "examples": [
+    "595: ἀμφί μοι αὖτε Φοῖβʼ ἄναξ Δήλιε Κυνθίαν ἔχων ὑψικέρατα πέτραν , ἥ τʼ Ἐφέσου μάκαιρα πάγχρυσον ἔχεις οἶκον ἐν ᾧ κόραι σε Λυδῶν μεγάλως σέβουσιν , ἥ τʼ ἐπιχώριος ἡμετέρα θεὸς αἰγίδος ἡνίοχος πολιοῦχος Ἀθάνα , Παρνασσίαν θʼ ὃς κατέχων πέτραν σὺν πεύκαις σελαγεῖ Βάκχαις Δελφίσιν ἐμπρέπων , κωμαστὴς Διόνυσος . | Come to me again, as before, Phoebus, lord of Delos, who hold the high-horned Cynthian rock; and you, blessed goddess who hold the all-golden house of Ephesus, in which Lydian maidens greatly revere you; and our own native goddess, holder of the aegis, charioteer, guardian of our city, Athena; and you who, holding the Parnassian rock, shine amid the Bacchants with your pine torches, conspicuous among the Delphic revelers, Dionysus the reveler-god."
+   ],
+   "candidates": [
+    {
+     "place": "pleiades:599612",
+     "title": "Ephesus/Arsinoe(ia)",
+     "type": "settlement",
+     "at": "37.94016, 27.3424",
+     "description": "Ephesus/Arsinoe(ia) was the most important ancient metropolis of Ionian Asia Minor."
+    }
+   ]
+  },
+  {
+   "item": "p23",
+   "name": "χάρις",
+   "forms": [
+    "Χάρις",
+    "Χάριτας"
+   ],
+   "passages": "1",
+   "examples": [
+    "773: σοφῶς γε νὴ τὰς Χάριτας . | Wisely, by the Graces!"
+   ],
+   "candidates": [
+    {
+     "place": "pleiades:658427",
+     "title": "Harran/Carrhae",
+     "type": "settlement",
+     "at": "36.86359, 39.03074",
+     "description": "A major settlement of Upper Mesopotamia from the Bronze Age onward. The earliest mentions of the site are found in the Ebla tablets (ca. 2300 B.C.). Notably, the location of the Battle of Carrhae between the Roman Republic and Parthian Empire in 53 B.C., which proved to be a devastating defeat for the Romans. Modern-day Ḥarrān, Turkey."
+    }
+   ]
+  },
+  {
+   "item": "p24",
+   "name": "ἀκαδήμεια",
+   "forms": [
+    "Ἀκαδήμεια",
+    "Ἀκαδήμειαν"
+   ],
+   "passages": "1",
+   "examples": [
+    "1005: ἀλλʼ εἰς Ἀκαδήμειαν κατιὼν ὑπὸ ταῖς μορίαις ἀποθρέξει στεφανωσάμενος καλάμῳ λευκῷ μετὰ σώφρονος ἡλικιώτου , μίλακος ὄζων καὶ ἀπραγμοσύνης καὶ λεύκης φυλλοβολούσης , ἦρος ἐν ὥρᾳ χαίρων , ὁπόταν πλάτανος πτελέᾳ ψιθυρίζῃ . | No, but [instead] going down to run in the Academy under the sacred olive trees, you will race crowned with white reed, along with a modest age-mate, smelling of smilax and leisure and the white poplar shedding its leaves, rejoicing in the season of spring, whenever the plane tree whispers to the elm."
+   ],
+   "candidates": [
+    {
+     "place": "pleiades:479670108",
+     "title": "Academy/Akademeia/Akademia",
+     "type": "archaeological-site",
+     "at": "37.99245, 23.70735",
+     "description": "An archaeological site, location of Plato's philosophical school"
+    }
+   ]
+  },
+  {
+   "item": "p25",
+   "name": "ἡρακλῆς",
+   "forms": [
+    "Ἡρακλῆς",
+    "Ἡρακλέους"
+   ],
+   "passages": "1",
+   "examples": [
+    "1050: ἐγὼ μὲν οὐδένʼ Ἡρακλέους βελτίονʼ ἄνδρα κρίνω . | I, for one, judge no man better than Heracles."
+   ],
+   "candidates": [
+    {
+     "place": "pleiades:550572",
+     "title": "Herakles, T.",
+     "type": "sanctuary",
+     "at": "39.9085, 25.3099",
+     "description": "A sanctuary of Herakles located on the island of Lemnos, active from the Archaic period through to the time of the Roman empire."
+    },
+    {
+     "place": "pleiades:541080",
+     "title": "Pyra",
+     "type": "sanctuary",
+     "at": "38.75196, 22.29911",
+     "description": "Pyra is a place with preserved ruins of a Doric temple dating to the third century B.C. The sources connect Pyra with the pyre of the hero Herakles."
+    }
+   ]
+  },
+  {
+   "item": "p26",
+   "name": "ἡράκλεια",
+   "forms": [
+    "Ἡράκλεια"
+   ],
+   "passages": "1",
+   "examples": [
+    "1051: ποῦ ψυχρὰ δῆτα πώποτʼ εἶδες Ἡράκλεια λουτρά ; | Where then have you ever seen cold baths fit for Heracles?"
+   ],
+   "candidates": [
+    {
+     "place": "pleiades:452333",
+     "title": "Heraclea",
+     "type": "settlement",
+     "at": "40.21972, 16.67039",
+     "description": "Heraclea was an ancient city of Magna Graecia."
+    },
+    {
+     "place": "pleiades:599642",
+     "title": "Herakleia (island)",
+     "type": "island",
+     "at": "36.8426, 25.45356",
+     "description": "An Aegean island in the Cyclades island group, located south of Naxos."
+    },
+    {
+     "place": "pleiades:550571",
+     "title": "Herakleia/Elateia?",
+     "type": "settlement",
+     "at": "39.30754, 26.68981",
+     "description": "An ancient place, cited: BAtlas 56 D3 Herakleia/Elateia?"
+    },
+    {
+     "place": "pleiades:481861",
+     "title": "Herakleia",
+     "type": "settlement",
+     "at": "41.011, 21.342",
+     "description": "Herakleia or Herakleia Lynkestis was an ancient city of Macedonia founded by Philip II of Macedon in the middle of the fourth century B.C."
+    },
+    {
+     "place": "pleiades:541157",
+     "title": "Trachis/Herakleia",
+     "type": "settlement",
+     "at": "38.79203, 22.44757",
+     "description": "An ancient place, cited: BAtlas 55 C3 Trachis/Herakleia"
+    },
+    {
+     "place": "pleiades:570290",
+     "title": "Herakleia",
+     "type": "settlement",
+     "at": "37.68748, 21.57347",
+     "description": "Herakleia was an ancient settlement of Pisatis in Elis, some 40 or 50 stades from Olympia."
+    }
+   ]
+  },
+  {
+   "item": "p27",
+   "name": "ὅμηρος",
+   "forms": [
+    "Ὅμηρος"
+   ],
+   "passages": "1",
+   "examples": [
+    "1056: εἰ γὰρ πονηρὸν ἦν , Ὅμηρος οὐδέποτʼ ἂν ἐποίει τὸν Νέστορʼ ἀγορητὴν ἂν οὐ δὲ τοὺς σοφοὺς ἅπαντας . | For if that were a poor idea, Homer would never have made Nestor a public speaker, nor all the wise men either."
+   ],
+   "candidates": [
+    {
+     "place": "pleiades:658558",
+     "title": "Omeros?",
+     "type": "settlement",
+     "at": "36.65439, 36.96678",
+     "description": "An ancient place, cited: BAtlas 67 D3 Omeros?"
+    }
+   ]
+  },
+  {
+   "item": "p28",
+   "name": "αἴγυπτος",
+   "forms": [
+    "Αἴγυπτος",
+    "Αἰγύπτῳ"
+   ],
+   "passages": "1",
+   "examples": [
+    "1129: ὥστʼ ἴσως βουλήσεται κ ἂν ἐν Αἰγύπτῳ τυχεῖν ὢν μᾶλλον ἢ κρῖναι κακῶς . | So perhaps he'd even rather happen to be [carrion] in Egypt than judge badly [here]."
+   ],
+   "candidates": [
+    {
+     "place": "pleiades:981503",
+     "title": "Ancient Egypt (region)",
+     "type": "region",
+     "at": "16.10108, 31.45914",
+     "description": "The ancient kingdom(s) and region of Egypt as understood by the Egyptians themselves, their neighbors, and their successors. Individual administrative districts, provinces, nomes, and the like have separate place resources in Pleiades."
+    }
+   ]
+  },
+  {
+   "item": "p29",
+   "name": "ἑρμῆς",
+   "forms": [
+    "Ἑρμῆς",
+    "Ἑρμῆν",
+    "Ἑρμῆ"
+   ],
+   "passages": "3",
+   "examples": [
+    "1234: τὸν Δία , τὸν Ἑρμῆν , τὸν Ποσειδῶ . | By Zeus, by Hermes, by Poseidon!",
+    "1277: σὺ δὲ νὴ τὸν Ἑρμῆν προσκεκλήσεσθαί γέ μοι , εἰ μὴ ʼποδώσεις τ ἀργύριον . | And by Hermes, [I swear] you'll be summoned to court by me, if you don't pay back the money.",
+    "1478: ἀλλʼ ὦ φίλʼ Ἑρμῆ μηδαμῶς θύμαινέ μοι μηδέ μʼ ἐπιτρίψῃς , ἀλλὰ συγγνώμην ἔχε ἐμοῦ παρανοήσαντος ἀδολεσχίᾳ · | But, dear Hermes, don't be angry with me, and don't ruin me — rather, forgive me for my raving brought on by idle chatter."
+   ],
+   "candidates": [
+    {
+     "place": "pleiades:109271",
+     "title": "Ratumagus Silvanectum?",
+     "type": "settlement",
+     "at": "49.35465, 2.24397",
+     "description": "An ancient place, cited: BAtlas 11 C3 Ratumagus Silvanectum?"
+    }
+   ]
+  },
+  {
+   "item": "p30",
+   "name": "καρκίνος",
+   "forms": [
+    "Καρκίνος",
+    "Καρκίνου"
+   ],
+   "passages": "1",
+   "examples": [
+    "1260a~2: οὔτι που τῶν Καρκίνου τις δαιμόνων ἐφθέγξατο ; | Surely some one of the gods of the Crab family didn't just speak up?"
+   ],
+   "candidates": [
+    {
+     "place": "pleiades:452285",
+     "title": "Carcinus (river)",
+     "type": "river",
+     "at": "38.85594, 16.5639",
+     "description": "The Corace river empties into the Gulf of Squillace."
+    }
+   ]
+  },
+  {
+   "item": "p31",
+   "name": "κριός",
+   "forms": [
+    "Κριός",
+    "Κριὸν"
+   ],
+   "passages": "1",
+   "examples": [
+    "1354: ʼπειδὴ γὰρ εἱστιώμεθʼ , ὥσπερ ἴστε , πρῶτον μὲν αὐτὸν τὴν λύραν λαβόντʼ ἐγὼ ʼκέλευσα ᾆσαι Σιμωνίδου μέλος , τὸν Κριὸν ὡς ἐπέχθη . | For since we were feasting, as you know, I first told him, after he took the lyre, to sing a song of Simonides, the one about how the Ram got fleeced."
+   ],
+   "candidates": [
+    {
+     "place": "pleiades:570384",
+     "title": "Krios (river)",
+     "type": "river",
+     "at": "38.06927, 22.54723",
+     "description": "A small river of the northern Peloponnese, draining into the Corinthian Gulf between Aigeira (modern Vitrinitsa) and Aristonautai (modern Xylokastro). The modern Fonissa in the Greek municipality of Xylokastro."
+    }
+   ]
+  }
+ ],
+ "decisions": [
+  {
+   "item": "p1",
+   "place": null,
+   "lemma": "ζεύς",
+   "greek": "Ζεύς",
+   "confidence": "certain",
+   "note": "Invocation of the god Zeus in an oath, not a reference to any temple."
+  },
+  {
+   "item": "p2",
+   "place": null,
+   "lemma": "ποσειδῶν",
+   "greek": "Ποσειδῶν",
+   "confidence": "certain",
+   "note": "Oath by the god Poseidon, not a specific sanctuary."
+  },
+  {
+   "item": "p3",
+   "place": null,
+   "lemma": "διόνυσος",
+   "greek": "Διόνυσος",
+   "confidence": "certain",
+   "note": "Oath/invocation of the god Dionysus, not a place."
+  },
+  {
+   "item": "p4",
+   "place": null,
+   "lemma": "δημήτηρ",
+   "greek": "Δημήτηρ",
+   "confidence": "certain",
+   "note": "Oath by the goddess Demeter, not a sanctuary reference."
+  },
+  {
+   "item": "p5",
+   "place": null,
+   "lemma": "ἡρακλέης",
+   "greek": "Ἡρακλῆς",
+   "confidence": "certain",
+   "note": "Exclamatory invocation of the hero Heracles, not a place."
+  },
+  {
+   "item": "p6",
+   "place": "pleiades:570640",
+   "lemma": "πύλος",
+   "greek": "Πύλος",
+   "confidence": "certain",
+   "note": "Refers to the historical Pylos where Spartans were captured (425 BC), i.e. Pylos/Koryphasion."
+  },
+  {
+   "item": "p7",
+   "place": null,
+   "lemma": "τάρταρος",
+   "greek": "Τάρταρος",
+   "confidence": "certain",
+   "note": "Mythological underworld, not the unrelated geographic river candidate."
+  },
+  {
+   "item": "p8",
+   "place": null,
+   "lemma": "ἀθήνη",
+   "greek": "Ἀθῆναι",
+   "confidence": "possible",
+   "note": "Refers to Athens itself and/or the goddess Athena; none of the listed homonymous candidates is the real Athens."
+  },
+  {
+   "item": "p9",
+   "place": "pleiades:570406",
+   "lemma": "λακεδαίμων",
+   "greek": "Λακεδαίμων",
+   "confidence": "certain",
+   "note": "Direct reference to Sparta/Laconia, matching the only candidate."
+  },
+  {
+   "item": "p10",
+   "place": "pleiades:520985",
+   "lemma": "βυζάντιον",
+   "greek": "Βυζάντιον",
+   "confidence": "certain",
+   "note": "The famous Byzantium on the Bosphorus, not the unrelated same-named candidate elsewhere."
+  },
+  {
+   "item": "p11",
+   "place": null,
+   "lemma": "ἀήρ",
+   "greek": "Ἀήρ",
+   "confidence": "certain",
+   "note": "Personified element 'Air' invoked as a deity; candidate is an unrelated modern place (Riyadh)."
+  },
+  {
+   "item": "p12",
+   "place": "pleiades:491677",
+   "lemma": "ὄλυμπος",
+   "greek": "Ὄλυμπος",
+   "confidence": "probable",
+   "note": "The mythic home of the gods, best matching the famous Mount Olympus in Greece."
+  },
+  {
+   "item": "p13",
+   "place": "pleiades:727172",
+   "lemma": "νεῖλος",
+   "greek": "Νεῖλος",
+   "confidence": "certain",
+   "note": "The river Nile, matching the only candidate."
+  },
+  {
+   "item": "p14",
+   "place": "pleiades:825318",
+   "lemma": "μαιῶτις",
+   "greek": "Μαιῶτις",
+   "confidence": "certain",
+   "note": "The Maeotic lake (Sea of Azov), matching the only candidate."
+  },
+  {
+   "item": "p15",
+   "place": "pleiades:550744",
+   "lemma": "μίμας",
+   "greek": "Μίμας",
+   "confidence": "certain",
+   "note": "The snowy Mount Mimas near Chios/Erythrae fits the mythic geography of the hymn."
+  },
+  {
+   "item": "p16",
+   "place": null,
+   "lemma": "παλλάς",
+   "greek": "Παλλάς",
+   "confidence": "certain",
+   "note": "Epithet of the goddess Athena (or metonym for Athens/Attica), not the unrelated Egyptian settlement candidate."
+  },
+  {
+   "item": "p17",
+   "place": null,
+   "lemma": "κρονίων",
+   "greek": "Κρονίων",
+   "confidence": "certain",
+   "note": "Patronymic epithet of Zeus ('son of Cronus'), not the unrelated hill candidate."
+  },
+  {
+   "item": "p18",
+   "place": "pleiades:580107",
+   "lemma": "σούνιον",
+   "greek": "Σούνιον",
+   "confidence": "certain",
+   "note": "Cape Sounion in Attica, explicitly called 'headland of Athens' in the text."
+  },
+  {
+   "item": "p19",
+   "place": null,
+   "lemma": "ἕλλην",
+   "greek": "Ἕλλην",
+   "confidence": "certain",
+   "note": "Refers to the Greek people, not a place; candidate river is unrelated."
+  },
+  {
+   "item": "p20",
+   "place": null,
+   "lemma": "ἠλέκτρα",
+   "greek": "Ἠλέκτρα",
+   "confidence": "certain",
+   "note": "Refers to the mythical/tragic character Electra, not a river of the same name."
+  },
+  {
+   "item": "p21",
+   "place": "pleiades:599588",
+   "lemma": "δῆλος",
+   "greek": "Δῆλος",
+   "confidence": "probable",
+   "note": "Epithet 'Δήλιε' of Apollo refers to the island of Delos, his birthplace."
+  },
+  {
+   "item": "p22",
+   "place": "pleiades:599612",
+   "lemma": "ἔφεσος",
+   "greek": "Ἔφεσος",
+   "confidence": "certain",
+   "note": "Refers to the temple of Artemis at the city of Ephesus."
+  },
+  {
+   "item": "p23",
+   "place": null,
+   "lemma": null,
+   "greek": "Χάριτες",
+   "confidence": "certain",
+   "note": "The Charites (Graces) are goddesses invoked here, not a place."
+  },
+  {
+   "item": "p24",
+   "place": "pleiades:479670108",
+   "lemma": "ἀκαδήμεια",
+   "greek": "Ἀκαδήμεια",
+   "confidence": "certain",
+   "note": "Direct reference to the Academy gymnasium/grove near Athens."
+  },
+  {
+   "item": "p25",
+   "place": null,
+   "lemma": null,
+   "greek": "Ἡρακλῆς",
+   "confidence": "certain",
+   "note": "Heracles here is the mythical hero being judged, not a place."
+  },
+  {
+   "item": "p26",
+   "place": null,
+   "lemma": null,
+   "greek": "Ἡράκλεια",
+   "confidence": "certain",
+   "note": "Adjective describing baths associated with the hero Heracles, not a specific gazetteer place."
+  },
+  {
+   "item": "p27",
+   "place": null,
+   "lemma": null,
+   "greek": "Ὅμηρος",
+   "confidence": "certain",
+   "note": "Homer is the poet referenced, not a place."
+  },
+  {
+   "item": "p28",
+   "place": "pleiades:981503",
+   "lemma": "αἴγυπτος",
+   "greek": "Αἴγυπτος",
+   "confidence": "certain",
+   "note": "Clear reference to the land of Egypt."
+  },
+  {
+   "item": "p29",
+   "place": null,
+   "lemma": null,
+   "greek": "Ἑρμῆς",
+   "confidence": "certain",
+   "note": "Hermes is invoked as a god, not a place; candidate site is unrelated."
+  },
+  {
+   "item": "p30",
+   "place": null,
+   "lemma": null,
+   "greek": "Καρκίνος",
+   "confidence": "certain",
+   "note": "Refers to the tragedian Carcinus (nicknamed 'Crab') and his sons, a person/family, not the river."
+  },
+  {
+   "item": "p31",
+   "place": null,
+   "lemma": null,
+   "greek": "Κριός",
+   "confidence": "certain",
+   "note": "Refers to the mythical golden ram of Phrixus in Simonides' song, not the river Krios."
+  }
+ ]
+}
