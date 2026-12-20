@@ -84,7 +84,7 @@ main! = |args| {
 	sizes = Str.split_on(run!("stat", List.prepend(paths(data), "--format=%s"))?, "\n")
 	manifest = manifest_json(version, target, sources, zip3(databases, local, compressed, sizes, []), works)
 	_ = Path.write_utf8!(Path.utf8("${release}/manifest.json"), manifest)?
-	_ = Path.write_utf8!(Path.utf8("${release}/NOTES.md"), notes(version, target, works))?
+	_ = Path.write_utf8!(Path.utf8("${release}/NOTES.md"), notes(version, target, works, local))?
 	sums = run!("sha256sum", assets.map(|file| "${release}/${file}"))?
 	_ = Path.write_utf8!(Path.utf8("${release}/SHA256SUMS.txt"), "${Str.replace_each(sums, "${release}/", "")}\n")?
 
@@ -215,10 +215,19 @@ index = |works| {
 	"${header}\n${Str.join_with(rows, "\n")}\n"
 }
 
-notes = |version, target, works| {
+notes = |version, target, works, sums| {
 	rows = works.map(|work| "- ${work.title} (`${work.edition}`): ${U64.to_str(work.passages)} passages")
-	"# Archeion ${version}\n\nThe databases and Lyceum editions served by ${target.url} (${target.name}) on ${Str.drop_prefix(version, "v")}.\n\n## Lyceum editions\n\n${Str.join_with(rows, "\n")}\n\nThe CoNLL-U, passages, and generation configs are in `conllu/lyceum/` at this tag.\n\n## Databases\n\n`texts.db`, `editions.db`, `morph.db`, and `lsj.db`, compressed with zstd (`zstd -d texts.db.zst`). `manifest.json` lists their SHA-256 before compression; check the downloads with `sha256sum -c SHA256SUMS.txt`. See `DATA_PROVENANCE.md` for sources and licenses.\n"
+	excepted = List.keep_if(unlicensed, |db| List.contains(sums, db.sha256)).map(|db| "- `${db.name}`: ${db.why}.")
+	exceptions = if List.is_empty(excepted) "" else "\n\nNot covered by that licence, as their sources' licences are not confirmed (a clean rebuild from CC BY-SA sources is pending; see the Licence section of Archeion's README):\n\n${Str.join_with(excepted, "\n")}"
+	"# Archeion ${version}\n\nThe databases and Lyceum editions served by ${target.url} (${target.name}) on ${Str.drop_prefix(version, "v")}.\n\n## Lyceum editions\n\n${Str.join_with(rows, "\n")}\n\nThe CoNLL-U, passages, and generation configs are in `conllu/lyceum/` at this tag.\n\n## Databases\n\n`texts.db`, `editions.db`, `morph.db`, and `lsj.db`, compressed with zstd (`zstd -d texts.db.zst`). `manifest.json` lists their SHA-256 before compression; check the downloads with `sha256sum -c SHA256SUMS.txt`. See `DATA_PROVENANCE.md` for sources and licenses.\n\n## Licence\n\nCC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/), like the rest of Archeion, crediting the sources named in `DATA_PROVENANCE.md`.${exceptions}\n"
 }
+
+# Databases built from data whose licence is not confirmed, by SHA-256 (before compression): releases that carry them
+# say so in their notes.
+unlicensed = [
+	{ name: "morph.db", sha256: "6ce7c237b3fd9d5edd6639cfb3ab066227d0aa734dca25640151aefda27029a5", why: "built from Diogenes' Greek morphological analyses (https://github.com/pjheslin/diogenes), definitions included" },
+	{ name: "lsj.db", sha256: "fa0782396041a93be77240cac9f3ede459a71ce1a4123c63d875d88291e4353d", why: "its `shortdefs` table holds Logeion's short definitions (https://github.com/helmadik/shortdefs)" },
+]
 
 manifest_json = |version, target, sources, dbs, works| {
 	db_rows = dbs.map(|db| "    { \"name\": ${json(db.name)}, \"sha256\": ${json(db.sha256)}, \"bytes\": ${db.bytes}, \"asset\": ${json("${db.name}.zst")}, \"asset_sha256\": ${json(db.asset_sha256)} }")

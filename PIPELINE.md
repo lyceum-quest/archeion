@@ -93,7 +93,8 @@ input. The method, checks and scores are in [`data/treebanks/README.md`](data/tr
 
 The preload is every generated work as Lyceum Study loads it: `corpora.json` (version 1), `corpora/<work>.conllu`,
 `corpora/<work>.units.json`, `lemmas.json`, and `difficulty.json` (named by `corpora.json`'s `difficultyPath`; see
-[Difficulty](#difficulty-metron)). `kai run preload` builds it into `preload/` for inspection.
+[Difficulty](#difficulty-metron)), with a `LICENSE` naming CC BY-SA 4.0 and its sources. `kai run preload` builds it into
+`preload/` for inspection.
 
 ```sh
 kai workflow preload-release                # check the tools, build from the committed works, tag preload-vYYYY.MM.DD

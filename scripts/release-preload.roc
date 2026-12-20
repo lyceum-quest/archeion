@@ -8,9 +8,9 @@ import cli.Stdout
 import LyceumWebsite
 
 # Packs an app's preload as a release the app pins and fetches; the apps generate no data.
-#   aristos:    corpora.json, corpora/, lemmas.json, and difficulty.json (see build-corpus-preload.roc) built from
-#               the committed conllu/generated/, as preload-<version>/aristos-preload.tar.zst, pinned in Lyceum Study's
-#               preload.lock.json.
+#   aristos:    LICENSE, corpora.json, corpora/, lemmas.json, and difficulty.json (see build-corpus-preload.roc)
+#               built from the committed conllu/generated/, as preload-<version>/aristos-preload.tar.zst, pinned in
+#               Lyceum Study's preload.lock.json.
 #   conllu-viz: conllu/conllu-viz.json (as conllu-files.json) and the treebanks it lists, in the layout it serves under
 #               /preload/, as conllu-viz-<version>/conllu-viz-preload.tar.gz, pinned in conllu-viz's data.lock.json.
 # build writes the archive (reproducible: sorted, zero mtimes and owners) and SHA256SUMS.txt to
@@ -21,7 +21,7 @@ import LyceumWebsite
 Kind : { target : Str, prefix : Str, asset : Str, compress : Str, sources : List(Str), title : Str, notes : Str }
 
 kind = |target| match target {
-	"aristos" => Ok({ target, prefix: "preload-", asset: "aristos-preload.tar.zst", compress: "zstd -19 -T1", sources: ["conllu/generated", "data/oga", "scripts"], title: "Lyceum Study preload", notes: "The Lyceum Study preload (corpora, passages, lemma index, and difficulty) built from `conllu/generated/` at this tag. Lyceum Study pins it in `preload.lock.json`." })
+	"aristos" => Ok({ target, prefix: "preload-", asset: "aristos-preload.tar.zst", compress: "zstd -19 -T1", sources: ["conllu/generated", "data/oga", "scripts"], title: "Lyceum Study preload", notes: "The Lyceum Study preload (corpora, passages, lemma index, and difficulty) built from `conllu/generated/` at this tag. Lyceum Study pins it in `preload.lock.json`.\n\nLicensed under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/; `LICENSE` in the archive): adapted from Opera Graeca Adnotata v0.2.0 and the Perseus Digital Library and First1KGreek editions it annotates, all CC BY-SA 4.0. Each corpus in `corpora.json` names its edition, commit and licence." })
 	"conllu-viz" => Ok({ target, prefix: "conllu-viz-", asset: "conllu-viz-preload.tar.gz", compress: "gzip -n -9", sources: ["conllu"], title: "CoNLL-U visualizer preload", notes: "The treebanks the CoNLL-U visualizer preloads, with their manifest (`conllu/conllu-viz.json` at this tag, as `conllu-files.json`). conllu-viz pins it in `data.lock.json`." })
 	_ => Err(Publish("Usage: release-preload build|github aristos|conllu-viz"))
 }
@@ -80,7 +80,7 @@ main! = |args| {
 stage! = |target, dir| match target {
 	"aristos" => {
 		_ = Cmd.new_str("roc").args_str(["scripts/build-corpus-preload.roc", dir, "conllu/generated"]).exec_cmd!()?
-		Ok(["corpora.json", "corpora", "lemmas.json", "difficulty.json"])
+		Ok(["LICENSE", "corpora.json", "corpora", "lemmas.json", "difficulty.json"])
 	}
 	_ => {
 		manifest : { files : List({ path : Str }) }

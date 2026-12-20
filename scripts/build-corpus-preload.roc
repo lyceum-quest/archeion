@@ -103,9 +103,27 @@ write_preload! = |output_dir, specs| {
 	output_dir.join("lemmas.json").write_utf8!(lemmas_json(assets))?
 	# metron's difficulty-v1 of every passage and work, measured over this preload's works together.
 	output_dir.join("difficulty.json").write_utf8!(Difficulty.report(List.map(assets, |asset| { id: asset.id, conllu: asset.content, units: asset.units.units })))?
+	output_dir.join("LICENSE").write_utf8!(licence)?
 	Stdout.line!("wrote ${output_dir.display()}: ${assets.len().to_str()} corpus asset(s)")?
 	Ok({})
 }
+
+# The preload's licence, shipped beside its data.
+licence =
+	\\Lyceum Study preload, built by Archeion: https://github.com/lyceum-quest/archeion
+	\\
+	\\This data is licensed under the Creative Commons Attribution-ShareAlike 4.0 International licence (CC BY-SA 4.0):
+	\\https://creativecommons.org/licenses/by-sa/4.0/
+	\\
+	\\Sources: the Greek texts, their tokens and their morphosyntactic annotation come from Opera Graeca Adnotata v0.2.0
+	\\(Giuseppe G. A. Celano, https://doi.org/10.5281/zenodo.14206061, CC BY-SA 4.0), whose texts are the Perseus Digital
+	\\Library's (https://www.perseus.tufts.edu/) and First1KGreek's editions (CC BY-SA 4.0); a work OGA lacks is annotated
+	\\by Archeion from a Perseus TEI edition. Each corpus in corpora.json names its edition, repository, commit and licence.
+	\\
+	\\Changes: Archeion corrected tokens, joined crases and folded speaker labels, and added glosses, translations,
+	\\passages, the lemma index (lemmas.json) and difficulty scores (difficulty.json). The glosses and translations are
+	\\machine-generated and not yet reviewed.
+	\\
 
 parse_specs = |args|
 	match args {
