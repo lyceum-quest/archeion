@@ -195,10 +195,10 @@ morph! = |out| {
 	Stdout.line!("wrote ${out}/morph.db: ${U64.to_str($tokens)} OGA tokens in ${U64.to_str(List.len(files))} files, ${report}")
 }
 
-# A word of OGA's: not punctuation (u), an elided-verb placeholder ([0], -), a multiword range, or a form with Latin
-# letters, digits or quotes.
+# A word of OGA's: not punctuation (u), an elided-verb placeholder ([0], -), a multiword range, a form with Latin
+# letters, digits or quotes, or one that cannot be a Greek word (Lexicon.greek_word: no Greek letter, a lone consonant).
 word = |id, form, lemma, upos, xpos|
-	upos != "u" and upos != "-" and form != "" and lemma != "" and !Str.contains(id, "-") and !Str.contains(id, ".") and Str.count_utf8_bytes(xpos) == 9 and !List.any(Str.to_utf8(form), |b| (b >= '0' and b <= '9') or (b >= 'a' and b <= 'z') or (b >= 'A' and b <= 'Z') or b == '[' or b == '"')
+	upos != "u" and upos != "-" and form != "" and lemma != "" and !Str.contains(id, "-") and !Str.contains(id, ".") and Str.count_utf8_bytes(xpos) == 9 and !List.any(Str.to_utf8(form), |b| (b >= '0' and b <= '9') or (b >= 'a' and b <= 'z') or (b >= 'A' and b <= 'Z') or b == '[' or b == '"') and Lexicon.greek_word(form)
 
 # A fresh database: `before` (the schema), the statements (in transactions of 100,000, read from a scratch folder) and
 # dot-commands, then `after`; returns what sqlite3 prints.

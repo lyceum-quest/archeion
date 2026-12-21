@@ -327,6 +327,16 @@ Lexicon :: [].{
 			}
 		}
 
+	# A form that can be a Greek word: it has a Greek letter, and is not one consonant with no elision mark (δ, τ, κ:
+	# an elision or crasis that lost its mark, or a numeral; check-tokens calls them stray letters).
+	greek_word : Str -> Bool
+	greek_word = |form| {
+		cs = points(Str.to_utf8(normalize(form)))
+		letters = List.keep_if(cs, |c| c >= 0x3B1 and c <= 0x3C9)
+		vowel = |c| List.contains([0x3B1, 0x3B5, 0x3B7, 0x3B9, 0x3BF, 0x3C5, 0x3C9], c)
+		!List.is_empty(letters) and !(List.len(cs) == 1 and !List.any(letters, vowel))
+	}
+
 	# ---------- Beta Code ----------
 
 	# Perseus Beta Code as precomposed (NFC) Greek: `*` before a capital and its marks, ) ( breathings, / \ = accents,
