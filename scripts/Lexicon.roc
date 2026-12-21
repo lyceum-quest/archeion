@@ -929,6 +929,123 @@ Lexicon :: [].{
 		cognate or Str.contains(before, "cf.") or Str.contains(before, "Cf.") or Str.contains(before, "redupl") or Str.ends_with(Str.trim(before), "from")
 	}
 
+	# ---------- Headwords ----------
+
+	Headword : { lemma : Str, lemma_normalized : Str, definitions : Str, short : Str, resolved : Bool }
+
+	Group : { lemma : Str, lemma_normalized : Str, senses : List(Str), short : Str, see : Str }
+
+	# lsj.db's rows, in the LSJ's (alphabetical) order. Homographs (λύω¹, λύω²) share a row: the largest entry's short
+	# definition and cross-reference, every entry's glosses (the largest entry's first). An entry with no gloss whose text
+	# is a bare cross-reference ("v. ψαθυρός", "= εἷς") or short takes the short definition of the entry it names: that
+	# headword, or else the first with its lookup key that has glosses. `definitions` is the glosses as a JSON array, or
+	# else the short definition; a headword with neither is left out.
+	headwords : List(Entry) -> List(Headword)
+	headwords = |all| {
+		var $positions = Dict.empty()
+		var $lemmas = []
+		for (e, i) in List.map_with_index(all, |e, i| (e, i)) {
+			match Dict.get($positions, e.lemma) {
+				Ok(found) => {
+					$positions = Dict.insert($positions, e.lemma, List.append(found, i))
+				}
+				Err(_) => {
+					$positions = Dict.insert($positions, e.lemma, [i])
+					$lemmas = List.append($lemmas, e.lemma)
+				}
+			}
+		}
+		var $groups = []
+		var $by_key = Dict.empty()
+		for lemma in $lemmas {
+			homographs = List.keep_oks(Dict.get($positions, lemma) ?? [], |i| List.get(all, i))
+			largest = largest_entry(homographs)
+			with_short = largest_entry(List.keep_if(homographs, |e| e.short != ""))
+			key = normalize(lemma)
+			$by_key = Dict.insert($by_key, key, List.append(Dict.get($by_key, key) ?? [], List.len($groups)))
+			$groups = List.append($groups, {
+				lemma,
+				lemma_normalized: key,
+				senses: merged_senses(homographs),
+				short: with_short.map_ok(|e| e.short) ?? "",
+				see: largest.map_ok(|e| e.see) ?? "",
+			})
+		}
+		var $out = []
+		for g in $groups {
+			bare = g.see != "" and List.is_empty(g.senses) and (g.short == "" or Str.count_utf8_bytes(g.short) < 30 or Str.starts_with(g.short, "v.") or Str.starts_with(g.short, "V.") or Str.starts_with(g.short, "="))
+			named = if bare referenced(List.keep_oks(Dict.get($by_key, normalize(g.see)) ?? [], |i| List.get($groups, i)), g.see) else Err(NotBare)
+			short = named ?? g.short
+			if short != "" {
+				definitions = if List.is_empty(g.senses) "[${json_string(short)}]" else "[${Str.join_with(List.map(g.senses, json_string), ",")}]"
+				$out = List.append($out, { lemma: g.lemma, lemma_normalized: g.lemma_normalized, definitions, short, resolved: short != g.short })
+			}
+		}
+		$out
+	}
+
+	# The largest entry, the first of equals.
+	largest_entry : List(Entry) -> Try(Entry, [Empty])
+	largest_entry = |list| List.fold(list, Err(Empty), |best, e| match best {
+		Ok(b) => if e.size > b.size Ok(e) else best
+		Err(_) => Ok(e)
+	})
+
+	# Every gloss of the homographs once, ordered by the largest entry it appears in, then by its place there.
+	merged_senses : List(Entry) -> List(Str)
+	merged_senses = |homographs| {
+		var $best = Dict.empty()
+		for e in homographs {
+			for (gloss, k) in List.map_with_index(e.senses, |s, k| (s, k)) {
+				better = match Dict.get($best, gloss) {
+					Ok(b) => e.size > b.size or (e.size == b.size and k < b.k)
+					Err(_) => Bool.True
+				}
+				if better {
+					$best = Dict.insert($best, gloss, { size: e.size, k })
+				}
+			}
+		}
+		ranked = List.sort_with(Dict.to_list($best), |(a, x), (b, y)|
+			if x.size != y.size {
+				if x.size > y.size Before else After
+			} else if x.k != y.k {
+				if x.k < y.k Before else After
+			} else {
+				compare_bytes(a, b)
+			})
+		List.map(ranked, |(gloss, _)| gloss)
+	}
+
+	# The short definition a cross-reference names: the headword itself, else one with its lookup key, preferring those
+	# with glosses, then the first. A headword that is itself only a cross-reference is not followed.
+	referenced : List(Group), Str -> Try(Str, [NotFound])
+	referenced = |candidates, see| {
+		usable = List.keep_if(candidates, |t| t.short != "" and (t.see == "" or !List.is_empty(t.senses)))
+		rank = |t| (if t.lemma == see 0 else 2) + (if List.is_empty(t.senses) 1 else 0)
+		best = List.fold(usable, Err(NotFound), |found, t| match found {
+			Ok(b) => if rank(t) < rank(b) Ok(t) else found
+			Err(_) => Ok(t)
+		})
+		match best {
+			Ok(t) => Ok(t.short)
+			Err(_) => Err(NotFound)
+		}
+	}
+
+	compare_bytes : Str, Str -> [Before, Same, After]
+	compare_bytes = |a, b| {
+		x = Str.to_utf8(a)
+		y = Str.to_utf8(b)
+		var $i = 0
+		while $i < List.len(x) and $i < List.len(y) and List.get(x, $i) == List.get(y, $i) {
+			$i = $i + 1
+		}
+		p = List.get(x, $i) ?? 0
+		q = List.get(y, $i) ?? 0
+		if $i == List.len(x) and $i == List.len(y) Same else if $i == List.len(x) Before else if $i == List.len(y) After else if p < q Before else After
+	}
+
 	# ---------- SQL ----------
 
 	sql_text : Str -> Str

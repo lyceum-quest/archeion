@@ -19,7 +19,7 @@ import LyceumWebsite
 #          per form, lemma and tag OGA gives a word, leaving out an analysis under 5% of its form's tokens, most
 #          frequent first, with the lemma's short definition from lsj.db.
 # Lemmas and forms are normalized as the Lyceum website looks them up (normalizeGreek in its internal/db/morph.go).
-# Roc parses the sources; sqlite3 joins, counts and orders the rows.
+# Roc parses the sources and merges the LSJ's homographs; sqlite3 counts, joins and orders morph.db's rows.
 # Usage: roc scripts/lexica.roc fetch | lsj | morph
 lexica_commit = "1c34cdf756c63cf37db61bd366d733431dbd7aa0"
 lsj_dir = "data/lexica/lsj"
@@ -51,15 +51,16 @@ fetch! = || {
 }
 
 lsj! = |out| {
-	var $rows = []
+	var $entries = []
 	for file in lsj_files {
 		xml = Path.read_utf8!(Path.utf8("${lsj_dir}/${file}")) ? |_| Lexica("${lsj_dir}/${file} is missing; run `kai run lexica-sources`")
-		for e in Lexicon.entries(xml) {
-			senses = if List.is_empty(e.senses) "" else "[${Str.join_with(List.map(e.senses, Lexicon.json_string), ",")}]"
-			values = List.map([e.lemma, Lexicon.normalize(e.lemma), senses, e.short, e.see, Lexicon.normalize(e.see)], Lexicon.sql_text)
-			$rows = List.append($rows, "INSERT INTO raw VALUES (${U64.to_str(List.len($rows) + 1)}, ${Str.join_with(values, ", ")}, ${U64.to_str(e.size)});")
-		}
+		$entries = List.concat($entries, Lexicon.entries(xml))
 	}
+	headwords = Lexicon.headwords($entries)
+	rows = List.map_with_index(headwords, |h, i| {
+		values = List.map([h.lemma, h.lemma_normalized, h.definitions, h.short], Lexicon.sql_text)
+		"INSERT INTO headwords VALUES (${U64.to_str(i + 1)}, ${Str.join_with(values, ", ")});"
+	})
 	before =
 		\\CREATE TABLE definitions (
 		\\	id INTEGER PRIMARY KEY,
@@ -72,43 +73,16 @@ lsj! = |out| {
 		\\	lemma_normalized TEXT NOT NULL,
 		\\	definition TEXT NOT NULL
 		\\);
-		\\CREATE TEMP TABLE raw (seq INTEGER PRIMARY KEY, lemma TEXT, lemma_normalized TEXT, senses TEXT, short TEXT, see TEXT, see_normalized TEXT, size INTEGER);
-	# Homographs (λύω¹, λύω²) share a row, in the LSJ's (alphabetical) order: the largest entry's short definition and
-	# cross-reference, every entry's glosses (the largest entry's first). An entry with no gloss whose text is a bare
-	# cross-reference ("v. ψαθυρός", "= εἷς") or short takes the meaning of the entry it names: that headword, or else
-	# the first with its lookup key that has glosses.
+		\\CREATE TEMP TABLE headwords (id INTEGER PRIMARY KEY, lemma TEXT, lemma_normalized TEXT, definitions TEXT, short TEXT);
 	after =
-		\\CREATE INDEX temp.raw_lemma ON raw(lemma, size);
-		\\CREATE TEMP TABLE glosses AS
-		\\SELECT r.lemma, j.value AS gloss, min(j.key - r.size * 100000) AS o
-		\\FROM raw r, json_each(CASE WHEN r.senses = '' THEN '[]' ELSE r.senses END) j GROUP BY r.lemma, j.value;
-		\\CREATE INDEX temp.glosses_lemma ON glosses(lemma);
-		\\CREATE TEMP TABLE entries AS
-		\\SELECT min(r.seq) AS id, r.lemma, r.lemma_normalized,
-		\\	coalesce((SELECT json_group_array(g.gloss ORDER BY g.o) FROM glosses g WHERE g.lemma = r.lemma HAVING count(*) > 0), '') AS senses,
-		\\	coalesce((SELECT b.short FROM raw b WHERE b.lemma = r.lemma AND b.short != '' ORDER BY b.size DESC, b.seq LIMIT 1), '') AS short,
-		\\	(SELECT b.see FROM raw b WHERE b.lemma = r.lemma ORDER BY b.size DESC, b.seq LIMIT 1) AS see,
-		\\	(SELECT b.see_normalized FROM raw b WHERE b.lemma = r.lemma ORDER BY b.size DESC, b.seq LIMIT 1) AS see_normalized
-		\\FROM raw r GROUP BY r.lemma;
-		\\CREATE INDEX temp.entries_lemma ON entries(lemma);
-		\\CREATE INDEX temp.entries_normalized ON entries(lemma_normalized, id);
-		\\CREATE TEMP TABLE resolved AS
-		\\SELECT e.id, e.lemma, e.lemma_normalized, e.senses, e.short AS own, coalesce(CASE
-		\\	WHEN e.see != '' AND e.senses = '' AND (e.short = '' OR length(CAST(e.short AS BLOB)) < 30 OR e.short LIKE 'v.%' OR e.short LIKE '=%')
-		\\	THEN (SELECT t.short FROM entries t WHERE t.short != '' AND (t.see = '' OR t.senses != '') AND (t.lemma = e.see OR t.lemma_normalized = e.see_normalized)
-		\\		ORDER BY t.lemma = e.see DESC, t.senses != '' DESC, t.id LIMIT 1)
-		\\	END, e.short) AS short
-		\\FROM entries e;
-		\\INSERT INTO definitions
-		\\SELECT row_number() OVER (ORDER BY id), lemma, lemma_normalized, CASE WHEN senses = '' THEN json_array(short) ELSE senses END
-		\\FROM resolved WHERE short != '' ORDER BY id;
-		\\INSERT INTO shortdefs SELECT lemma, lemma_normalized, short FROM resolved WHERE short != '' ORDER BY id;
+		\\INSERT INTO definitions SELECT id, lemma, lemma_normalized, definitions FROM headwords ORDER BY id;
+		\\INSERT INTO shortdefs SELECT lemma, lemma_normalized, short FROM headwords ORDER BY id;
 		\\CREATE INDEX idx_def_lemma ON definitions(lemma);
 		\\CREATE INDEX idx_def_normalized ON definitions(lemma_normalized);
 		\\CREATE INDEX idx_shortdef_normalized ON shortdefs(lemma_normalized);
-		\\SELECT (SELECT count(*) FROM shortdefs) || ' headwords (' || (SELECT count(*) FROM resolved WHERE short != own) || ' cross-references resolved)';
-	report = write_db!("${out}/lsj.db", before, $rows, [], after)?
-	Stdout.line!("wrote ${out}/lsj.db: ${U64.to_str(List.len($rows))} LSJ entries, ${report}")
+	_ = write_db!("${out}/lsj.db", before, rows, [], after)?
+	resolved = List.len(List.keep_if(headwords, |h| h.resolved))
+	Stdout.line!("wrote ${out}/lsj.db: ${U64.to_str(List.len($entries))} LSJ entries, ${U64.to_str(List.len(headwords))} headwords (${U64.to_str(resolved)} cross-references resolved)")
 }
 
 morph! = |out| {
