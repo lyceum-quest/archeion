@@ -233,6 +233,12 @@ kaifile = Std.kaifile([
 	# Requires LYCEUM_DEPLOY_PRODUCTION=1; never rebuilds the shared host.
 	Task("deploy-lyceum-data-prod", [Use("dev"), Run(["roc", "scripts/deploy-lyceum-data.roc", "production"])]),
 
+	# The same for the dictionary and morphology databases, LYCEUM_WEBSITE_DIR/data/{lsj,morph}.db (copy them there from
+	# ARCHEION_RELEASE_DIR/lexica/ first); the production task requires LYCEUM_DEPLOY_PRODUCTION=1.
+	Task("deploy-lexica", [Use("dev"), Run(["roc", "scripts/deploy-lyceum-data.roc", "staging", "lexica"])]),
+
+	Task("deploy-lexica-prod", [Use("dev"), Run(["roc", "scripts/deploy-lyceum-data.roc", "production", "lexica"])]),
+
 	Task("check-lyceum-data-deploy", [Use("dev"), Run(["roc", "check", "scripts/deploy-lyceum-data.roc"])]),
 
 	Task("format-lyceum-data-deploy", [Use("dev"), Run(["roc", "fmt", "scripts/deploy-lyceum-data.roc"])]),

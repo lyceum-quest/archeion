@@ -11,31 +11,44 @@ import LyceumWebsite
 
 data = "/var/lib/lyceum/data"
 
-files = ["texts.db", "editions.db"]
+# The content pair by default; `lexica` installs the dictionary and morphology pair built by build-lsj and build-morph.
+content = ["texts.db", "editions.db"]
+
+lexica = ["lsj.db", "morph.db"]
 
 lock = "/var/lib/lyceum/data/.aristos-deploy-lock"
 
 main! = |args| {
 	# Staging is reached over the tailnet; the hosts and URLs come from .env.example settings.
-	target = match args.map(OsStr.display) {
-		["staging"] => LyceumWebsite.staging(setting!(LyceumWebsite.staging_host), setting!(LyceumWebsite.staging_url))
-		["production"] => {
+	(name, set) = match args.map(OsStr.display) {
+		[n] => (n, "content")
+		[n, s] => (n, s)
+		_ => ("", "")
+	}
+	files = match set {
+		"content" => Ok(content)
+		"lexica" => Ok(lexica)
+		_ => Err(Deploy("Usage: deploy-lyceum-data staging|production [lexica]"))
+	}?
+	target = match name {
+		"staging" => LyceumWebsite.staging(setting!(LyceumWebsite.staging_host), setting!(LyceumWebsite.staging_url))
+		"production" => {
 			_ = require((Env.var_str!("LYCEUM_DEPLOY_PRODUCTION") ?? "") == "1", "Production requires LYCEUM_DEPLOY_PRODUCTION=1")?
 			LyceumWebsite.production(setting!(LyceumWebsite.production_host), setting!(LyceumWebsite.production_url))
 		}
-		_ => Err(Deploy("Usage: deploy-lyceum-data staging|production"))
+		_ => Err(Deploy("Usage: deploy-lyceum-data staging|production [lexica]"))
 	}?
 	host = target.host
 	url = target.url
 	source = "${website_dir!({})?}/data"
 	# Validate the complete pair before even acquiring the remote lock.
 	_ = local_check!(source, files)?
-	expected = hashes(run!("sha256sum", paths(source))?)
+	expected = hashes(run!("sha256sum", paths(source, files))?)
 	_ = remote!(host, ["mkdir", "--mode=700", "--", lock])?
-	result = deploy_locked!(host, url, source, expected)
+	result = deploy_locked!(host, url, source, files, expected)
 	unlock = remote!(host, ["rmdir", "--", lock])
 	match (result, unlock) {
-		(Ok(_), Ok(_)) => Stdout.line!("Deployed reader data to ${host} (${url}/)")
+		(Ok(_), Ok(_)) => Stdout.line!("Deployed ${Str.join_with(files, " and ")} to ${host} (${url}/)")
 		(Err(problem), Ok(_)) => Err(problem)
 		(_, Err(problem)) => {
 			Stderr.line!("Lock cleanup failed: ${lock}; deployment result: ${Str.inspect(result)}") ?? {}
@@ -44,7 +57,7 @@ main! = |args| {
 	}
 }
 
-paths = |dir| files.map(|file| "${dir}/${file}")
+paths = |dir, files| files.map(|file| "${dir}/${file}")
 
 quote = |arg| "'${Str.replace_each(arg, "'", "'\\''")}'"
 
@@ -90,8 +103,8 @@ remote_clean! = |host, remaining| match remaining {
 	}
 }
 
-verify! = |host, dir, expected| {
-	actual = hashes(remote!(host, List.prepend(paths(dir), "sha256sum"))?)
+verify! = |host, dir, files, expected| {
+	actual = hashes(remote!(host, List.prepend(paths(dir, files), "sha256sum"))?)
 	require(actual == expected, "SHA256 mismatch in ${dir}")
 }
 
@@ -112,8 +125,8 @@ active! = |host, names| match names {
 	}
 }
 
-deploy_locked! = |host, url, source, expected| {
-	baseline = hashes(remote!(host, List.prepend(paths(data), "sha256sum"))?)
+deploy_locked! = |host, url, source, files, expected| {
+	baseline = hashes(remote!(host, List.prepend(paths(data, files), "sha256sum"))?)
 	stage = remote!(host, ["mktemp", "-d", "${data}/.aristos-deploy.XXXXXXXXXX"])?
 	# mktemp's output is used by scp as well as SSH: constrain it to this template.
 	_ = require(Str.starts_with(stage, "${data}/.aristos-deploy.") and List.all(Str.to_utf8(stage), |byte| (byte >= 97 and byte <= 122) or (byte >= 65 and byte <= 90) or (byte >= 48 and byte <= 57) or List.contains([47, 46, 45], byte)), "Unexpected remote staging path")?
@@ -121,19 +134,19 @@ deploy_locked! = |host, url, source, expected| {
 	backup = "${stage}/backup"
 	_ = remote!(host, ["mkdir", "--mode=700", "--", incoming, backup])?
 	_ = Stdout.line!("Retained deployment directory: ${stage}; backup pair: ${backup}")?
-	_ = run!("scp", ["-B", "${source}/texts.db", "${source}/editions.db", "${host}:${incoming}/"])?
-	_ = verify!(host, incoming, expected)?
+	_ = run!("scp", List.concat(List.prepend(paths(source, files), "-B"), ["${host}:${incoming}/"]))?
+	_ = verify!(host, incoming, files, expected)?
 	_ = local_check!(source, files)?
-	_ = require(hashes(run!("sha256sum", paths(source))?) == expected, "Local databases changed during staging")?
+	_ = require(hashes(run!("sha256sum", paths(source, files))?) == expected, "Local databases changed during staging")?
 
 	# Any failure from stop onward may mean services are stopped, even if SSH failed.
-	match prepare!(host, backup, baseline) {
+	match prepare!(host, backup, files, baseline) {
 		Err(problem) => {
 			recovery = start_healthy!(host, url)
 			Stderr.line!("Deployment aborted before install; restart result: ${Str.inspect(recovery)}; retained ${backup}") ?? {}
 			Err(problem)
 		}
-		Ok(_) => match install!(host, url, incoming, expected) {
+		Ok(_) => match install!(host, url, incoming, files, expected) {
 			Ok(_) => {
 				match prune!(host) {
 					Ok(_) => {}
@@ -142,7 +155,7 @@ deploy_locked! = |host, url, source, expected| {
 				Ok({})
 			}
 			Err(problem) => {
-				match rollback!(host, url, backup, baseline) {
+				match rollback!(host, url, backup, files, baseline) {
 					Ok(_) => Stderr.line!("Previous database pair restored; backups retained: ${backup}") ?? {}
 					Err(recovery) => {
 						stopped = services!(host, "stop")
@@ -155,19 +168,19 @@ deploy_locked! = |host, url, source, expected| {
 	}
 }
 
-prepare! = |host, backup, baseline| {
+prepare! = |host, backup, files, baseline| {
 	_ = services!(host, "stop")?
 	_ = remote_clean!(host, files)?
-	_ = verify!(host, data, baseline)?
-	_ = remote!(host, ["cp", "--preserve=all", "--reflink=auto", "--", "${data}/texts.db", "${data}/editions.db", backup])?
-	verify!(host, backup, baseline)
+	_ = verify!(host, data, files, baseline)?
+	_ = remote!(host, List.concat(["cp", "--preserve=all", "--reflink=auto", "--"], List.append(paths(data, files), backup)))?
+	verify!(host, backup, files, baseline)
 }
 
-install! = |host, url, incoming, expected| {
-	_ = remote!(host, ["install", "-o", "lyceum", "-g", "lyceum", "-m", "0644", "--", "${incoming}/texts.db", "${incoming}/editions.db", data])?
-	_ = verify!(host, data, expected)?
+install! = |host, url, incoming, files, expected| {
+	_ = remote!(host, List.concat(["install", "-o", "lyceum", "-g", "lyceum", "-m", "0644", "--"], List.append(paths(incoming, files), data)))?
+	_ = verify!(host, data, files, expected)?
 	_ = start_healthy!(host, url)?
-	verify!(host, data, expected)
+	verify!(host, data, files, expected)
 }
 
 # Every deploy retains its directory (the incoming pair and the pair it replaced, over 3 GB). After a deploy succeeds,
@@ -208,14 +221,14 @@ expect stale_deploys("100.5 /var/lib/lyceum/data/.aristos-deploy.aaa\n300.1 /var
 
 expect stale_deploys("1 /var/lib/lyceum/data/.aristos-deploy.a/..\n2 /tmp/x\n3 /var/lib/lyceum/data/.aristos-deploy.b", 0) == ["/var/lib/lyceum/data/.aristos-deploy.b"]
 
-rollback! = |host, url, backup, baseline| {
+rollback! = |host, url, backup, files, baseline| {
 	_ = services!(host, "stop")?
 	# Never overwrite a live journal, including one unexpectedly created on restart.
 	_ = remote_clean!(host, files)?
-	_ = remote!(host, ["cp", "--preserve=all", "--", "${backup}/texts.db", "${backup}/editions.db", data])?
-	_ = verify!(host, data, baseline)?
+	_ = remote!(host, List.concat(["cp", "--preserve=all", "--"], List.append(paths(backup, files), data)))?
+	_ = verify!(host, data, files, baseline)?
 	_ = start_healthy!(host, url)?
-	verify!(host, data, baseline)
+	verify!(host, data, files, baseline)
 }
 
 start_healthy! = |host, url| {

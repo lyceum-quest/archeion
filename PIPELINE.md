@@ -250,9 +250,17 @@ use most (ἔχω: have; δίδωμι: give), in the plainest LSJ gloss holding 
 `scripts/Lexicon.roc`. The other senses keep the LSJ's order, and a lemma the works do not gloss keeps it whole, so
 `lsj.db` changes as the generated works grow: rebuild it, and `morph.db` after it, before a release.
 
-Lemmas and forms are normalized as the website looks them up. Nothing is deployed (`deploy-lyceum-data` installs only
-`texts.db` and `editions.db`): once the website's `data/` and its hosts serve these files, `publish-archeion` releases
-them.
+Lemmas and forms are normalized as the website looks them up. The builds deploy nothing. To serve them, copy both into
+the website's `data/` and install them as `deploy-lyceum-data` installs the content pair (staged, checked, backed up,
+restored if the reader fails its health check):
+
+```sh
+cp "$ARCHEION_RELEASE_DIR"/lexica/{lsj,morph}.db "$LYCEUM_WEBSITE_DIR"/data/
+kai run deploy-lexica                                   # staging
+LYCEUM_DEPLOY_PRODUCTION=1 kai run deploy-lexica-prod   # production
+```
+
+Once the hosts serve them, `publish-archeion` releases them with the content pair.
 
 ## Lyceum releases
 
