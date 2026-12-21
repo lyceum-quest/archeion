@@ -17,8 +17,8 @@ import LyceumWebsite
 #          gloss its text cut short, or the meaning of the entry a bare cross-reference names ("v. εἴδω"); led by the
 #          LSJ gloss closest to how the generated works (conllu/generated) gloss the lemma (Lexicon.corpus_short).
 #   morph  writes morph.db from Opera Graeca Adnotata v0.2.0's CoNLL-U (CC BY-SA 4.0; ../OGA, see AGENTS.md): one row
-#          per form, lemma and tag OGA gives a word, leaving out an analysis under 5% of its form's tokens, most
-#          frequent first, with the lemma's short definition from lsj.db.
+#          per form, lemma and tag OGA gives a word, leaving out an analysis under 5% of its form's tokens and a lemma
+#          under 1% of its lookup key's, most frequent first, with the lemma's short definition from lsj.db.
 # Lemmas and forms are normalized as the Lyceum website looks them up (normalizeGreek in its internal/db/morph.go).
 # Roc parses the sources and merges the LSJ's homographs; sqlite3 counts, joins and orders morph.db's rows.
 # Usage: roc scripts/lexica.roc fetch | lsj | morph
@@ -162,10 +162,20 @@ morph! = |out| {
 		\\CREATE TEMP TABLE tags (xpos TEXT PRIMARY KEY, pos TEXT, morphology TEXT, tense TEXT, voice TEXT, mood TEXT, person TEXT, number TEXT, case_name TEXT, gender TEXT, degree TEXT);
 	# Rows are ordered by lookup key, then most frequent first, so the website's LIMIT 20 keeps the likeliest analyses.
 	# The short definition is the lemma's, or else the first headword's with its lookup key.
+	# A lemma under 1% of its lookup key's tokens is left out of that key: the website scores the analyses of a key by
+	# part of speech, not frequency, so a handful of OGA slips (οἱος, 17 tokens tagged as the article ὁ) would outrank
+	# οἷος, "such as". A rarer word with its own key keeps all its forms.
 	after =
 		\\ATTACH DATABASE 'LSJ_DB' AS lsj;
 		\\CREATE TEMP TABLE analyses AS
 		\\SELECT form, form_normalized, lemma, lemma_normalized, xpos, sum(n) AS n FROM tokens GROUP BY form, lemma, xpos;
+		\\CREATE TEMP TABLE keys AS SELECT form_normalized, sum(n) AS total FROM analyses GROUP BY form_normalized;
+		\\CREATE INDEX temp.keys_key ON keys(form_normalized);
+		\\CREATE TEMP TABLE rare AS
+		\\SELECT a.form_normalized, a.lemma FROM analyses a JOIN keys k ON k.form_normalized = a.form_normalized
+		\\GROUP BY a.form_normalized, a.lemma HAVING sum(a.n) * 100 < max(k.total);
+		\\CREATE INDEX temp.rare_key ON rare(form_normalized, lemma);
+		\\DELETE FROM analyses WHERE (form_normalized, lemma) IN (SELECT form_normalized, lemma FROM rare);
 		\\CREATE TEMP TABLE forms AS SELECT form, sum(n) AS total, max(n) AS top FROM analyses GROUP BY form;
 		\\CREATE INDEX temp.forms_form ON forms(form);
 		\\INSERT INTO morphology (form, form_normalized, lemma, definition, pos, morphology, tense, voice, mood, person, number, case_name, gender, degree)
