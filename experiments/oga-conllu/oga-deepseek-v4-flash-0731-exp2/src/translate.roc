@@ -1,4 +1,4 @@
-app [main!] { cli: platform "https://github.com/roc-lang/basic-cli/releases/download/0.22.2/9zUBxb1LtXYVc4eR4hAtd1WQDwBYDhM6HQdZz1UFCm2m.tar.zst", http: "https://github.com/roc-lang/http/releases/download/1.0.0/6ZUwqYhCS8PU9Mo6MF7oV82ET2o7KYb57CLKDq4cq4sS.tar.zst" }
+app [main!] { cli: platform "https://github.com/roc-lang/basic-cli/releases/download/0.23.0/GNN5tt2gKdX4dhawg4915C4YB193woHFdcCkz31fhGxv.tar.zst", http: "https://github.com/roc-lang/http/releases/download/1.0.0/6ZUwqYhCS8PU9Mo6MF7oV82ET2o7KYb57CLKDq4cq4sS.tar.zst" }
 import cli.Http
 import cli.OsStr
 import cli.Path
@@ -9,7 +9,7 @@ Config : { allow_fallbacks : Bool, api_key_env : Str, base_url : Str, max_tokens
 Completion : { choices : List({ message : { content : Str } }) }
 ConlluRow : { deprel : Str, deps : Str, feats : Str, form : Str, head : Str, id : Str, lemma : Str, misc : Str, upos : Str, xpos : Str }
 Translation : { literal_translation : Str, prose_translation : Str }
-main! = |args| match List.drop_first(args, 1) {
+main! = |args| match args {
 	[input] => run!(OsStr.display(input), 0)
 	[input, count] => run!(OsStr.display(input), U64.from_str(OsStr.display(count))?)
 	_ => Err(Usage("translate.roc <file.conllu> [sentence-count]"))

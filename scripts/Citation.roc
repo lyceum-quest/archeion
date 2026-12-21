@@ -47,7 +47,7 @@ Citation :: [].{
 		}
 
 	# `tlg0031.tlg003.perseus-grc2.tok01_sentence-seg01_annotated_lemma.conllu` -> `tlg0031.tlg003.perseus-grc2`
-	cts_id : Str -> Try(Str, [NoCtsId(Str), ..])
+	cts_id : Str -> Try(Str, [NoCtsId(Str)])
 	cts_id = |input| {
 		file = List.last(Str.split_on(input, "/")) ?? input
 		match Str.split_on(file, ".") {
@@ -62,7 +62,7 @@ Citation :: [].{
 	}
 
 	# The original repositories as OGA v0.2.0 bundles them (original_Greek_files/README.md), pinned to its snapshot tags.
-	repository_for : Str -> Try({ repository : Str, snapshot : Str }, [NoSourceRepository(Str), ..])
+	repository_for : Str -> Try({ repository : Str, snapshot : Str }, [NoSourceRepository(Str)])
 	# Archeion's own treebanks name the canonical-greekLit commit their text was taken at instead.
 	repository_for = |id|
 		match List.find_first(own_treebanks, |t| t.id == id) {
@@ -79,7 +79,7 @@ Citation :: [].{
 			Err(NoSourceRepository(id))
 		}
 
-	build : Str, Str, Str, Str -> Try(Work, [NoCtsId(Str), NoSourceRepository(Str), UnknownWork(Str), DuplicateWork(Str), MissingField(Str, Str), ..])
+	build : Str, Str, Str, Str -> Try(Work, [NoCtsId(Str), NoSourceRepository(Str), UnknownWork(Str), DuplicateWork(Str), MissingField(Str, Str)])
 	build = |table, input, model, prompts| {
 		id = cts_id(input)?
 		entry = entry_for(table, id)?

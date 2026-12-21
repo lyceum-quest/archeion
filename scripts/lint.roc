@@ -1,4 +1,4 @@
-app [main!] { pf: platform "https://github.com/roc-lang/basic-cli/releases/download/0.22.2/9zUBxb1LtXYVc4eR4hAtd1WQDwBYDhM6HQdZz1UFCm2m.tar.zst" }
+app [main!] { pf: platform "https://github.com/roc-lang/basic-cli/releases/download/0.23.0/GNN5tt2gKdX4dhawg4915C4YB193woHFdcCkz31fhGxv.tar.zst" }
 
 import pf.OsStr
 import pf.Path
@@ -8,7 +8,7 @@ import pf.Stdout
 main! : List(OsStr) => Try({}, _)
 main! = |args| {
 	match args {
-		[_, dir] => {
+		[dir] => {
 			root = Path.from_os_str(dir)
 			match discover!(root) {
 				Err(_) => {

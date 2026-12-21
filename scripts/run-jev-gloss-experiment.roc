@@ -1,5 +1,5 @@
 app [main!] {
-	cli: platform "https://github.com/roc-lang/basic-cli/releases/download/0.22.2/9zUBxb1LtXYVc4eR4hAtd1WQDwBYDhM6HQdZz1UFCm2m.tar.zst",
+	cli: platform "https://github.com/roc-lang/basic-cli/releases/download/0.23.0/GNN5tt2gKdX4dhawg4915C4YB193woHFdcCkz31fhGxv.tar.zst",
 	http: "https://github.com/roc-lang/http/releases/download/1.0.0/6ZUwqYhCS8PU9Mo6MF7oV82ET2o7KYb57CLKDq4cq4sS.tar.zst",
 }
 
@@ -216,7 +216,7 @@ CurlOutputRecord : { exit_code : Str, http_status : U16, stderr : Str, stdout : 
 
 main! = |args| {
 	displayed = List.map(args, OsStr.display)
-	match List.drop_first(displayed, 1) {
+	match displayed {
 		["--check"] => check_experiment!()
 		["--check-resume-smoke"] => check_latest_smoke_resume!()
 		["--smoke"] => start_run!(Bool.True)

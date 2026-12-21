@@ -1,4 +1,4 @@
-app [main!] { cli: platform "https://github.com/roc-lang/basic-cli/releases/download/0.22.2/9zUBxb1LtXYVc4eR4hAtd1WQDwBYDhM6HQdZz1UFCm2m.tar.zst" }
+app [main!] { cli: platform "https://github.com/roc-lang/basic-cli/releases/download/0.23.0/GNN5tt2gKdX4dhawg4915C4YB193woHFdcCkz31fhGxv.tar.zst" }
 
 import cli.OsStr
 import cli.Path
@@ -14,7 +14,7 @@ import cli.Stdout
 # Usage: roc scripts/adopt-apo.roc <apo-output-dir> <conllu/generated/work-model> [--new <oga-input> <title>]
 Unit : { label : Str, prose : Str, ref : Str, tokens : List(Str) }
 
-main! = |args| match List.map(List.drop_first(args, 1), OsStr.display) {
+main! = |args| match List.map(args, OsStr.display) {
 	[apo_dir, work_dir] => adopt_into!(apo_dir, work_dir, Err(Continue))
 	[apo_dir, work_dir, "--new", input, title] => adopt_into!(apo_dir, work_dir, Ok({ input, title }))
 	_ => Err(Usage("adopt-apo.roc <apo-output-dir> <conllu/generated/work-model> [--new <oga-input> <title>]"))

@@ -49,7 +49,7 @@ Backend :: [].{
 	}
 
 	# Claude Code's `--output-format json` result -> `{ choices: [{ message: { content } }], usage: { cost, … } }`.
-	completion : Str -> Try(Str, [SubscriptionError(Str), ..])
+	completion : Str -> Try(Str, [SubscriptionError(Str)])
 	completion = |output| {
 		parsed : Try(ClaudeResult, _)
 		parsed = Json.parse(Str.trim(output))

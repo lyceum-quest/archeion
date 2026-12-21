@@ -1,4 +1,4 @@
-app [main!] { cli: platform "https://github.com/roc-lang/basic-cli/releases/download/0.22.2/9zUBxb1LtXYVc4eR4hAtd1WQDwBYDhM6HQdZz1UFCm2m.tar.zst" }
+app [main!] { cli: platform "https://github.com/roc-lang/basic-cli/releases/download/0.23.0/GNN5tt2gKdX4dhawg4915C4YB193woHFdcCkz31fhGxv.tar.zst" }
 
 import cli.Cmd
 import cli.Env
@@ -29,9 +29,9 @@ main! = |args| {
 	releases = if setting!("ARCHEION_RELEASE_DIR") == "" "/var/tmp/archeion-releases" else setting!("ARCHEION_RELEASE_DIR")
 	out = "${releases}/lexica"
 	match List.map(args, OsStr.display) {
-		[_, "fetch"] => fetch!()
-		[_, "lsj"] => lsj!(out)
-		[_, "morph"] => morph!(out)
+		["fetch"] => fetch!()
+		["lsj"] => lsj!(out)
+		["morph"] => morph!(out)
 		_ => Err(Lexica("Usage: lexica fetch | lsj | morph"))
 	}
 }

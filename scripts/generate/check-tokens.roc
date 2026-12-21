@@ -1,4 +1,4 @@
-app [main!] { cli: platform "https://github.com/roc-lang/basic-cli/releases/download/0.22.2/9zUBxb1LtXYVc4eR4hAtd1WQDwBYDhM6HQdZz1UFCm2m.tar.zst" }
+app [main!] { cli: platform "https://github.com/roc-lang/basic-cli/releases/download/0.23.0/GNN5tt2gKdX4dhawg4915C4YB193woHFdcCkz31fhGxv.tar.zst" }
 import cli.OsStr
 import cli.Path
 import cli.Stderr
@@ -26,7 +26,7 @@ import Greek
 Token : { work : Str, sentence : Str, id : Str, form : Str, lemma : Str, upos : Str, xpos : Str, feats : Str, head : Str, deprel : Str, label : Bool, loose : Bool, roots : Bool }
 
 main! = |args| {
-	dirs = match List.map(List.drop_first(args, 1), OsStr.display) {
+	dirs = match List.map(args, OsStr.display) {
 		[] => works!("conllu/generated")?
 		given => given
 	}

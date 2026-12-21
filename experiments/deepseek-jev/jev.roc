@@ -1,4 +1,4 @@
-app [main!] { cli: platform "https://github.com/roc-lang/basic-cli/releases/download/0.22.2/9zUBxb1LtXYVc4eR4hAtd1WQDwBYDhM6HQdZz1UFCm2m.tar.zst" }
+app [main!] { cli: platform "https://github.com/roc-lang/basic-cli/releases/download/0.23.0/GNN5tt2gKdX4dhawg4915C4YB193woHFdcCkz31fhGxv.tar.zst" }
 import cli.Cmd
 import cli.Env
 import cli.OsStr
@@ -8,7 +8,7 @@ Marked : { gloss : Str, morphology : Dict(Str, Str), noul : Dec, sent_id : U64, 
 Question : { criteria : { false : Str, true : Str }, instructions : Str, type : Str }
 Answer : { noul : Dec, type : Str }
 JevResponse : { answers : Dict(Str, Answer), model : Str, usage : { input_tokens : U64, output_tokens : U64 } }
-main! = |args| match List.drop_first(args, 1) {
+main! = |args| match args {
 	[input_arg] => {
 		input = OsStr.display(input_arg)
 		items : List(Item)

@@ -34,7 +34,7 @@ Passages :: [].{
 	label_style = |cts_id| if Str.starts_with(cts_id, "tlg0031.") or Str.starts_with(cts_id, "tlg0527.") ":" else "."
 
 	# Passages for the given CoNLL-U sentence blocks, in text order. Every visible token must have a citation.
-	build : Str, Str, List(Str) -> Try(List(Passage), [MissingCitation(Str), ..])
+	build : Str, Str, List(Str) -> Try(List(Passage), [MissingCitation(Str)])
 	build = |cts_id, tsv, blocks| {
 		cited = citations(tsv)
 		separator = label_style(cts_id)

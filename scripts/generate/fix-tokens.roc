@@ -1,4 +1,4 @@
-app [main!] { cli: platform "https://github.com/roc-lang/basic-cli/releases/download/0.22.2/9zUBxb1LtXYVc4eR4hAtd1WQDwBYDhM6HQdZz1UFCm2m.tar.zst" }
+app [main!] { cli: platform "https://github.com/roc-lang/basic-cli/releases/download/0.23.0/GNN5tt2gKdX4dhawg4915C4YB193woHFdcCkz31fhGxv.tar.zst" }
 import cli.OsStr
 import cli.Path
 import cli.Stdout
@@ -27,7 +27,7 @@ Block : { blank : U64, comments : List(Str), rows : List(Row) }
 Fix : { form : Str, lemma : Str, upos : Str, xpos : Str, feats : Str, head : Str, deprel : Str, gloss : Str }
 
 main! = |args| {
-	for dir in List.map(List.drop_first(args, 1), OsStr.display) {
+	for dir in List.map(args, OsStr.display) {
 		fix_work!(dir)?
 	}
 	Ok({})

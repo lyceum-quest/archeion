@@ -1,5 +1,5 @@
 app [main!] {
-	cli: platform "https://github.com/roc-lang/basic-cli/releases/download/0.22.2/9zUBxb1LtXYVc4eR4hAtd1WQDwBYDhM6HQdZz1UFCm2m.tar.zst",
+	cli: platform "https://github.com/roc-lang/basic-cli/releases/download/0.23.0/GNN5tt2gKdX4dhawg4915C4YB193woHFdcCkz31fhGxv.tar.zst",
 }
 
 import cli.Cmd
@@ -122,7 +122,7 @@ header = "id\tform\tline\tsource_line\tlocal_context\toutput_a\tcorrect_a\terror
 
 main! = |args| {
 	displayed = List.map(args, OsStr.display)
-	match List.drop_first(displayed, 1) {
+	match displayed {
 		["--worksheet"] => build_worksheet!()
 		["--worksheet-runs"] => build_run_worksheet!()
 		["--worksheet-runs", open_run_id, sail_run_id] => build_explicit_run_worksheet!(open_run_id, sail_run_id)

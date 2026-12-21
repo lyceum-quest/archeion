@@ -1,4 +1,4 @@
-app [main!] { cli: platform "https://github.com/roc-lang/basic-cli/releases/download/0.22.2/9zUBxb1LtXYVc4eR4hAtd1WQDwBYDhM6HQdZz1UFCm2m.tar.zst" }
+app [main!] { cli: platform "https://github.com/roc-lang/basic-cli/releases/download/0.23.0/GNN5tt2gKdX4dhawg4915C4YB193woHFdcCkz31fhGxv.tar.zst" }
 import cli.Cmd
 import cli.OsStr
 import cli.Path
@@ -7,7 +7,7 @@ Question : { criteria : { false : Str, true : Str }, instructions : Str, type : 
 AuditItem : { questions : Dict(Str, Question), response : { answers : Dict(Str, { noul : Dec, type : Str }) }, sentence : Str }
 Resolution : { action : Str, finding : Str, new_line : Str, old_line : Str, reason : Str }
 Config : { api_key_env : Str, endpoint : Str, model : Str, output_path : Str, prompt : Str, request : { frequency_penalty : Dec, include_reasoning : Bool, max_tokens : U64, presence_penalty : Dec, provider : { allow_fallbacks : Bool, only : List(Str), require_parameters : Bool }, reasoning : { enabled : Bool, exclude : Bool }, seed : U64, temperature : Dec, top_k : U64, top_p : Dec }, resolutions_path : Str, threshold : Dec }
-main! = |args| match List.drop_first(args, 1) {
+main! = |args| match args {
 	[input_arg, audit_arg] => {
 		input = OsStr.display(input_arg)
 		config : Config

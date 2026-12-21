@@ -1,4 +1,4 @@
-app [main!] { pf: platform "https://github.com/roc-lang/basic-cli/releases/download/0.22.2/9zUBxb1LtXYVc4eR4hAtd1WQDwBYDhM6HQdZz1UFCm2m.tar.zst" }
+app [main!] { pf: platform "https://github.com/roc-lang/basic-cli/releases/download/0.23.0/GNN5tt2gKdX4dhawg4915C4YB193woHFdcCkz31fhGxv.tar.zst" }
 
 import pf.OsStr
 import pf.Path
@@ -9,7 +9,7 @@ import Citation
 # Prints the citation build-corpus-preload.roc attaches to a work, so a new work's input can be checked before generation.
 main! : List(OsStr) => Try({}, _)
 main! = |args|
-	match List.map(List.drop_first(args, 1), OsStr.display) {
+	match List.map(args, OsStr.display) {
 		[input, model] => {
 			table = Str.concat(Path.utf8(Citation.table_path).read_utf8!()?, Path.utf8(Citation.own_table_path).read_utf8!()?)
 			match Citation.build(table, input, model, "(not generated yet)") {

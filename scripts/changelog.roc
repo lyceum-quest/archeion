@@ -1,4 +1,4 @@
-app [main!] { cli: platform "https://github.com/roc-lang/basic-cli/releases/download/0.22.2/9zUBxb1LtXYVc4eR4hAtd1WQDwBYDhM6HQdZz1UFCm2m.tar.zst" }
+app [main!] { cli: platform "https://github.com/roc-lang/basic-cli/releases/download/0.23.0/GNN5tt2gKdX4dhawg4915C4YB193woHFdcCkz31fhGxv.tar.zst" }
 
 import cli.Cmd
 import cli.Env
@@ -26,8 +26,8 @@ main! = |args| {
 	study = required_dir!("LYCEUM_STUDY_DIR")?
 	repos = [("Archeion", ".", Bool.False), ("Lyceum", website, Bool.True), ("Lyceum Study", study, Bool.True)]
 	match args.map(OsStr.display) {
-		[_, "draft"] => draft_all!(repos, website)
-		[_, "release"] => {
+		["draft"] => draft_all!(repos, website)
+		["release"] => {
 			_ = if switch!("ARCHEION_PUSH") Ok({}) else Err(Changelog("release pushes each repository: set ARCHEION_PUSH=1"))?
 			date = run!("date", ["-u", "+%Y-%m-%d"])?
 			release_all!(repos, date)

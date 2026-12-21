@@ -1,4 +1,4 @@
-app [main!] { cli: platform "https://github.com/roc-lang/basic-cli/releases/download/0.22.2/9zUBxb1LtXYVc4eR4hAtd1WQDwBYDhM6HQdZz1UFCm2m.tar.zst" }
+app [main!] { cli: platform "https://github.com/roc-lang/basic-cli/releases/download/0.23.0/GNN5tt2gKdX4dhawg4915C4YB193woHFdcCkz31fhGxv.tar.zst" }
 
 import cli.Cmd
 import cli.OsStr
@@ -21,7 +21,7 @@ import Treebank
 #   export <run-dir> <out-dir>                  costs.tsv and replies.jsonl of every call, with totals
 main! : List(OsStr) => Try({}, _)
 main! = |args|
-	match List.map(List.drop_first(args, 1), OsStr.display) {
+	match List.map(args, OsStr.display) {
 		["extract", xml_path, out_conllu, out_refs, .. as chapters] => {
 			xml = Path.utf8(xml_path).read_utf8!()?
 			vs = Treebank.verses(xml, chapters)

@@ -1,8 +1,8 @@
-app [main!] { cli: platform "https://github.com/roc-lang/basic-cli/releases/download/0.22.2/9zUBxb1LtXYVc4eR4hAtd1WQDwBYDhM6HQdZz1UFCm2m.tar.zst" }
+app [main!] { cli: platform "https://github.com/roc-lang/basic-cli/releases/download/0.23.0/GNN5tt2gKdX4dhawg4915C4YB193woHFdcCkz31fhGxv.tar.zst" }
 import cli.OsStr
 import cli.Path
 import cli.Stdout
-main! = |args| match List.drop_first(args, 1) {
+main! = |args| match args {
 	[source_arg, output_arg] => {
 		source = Str.replace_each(Path.read_utf8!(Path.utf8(OsStr.display(source_arg)))?, "\r\n", "\n")
 		chapter_blocks = List.keep_if(Str.split_on(Str.trim(source), "\n\n"), |block| Str.starts_with(block, "# sent_id = lxx/genesis01_"))

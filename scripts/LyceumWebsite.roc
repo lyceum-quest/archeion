@@ -28,7 +28,7 @@ LyceumWebsite :: [].{
 	setting = |key, environment, dotenv| if Str.trim(environment) != "" Str.trim(environment) else dotenv_value(Str.split_on(dotenv, "\n"), key, "")
 
 	# `value` is the LYCEUM_WEBSITE_DIR setting.
-	dir : Str -> Try(Str, [MissingWebsiteDir(Str), ..])
+	dir : Str -> Try(Str, [MissingWebsiteDir(Str)])
 	dir = |value|
 		if value == "" {
 			Err(MissingWebsiteDir("set ${name} to the Lyceum website checkout, in the environment or in .env (see .env.example)"))
@@ -39,13 +39,13 @@ LyceumWebsite :: [].{
 		}
 
 	# Staging is reached over the tailnet: its URL defaults to plain HTTP on the SSH host's name, not a public domain.
-	staging : Str, Str -> Try(Target, [InvalidTarget(Str), ..])
+	staging : Str, Str -> Try(Target, [InvalidTarget(Str)])
 	staging = |host, url| {
 		ssh = if host == "" "lyceum-staging" else host
 		target(ssh, if url == "" "http://${List.last(Str.split_on(ssh, "@")) ?? ssh}" else url)
 	}
 
-	production : Str, Str -> Try(Target, [InvalidTarget(Str), ..])
+	production : Str, Str -> Try(Target, [InvalidTarget(Str)])
 	production = |host, url| target(if host == "" "lyceum-prod" else host, if url == "" "https://lyceum.quest" else url)
 
 	# The host reaches ssh and scp as an argument (`host:path`), so it must not look like an option or a path.

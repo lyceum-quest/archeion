@@ -1,4 +1,4 @@
-app [main!] { cli: platform "https://github.com/roc-lang/basic-cli/releases/download/0.22.2/9zUBxb1LtXYVc4eR4hAtd1WQDwBYDhM6HQdZz1UFCm2m.tar.zst", http: "https://github.com/roc-lang/http/releases/download/1.0.0/6ZUwqYhCS8PU9Mo6MF7oV82ET2o7KYb57CLKDq4cq4sS.tar.zst" }
+app [main!] { cli: platform "https://github.com/roc-lang/basic-cli/releases/download/0.23.0/GNN5tt2gKdX4dhawg4915C4YB193woHFdcCkz31fhGxv.tar.zst", http: "https://github.com/roc-lang/http/releases/download/1.0.0/6ZUwqYhCS8PU9Mo6MF7oV82ET2o7KYb57CLKDq4cq4sS.tar.zst" }
 import cli.Env
 import cli.Http
 import cli.OsStr
@@ -8,7 +8,7 @@ import http.Response
 Item : { gloss : Str, morphology : Dict(Str, Str), sent_id : U64, sentence : Str, word : Str }
 Generation : { frequency_penalty : Dec, include_reasoning : Bool, max_tokens : U64, presence_penalty : Dec, provider : { allow_fallbacks : Bool, only : List(Str), require_parameters : Bool }, reasoning : { enabled : Bool, exclude : Bool }, seed : U64, temperature : Dec, top_k : U64, top_p : Dec }
 Config : { batch_size : U64, model : Str, prompt : Str, request : Generation }
-main! = |args| match List.drop_first(args, 1) {
+main! = |args| match args {
 		[input_arg] => {
 			input = OsStr.display(input_arg)
 			config : Config

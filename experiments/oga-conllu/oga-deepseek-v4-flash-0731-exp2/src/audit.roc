@@ -1,4 +1,4 @@
-app [main!] { cli: platform "https://github.com/roc-lang/basic-cli/releases/download/0.22.2/9zUBxb1LtXYVc4eR4hAtd1WQDwBYDhM6HQdZz1UFCm2m.tar.zst" }
+app [main!] { cli: platform "https://github.com/roc-lang/basic-cli/releases/download/0.23.0/GNN5tt2gKdX4dhawg4915C4YB193woHFdcCkz31fhGxv.tar.zst" }
 import cli.Cmd
 import cli.OsStr
 import cli.Path
@@ -7,7 +7,7 @@ Question : { criteria : { false : Str, true : Str }, instructions : Str, type : 
 Answer : { noul : Dec, type : Str }
 Response : { answers : Dict(Str, Answer), model : Str, usage : { input_tokens : U64, output_tokens : U64 } }
 Config : { api_key_env : Str, endpoint : Str, model : Str, output_path : Str, sentence_questions : Dict(Str, Question), state : Dict(Str, Str), token_questions : Dict(Str, Question) }
-main! = |args| match List.drop_first(args, 1) {
+main! = |args| match args {
 	[input_arg] => {
 		input = OsStr.display(input_arg)
 		config : Config

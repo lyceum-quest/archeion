@@ -1,4 +1,4 @@
-app [main!] { cli: platform "https://github.com/roc-lang/basic-cli/releases/download/0.22.2/9zUBxb1LtXYVc4eR4hAtd1WQDwBYDhM6HQdZz1UFCm2m.tar.zst" }
+app [main!] { cli: platform "https://github.com/roc-lang/basic-cli/releases/download/0.23.0/GNN5tt2gKdX4dhawg4915C4YB193woHFdcCkz31fhGxv.tar.zst" }
 
 import cli.Cmd
 import cli.Env
@@ -18,8 +18,8 @@ lock = "/var/lib/lyceum/data/.aristos-deploy-lock"
 main! = |args| {
 	# Staging is reached over the tailnet; the hosts and URLs come from .env.example settings.
 	target = match args.map(OsStr.display) {
-		[_, "staging"] => LyceumWebsite.staging(setting!(LyceumWebsite.staging_host), setting!(LyceumWebsite.staging_url))
-		[_, "production"] => {
+		["staging"] => LyceumWebsite.staging(setting!(LyceumWebsite.staging_host), setting!(LyceumWebsite.staging_url))
+		["production"] => {
 			_ = require((Env.var_str!("LYCEUM_DEPLOY_PRODUCTION") ?? "") == "1", "Production requires LYCEUM_DEPLOY_PRODUCTION=1")?
 			LyceumWebsite.production(setting!(LyceumWebsite.production_host), setting!(LyceumWebsite.production_url))
 		}

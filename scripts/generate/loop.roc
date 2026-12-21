@@ -1,4 +1,4 @@
-app [main!] { cli: platform "https://github.com/roc-lang/basic-cli/releases/download/0.22.2/9zUBxb1LtXYVc4eR4hAtd1WQDwBYDhM6HQdZz1UFCm2m.tar.zst" }
+app [main!] { cli: platform "https://github.com/roc-lang/basic-cli/releases/download/0.23.0/GNN5tt2gKdX4dhawg4915C4YB193woHFdcCkz31fhGxv.tar.zst" }
 import cli.Cmd
 import cli.OsStr
 import cli.Path
@@ -9,7 +9,7 @@ import Coverage
 # resuming from that folder's checkpoints. Every new sentence makes model calls: paid API calls on the `api` backend,
 # or `claude -p` calls on this machine's Claude Code login on the `subscription` backend (see BackendConfig).
 # Kai starts this loop with SIGINT ignored and each stage restores it, so Ctrl-C kills only the running stage and
-# the loop can print its summary. basic-cli 0.22.2 cannot observe SIGINT; 0.26.0's Signal module can, so remove this
+# the loop can print its summary. basic-cli 0.23.0 cannot observe SIGINT; 0.26.0's Signal module can, so remove this
 # after moving to it (../roc-issues/archive/IMPROVEMENT-002-basic-cli-sigint-handling).
 LoopConfig : { input : Str, model : Str }
 # A work config either carries full prompts (used verbatim) or a context paragraph appended to base.json's shared prompts.
@@ -34,7 +34,7 @@ BackendConfig : { backend : Str }
 stage_dir = "scripts/generate"
 max_attempts = 3
 bar_width = 24
-main! = |args| match List.map(List.drop_first(args, 1), OsStr.display) {
+main! = |args| match List.map(args, OsStr.display) {
 	[work, config_path, count] => run!(work, config_path, count)
 	_ => Err(Usage("loop.roc <work> <config.json> <passage-count|all>"))
 }

@@ -1,4 +1,4 @@
-app [main!] { cli: platform "https://github.com/roc-lang/basic-cli/releases/download/0.22.2/9zUBxb1LtXYVc4eR4hAtd1WQDwBYDhM6HQdZz1UFCm2m.tar.zst" }
+app [main!] { cli: platform "https://github.com/roc-lang/basic-cli/releases/download/0.23.0/GNN5tt2gKdX4dhawg4915C4YB193woHFdcCkz31fhGxv.tar.zst" }
 
 import cli.Cmd
 import cli.Env
@@ -29,7 +29,7 @@ kind = |target| match target {
 main! = |args| {
 	releases = if setting!("ARCHEION_RELEASE_DIR") == "" "/var/tmp/archeion-releases" else setting!("ARCHEION_RELEASE_DIR")
 	match args.map(OsStr.display) {
-		[_, "build", target] => {
+		["build", target] => {
 			preload = kind(target)?
 			version = match setting!("ARCHEION_VERSION") {
 				"" => run!("date", ["-u", "+v%Y.%m.%d"])?
@@ -53,7 +53,7 @@ main! = |args| {
 			_ = run!("git", ["tag", "--annotate", tag, "--message", "${preload.title} ${version}"])?
 			Stdout.line!("Tagged ${tag}; ${release}/${preload.asset} is ${List.first(Str.split_on(sum, " ")) ?? ""}. Push the tag, then create the GitHub release.")
 		}
-		[_, "github", target] => {
+		["github", target] => {
 			preload = kind(target)?
 			_ = require(switch!("ARCHEION_GITHUB_RELEASE"), "Creating a GitHub release requires ARCHEION_GITHUB_RELEASE=1")?
 			tag = match setting!("ARCHEION_VERSION") {

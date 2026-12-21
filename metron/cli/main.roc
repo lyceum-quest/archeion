@@ -5,7 +5,7 @@
 # decide and grade read stdin without a file or with -, print JSON on stdout, and on failure print a message on
 # stderr and exit 1 (2 for bad usage). They call Jev with TYPESAFE_API_KEY from the environment or ./.env.
 app [main!] {
-	cli: platform "https://github.com/roc-lang/basic-cli/releases/download/0.22.2/9zUBxb1LtXYVc4eR4hAtd1WQDwBYDhM6HQdZz1UFCm2m.tar.zst",
+	cli: platform "https://github.com/roc-lang/basic-cli/releases/download/0.23.0/GNN5tt2gKdX4dhawg4915C4YB193woHFdcCkz31fhGxv.tar.zst",
 	metron: "../package/main.roc",
 }
 
@@ -23,7 +23,7 @@ import metron.Jev
 usage = "usage: metron difficulty <works-dir> [<output.json>] | metron decide [<request.json> | -] | metron grade [<answer.json> | -]"
 
 main! = |args| {
-	outcome = match List.map(List.drop_first(args, 1), OsStr.display) {
+	outcome = match List.map(args, OsStr.display) {
 		["difficulty", dir] => difficulty!(dir, "")
 		["difficulty", dir, output] => difficulty!(dir, output)
 		["decide"] => decide!("-")

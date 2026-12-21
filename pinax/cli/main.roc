@@ -5,7 +5,7 @@
 # <data-dir> defaults to pinax/data and <works-dir> to conllu/generated, whose <work>-<model>/units.jsonl give each
 # work's passage refs. Bad usage exits 2.
 app [main!] {
-	cli: platform "https://github.com/roc-lang/basic-cli/releases/download/0.22.2/9zUBxb1LtXYVc4eR4hAtd1WQDwBYDhM6HQdZz1UFCm2m.tar.zst",
+	cli: platform "https://github.com/roc-lang/basic-cli/releases/download/0.23.0/GNN5tt2gKdX4dhawg4915C4YB193woHFdcCkz31fhGxv.tar.zst",
 	pinax: "../package/main.roc",
 }
 
@@ -20,7 +20,7 @@ import pinax.Validate
 usage = "usage: pinax validate [<data-dir> [<works-dir>]] | pinax build <data-dir> <works-dir> <out-dir>"
 
 main! = |args| {
-	outcome = match List.map(List.drop_first(args, 1), OsStr.display) {
+	outcome = match List.map(args, OsStr.display) {
 		["validate"] => validate!("pinax/data", "conllu/generated")
 		["validate", data] => validate!(data, "conllu/generated")
 		["validate", data, works] => validate!(data, works)

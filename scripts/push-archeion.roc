@@ -1,4 +1,4 @@
-app [main!] { cli: platform "https://github.com/roc-lang/basic-cli/releases/download/0.22.2/9zUBxb1LtXYVc4eR4hAtd1WQDwBYDhM6HQdZz1UFCm2m.tar.zst" }
+app [main!] { cli: platform "https://github.com/roc-lang/basic-cli/releases/download/0.23.0/GNN5tt2gKdX4dhawg4915C4YB193woHFdcCkz31fhGxv.tar.zst" }
 
 import cli.Cmd
 import cli.Env
@@ -21,12 +21,12 @@ main! = |args| {
 	}
 	_ = run!("git", ["-C", archeion, "rev-parse", "--verify", "--quiet", "refs/tags/${version}"]) ? |_| Publish("no tag ${version}; run publish-archeion first")
 	match args.map(OsStr.display) {
-		[_, "git"] => {
+		["git"] => {
 			_ = require(switch!("ARCHEION_PUSH"), "Pushing requires ARCHEION_PUSH=1")?
 			remotes = Str.split_on(if setting!("ARCHEION_REMOTES") == "" "origin" else setting!("ARCHEION_REMOTES"), " ").keep_if(|remote| remote != "")
 			push!(archeion, version, remotes)
 		}
-		[_, "github"] => {
+		["github"] => {
 			_ = require(switch!("ARCHEION_GITHUB_RELEASE"), "Creating a GitHub release requires ARCHEION_GITHUB_RELEASE=1")?
 			release = "${if setting!("ARCHEION_RELEASE_DIR") == "" "/var/tmp/archeion-releases" else setting!("ARCHEION_RELEASE_DIR")}/${version}"
 			manifest : { version : Str, verified_against : { target : Str } }

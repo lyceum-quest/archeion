@@ -1,4 +1,4 @@
-app [main!] { cli: platform "https://github.com/roc-lang/basic-cli/releases/download/0.22.2/9zUBxb1LtXYVc4eR4hAtd1WQDwBYDhM6HQdZz1UFCm2m.tar.zst" }
+app [main!] { cli: platform "https://github.com/roc-lang/basic-cli/releases/download/0.23.0/GNN5tt2gKdX4dhawg4915C4YB193woHFdcCkz31fhGxv.tar.zst" }
 import cli.Cmd
 import cli.OsStr
 import cli.Path
@@ -10,7 +10,7 @@ import cli.Stdout
 scratch = "/tmp/aristos-oga-refs"
 inner = "opera_graeca_adnotata_v0.2.0/workspace/oga.zip"
 out_dir = "data/oga/refs"
-main! = |args| match List.map(List.drop_first(args, 1), OsStr.display) {
+main! = |args| match List.map(args, OsStr.display) {
 	[zip, first, .. as rest] => run!(zip, List.prepend(rest, first))
 	_ => Err(Usage("vendor-oga-refs.roc <opera_graeca_adnotata_v0.2.0.zip> <cts-id>..."))
 }

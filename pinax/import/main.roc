@@ -20,7 +20,7 @@
 # (`claude -p` on this machine's Claude Code login, never an API key) confirms or corrects each match and its note
 # is kept in the review file; a rerun with the same candidates reuses those decisions and makes no call.
 app [main!] {
-	cli: platform "https://github.com/roc-lang/basic-cli/releases/download/0.22.2/9zUBxb1LtXYVc4eR4hAtd1WQDwBYDhM6HQdZz1UFCm2m.tar.zst",
+	cli: platform "https://github.com/roc-lang/basic-cli/releases/download/0.23.0/GNN5tt2gKdX4dhawg4915C4YB193woHFdcCkz31fhGxv.tar.zst",
 	pinax: "../package/main.roc",
 }
 
@@ -49,7 +49,7 @@ model = "claude-sonnet-5"
 agent = "Archeion-pinax/0.1"
 
 main! = |args| {
-	outcome = match List.map(List.drop_first(args, 1), OsStr.display) {
+	outcome = match List.map(args, OsStr.display) {
 		["sources"] => sources!({})
 		["work", work, .. as opts] => {
 			seed!(work)?

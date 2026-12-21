@@ -1,4 +1,4 @@
-app [main!] { cli: platform "https://github.com/roc-lang/basic-cli/releases/download/0.22.2/9zUBxb1LtXYVc4eR4hAtd1WQDwBYDhM6HQdZz1UFCm2m.tar.zst" }
+app [main!] { cli: platform "https://github.com/roc-lang/basic-cli/releases/download/0.23.0/GNN5tt2gKdX4dhawg4915C4YB193woHFdcCkz31fhGxv.tar.zst" }
 import cli.Cmd
 import cli.OsStr
 import cli.Path
@@ -7,7 +7,7 @@ root = "experiments/oga-conllu/oga-deepseek-v4-flash-0731-exp2"
 scratch = "${root}/outputs"
 result_dir = "conllu/generated/claude-sonnet-5/meditations"
 Config : { allow_fallbacks : Bool, api_key_env : Str, base_url : Str, max_tokens : U64, model : Str, output_dir : Str, prompt : Str, send_temperature : Bool, structured_schema : Bool, temperature : Dec }
-main! = |args| match List.map(List.drop_first(args, 1), OsStr.display) {
+main! = |args| match List.map(args, OsStr.display) {
 	[input, count] => run!(input, U64.from_str(count)?)
 	_ => Err(Usage("loop.roc <file.conllu> <sentence-count>"))
 }

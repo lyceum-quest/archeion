@@ -1,4 +1,4 @@
-app [main!] { cli: platform "https://github.com/roc-lang/basic-cli/releases/download/0.22.2/9zUBxb1LtXYVc4eR4hAtd1WQDwBYDhM6HQdZz1UFCm2m.tar.zst" }
+app [main!] { cli: platform "https://github.com/roc-lang/basic-cli/releases/download/0.23.0/GNN5tt2gKdX4dhawg4915C4YB193woHFdcCkz31fhGxv.tar.zst" }
 
 import cli.Cmd
 import cli.Env
@@ -33,9 +33,9 @@ Recorded : { folder : Str, title : Str, passages : U64, source : Str }
 main! = |args| {
 	website = website_dir!({})?
 	match args.map(OsStr.display) {
-		[_] => sync!(website, Bool.False)
-		[_, "--apply"] => sync!(website, Bool.True)
-		[_, "push"] => {
+		[] => sync!(website, Bool.False)
+		["--apply"] => sync!(website, Bool.True)
+		["push"] => {
 			_ = run!("git", ["-C", website, "push", "origin", "HEAD"])?
 			Stdout.line!("pushed ${website} to origin")
 		}

@@ -1,4 +1,4 @@
-app [main!] { cli: platform "https://github.com/roc-lang/basic-cli/releases/download/0.22.2/9zUBxb1LtXYVc4eR4hAtd1WQDwBYDhM6HQdZz1UFCm2m.tar.zst" }
+app [main!] { cli: platform "https://github.com/roc-lang/basic-cli/releases/download/0.23.0/GNN5tt2gKdX4dhawg4915C4YB193woHFdcCkz31fhGxv.tar.zst" }
 
 import cli.OsStr
 import cli.Path
@@ -6,7 +6,7 @@ import cli.Stderr
 import cli.Stdout
 
 main! = |args|
-	match List.drop_first(args, 1) {
+	match args {
 		[input_arg] => {
 			input = OsStr.display(input_arg)
 			source = Path.read_utf8!(Path.utf8(input))?

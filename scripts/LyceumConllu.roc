@@ -5,10 +5,10 @@ LyceumConllu :: [].{
 	Sentence : { sentence_id : Str, greek : Str, prose : Str, literal : Str, word_start : U64, word_end : U64 }
 	Word : { form : Str, lemma : Str, pos : Str, morphology : Str, gloss : Str, transliteration : Str }
 
-	parse : Str, Str -> Try(List(Verse), [InvalidConllu(Str), ..])
+	parse : Str, Str -> Try(List(Verse), [InvalidConllu(Str)])
 	parse = |source, work_urn| parse_with_references(source, work_urn, [])
 
-	parse_with_references : Str, Str, List(Passage) -> Try(List(Verse), [InvalidConllu(Str), ..])
+	parse_with_references : Str, Str, List(Passage) -> Try(List(Verse), [InvalidConllu(Str)])
 	parse_with_references = |source, work_urn, passages| {
 		remaining = validate_passages(passages, work_urn, [])?
 		lines = Str.split_on(Str.replace_each(source, "\r\n", "\n"), "\n")

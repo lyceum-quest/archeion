@@ -1,4 +1,4 @@
-app [main!] { cli: platform "https://github.com/roc-lang/basic-cli/releases/download/0.22.2/9zUBxb1LtXYVc4eR4hAtd1WQDwBYDhM6HQdZz1UFCm2m.tar.zst" }
+app [main!] { cli: platform "https://github.com/roc-lang/basic-cli/releases/download/0.23.0/GNN5tt2gKdX4dhawg4915C4YB193woHFdcCkz31fhGxv.tar.zst" }
 import cli.OsStr
 import cli.Path
 import cli.Stdout
@@ -11,7 +11,7 @@ import Passages
 # it, `# speaker = ΣΩ`, which apo shows the model with the sentence: translated one sentence at a time, a model that
 # cannot see who speaks guesses, and puts the wrong name before a reply. Rows are unchanged.
 # Usage: roc scripts/apo-work.roc <oga-input.conllu> <work> <title> <works-dir>
-main! = |args| match List.map(List.drop_first(args, 1), OsStr.display) {
+main! = |args| match List.map(args, OsStr.display) {
 	[input, work, title, dir] => {
 		cts_id = Citation.cts_id(input)?
 		tsv = Path.read_utf8!(Path.utf8(Passages.refs_path(cts_id)))?

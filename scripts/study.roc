@@ -1,4 +1,4 @@
-app [main!] { cli: platform "https://github.com/roc-lang/basic-cli/releases/download/0.22.2/9zUBxb1LtXYVc4eR4hAtd1WQDwBYDhM6HQdZz1UFCm2m.tar.zst" }
+app [main!] { cli: platform "https://github.com/roc-lang/basic-cli/releases/download/0.23.0/GNN5tt2gKdX4dhawg4915C4YB193woHFdcCkz31fhGxv.tar.zst" }
 
 import cli.Cmd
 import cli.Env
@@ -26,7 +26,7 @@ main! = |args| {
 	kai = if setting!("KAI") == "" "kai" else setting!("KAI")
 	releases = if setting!("ARCHEION_RELEASE_DIR") == "" "/var/tmp/archeion-releases" else setting!("ARCHEION_RELEASE_DIR")
 	match args.map(OsStr.display) {
-		[_, "stage"] => {
+		["stage"] => {
 			pinned : { release : Str, url : Str, sha256 : Str }
 			pinned = Json.parse(Path.read_utf8!(Path.utf8("${study}/preload.lock.json"))?)?
 			host = if setting!(LyceumWebsite.staging_host) == "" "lyceum-staging" else setting!(LyceumWebsite.staging_host)
@@ -70,7 +70,7 @@ main! = |args| {
 				}
 			}
 		}
-		[_, "promote"] => {
+		["promote"] => {
 			pinned : { release : Str, url : Str, sha256 : Str }
 			pinned = Json.parse(Path.read_utf8!(Path.utf8("${study}/preload.lock.json"))?)?
 			version = Str.drop_prefix(pinned.release, "preload-")

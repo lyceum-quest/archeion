@@ -1,4 +1,4 @@
-app [main!] { cli: platform "https://github.com/roc-lang/basic-cli/releases/download/0.22.2/9zUBxb1LtXYVc4eR4hAtd1WQDwBYDhM6HQdZz1UFCm2m.tar.zst" }
+app [main!] { cli: platform "https://github.com/roc-lang/basic-cli/releases/download/0.23.0/GNN5tt2gKdX4dhawg4915C4YB193woHFdcCkz31fhGxv.tar.zst" }
 
 import cli.OsStr
 import cli.Path
@@ -15,7 +15,7 @@ import Citation
 # Usage: roc scripts/lyceum-import-config.roc <conllu/generated/work-model> [--replace <greek-urn> <english-urn>]
 Unit : { ref : Str, tokens : List(Str), prose : Str, literal : Str }
 
-main! = |args| match List.map(List.drop_first(args, 1), OsStr.display) {
+main! = |args| match List.map(args, OsStr.display) {
 	[dir] => run!(dir, Err(NoReplacement))
 	[dir, "--replace", greek_urn, english_urn] => run!(dir, Ok({ greek_urn, english_urn }))
 	_ => Err(Usage("lyceum-import-config.roc <conllu/generated/work-model> [--replace <greek-urn> <english-urn>]"))
