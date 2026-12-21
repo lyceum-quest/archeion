@@ -14,7 +14,8 @@ import LyceumWebsite
 #          (git-ignored).
 #   lsj    writes lsj.db: `definitions` holds every English gloss (<tr>) of each LSJ headword, in the entry's order;
 #          `shortdefs` its first senses (the first gloss of each top-level sense, up to four), or for an entry with no
-#          gloss its text cut short, or the meaning of the entry a bare cross-reference names ("v. εἴδω").
+#          gloss its text cut short, or the meaning of the entry a bare cross-reference names ("v. εἴδω"); led by the
+#          LSJ gloss closest to how the generated works (conllu/generated) gloss the lemma (Lexicon.corpus_short).
 #   morph  writes morph.db from Opera Graeca Adnotata v0.2.0's CoNLL-U (CC BY-SA 4.0; ../OGA, see AGENTS.md): one row
 #          per form, lemma and tag OGA gives a word, leaving out an analysis under 5% of its form's tokens, most
 #          frequent first, with the lemma's short definition from lsj.db.
@@ -24,6 +25,7 @@ import LyceumWebsite
 lexica_commit = "1c34cdf756c63cf37db61bd366d733431dbd7aa0"
 lsj_dir = "data/lexica/lsj"
 oga_dir = "../OGA/opera_graeca_adnotata_v0.2.0/workspace/conllu"
+generated_dir = "conllu/generated"
 
 main! = |args| {
 	releases = if setting!("ARCHEION_RELEASE_DIR") == "" "/var/tmp/archeion-releases" else setting!("ARCHEION_RELEASE_DIR")
@@ -56,7 +58,8 @@ lsj! = |out| {
 		xml = Path.read_utf8!(Path.utf8("${lsj_dir}/${file}")) ? |_| Lexica("${lsj_dir}/${file} is missing; run `kai run lexica-sources`")
 		$entries = List.concat($entries, Lexicon.entries(xml))
 	}
-	headwords = Lexicon.headwords($entries)
+	glossed = glosses!(generated_dir)?
+	headwords = Lexicon.headwords($entries, Lexicon.usage(glossed))
 	rows = List.map_with_index(headwords, |h, i| {
 		values = List.map([h.lemma, h.lemma_normalized, h.definitions, h.short], Lexicon.sql_text)
 		"INSERT INTO headwords VALUES (${U64.to_str(i + 1)}, ${Str.join_with(values, ", ")});"
@@ -82,7 +85,8 @@ lsj! = |out| {
 		\\CREATE INDEX idx_shortdef_normalized ON shortdefs(lemma_normalized);
 	_ = write_db!("${out}/lsj.db", before, rows, [], after)?
 	resolved = List.len(List.keep_if(headwords, |h| h.resolved))
-	Stdout.line!("wrote ${out}/lsj.db: ${U64.to_str(List.len($entries))} LSJ entries, ${U64.to_str(List.len(headwords))} headwords (${U64.to_str(resolved)} cross-references resolved)")
+	reordered = List.len(List.keep_if(headwords, |h| h.reordered))
+	Stdout.line!("wrote ${out}/lsj.db: ${U64.to_str(List.len($entries))} LSJ entries, ${U64.to_str(List.len(headwords))} headwords (${U64.to_str(resolved)} cross-references resolved; ${U64.to_str(reordered)} short definitions led by the sense ${U64.to_str(List.len(glossed))} glossed tokens of the generated works use)")
 }
 
 morph! = |out| {
@@ -225,3 +229,27 @@ run! = |program, args| {
 }
 
 setting! = |key| LyceumWebsite.setting(key, Env.var_str!(OsStr.from_str(key)) ?? "", Path.read_utf8!(Path.utf8(LyceumWebsite.dotenv_path)) ?? "")
+
+# Each glossed word of the generated works (conllu/generated/<work>-<model>/output.conllu) as its lemma (OGA's, without
+# a homograph number) and its English gloss (MISC gloss=).
+glosses! = |dir| {
+	listed = Path.list!(Path.utf8(dir)) ? |_| Lexica("${dir} is missing")
+	var $out = []
+	for work in List.sort_with(List.map(listed, |p| p.display()), compare) {
+		path = "${work}/output.conllu"
+		if Path.exists!(Path.utf8(path)) ?? Bool.False {
+			for line in Str.split_on(Path.read_utf8!(Path.utf8(path))?, "\n") {
+				match Str.split_on(line, "\t") {
+					[id, _, lemma, upos, _, _, _, _, _, misc] => {
+						gloss = List.fold(Str.split_on(misc, "|"), "", |found, part| if found == "" and Str.starts_with(part, "gloss=") Str.drop_prefix(part, "gloss=") else found)
+						if upos != "u" and lemma != "" and lemma != "_" and gloss != "" and gloss != "_" and !Str.contains(id, "-") and !Str.contains(id, ".") {
+							$out = List.append($out, (Lexicon.strip_digits(lemma), gloss))
+						}
+					}
+					_ => {}
+				}
+			}
+		}
+	}
+	Ok($out)
+}

@@ -559,7 +559,7 @@ Lexicon :: [].{
 
 	# ---------- LSJ entries ----------
 
-	Entry : { lemma : Str, senses : List(Str), short : Str, see : Str, size : U64 }
+	Entry : { lemma : Str, senses : List(Str), heads : List(Str), picks : List(Str), short : Str, see : Str, size : U64 }
 
 	# The entries of one of the Perseus LSJ files (grc.lsj.perseus-engN.xml): each <entryFree>'s headword (its Beta Code
 	# key), every English translation (<tr>) it gives in order, its short definition, and the headword a bare
@@ -580,9 +580,10 @@ Lexicon :: [].{
 						body = drop_elements(raw, "etym")
 						senses = translations(body)
 						see = reference(body)
-						short = if List.is_empty(senses) gist(body) else Str.join_with(first_senses(body, senses), "; ")
+						picks = if List.is_empty(senses) [] else first_senses(body, senses)
+						short = if List.is_empty(senses) gist(body) else Str.join_with(picks, "; ")
 						if short != "" or see != "" {
-							$out = List.append($out, { lemma, senses: List.map(senses, |s| s.text), short, see, size: Str.count_utf8_bytes(body) })
+							$out = List.append($out, { lemma, senses: List.map(senses, |s| s.text), heads: sense_heads(body, senses), picks, short, see, size: Str.count_utf8_bytes(body) })
 						}
 					}
 				}
@@ -684,17 +685,33 @@ Lexicon :: [].{
 	}
 
 	# Up to four senses: the first gloss of each top-level sense (A, B, C… or I, II…) when there are several, so a big
-	# entry reads "pick up; count; say", then the next glosses in order.
+	# entry reads "pick up; count; say", then the next glosses in order. Perseus tags the paragraph of forms and
+	# etymology that opens a big entry as a top-level sense and then repeats its label for the first real sense
+	# (ἔχω, ποιέω, τίθημι: A … A); that paragraph's glosses ("check", from a cognate) are left out.
 	first_senses : Str, List(Translation) -> List(Str)
-	first_senses = |body, all| {
-		tops = sense_tops(body)
+	first_senses = |body, found| {
+		labelled = sense_tops(body)
+		var $tops = []
+		var $all = found
+		for (top, i) in List.map_with_index(labelled, |t, i| (t, i)) {
+			match List.get(labelled, i + 1) {
+				Ok(next) if next.label == top.label => {
+					$all = List.keep_if($all, |t| t.at < top.at or t.at >= next.at)
+				}
+				_ => {
+					$tops = List.append($tops, top.at)
+				}
+			}
+		}
+		tops = $tops
+		all = $all
 		var $picked = []
 		if List.len(tops) > 1 {
 			for (top, i) in List.map_with_index(tops, |t, i| (t, i)) {
 				next = List.get(tops, i + 1) ?? 0
 				last = i + 1 >= List.len(tops)
-				found = List.find_first(all, |t| t.at > top and (last or t.at < next))
-				match found {
+				hit = List.find_first(all, |t| t.at > top and (last or t.at < next))
+				match hit {
 					Ok(t) => if List.len($picked) < 4 and !List.contains($picked, t.text) {
 						$picked = List.append($picked, t.text)
 					}
@@ -710,7 +727,32 @@ Lexicon :: [].{
 		$picked
 	}
 
-	sense_tops : Str -> List(U64)
+	# The gloss each sense, at any level, opens with: LSJ's heading for that sense ("have, hold", "possess", "give"),
+	# where the glosses after it translate quoted passages ("to have received", "having indulged").
+	sense_heads : Str, List(Translation) -> List(Str)
+	sense_heads = |body, all| {
+		parts = Str.split_on(body, "<sense ")
+		var $at = Str.count_utf8_bytes(List.first(parts) ?? "")
+		var $starts = []
+		for part in List.drop_first(parts, 1) {
+			$starts = List.append($starts, $at)
+			$at = $at + 7 + Str.count_utf8_bytes(part)
+		}
+		var $out = []
+		for (start, i) in List.map_with_index($starts, |s, i| (s, i)) {
+			end = List.get($starts, i + 1) ?? Str.count_utf8_bytes(body)
+			match List.find_first(all, |t| t.at > start and t.at < end) {
+				Ok(t) => if !List.contains($out, t.text) {
+					$out = List.append($out, t.text)
+				}
+				Err(_) => {}
+			}
+		}
+		$out
+	}
+
+	# The top-level senses' byte offsets, with their label and level ("A 1", "II 2").
+	sense_tops : Str -> List({ at : U64, label : Str })
 	sense_tops = |body| {
 		parts = Str.split_on(body, "<sense ")
 		var $at = Str.count_utf8_bytes(List.first(parts) ?? "")
@@ -720,8 +762,9 @@ Lexicon :: [].{
 				Ok({ before, after: _ }) => before
 				Err(_) => ""
 			}
-			if Str.contains(tag, "level=\"1\"") or Str.contains(tag, "level=\"2\"") {
-				$out = List.append($out, $at)
+			level = if Str.contains(tag, "level=\"1\"") "1" else if Str.contains(tag, "level=\"2\"") "2" else ""
+			if level != "" {
+				$out = List.append($out, { at: $at, label: "${attribute(" ${tag}", "n")} ${level}" })
 			}
 			$at = $at + 7 + Str.count_utf8_bytes(part)
 		}
@@ -879,7 +922,8 @@ Lexicon :: [].{
 	is_lower = |b| b >= 'a' and b <= 'z'
 
 	# Not a gloss: transliterations and other languages' accented letters, brackets and slashes, German or Italian words,
-	# an author's abbreviation ("Il. A", "Pl. R"), a stem or suffix (-ος), an ellipsis, or a bare abbreviation.
+	# an author's abbreviation ("Il. A", "Pl. R"), a stem or suffix (-ος), an ellipsis, or a bare abbreviation, accented
+	# or not ("Aër.", Hippocrates' Airs).
 	bad : Str -> Bool
 	bad = |raw| {
 		marked = List.any(points(Str.to_utf8("āēīōūṛṇṃḥśṣáéíóúàèìòù()/*[]_")), |c| List.contains(points(Str.to_utf8(raw)), c))
@@ -908,7 +952,7 @@ Lexicon :: [].{
 		last = List.last(bytes) ?? 0
 		dashed = first == '-' or last == '-'
 		ellipsis = Str.contains(raw, "..")
-		bare_abbreviation = is_upper(first) and last == '.' and List.all(List.drop_last(List.drop_first(bytes, 1), 1), |b| is_upper(b) or is_lower(b))
+		bare_abbreviation = is_upper(first) and last == '.' and List.all(List.drop_last(List.drop_first(bytes, 1), 1), |b| is_upper(b) or is_lower(b) or b >= 128)
 		# "Il. 5", "Th.1"
 		var $j2 = 1
 		while $j2 < n and is_lower(List.get(bytes, $j2) ?? 0) {
@@ -931,17 +975,18 @@ Lexicon :: [].{
 
 	# ---------- Headwords ----------
 
-	Headword : { lemma : Str, lemma_normalized : Str, definitions : Str, short : Str, resolved : Bool }
+	Headword : { lemma : Str, lemma_normalized : Str, definitions : Str, short : Str, resolved : Bool, reordered : Bool }
 
-	Group : { lemma : Str, lemma_normalized : Str, senses : List(Str), short : Str, see : Str }
+	Group : { lemma : Str, lemma_normalized : Str, senses : List(Str), heads : List(Str), picks : List(Str), short : Str, see : Str, usage : Str }
 
 	# lsj.db's rows, in the LSJ's (alphabetical) order. Homographs (λύω¹, λύω²) share a row: the largest entry's short
 	# definition and cross-reference, every entry's glosses (the largest entry's first). An entry with no gloss whose text
 	# is a bare cross-reference ("v. ψαθυρός", "= εἷς") or short takes the short definition of the entry it names: that
-	# headword, or else the first with its lookup key that has glosses. `definitions` is the glosses as a JSON array, or
-	# else the short definition; a headword with neither is left out.
-	headwords : List(Entry) -> List(Headword)
-	headwords = |all| {
+	# headword, or else the first with its lookup key that has glosses. A short definition is then led by the meaning the
+	# generated works use (corpus_short), the referring lemma's for a cross-reference. `definitions` is the glosses as a
+	# JSON array, or else the short definition; a headword with neither is left out.
+	headwords : List(Entry), Usage -> List(Headword)
+	headwords = |all, counts| {
 		var $positions = Dict.empty()
 		var $lemmas = []
 		for (e, i) in List.map_with_index(all, |e, i| (e, i)) {
@@ -967,18 +1012,24 @@ Lexicon :: [].{
 				lemma,
 				lemma_normalized: key,
 				senses: merged_senses(homographs),
+				heads: with_short.map_ok(|e| e.heads) ?? [],
+				picks: with_short.map_ok(|e| e.picks) ?? [],
 				short: with_short.map_ok(|e| e.short) ?? "",
 				see: largest.map_ok(|e| e.see) ?? "",
+				usage: if Dict.contains(counts, "=${lemma}") "=${lemma}" else if Dict.contains(counts, "~${key}") "~${key}" else "",
 			})
 		}
 		var $out = []
 		for g in $groups {
 			bare = g.see != "" and List.is_empty(g.senses) and (g.short == "" or Str.count_utf8_bytes(g.short) < 30 or Str.starts_with(g.short, "v.") or Str.starts_with(g.short, "V.") or Str.starts_with(g.short, "="))
 			named = if bare referenced(List.keep_oks(Dict.get($by_key, normalize(g.see)) ?? [], |i| List.get($groups, i)), g.see) else Err(NotBare)
-			short = named ?? g.short
+			(short, lsj) = match named {
+				Ok(t) => (corpus_short(t, counts, if g.usage == "" t.usage else g.usage), t.short)
+				Err(_) => (corpus_short(g, counts, g.usage), g.short)
+			}
 			if short != "" {
 				definitions = if List.is_empty(g.senses) "[${json_string(short)}]" else "[${Str.join_with(List.map(g.senses, json_string), ",")}]"
-				$out = List.append($out, { lemma: g.lemma, lemma_normalized: g.lemma_normalized, definitions, short, resolved: short != g.short })
+				$out = List.append($out, { lemma: g.lemma, lemma_normalized: g.lemma_normalized, definitions, short, resolved: lsj != g.short, reordered: short != lsj })
 			}
 		}
 		$out
@@ -1017,20 +1068,265 @@ Lexicon :: [].{
 		List.map(ranked, |(gloss, _)| gloss)
 	}
 
-	# The short definition a cross-reference names: the headword itself, else one with its lookup key, preferring those
-	# with glosses, then the first. A headword that is itself only a cross-reference is not followed.
-	referenced : List(Group), Str -> Try(Str, [NotFound])
+	# The headword a cross-reference names: the headword itself, else one with its lookup key, preferring those with
+	# glosses, then the first. A headword that is itself only a cross-reference is not followed.
+	referenced : List(Group), Str -> Try(Group, [NotFound])
 	referenced = |candidates, see| {
 		usable = List.keep_if(candidates, |t| t.short != "" and (t.see == "" or !List.is_empty(t.senses)))
 		rank = |t| (if t.lemma == see 0 else 2) + (if List.is_empty(t.senses) 1 else 0)
-		best = List.fold(usable, Err(NotFound), |found, t| match found {
+		List.fold(usable, Err(NotFound), |found, t| match found {
 			Ok(b) => if rank(t) < rank(b) Ok(t) else found
 			Err(_) => Ok(t)
 		})
-		match best {
-			Ok(t) => Ok(t.short)
-			Err(_) => Err(NotFound)
+	}
+
+	# ---------- Corpus usage ----------
+
+	# How often the generated works gloss a lemma with an English stem: "=<lemma>\t<stem>" by OGA's lemma,
+	# "~<lookup key>\t<stem>" by its lookup key, and "=<lemma>" and "~<lookup key>" for its glossed tokens. A gloss counts
+	# its head word, the last of its `words`: "has-come" is come, "is-able" able, "of-the-city" city, "the" the.
+	Usage : Dict(Str, U64)
+
+	usage : List((Str, Str)) -> Usage
+	usage = |pairs| {
+		var $counts = Dict.empty()
+		for (lemma, gloss) in pairs {
+			match List.last(words(gloss)) {
+				Ok(head) => {
+					for k in ["=${lemma}", "~${normalize(lemma)}"] {
+						$counts = Dict.insert($counts, k, (Dict.get($counts, k) ?? 0) + 1)
+						key = "${k}\t${head.stem}"
+						$counts = Dict.insert($counts, key, (Dict.get($counts, key) ?? 0) + 1)
+					}
+				}
+				Err(_) => {}
+			}
 		}
+		$counts
+	}
+
+	# LSJ orders senses historically, so its first ones can be rare, poetic or etymological (λέγω "pick up", εἰμί
+	# "exist"). Where the generated works gloss the lemma (`usage`, its key prefix), the short definition leads with the
+	# LSJ gloss closest to how they use it:
+	#   1. the English stem the works use most for the lemma among the stems of its LSJ glosses (ἔχω: have; δίδωμι:
+	#      give), if at least two of its tokens are glossed with it;
+	#   2. of the LSJ glosses holding that stem whose every word the works use for the lemma at least twice ("give", not
+	#      "give freely"), the one LSJ does not doubt ("hand" over "hand?"), then the one with the fewest function words
+	#      but an infinitive's "to" ("believe" over "believe that", "see" over "do you see"), then the fewest inflected
+	#      words ("to be" over "is"), then a sense's heading (the gloss a sense opens with, "come") over a quoted passage's
+	#      ("have come"), then the most uses of its words ("have, hold" over "to have"), then the fewest words, then the
+	#      first.
+	# The entry's first senses follow in the LSJ's order, leaving out one the lead already says; four at most. A lemma
+	# the works do not gloss, or with no such gloss, keeps the LSJ's order.
+	corpus_short : Group, Usage, Str -> Str
+	corpus_short = |g, counts, prefix|
+		if prefix == "" or List.is_empty(g.senses) {
+			g.short
+		} else {
+			count = |stem| Dict.get(counts, "${prefix}\t${stem}") ?? 0
+			top = List.fold(g.senses, { stem: "", n: 0 }, |best, gloss| List.fold(words(gloss), best, |b, w| {
+				n = count(w.stem)
+				if n > b.n { stem: w.stem, n } else b
+			}))
+			measured = List.map_with_index(g.senses, |gloss, i| {
+				ws = words(gloss)
+				plain = ascii_words(gloss)
+				function = List.len(List.keep_if(plain, |w| List.contains(function_words, irregular_or_self(w)))) - (if List.first(plain) == Ok("to") 1 else 0)
+				{
+					gloss,
+					i,
+					ws,
+					unused: List.len(List.keep_if(ws, |w| count(w.stem) < 2)),
+					doubted: if Str.contains(gloss, "?") 1 else 0,
+					function,
+					inflected: List.len(List.keep_if(ws, |w| w.inflected)),
+					quoted: if List.contains(g.heads, gloss) 0 else 1,
+					uses: List.fold(ws, 0, |sum, w| count(w.stem) + sum),
+				}
+			})
+			candidates = List.keep_if(measured, |x| x.unused == 0 and List.any(x.ws, |w| w.stem == top.stem))
+			if top.n < 2 or List.is_empty(candidates) {
+				g.short
+			} else {
+				better = |x, y|
+					if x.doubted != y.doubted {
+						x.doubted < y.doubted
+					} else if x.function != y.function {
+						x.function < y.function
+					} else if x.inflected != y.inflected {
+						x.inflected < y.inflected
+					} else if x.quoted != y.quoted {
+						x.quoted < y.quoted
+					} else if x.uses != y.uses {
+						x.uses > y.uses
+					} else if List.len(x.ws) != List.len(y.ws) {
+						List.len(x.ws) < List.len(y.ws)
+					} else {
+						x.i < y.i
+					}
+				lead = List.fold(candidates, List.first(candidates) ?? { gloss: "", i: 0, ws: [], unused: 0, doubted: 0, function: 0, inflected: 0, quoted: 0, uses: 0 }, |b, x| if better(x, b) x else b)
+				said = List.map(lead.ws, |w| w.stem)
+				rest = List.keep_if(g.picks, |p| {
+					ws = words(p)
+					p != lead.gloss and !(!List.is_empty(ws) and List.all(ws, |w| List.contains(said, w.stem)))
+				})
+				Str.join_with(List.take_first(List.prepend(rest, lead.gloss), 4), "; ")
+			}
+		}
+
+	irregular_or_self : Str -> Str
+	irregular_or_self = |w| {
+		base = irregular(w)
+		if base == "" w else base
+	}
+
+	Word : { word : Str, stem : Str, inflected : Bool }
+
+	# A gloss's English words, each once, with their stems: "gave", "giving", "given" and "gives" are all giv, "men" is
+	# man. Function words ("the", "of", "will", "he") are left out unless the gloss has nothing else ("the", "and").
+	words : Str -> List(Word)
+	words = |gloss| {
+		all = List.map(ascii_words(gloss), english_word)
+		content = List.keep_if(all, |w| !List.contains(function_words, w.word))
+		var $out = []
+		for w in if List.is_empty(content) all else content {
+			if !List.any($out, |o| o.stem == w.stem) {
+				$out = List.append($out, w)
+			}
+		}
+		$out
+	}
+
+	function_words : List(Str)
+	function_words = ["a", "an", "the", "of", "to", "in", "on", "at", "by", "for", "with", "from", "into", "upon", "unto", "and", "or", "but", "nor", "not", "no", "as", "so", "than", "then", "that", "this", "these", "those", "there", "here", "it", "he", "she", "they", "we", "you", "me", "my", "our", "us", "your", "thy", "thee", "thou", "who", "whom", "whose", "which", "what", "when", "where", "while", "how", "why", "if", "because", "will", "shall", "would", "should", "can", "could", "may", "might", "must", "let", "oh", "one", "ones", "thing", "things", "up", "down", "out", "off", "away", "back"]
+
+	# Lower-case runs of two or more ASCII letters.
+	ascii_words : Str -> List(Str)
+	ascii_words = |s| {
+		var $out = []
+		var $word = []
+		for b in List.append(Str.to_utf8(s), ' ') {
+			c = if b >= 'A' and b <= 'Z' b + 32 else b
+			if c >= 'a' and c <= 'z' {
+				$word = List.append($word, c)
+			} else {
+				if List.len($word) >= 2 {
+					$out = List.append($out, Str.from_utf8_lossy($word))
+				}
+				$word = []
+			}
+		}
+		$out
+	}
+
+	english_word : Str -> Word
+	english_word = |w| {
+		base = irregular(w)
+		if base != "" {
+			{ word: base, stem: drop_e(base), inflected: Bool.True }
+		} else {
+			cut = suffixless(w)
+			{ word: w, stem: drop_e(cut), inflected: cut != w }
+		}
+	}
+
+	# Regular endings: -ies, -ing, -ed, -es after a sibilant, -s.
+	suffixless : Str -> Str
+	suffixless = |w| {
+		n = Str.count_utf8_bytes(w)
+		if n > 4 and Str.ends_with(w, "ies") {
+			Str.concat(drop_bytes(w, 3), "y")
+		} else if n > 5 and Str.ends_with(w, "ing") {
+			undouble(drop_bytes(w, 3))
+		} else if n > 4 and Str.ends_with(w, "ed") {
+			undouble(drop_bytes(w, 2))
+		} else if n > 4 and List.any(["ches", "shes", "sses", "xes", "zes"], |e| Str.ends_with(w, e)) {
+			drop_bytes(w, 2)
+		} else if n > 3 and Str.ends_with(w, "s") and !List.any(["ss", "us", "is"], |e| Str.ends_with(w, e)) {
+			drop_bytes(w, 1)
+		} else {
+			w
+		}
+	}
+
+	drop_bytes : Str, U64 -> Str
+	drop_bytes = |w, k| Str.from_utf8_lossy(List.drop_last(Str.to_utf8(w), k))
+
+	# "runn" (running) is run; "call" and "pass" keep theirs.
+	undouble : Str -> Str
+	undouble = |w| {
+		b = Str.to_utf8(w)
+		n = List.len(b)
+		last = List.get(b, n - 1) ?? 0
+		if n >= 3 and last == (List.get(b, n - 2) ?? 0) and !List.contains(['l', 's', 'e', 'o'], last) drop_bytes(w, 1) else w
+	}
+
+	drop_e : Str -> Str
+	drop_e = |w| if Str.count_utf8_bytes(w) > 3 and Str.ends_with(w, "e") and !Str.ends_with(w, "ee") drop_bytes(w, 1) else w
+
+	# The base of an irregular form, or "".
+	irregular : Str -> Str
+	irregular = |w| match w {
+		"is" | "am" | "are" | "was" | "were" | "been" | "being" => "be"
+		"has" | "had" | "having" => "have"
+		"does" | "did" | "done" | "doing" => "do"
+		"went" | "gone" | "goes" | "going" => "go"
+		"came" | "comes" | "coming" => "come"
+		"gave" | "given" | "gives" | "giving" => "give"
+		"took" | "taken" | "takes" | "taking" => "take"
+		"saw" | "seen" | "sees" | "seeing" => "see"
+		"knew" | "known" | "knows" | "knowing" => "know"
+		"made" | "makes" | "making" => "make"
+		"said" | "says" | "saying" => "say"
+		"spoke" | "spoken" => "speak"
+		"told" => "tell"
+		"led" => "lead"
+		"brought" => "bring"
+		"held" => "hold"
+		"found" => "find"
+		"became" => "become"
+		"began" | "begun" => "begin"
+		"sent" => "send"
+		"stood" => "stand"
+		"wrote" | "written" => "write"
+		"ran" => "run"
+		"fell" | "fallen" => "fall"
+		"ate" | "eaten" => "eat"
+		"drank" | "drunk" => "drink"
+		"thought" => "think"
+		"sought" => "seek"
+		"taught" => "teach"
+		"fought" => "fight"
+		"bought" => "buy"
+		"felt" => "feel"
+		"kept" => "keep"
+		"met" => "meet"
+		"heard" => "hear"
+		"paid" => "pay"
+		"sat" => "sit"
+		"struck" | "stricken" => "strike"
+		"chose" | "chosen" => "choose"
+		"rose" | "risen" => "rise"
+		"drove" | "driven" => "drive"
+		"bore" | "borne" | "born" => "bear"
+		"slew" | "slain" => "slay"
+		"threw" | "thrown" => "throw"
+		"grew" | "grown" => "grow"
+		"died" | "dying" => "die"
+		"lying" => "lie"
+		"men" => "man"
+		"women" => "woman"
+		"children" => "child"
+		"feet" => "foot"
+		"brethren" => "brother"
+		"him" | "his" => "he"
+		"her" | "hers" => "she"
+		"them" | "their" | "theirs" => "they"
+		"its" => "it"
+		"mine" => "me"
+		"yours" => "you"
+		"himself" | "herself" | "itself" | "themselves" | "myself" | "yourself" | "yourselves" | "ourselves" | "oneself" => "self"
+		_ => ""
 	}
 
 	compare_bytes : Str, Str -> [Before, Same, After]

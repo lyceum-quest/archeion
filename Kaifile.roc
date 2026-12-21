@@ -239,8 +239,9 @@ kaifile = Std.kaifile([
 
 	# The reader's dictionary and morphology databases from CC BY-SA sources (scripts/lexica.roc), into
 	# ARCHEION_RELEASE_DIR/lexica/: lexica-sources downloads the Perseus LSJ at a pinned commit into data/lexica/
-	# (git-ignored); build-lsj writes lsj.db from it (glosses and first-sense short definitions); build-morph writes
-	# morph.db from Opera Graeca Adnotata's CoNLL-U (../OGA), with lsj.db's short definitions. Nothing is deployed.
+	# (git-ignored); build-lsj writes lsj.db from it (glosses and first-sense short definitions, led by the sense
+	# conllu/generated uses); build-morph writes morph.db from Opera Graeca Adnotata's CoNLL-U (../OGA), with lsj.db's
+	# short definitions. Nothing is deployed.
 	Task("lexica-sources", [Use("dev"), Run(["roc", "scripts/lexica.roc", "fetch"])]),
 
 	Task("build-lsj", [Use("dev"), Run(["roc", "scripts/lexica.roc", "lsj"])]),

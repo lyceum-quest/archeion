@@ -241,6 +241,15 @@ kai run build-lsj        # lsj.db: every English gloss of each headword (definit
 kai run build-morph      # morph.db: each form, lemma and tag in OGA's CoNLL-U, with the lemma's short definition
 ```
 
+A short definition is the first gloss of each of the entry's top-level senses, up to four, in the LSJ's order, which
+is historical: a big entry can open with a rare, poetic or etymological sense (λέγω "pick up", εἰμί "exist"), or with
+the paragraph of forms Perseus tags as a first sense (ἔχω "check", left out). So where the generated works
+(`conllu/generated/`) gloss the lemma, it leads with the LSJ gloss closest to how they use it: the stem their glosses
+use most (ἔχω: have; δίδωμι: give), in the plainest LSJ gloss holding it whose every word they use for the lemma (ἔχω
+"have, hold", δίδωμι "give", εἰμί "to be"). The rule and its tie-breaks are at `corpus_short` in
+`scripts/Lexicon.roc`. The other senses keep the LSJ's order, and a lemma the works do not gloss keeps it whole, so
+`lsj.db` changes as the generated works grow: rebuild it, and `morph.db` after it, before a release.
+
 Lemmas and forms are normalized as the website looks them up. Nothing is deployed (`deploy-lyceum-data` installs only
 `texts.db` and `editions.db`): once the website's `data/` and its hosts serve these files, `publish-archeion` releases
 them.
