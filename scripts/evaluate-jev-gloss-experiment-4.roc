@@ -323,6 +323,11 @@ parse_next_gloss_line = |lines, target, rest_targets, found|
 		}
 	}
 
+# Workaround for a Roc compiler stack overflow (roc-issues archive/BUG-043: two unannotated mutually recursive
+# functions, one calling from a list match nested in another, overflow `roc check` on nightlies 09-27 to 10-01).
+# Fixed upstream in nightly-2026-10-02; remove this annotation once Archeion moves to that nightly or later
+# (which also needs a basic-cli newer than 0.23.0).
+parse_gloss_lines : List(Str), List(Target), List(GlossRow) -> Try(List(GlossRow), [MissingOriginalOutput(Str), OriginalOutputMismatch(Str, Str), InvalidOriginalOutputLine(Str)])
 parse_gloss_lines = |lines, target_rows, found|
 	match target_rows {
 		[] => Ok(found)
