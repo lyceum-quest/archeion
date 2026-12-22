@@ -1,5 +1,5 @@
 # metron: measure Archeion's works and ask Jev closed questions (see metron/package/main.roc and PIPELINE.md).
-#   metron difficulty <works-dir> [<output.json>]   difficulty-v1 of every <work>-<model>/ in <works-dir>, as JSON
+#   metron difficulty <works-dir> [<output.json>]   difficulty-v2 of every <work>-<model>/ in <works-dir>, as JSON
 #   metron decide [<request.json> | -]               Jev's answers to { state, questions }, as JSON
 #   metron grade [<answer.json> | -]                 Jev's verdict on a learner's answer, as JSON
 # decide and grade read stdin without a file or with -, print JSON on stdout, and on failure print a message on

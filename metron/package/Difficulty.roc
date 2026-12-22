@@ -3,10 +3,12 @@ import RawJson
 # How hard each passage and work is to read, from its CoNLL-U and canonical passages (units). The formula is named
 # `formula`; its weights and settings are the first definitions below, so a refit changes them and the version here.
 #
-# Running words are rows whose UPOS is not `u` (punctuation) and that are not OGA placeholder rows (MISC `e_N`).
+# Running words are rows whose UPOS is not `u` (punctuation), that are not OGA placeholder rows (MISC `e_N`), and
+# whose form has a Greek letter (an edition's sigla and page or fable numbers, as in OGA's Aesop, are not words). A
+# lemma's homograph number is dropped (OGA's λέγω3 and ἤ1 are λέγω and ἤ, as Archeion's own treebanks write them).
 # Metrics, for a passage (its words) and for a work (all its words):
 #   rare_share           share of words whose lemma is not among the `frequent_lemmas` most frequent lemmas of all
-#                        the works measured together
+#                        the works measured together; names count as known, as in need95
 #   dependency_distance  mean |HEAD - ID| over words with HEAD > 0
 #   crossing_share       share of those dependency arcs that cross another such arc of the same sentence (hyperbaton)
 #   sentence_length      words per sentence: for a passage, the mean length of the sentences it has words in; for a
@@ -15,15 +17,20 @@ import RawJson
 #                        (Mood=p)
 #   need95, need98       (works) how many distinct lemmas, most frequent in the work first, a learner who knows none
 #                        needs to know 95% / 98% of its words; names count as known
-# A passage's score: each metric as a z-score over every passage of every work measured, weighted by `weights`, then
-# as a percentile (0 the easiest passage, 100 the hardest). A work's score is the word-weighted mean of its passages'.
+# The scale: every work measured is cut into sections of whole sentences of about `section_words` words (a section
+# ends at the first sentence end after that many; a last section under half that joins the one before). A section's
+# composite is each metric as a z-score over every section measured, weighted by `weights`; its score is the
+# composite's percentile among all sections' (0 the easiest, 100 the hardest). A work's score is the word-weighted
+# mean of its sections'. A passage (a canonical unit) is scored on the same scale: its composite with the sections'
+# z-scores, as a percentile among the sections'. Sections of one size keep a work's score from depending on how long
+# its canonical units are (a Bekker line, a verse, a chapter of Lucian).
 #
 # Names: OGA lowercases every lemma, so a lemma is a name if it starts with a capital or if most of its occurrences
 # that do not open a sentence or follow punctuation are capitalised.
 Difficulty :: [].{
 
 	formula : Str
-	formula = "difficulty-v1"
+	formula = "difficulty-v2"
 
 	# Weights of the passage z-scores in the composite; they sum to 1.
 	Weights : { rare_share : F64, dependency_distance : F64, crossing_share : F64, sentence_length : F64, hard_forms : F64 }
@@ -33,6 +40,9 @@ Difficulty :: [].{
 
 	frequent_lemmas : U64
 	frequent_lemmas = 500
+
+	section_words : U64
+	section_words = 60
 
 	# A work: its id, its CoNLL-U, and its canonical passages (each a ref and the `t_N` ids of its tokens, as in
 	# units.jsonl).
@@ -47,8 +57,14 @@ Difficulty :: [].{
 		names = name_set(all_tokens)
 
 		var $passages = []
+		var $sections = []
 		var $work_rows = []
 		for p in parsed {
+			passage_metrics = |words| {
+				touched = distinct(List.map(words, |t| t.sentence))
+				length = mean(List.map(touched, |s| U64.to_f64(List.get(p.parsed.sentence_words, s) ?? 0)))
+				measure(words, frequent, names, length)
+			}
 			for unit in p.work.units {
 				tokens = List.keep_oks(
 					unit.tokens,
@@ -57,12 +73,13 @@ Difficulty :: [].{
 						Err(_) => Err(OutOfBounds)
 					},
 				)
-				words = List.keep_if(tokens, |t| t.word)
-				touched = distinct(List.map(words, |t| t.sentence))
-				length = mean(List.map(touched, |s| U64.to_f64(List.get(p.parsed.sentence_words, s) ?? 0)))
-				$passages = List.append($passages, { work: p.work.id, ref: unit.ref, metrics: measure(words, frequent, length) })
+				$passages = List.append($passages, { work: p.work.id, ref: unit.ref, metrics: passage_metrics(List.keep_if(tokens, |t| t.word)) })
 			}
 			words = List.keep_if(p.parsed.tokens, |t| t.word)
+			cut = sections(words)
+			for section in cut {
+				$sections = List.append($sections, { work: p.work.id, metrics: passage_metrics(section) })
+			}
 			sentences = List.count_if(p.parsed.sentence_words, |n| n > 0)
 			length = if sentences == 0 0.0 else U64.to_f64(List.len(words)) / U64.to_f64(sentences)
 			$work_rows = List.append(
@@ -70,7 +87,8 @@ Difficulty :: [].{
 				{
 					work: p.work.id,
 					passages: List.len(p.work.units),
-					metrics: measure(words, frequent, length),
+					sections: List.len(cut),
+					metrics: measure(words, frequent, names, length),
 					need95: need(words, names, 0.95),
 					need98: need(words, names, 0.98),
 				},
@@ -78,14 +96,16 @@ Difficulty :: [].{
 		}
 
 		norms = {
-			rare_share: norm(List.map($passages, |r| r.metrics.rare_share)),
-			dependency_distance: norm(List.map($passages, |r| r.metrics.dependency_distance)),
-			crossing_share: norm(List.map($passages, |r| r.metrics.crossing_share)),
-			sentence_length: norm(List.map($passages, |r| r.metrics.sentence_length)),
-			hard_forms: norm(List.map($passages, |r| r.metrics.hard_forms)),
+			rare_share: norm(List.map($sections, |r| r.metrics.rare_share)),
+			dependency_distance: norm(List.map($sections, |r| r.metrics.dependency_distance)),
+			crossing_share: norm(List.map($sections, |r| r.metrics.crossing_share)),
+			sentence_length: norm(List.map($sections, |r| r.metrics.sentence_length)),
+			hard_forms: norm(List.map($sections, |r| r.metrics.hard_forms)),
 		}
+		scale = List.sort_with(List.map($sections, |r| composite(r.metrics, norms)), |a, b| if a < b Before else if a > b After else Same)
+		section_scores = List.map($sections, |r| percentile(scale, composite(r.metrics, norms)))
 		composites = List.map($passages, |r| composite(r.metrics, norms))
-		scores = percentiles(composites)
+		scores = List.map(composites, |c| percentile(scale, c))
 
 		passage_json = List.map_with_index(
 			$passages,
@@ -102,7 +122,7 @@ Difficulty :: [].{
 			|w| {
 				var $weighted = 0.0
 				var $weight = 0.0
-				for (r, score) in List.map_with_index($passages, |r, i| (r, List.get(scores, i) ?? 0.0)) {
+				for (r, score) in List.map_with_index($sections, |r, i| (r, List.get(section_scores, i) ?? 0.0)) {
 					if r.work == w.work {
 						$weighted = $weighted + U64.to_f64(r.metrics.words) * score
 						$weight = $weight + U64.to_f64(r.metrics.words)
@@ -110,7 +130,7 @@ Difficulty :: [].{
 				}
 				score = if $weight == 0.0 0.0 else $weighted / $weight
 				fields = List.concat(
-					[("work", RawJson.string(w.work)), ("passages", w.passages.to_str())],
+					[("work", RawJson.string(w.work)), ("passages", w.passages.to_str()), ("sections", w.sections.to_str())],
 					List.concat(metric_fields(w.metrics), [("need95", w.need95.to_str()), ("need98", w.need98.to_str()), ("score", RawJson.number(score, 2))]),
 				)
 				RawJson.object(fields)
@@ -135,6 +155,7 @@ Difficulty :: [].{
 			("formula", RawJson.string(formula)),
 			("weights", settings),
 			("frequent_lemmas", frequent_lemmas.to_str()),
+			("section_words", section_words.to_str()),
 			("norms", norms_json),
 			("works", "[\n${Str.join_with(work_json, ",\n")}\n]"),
 			("passages", "[\n${Str.join_with(passage_json, ",\n")}\n]"),
@@ -188,7 +209,7 @@ parse = |conllu| {
 
 block_tokens : List(Row), U64 -> List(Token)
 block_tokens = |rows, sentence| {
-	is_word = |row| row.upos != "u" and !Str.starts_with(row.key, "e_")
+	is_word = |row| row.upos != "u" and !Str.starts_with(row.key, "e_") and greek(row.form)
 	arcs = List.keep_oks(rows, |row| if is_word(row) and row.head > 0 Ok({ lo: U64.min(row.id, row.head), hi: U64.max(row.id, row.head) }) else Err(NoArc))
 	crosses = |lo, hi| List.any(arcs, |b| (lo < b.lo and b.lo < hi and hi < b.hi) or (b.lo < lo and lo < b.hi and b.hi < hi))
 	var $previous_mark = Bool.True
@@ -203,7 +224,7 @@ block_tokens = |rows, sentence| {
 			{
 				key: row.key,
 				sentence,
-				lemma: row.lemma,
+				lemma: base_lemma(row.lemma),
 				word,
 				initial: $previous_mark,
 				capital: capitalised(row.form),
@@ -229,13 +250,13 @@ hardness = |feats| {
 	optative + perfect + participle
 }
 
-measure : List(Token), Dict(Str, {}), F64 -> Metrics
-measure = |words, frequent, sentence_length| {
+measure : List(Token), Dict(Str, {}), Dict(Str, {}), F64 -> Metrics
+measure = |words, frequent, names, sentence_length| {
 	count = List.len(words)
 	arcs = List.keep_if(words, |t| t.arc)
 	{
 		words: count,
-		rare_share: share(List.count_if(words, |t| !Dict.contains(frequent, t.lemma)), count),
+		rare_share: share(List.count_if(words, |t| !Dict.contains(frequent, t.lemma) and !Dict.contains(names, t.lemma)), count),
 		dependency_distance: mean(List.map(arcs, |t| t.distance)),
 		crossing_share: share(List.count_if(arcs, |t| t.crossing), List.len(arcs)),
 		sentence_length,
@@ -328,28 +349,89 @@ composite = |m, norms| {
 	rare + distance + crossing + length + forms
 }
 
-# Each value's percentile among `values`: 0 the lowest, 100 the highest, ties sharing their mean rank.
-percentiles : List(F64) -> List(F64)
-percentiles = |values| {
-	n = List.len(values)
-	ranked = List.sort_with(List.map_with_index(values, |v, i| (v, i)), |(a, _), (b, _)| if a < b Before else if a > b After else Same)
-	var $result = List.repeat(50.0, n)
-	var $start = 0
-	while $start < n {
-		(value, _) = List.get(ranked, $start) ?? (0.0, 0)
-		var $end = $start
-		while List.get(ranked, $end).map_ok(|(v, _)| v == value) == Ok(Bool.True) {
-			$end = $end + 1
+# `value`'s percentile among `scale` (sorted ascending): the share of it below `value`, counting values equal to it
+# as half below; 50 for an empty scale.
+percentile : List(F64), F64 -> F64
+percentile = |scale, value| {
+	n = List.len(scale)
+	below = first_index(scale, |x| x >= value)
+	through = first_index(scale, |x| x > value)
+	if n == 0 50.0 else 100.0 * (U64.to_f64(below) + U64.to_f64(through - below) / 2.0) / U64.to_f64(n)
+}
+
+# The first index of `sorted` whose value meets `test`, which is false and then true along it; its length if none.
+first_index : List(F64), (F64 -> Bool) -> U64
+first_index = |sorted, test| {
+	var $lo = 0
+	var $hi = List.len(sorted)
+	while $lo < $hi {
+		mid = ($lo + $hi) // 2
+		if test(List.get(sorted, mid) ?? 0.0) {
+			$hi = mid
+		} else {
+			$lo = mid + 1
 		}
-		# Ranks $start .. $end - 1 (0-based) share their mean.
-		rank = U64.to_f64($start + $end - 1) / 2.0
-		pct = if n > 1 100.0 * rank / U64.to_f64(n - 1) else 50.0
-		for (_, i) in List.sublist(ranked, { start: $start, len: $end - $start }) {
-			$result = List.set($result, i, pct) ?? $result
-		}
-		$start = $end
 	}
-	$result
+	$lo
+}
+
+# A work's words cut into sections of whole sentences: each ends at the first sentence end after `section_words`
+# words, and a last section under half that joins the one before.
+sections : List(Token) -> List(List(Token))
+sections = |words| {
+	size = Difficulty.section_words
+	var $done = []
+	var $current = []
+	var $last = 0
+	for t in words {
+		if !List.is_empty($current) and t.sentence != $last and List.len($current) >= size {
+			$done = List.append($done, $current)
+			$current = []
+		}
+		$current = List.append($current, t)
+		$last = t.sentence
+	}
+	if List.is_empty($current) {
+		$done
+	} else if List.len($current) * 2 < size and !List.is_empty($done) {
+		n = List.len($done)
+		List.set($done, n - 1, List.concat(List.get($done, n - 1) ?? [], $current)) ?? $done
+	} else {
+		List.append($done, $current)
+	}
+}
+
+# Whether `text` has a Greek letter (Greek and Coptic, or Greek Extended).
+greek : Str -> Bool
+greek = |text| {
+	bytes = Str.to_utf8(text)
+	var $i = 0
+	while $i < List.len(bytes) {
+		b = List.get(bytes, $i) ?? 0
+		next = List.get(bytes, $i + 1) ?? 0
+		if b == 0xCE or b == 0xCF or (b == 0xCD and next >= 0xB0) or (b == 0xE1 and next >= 0xBC and next <= 0xBF) {
+			return Bool.True
+		}
+		$i = $i + 1
+	}
+	Bool.False
+}
+
+# A lemma without its homograph number (λέγω3 → λέγω); a lemma of digits only is kept.
+base_lemma : Str -> Str
+base_lemma = |lemma| {
+	bytes = Str.to_utf8(lemma)
+	var $n = List.len(bytes)
+	var $more = Bool.True
+	while $more and $n > 0 {
+		b = List.get(bytes, $n - 1) ?? 0
+		if b >= 48 and b <= 57 {
+			$n = $n - 1
+		} else {
+			$more = Bool.False
+		}
+	}
+	if $n == 0 or $n == List.len(bytes) lemma else Str.from_utf8(List.take_first(bytes, $n)) ?? lemma
 }
 
 mean : List(F64) -> F64

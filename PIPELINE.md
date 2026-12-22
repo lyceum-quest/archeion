@@ -118,11 +118,14 @@ works, such as the ones Lyceum serves:
 kai run metron -- difficulty conllu/lyceum difficulty.json   # every <work>-<model>/ of the folder; stdout without a file
 ```
 
-The JSON names its formula (`difficulty-v1`), weights, and the mean and standard deviation of each metric, then has a
-record per work and per passage (`work`, `ref`, `words`, the metrics, `score`). From the CoNLL-U, counting running
-words (UPOS other than `u`, OGA placeholder rows excluded):
+The JSON names its formula (`difficulty-v2`), weights, section size, and the mean and standard deviation of each
+metric, then has a record per work and per passage (`work`, `ref`, `words`, the metrics, `score`). From the CoNLL-U,
+counting running words (UPOS other than `u`, OGA placeholder rows excluded, and only forms with a Greek letter: an
+edition's sigla and page or fable numbers, as in OGA's Aesop, are not words), with each lemma's homograph number
+dropped (OGA's λέγω3 is λέγω, as Archeion's own treebanks write it):
 
-- `rare_share`: share of words whose lemma is not among the 500 most frequent lemmas of all the works measured.
+- `rare_share`: share of words whose lemma is not among the 500 most frequent lemmas of all the works measured; names
+  count as known.
 - `need95`, `need98` (works): distinct lemmas, the work's most frequent first, a learner starting from none needs to
   know 95% / 98% of its words; names count as known. OGA lowercases lemmas, so a name is a lemma written with a
   capital in most of its occurrences that do not open a sentence or follow punctuation.
@@ -131,10 +134,16 @@ words (UPOS other than `u`, OGA placeholder rows excluded):
 - `sentence_length`: words per sentence; for a passage, the mean length of the sentences it has words in.
 - `hard_forms`: per word, optatives + perfects and pluperfects + 0.5 × participles.
 
-A passage's `score` z-scores the five passage metrics over every passage measured, weights them 0.50 `rare_share`,
-0.15 `dependency_distance`, 0.10 `crossing_share`, 0.10 `sentence_length`, 0.15 `hard_forms` (`composite`), and
-reports the result as a percentile: 0 is the easiest passage, 100 the hardest. A work's `score` is the word-weighted
-mean of its passages'. Scores are relative to the works measured together, so the preload's and another set's differ.
+The scale is made of sections: every work measured is cut into runs of whole sentences of about 60 words (a section
+ends at the first sentence end after 60 words; a last one under 30 joins the one before). Each section's five
+metrics are z-scored over every section measured and weighted 0.50 `rare_share`, 0.15 `dependency_distance`, 0.10
+`crossing_share`, 0.10 `sentence_length`, 0.15 `hard_forms` (`composite`); its score is that composite's percentile
+among all sections': 0 is the easiest, 100 the hardest. A work's `score` is the word-weighted mean of its sections'
+(`sections` counts them). A passage's `score` puts its composite, with the sections' z-scores, on the same
+percentiles. Sections of one size keep a work's score from depending on how long its canonical units are (difficulty-v1
+averaged the units' own percentiles, and a work of 15-word Bekker lines was scored unlike one of 130-word chapters); a
+passage of a few words still scores far from the middle, so average a reading's passages rather than show one.
+Scores are relative to the works measured together, so the preload's and another set's differ.
 The weights and settings are at the top of `metron/package/Difficulty.roc`; refitting them names a new version.
 
 ### Jev decisions

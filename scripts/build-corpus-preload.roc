@@ -101,7 +101,7 @@ write_preload! = |output_dir, specs| {
 	manifest = "{\"version\":1,\"lemmasPath\":\"lemmas.json\",\"difficultyPath\":\"difficulty.json\",\"corpora\":[${Str.join_with(assets.map(asset_json), ",")}]}\n"
 	output_dir.join("corpora.json").write_utf8!(manifest)?
 	output_dir.join("lemmas.json").write_utf8!(lemmas_json(assets))?
-	# metron's difficulty-v1 of every passage and work, measured over this preload's works together.
+	# metron's difficulty-v2 of every passage and work, measured over this preload's works together.
 	output_dir.join("difficulty.json").write_utf8!(Difficulty.report(List.map(assets, |asset| { id: asset.id, conllu: asset.content, units: asset.units.units })))?
 	output_dir.join("LICENSE").write_utf8!(licence)?
 	Stdout.line!("wrote ${output_dir.display()}: ${assets.len().to_str()} corpus asset(s)")?
