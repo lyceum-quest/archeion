@@ -152,8 +152,9 @@ placed among the generated works:
 kai run metron -- difficulty <works-dir> <output.json> --scale conllu/generated   # "-" as the output for stdout
 ```
 
-On the scale of `conllu/generated`, a work scores what the preload would give it (Lyceum's prototype scores the whole
-OGA canon this way, so a catalogue work and a Lyceum Edition compare).
+On the scale of `conllu/generated`, a generated work scores within about half a point of what the preload gives it
+(names are judged over both sets), and Lyceum's prototype scores the whole OGA canon this way, so a catalogue work
+and a Lyceum Edition compare.
 The weights and settings are at the top of `metron/package/Difficulty.roc`; refitting them names a new version.
 
 ### Jev decisions
