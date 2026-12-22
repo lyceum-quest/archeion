@@ -1,5 +1,7 @@
 # metron: measure Archeion's works and ask Jev closed questions (see metron/package/main.roc and PIPELINE.md).
-#   metron difficulty <works-dir> [<output.json>]   difficulty-v2 of every <work>-<model>/ in <works-dir>, as JSON
+#   metron difficulty <works-dir> [<output.json>] [--scale <scale-dir>]
+#                                                    difficulty-v2 of every <work>-<model>/ in <works-dir>, as JSON;
+#                                                    with --scale, on the scale of <scale-dir>'s works (- for stdout)
 #   metron decide [<request.json> | -]               Jev's answers to { state, questions }, as JSON
 #   metron grade [<answer.json> | -]                 Jev's verdict on a learner's answer, as JSON
 # decide and grade read stdin without a file or with -, print JSON on stdout, and on failure print a message on
@@ -20,12 +22,13 @@ import cli.Stdout
 import metron.Difficulty
 import metron.Jev
 
-usage = "usage: metron difficulty <works-dir> [<output.json>] | metron decide [<request.json> | -] | metron grade [<answer.json> | -]"
+usage = "usage: metron difficulty <works-dir> [<output.json>] [--scale <scale-dir>] | metron decide [<request.json> | -] | metron grade [<answer.json> | -]"
 
 main! = |args| {
 	outcome = match List.map(args, OsStr.display) {
-		["difficulty", dir] => difficulty!(dir, "")
-		["difficulty", dir, output] => difficulty!(dir, output)
+		["difficulty", dir] => difficulty!(dir, "", "")
+		["difficulty", dir, output] => difficulty!(dir, output, "")
+		["difficulty", dir, output, "--scale", scale] => difficulty!(dir, if output == "-" "" else output, scale)
 		["decide"] => decide!("-")
 		["decide", input] => decide!(input)
 		["grade"] => grade!("-")
@@ -45,12 +48,16 @@ main! = |args| {
 	}
 }
 
-difficulty! = |dir, output| {
+difficulty! = |dir, output, scale_dir| {
 	works = discover!(dir)?
 	if List.is_empty(works) {
 		return Err(Metron("${dir} holds no <work>-<model>/ folder with output.conllu, units.jsonl and config.json"))
 	}
-	json = Difficulty.report(works)
+	scale = if scale_dir == "" [] else discover!(scale_dir)?
+	if scale_dir != "" and List.is_empty(scale) {
+		return Err(Metron("${scale_dir} holds no <work>-<model>/ folder with output.conllu, units.jsonl and config.json"))
+	}
+	json = Difficulty.report_on(works, scale)
 	if output == "" {
 		Stdout.write!(json).map_err(|_| Metron("could not write to stdout"))
 	} else {

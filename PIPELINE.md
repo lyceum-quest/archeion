@@ -143,7 +143,17 @@ among all sections': 0 is the easiest, 100 the hardest. A work's `score` is the 
 percentiles. Sections of one size keep a work's score from depending on how long its canonical units are (difficulty-v1
 averaged the units' own percentiles, and a work of 15-word Bekker lines was scored unlike one of 130-word chapters); a
 passage of a few words still scores far from the middle, so average a reading's passages rather than show one.
-Scores are relative to the works measured together, so the preload's and another set's differ.
+Scores are relative to the works measured together, so the preload's and another set's differ, unless both are put
+on one scale: `--scale <dir>` takes the frequent lemmas, the z-scores and the percentiles from the sections of
+`<dir>`'s works (names from both sets) and scores the works of the first folder against them, so any work can be
+placed among the generated works:
+
+```sh
+kai run metron -- difficulty <works-dir> <output.json> --scale conllu/generated   # "-" as the output for stdout
+```
+
+On the scale of `conllu/generated`, a work scores what the preload would give it (Lyceum's prototype scores the whole
+OGA canon this way, so a catalogue work and a Lyceum Edition compare).
 The weights and settings are at the top of `metron/package/Difficulty.roc`; refitting them names a new version.
 
 ### Jev decisions

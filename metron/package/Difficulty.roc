@@ -50,21 +50,25 @@ Difficulty :: [].{
 
 	# The difficulty of `works`, measured together, as JSON.
 	report : List(Work) -> Str
-	report = |works| {
+	report = |works| report_on(works, [])
+
+	# The difficulty of `works` on the scale of `reference`, as JSON: the frequent lemmas, the z-scores and the
+	# percentiles come from `reference`'s sections (names from both), so works scored on one reference compare across
+	# runs. An empty `reference` is `works` themselves.
+	report_on : List(Work), List(Work) -> Str
+	report_on = |works, reference| {
 		parsed = List.map(works, |work| { work, parsed: parse(work.conllu) })
-		all_tokens = List.join(List.map(parsed, |p| p.parsed.tokens))
-		frequent = frequent_set(all_tokens)
-		names = name_set(all_tokens)
+		own = List.is_empty(reference)
+		scale_parsed = if own parsed else List.map(reference, |work| { work, parsed: parse(work.conllu) })
+		scale_tokens = List.join(List.map(scale_parsed, |p| p.parsed.tokens))
+		frequent = frequent_set(scale_tokens)
+		names = if own name_set(scale_tokens) else name_set(List.concat(scale_tokens, List.join(List.map(parsed, |p| p.parsed.tokens))))
 
 		var $passages = []
 		var $sections = []
 		var $work_rows = []
 		for p in parsed {
-			passage_metrics = |words| {
-				touched = distinct(List.map(words, |t| t.sentence))
-				length = mean(List.map(touched, |s| U64.to_f64(List.get(p.parsed.sentence_words, s) ?? 0)))
-				measure(words, frequent, names, length)
-			}
+			passage_metrics = |words| span_metrics(words, p.parsed.sentence_words, frequent, names)
 			for unit in p.work.units {
 				tokens = List.keep_oks(
 					unit.tokens,
@@ -95,14 +99,19 @@ Difficulty :: [].{
 			)
 		}
 
+		scale_sections =
+			if own
+				List.map($sections, |r| r.metrics)
+			else
+				List.join(List.map(scale_parsed, |p| List.map(sections(List.keep_if(p.parsed.tokens, |t| t.word)), |s| span_metrics(s, p.parsed.sentence_words, frequent, names))))
 		norms = {
-			rare_share: norm(List.map($sections, |r| r.metrics.rare_share)),
-			dependency_distance: norm(List.map($sections, |r| r.metrics.dependency_distance)),
-			crossing_share: norm(List.map($sections, |r| r.metrics.crossing_share)),
-			sentence_length: norm(List.map($sections, |r| r.metrics.sentence_length)),
-			hard_forms: norm(List.map($sections, |r| r.metrics.hard_forms)),
+			rare_share: norm(List.map(scale_sections, |m| m.rare_share)),
+			dependency_distance: norm(List.map(scale_sections, |m| m.dependency_distance)),
+			crossing_share: norm(List.map(scale_sections, |m| m.crossing_share)),
+			sentence_length: norm(List.map(scale_sections, |m| m.sentence_length)),
+			hard_forms: norm(List.map(scale_sections, |m| m.hard_forms)),
 		}
-		scale = List.sort_with(List.map($sections, |r| composite(r.metrics, norms)), |a, b| if a < b Before else if a > b After else Same)
+		scale = List.sort_with(List.map(scale_sections, |m| composite(m, norms)), |a, b| if a < b Before else if a > b After else Same)
 		section_scores = List.map($sections, |r| percentile(scale, composite(r.metrics, norms)))
 		composites = List.map($passages, |r| composite(r.metrics, norms))
 		scores = List.map(composites, |c| percentile(scale, c))
@@ -156,6 +165,8 @@ Difficulty :: [].{
 			("weights", settings),
 			("frequent_lemmas", frequent_lemmas.to_str()),
 			("section_words", section_words.to_str()),
+			("scale", "[${Str.join_with(List.map(scale_parsed, |p| RawJson.string(p.work.id)), ", ")}]"),
+			("scale_sections", List.len(scale).to_str()),
 			("norms", norms_json),
 			("works", "[\n${Str.join_with(work_json, ",\n")}\n]"),
 			("passages", "[\n${Str.join_with(passage_json, ",\n")}\n]"),
@@ -248,6 +259,13 @@ hardness = |feats| {
 	perfect = if List.contains(fields, "Tense=r") or List.contains(fields, "Tense=l") 1.0 else 0.0
 	participle = if List.contains(fields, "Mood=p") 0.5 else 0.0
 	optative + perfect + participle
+}
+
+# A passage's or section's metrics: its words, with the mean length of the sentences it has words in.
+span_metrics : List(Token), List(U64), Dict(Str, {}), Dict(Str, {}) -> Metrics
+span_metrics = |words, sentence_words, frequent, names| {
+	touched = distinct(List.map(words, |t| t.sentence))
+	measure(words, frequent, names, mean(List.map(touched, |s| U64.to_f64(List.get(sentence_words, s) ?? 0))))
 }
 
 measure : List(Token), Dict(Str, {}), Dict(Str, {}), F64 -> Metrics
