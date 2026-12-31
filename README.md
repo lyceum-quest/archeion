@@ -73,9 +73,13 @@ A second release on the same day takes a counter, set with `ARCHEION_VERSION` (`
 
 ## Licence
 
-The repository and the data it generates (the generated works, Lyceum Editions, treebanks, preloads, difficulty and the databases built here) are licensed under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) ([`LICENSE`](LICENSE)) unless marked otherwise. They adapt CC BY-SA sources (Perseus Digital Library, First1KGreek, Opera Graeca Adnotata, the Perseus LSJ, GLAUx), which every release names with their commits.
+Archeion's code is licensed under the [Universal Permissive License 1.0](https://opensource.org/license/upl) (UPL-1.0, [`LICENSE`](LICENSE)), and its data and the data it generates under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) ([`LICENSE-DATA`](LICENSE-DATA)), unless marked otherwise. The data adapts CC BY-SA sources (Perseus Digital Library, First1KGreek, Opera Graeca Adnotata, the Perseus LSJ, GLAUx), which every release names with their commits, and their licence requires it.
 
-pinax records (`pinax/data/`) and third-party files (the vendored sources in `data/`, the imported treebanks in `conllu/`) keep their own licences, stated in each record, file header or README.
+| Licence | Paths |
+|---|---|
+| Code: UPL-1.0 | [`Kaifile.roc`](Kaifile.roc), [`scripts/`](scripts/), [`devtools/`](devtools/), [`metron/`](metron/), [`pinax/package/`](pinax/package/), [`pinax/cli/`](pinax/cli/), [`pinax/import/`](pinax/import/), [`.github/`](.github/), the programs in [`experiments/`](experiments/) and [`orchestrator/`](orchestrator/) (`.roc`, `.py`), [`apo/pipeline.json`](apo/pipeline.json) and [`apo/prompts/`](apo/prompts/), and the documentation (the READMEs, `PIPELINE.md`, `RESEARCH.md`, `CONTRIBUTING.md`, `CHANGELOG.md`, `AGENTS.md`, [`docs/`](docs/), [`db/`](db/)) |
+| Data: CC BY-SA 4.0 | The generated works ([`conllu/generated/`](conllu/generated/): glosses, translations, passages) and Lyceum Editions ([`conllu/lyceum/`](conllu/lyceum/)), [`conllu/corrections/`](conllu/corrections/), `conllu/conllu-viz.json`, the treebanks annotated here ([`data/treebanks/`](data/treebanks/)), the outputs and results in `experiments/` and `orchestrator/`, [`apo/works/`](apo/works/), [`pinax/seeds/`](pinax/seeds/), [`pinax/review/`](pinax/review/), the release manifests ([`releases/`](releases/)), and the release artifacts: the databases, the preloads (with difficulty and the lemma index) and the CoNLL-U visualizer's treebanks |
+| Their own | pinax records ([`pinax/data/`](pinax/data/)) and third-party files: the vendored sources in [`data/oga/`](data/oga/) and [`data/perseus/`](data/perseus/), the imported treebanks in `conllu/aesop/`, `conllu/aristotle/` and `conllu/xenophon/` (not the Lyceum edition files beside them, which are data), the downloaded sources in `orchestrator/*/raw/`, and `apo/providers.json` (models.dev, MIT), as stated in each record, file header or README |
 
 Exceptions, not covered by Archeion's licence:
 
