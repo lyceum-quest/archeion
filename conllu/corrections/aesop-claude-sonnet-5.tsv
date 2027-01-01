@@ -7,10 +7,10 @@ t_6737	DELETE	=	=	=	=	=	=	=	first half of σώ-ματι; merged into t_6739
 t_6738	DELETE	=	=	=	=	=	=	=	line-break hyphen
 t_6739	σώματι	σῶμα	n	n-s---nd-	Case=d|Gender=n|Number=s	=	ADV	in-body	σώ-ματι joined
 t_25120	=	=	n	=	=	=	=	=	a noun (part of speech v disagreed with its tag)
-t_29087	=	=	v	v-sapamn-	=	=	ADV	=	aorist passive participle of σῴζω, not a noun
-t_32105	107	107	x	x--------	_	=	=	=	apparatus number with an omicron for 0
+t_29087	=	=	v	v-sappmn-	Case=n|Gender=m|Mood=p|Number=s|Tense=a|Voice=p	=	ADV	=	aorist passive participle of σῴζω, not a noun; passive (was active)
+t_32105	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
 t_32136	ᾔδειμεν	οἶδα	v	v1plia---	Mood=i|Number=p|Person=1|Tense=l|Voice=a	=	=	=	stray ι before ᾔδειμεν
-t_32488	371	371	x	x--------	_	=	=	=	apparatus number with an iota for 1
+t_32488	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
 t_44167	Ἄλλως	ἄλλως	=	=	=	=	=	=	unaccented heading word
 t_48975	DELETE	=	=	=	=	=	=	=	first half of ὀξύ-νας; merged into t_48976
 t_48976	ὀξύνας	ὀξύνω	v	v-sapamn-	Case=n|Gender=m|Mood=p|Number=s|Tense=a|Voice=a	=	ADV	having-sharpened	ὀξυ νας joined
@@ -23,3 +23,824 @@ t_6711	DELETE	=	=	=	=	t_6709	=	=	the second half of ἀναλαβοῦσα, join
 t_44214	DELETE	=	=	=	=	t_44213	=	=	the line-break hyphen of καταμέμψωνται
 t_44215	DELETE	=	=	=	=	t_44213	=	=	the second half of καταμέμψωνται, joined into t_44213
 t_9656	=	βιβρώσκω	=	=	=	=	=	=	βιβρώσκειν: lemma βιβρώσκω (was τρώγω; OGA's lemmatiser chose a different word)
+lemma:αἰθίοψ	=	Αἰθίοψ	=	=	=	=	=	=	a name: a capital
+lemma:βαρύνω	=	βαρέω	=	=	=	=	=	=	βαρέω, not βαρύνω
+lemma:εἶπον	=	λέγω	=	=	=	=	=	=	one verb with λέγω, as the other works have it
+lemma:ζεύς	=	Ζεύς	=	=	=	=	=	=	a name: a capital
+lemma:θήρ	=	θηράω	=	=	=	=	=	=	θηράω, not θήρ
+lemma:θεῖος2	=	θεῖος	=	=	=	=	=	=	one word with θεῖος: the homograph number goes
+lemma:θύω1	=	θύω	=	=	=	=	=	=	one word with θύω: the homograph number goes
+lemma:καρπός1	=	καρπός	=	=	=	=	=	=	one word with καρπός: the homograph number goes
+lemma:καταπίνειν	=	καταπίνω	=	=	=	=	=	=	καταπίνω, not καταπίνειν
+lemma:καυχάω	=	καυχάομαι	=	=	=	=	=	=	καυχάομαι, not καυχάω
+lemma:κράββατον	=	κράββατος	=	=	=	=	=	=	κράββατος, not κράββατον
+lemma:κρυβέω	=	κρύπτω	=	=	=	=	=	=	κρύπτω, not κρυβέω
+lemma:λέγω3	=	λέγω	=	=	=	=	=	=	one word with λέγω: the homograph number goes
+lemma:πίείρω	=	πέπειρος	=	=	=	=	=	=	πέπειρος, not πίείρω
+lemma:παραίτιος	=	παραιτητής	=	=	=	=	=	=	παραιτητής, not παραίτιος
+lemma:πλοῦτος1	=	πλοῦτος	=	=	=	=	=	=	one word with πλοῦτος: the homograph number goes
+lemma:πολυτεκνοκτία	=	πολυτεκνία	=	=	=	=	=	=	πολυτεκνία, not πολυτεκνοκτία
+lemma:προσαγορεύω	=	προσεῖπον	=	=	=	=	=	=	προσεῖπον, not προσαγορεύω
+lemma:προσπιάζω	=	προσπέτομαι	=	=	=	=	=	=	προσπέτομαι, not προσπιάζω
+lemma:συνεισδέχομαι	=	συνεισάγω	=	=	=	=	=	=	συνεισάγω, not συνεισδέχομαι
+lemma:σφήν	=	σφήξ	=	=	=	=	=	=	σφήξ, not σφήν
+lemma:σχελήξ	=	σφήξ	=	=	=	=	=	=	σφήξ, not σχελήξ
+lemma:σώζω	=	σῴζω	=	=	=	=	=	=	one word with σῴζω, its dictionary spelling
+lemma:τρέχω	=	ἐπιρρίπτω	=	=	=	=	=	=	ἐπιρρίπτω, not τρέχω
+lemma:τρέω	=	τρώγω	=	=	=	=	=	=	τρώγω, not τρέω
+lemma:φρυάσσω	=	φρυάσσομαι	=	=	=	=	=	=	φρυάσσομαι, not φρυάσσω
+lemma:ἀναπτύσσω	=	ἀναπέτομαι	=	=	=	=	=	=	ἀναπέτομαι, not ἀναπτύσσω
+lemma:ἀποπνέω	=	ἀπεπτέω	=	=	=	=	=	=	ἀπεπτέω, not ἀποπνέω
+lemma:ἀπόλλων	=	Ἀπόλλων	=	=	=	=	=	=	a name: a capital
+lemma:ἀφεστήξω	=	ἀφίστημι	=	=	=	=	=	=	ἀφίστημι, not ἀφεστήξω
+lemma:ἄδικος	=	ἀδίκαστος	=	=	=	=	=	=	ἀδίκαστος, not ἄδικος
+lemma:ἅμαξα	=	ἄμαξα	=	=	=	=	=	=	one word with ἄμαξα, its dictionary spelling
+lemma:ἐκτίνω	=	κτενίζω	=	=	=	=	=	=	κτενίζω, not ἐκτίνω
+lemma:ἐπιλανθάνω	=	ἐπιλανθάνομαι	=	=	=	=	=	=	ἐπιλανθάνομαι, not ἐπιλανθάνω
+lemma:ἐρῆμος	=	ἔρημος	=	=	=	=	=	=	one word with ἔρημος, its dictionary spelling
+lemma:ἑκ	=	ἐκ	=	=	=	=	=	=	one word with ἐκ, its dictionary spelling
+lemma:ἑρμῆς	=	Ἑρμῆς	=	=	=	=	=	=	a name: a capital
+lemma:ἡρακλέης	=	Ἡρακλέης	=	=	=	=	=	=	a name: a capital
+lemma:ἡρακλῆς	=	Ἡρακλῆς	=	=	=	=	=	=	a name: a capital
+lemma:ἤ1	=	ἤ	=	=	=	=	=	=	one word with ἤ: the homograph number goes
+lemma:ὑπερίων	=	Ὑπερίων	=	=	=	=	=	=	a name: a capital
+t_1806	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_1807	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_1809	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_1810	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_1812	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_1813	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_1814	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_1815	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_1816	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_1817	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_1818	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_1862	=	=	=	=	=	=	=	he-caused	was glossed "it-caused"
+t_4579	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_4580	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_4585	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_4586	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_4587	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_4588	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_4589	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_4590	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_4591	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_4592	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_4593	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_4594	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_4595	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_4596	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_4597	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_4598	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_4599	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_4600	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_4601	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_4631	DELETE	=	=	=	=	=	=	=	a quotation mark never closed
+t_5705	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_5706	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_5709	=	=	n	n-s---fn-	Case=n|Gender=f|Number=s	=	=	=	feminine (was masculine)
+t_5711	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_5712	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_5713	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_5714	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_5715	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_5716	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_5717	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_5718	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_5719	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_5720	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_5721	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_5722	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_5723	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_5724	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_5725	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_5726	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_5769	DELETE	=	=	=	=	=	=	=	a quotation mark never closed
+t_6671	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_6672	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_6673	=	=	d	d--------	_	=	=	=	adverb (was nominative feminine singular noun)
+t_6675	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_6676	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_6677	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_6678	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_6679	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_6680	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_6681	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_6682	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_6683	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_6684	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_6685	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_6686	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_6729	DELETE	=	=	=	=	=	=	=	a quotation mark never closed
+t_6736	=	=	l	l-s---nd-	Case=d|Gender=n|Number=s	=	=	=	neuter (was masculine)
+t_9620	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_9621	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_9626	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_9627	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_9628	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_9629	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_9630	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_9631	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_9632	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_9633	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_9634	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_9635	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_9636	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_9637	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_9638	=	=	n	n-s---fn-	Case=n|Gender=f|Number=s	=	=	=	nominative (was genitive)
+t_9680	DELETE	=	=	=	=	=	=	=	a quotation mark never closed
+t_10855	DELETE	=	=	=	=	=	=	=	a quotation mark never closed
+t_10856	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_10857	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_10859	=	=	n	n-s---mn-	Case=n|Gender=m|Number=s	=	=	=	nominative (was genitive)
+t_10861	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_10862	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_10863	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_10864	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_10865	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_10866	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_10867	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_10868	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_10869	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_10870	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_10871	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_10888	=	=	n	n-s---mn-	Case=n|Gender=m|Number=s	=	=	=	nominative (was genitive)
+t_10911	DELETE	=	=	=	=	=	=	=	a quotation mark never closed
+t_11281	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_11282	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_11287	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_11288	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_11289	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_11290	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_11291	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_11292	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_11293	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_11294	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_11295	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_13599	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_13600	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_13605	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_13606	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_13607	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_13608	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_13609	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_13610	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_13611	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_13612	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_13660	DELETE	=	=	=	=	=	=	=	a quotation mark never closed
+t_16462	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_16463	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_16464	=	=	n	n-s---fn-	Case=n|Gender=f|Number=s	=	=	=	feminine (was masculine)
+t_16468	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_16469	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_16470	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_16471	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_16472	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_16473	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_16474	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_16475	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_16476	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_16477	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_16478	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_16479	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_16480	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_16481	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_16482	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_16483	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_16484	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_16524	=	=	n	n-s---fn-	Case=n|Gender=f|Number=s	=	=	=	nominative feminine (was vocative masculine)
+t_16535	DELETE	=	=	=	=	=	=	=	a quotation mark never closed
+t_17861	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_17862	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_17867	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_17868	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_17869	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_17870	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_17871	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_17872	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_17873	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_17874	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_17875	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_17876	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_17877	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_17878	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_17879	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_17880	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_17881	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_17882	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_17898	=	εἴσειμι	=	=	=	=	=	=	εἴσειμι, not εἰσέρχομαι
+t_17899	=	=	v	v-sfppfn-	Case=n|Gender=f|Mood=p|Number=s|Tense=f|Voice=p	=	=	=	passive (was middle)
+t_17921	DELETE	=	=	=	=	=	=	=	a quotation mark never closed
+t_18378	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_18379	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_18384	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_18385	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_18386	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_18387	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_18388	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_18389	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_18390	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_18391	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_18392	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_18393	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_18394	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_18395	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_25061	DELETE	=	=	=	=	=	=	=	a quotation mark never closed
+t_25062	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_25063	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_25068	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_25069	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_25070	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_25071	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_25072	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_25073	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_25074	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_25075	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_25076	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_25077	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_25078	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_25079	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_25117	DELETE	=	=	=	=	=	=	=	a quotation mark never closed
+t_26220	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_26221	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_26226	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_26227	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_26228	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_26229	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_26230	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_26231	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_26232	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_26233	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_26234	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_26235	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_26236	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_26237	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_26238	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_26239	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_26240	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_26241	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_26293	=	περισσός	=	=	=	=	=	=	περισσός, not μέγας
+t_26294	=	=	v	v3spoa---	Mood=o|Number=s|Person=3|Tense=p|Voice=a	=	=	=	optative (was indicative)
+t_27251	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_27252	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_27255	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_27256	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_27257	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_27258	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_27259	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_27260	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_27261	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_27262	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_27263	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_27264	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_27265	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_27266	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_27267	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_27268	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_27269	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_27270	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_27271	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_27272	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_27276	=	=	n	n-s---fn-	Case=n|Gender=f|Number=s	=	=	a-thrush	feminine singular (was neuter plural); was glossed "thrushes"
+t_27312	DELETE	=	=	=	=	=	=	=	a quotation mark never closed
+t_27855	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_27856	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_27861	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_27862	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_27863	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_27864	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_27865	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_27866	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_27867	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_27868	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_27869	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_27870	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_27871	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_27872	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_27873	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_27890	=	=	n	n-p---nn-	Case=n|Gender=n|Number=p	=	=	=	neuter (was feminine)
+t_27926	DELETE	=	=	=	=	=	=	=	a quotation mark never closed
+t_29059	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_29060	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_29065	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_29066	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_29067	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_29068	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_29069	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_29070	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_29071	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_29072	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_29073	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_29097	=	=	d	d--------	_	=	=	=	adverb (was accusative masculine singular noun)
+t_29135	DELETE	=	=	=	=	=	=	=	a quotation mark never closed
+t_29389	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_29390	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_29394	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_29395	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_29396	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_29397	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_29398	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_29399	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_29400	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_29401	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_29402	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_29403	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_29404	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_29405	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_29406	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_29407	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_29408	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_29409	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_29424	DELETE	=	=	=	=	=	=	=	a quotation mark never closed
+t_29430	=	τίς	=	=	=	=	=	=	τίς, not τις
+t_29439	=	τίς	=	=	=	=	=	=	τίς, not τις
+t_29447	DELETE	=	=	=	=	=	=	=	a quotation mark never closed
+t_30806	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_30807	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_30810	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_30811	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_30812	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_30813	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_30814	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_30815	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_30816	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_30817	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_30818	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_30819	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_30828	=	=	=	=	=	=	=	shellfish	was glossed "snail-shell"
+t_30830	=	=	n	n-s---nn-	Case=n|Gender=n|Number=s	=	=	=	neuter (was masculine)
+t_30841	=	=	n	n-s---na-	Case=a|Gender=n|Number=s	=	=	=	neuter (was masculine)
+t_30865	DELETE	=	=	=	=	=	=	=	a quotation mark never closed
+t_31362	DELETE	=	=	=	=	=	=	=	a quotation mark never closed
+t_31363	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_31364	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_31365	=	=	d	d--------	_	=	=	=	adverb (was nominative feminine singular noun)
+t_31367	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_31368	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_31369	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_31370	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_31371	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_31372	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_31373	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_31374	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_31375	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_31376	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_31377	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_31378	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_31426	DELETE	=	=	=	=	=	=	=	a quotation mark never closed
+t_32093	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_32094	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_32097	=	=	n	n-p---fn-	Case=n|Gender=f|Number=p	=	=	=	feminine (was masculine)
+t_32099	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_32100	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_32101	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_32102	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_32103	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_32104	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_32106	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_32107	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_32108	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_32109	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_32110	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_32111	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_32112	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_32113	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_32114	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_32115	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_32123	=	=	n	n-p---fa-	Case=a|Gender=f|Number=p	=	=	=	feminine (was masculine)
+t_32138	=	τίς	=	=	=	=	=	=	τίς, not τις
+t_32145	DELETE	=	=	=	=	=	=	=	a quotation mark never closed
+t_32157	=	=	v	v--ana---	Mood=n|Tense=a|Voice=a	=	=	=	aorist (was present)
+t_32474	DELETE	=	=	=	=	=	=	=	a quotation mark never closed
+t_32475	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_32476	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_32481	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_32482	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_32483	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_32484	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_32485	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_32486	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_32487	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_32489	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_32490	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_32491	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_32492	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_32493	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_32531	DELETE	=	=	=	=	=	=	=	a quotation mark never closed
+t_32546	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_32547	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_32552	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_32553	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_32554	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_32555	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_32556	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_32557	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_32558	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_32559	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_32560	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_32561	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_32562	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_32563	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_32568	=	=	n	n-s---fg-	Case=g|Gender=f|Number=s	=	=	=	feminine (was masculine)
+t_32579	=	=	a	a-s---ma-	Case=a|Gender=m|Number=s	=	=	=	accusative masculine singular adjective (was interjection)
+t_32587	DELETE	=	=	=	=	=	=	=	a quotation mark never closed
+t_38642	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_38643	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_38648	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_38649	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_38650	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_38651	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_38652	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_38653	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_38654	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_38655	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_38656	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_38657	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_38658	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_38659	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_38676	DELETE	=	=	=	=	=	=	=	a quotation mark never closed
+t_38684	DELETE	=	=	=	=	=	=	=	a quotation mark never closed
+t_38704	=	=	n	n-s---fn-	Case=n|Gender=f|Number=s	=	=	=	nominative feminine singular noun (was genitive feminine singular adjective)
+t_38706	DELETE	=	=	=	=	=	=	=	a quotation mark never closed
+t_38930	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_38931	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_38936	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_38937	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_38938	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_38939	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_38940	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_38941	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_38942	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_38943	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_38944	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_38987	DELETE	=	=	=	=	=	=	=	a quotation mark never closed
+t_38994	=	=	v	v3siia---	Mood=i|Number=s|Person=3|Tense=i|Voice=a	=	=	=	imperfect indicative 3rd (was perfect imperative 2nd)
+t_40638	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_40639	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_40642	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_40643	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_40644	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_40645	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_40646	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_40647	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_40648	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_40649	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_40650	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_40651	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_40652	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_40653	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_40654	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_40655	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_40656	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_40657	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_40658	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_40659	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_40666	=	=	=	=	=	=	=	having-flown-to	was glossed "having-stuck"
+t_40687	=	=	v	v--ana---	Mood=n|Tense=a|Voice=a	=	=	=	aorist (was present)
+t_40702	DELETE	=	=	=	=	=	=	=	a quotation mark never closed
+t_44164	DELETE	=	=	=	=	=	=	=	a quotation mark never closed
+t_44165	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_44166	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_44173	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_44174	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_44175	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_44176	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_44177	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_44178	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_44179	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_44180	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_44181	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_44218	DELETE	=	=	=	=	=	=	=	a quotation mark never closed
+t_47732	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_47733	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_47738	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_47739	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_47740	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_47741	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_47742	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_47743	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_47744	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_47745	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_47746	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_47747	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_47748	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_47749	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_47750	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_47751	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_47752	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_47753	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_47789	DELETE	=	=	=	=	=	=	=	a quotation mark never closed
+t_47802	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_47803	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_47807	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_47808	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_47809	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_47810	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_47811	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_47812	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_47813	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_47814	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_47815	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_47816	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_47817	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_47818	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_47819	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_47820	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_47821	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_47822	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_48938	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_48939	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_48940	=	=	d	d--------	_	=	=	=	adverb (was nominative feminine singular noun)
+t_48945	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_48946	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_48948	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_48949	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_48950	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_48951	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_48952	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_48953	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_48954	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_48955	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_48956	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_48957	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_48997	DELETE	=	=	=	=	=	=	=	a quotation mark never closed
+t_49193	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_49194	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_49198	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_49199	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_49200	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_49201	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_49202	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_49203	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_49204	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_49205	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_49206	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_49207	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_49208	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_49209	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_49210	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_49211	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_49212	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_49213	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_49260	DELETE	=	=	=	=	=	=	=	a quotation mark never closed
+t_50030	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_50031	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_50036	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_50037	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_50038	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_50039	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_50040	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_50041	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_50042	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_50043	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_50044	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_50045	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_50046	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_50047	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_50048	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_50049	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_50050	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_50051	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_50055	=	=	n	n-s---md-	Case=d|Gender=m|Number=s	=	=	=	masculine (was neuter)
+t_50090	DELETE	=	=	=	=	=	=	=	a quotation mark never closed
+t_50744	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_50745	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_50750	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_50751	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_50752	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_50753	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_50754	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_50755	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_50756	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_50757	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_50758	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_50768	=	=	d	d--------	_	=	=	=	adverb (was genitive masculine singular noun)
+t_50775	=	=	a	a-p---mg-	Case=g|Gender=m|Number=p	=	=	=	genitive masculine plural adjective (was adverb)
+t_50802	=	=	n	n-p---nd-	Case=d|Gender=n|Number=p	=	=	=	neuter (was masculine)
+t_51517	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_51518	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_51523	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_51524	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_51525	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_51526	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_51527	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_51528	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_51529	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_51530	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_51531	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_51532	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_51533	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_51534	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_51535	=	=	n	n-p---fa-	Case=a|Gender=f|Number=p	=	=	=	feminine (was masculine)
+t_51975	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_51976	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_51981	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_51982	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_51983	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_51984	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_51985	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_51986	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_51987	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_51988	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_51989	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_51990	=	=	n	n-s---mn-	Case=n|Gender=m|Number=s	=	=	=	nominative (was accusative)
+t_52939	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_52940	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_52948	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_52949	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_52950	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_52951	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_52952	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_52953	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_52954	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_52955	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_52956	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_52957	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_52958	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_52959	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_52960	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_52961	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_52962	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_52963	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_52964	=	=	n	n-s---fn-	Case=n|Gender=f|Number=s	=	=	=	nominative feminine singular noun (was accusative neuter plural adjective)
+t_52966	=	=	n	n-s---fn-	Case=n|Gender=f|Number=s	=	=	=	nominative feminine singular (was accusative neuter plural)
+t_52977	=	=	n	n-s---fn-	Case=n|Gender=f|Number=s	=	=	=	nominative feminine (was accusative neuter)
+t_53740	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_53741	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_53742	Σφὴξ	=	=	=	=	=	=	wasp	Σφὴξ: the source prints Σχὴξ; was glossed "weasel"
+t_53744	=	=	n	n-s---mn-	Case=n|Gender=m|Number=s	=	=	=	masculine (was feminine)
+t_53746	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_53747	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_53748	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_53749	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_53750	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_53751	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_53752	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_53753	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_53754	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_53755	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_53756	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_53757	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_53758	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_53759	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_53760	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_53761	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_53762	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_53813	DELETE	=	=	=	=	=	=	=	a quotation mark never closed
+t_53817	=	=	n	n-s---md-	Case=d|Gender=m|Number=s	=	=	wasp	dative masculine singular noun (was dative masculine singular adjective); was glossed "wedge"
+t_53831	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_53832	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_53838	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_53839	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_53840	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_53841	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_53842	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_53843	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_53844	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_53845	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_53846	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_53847	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_53848	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_53849	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_53850	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_53851	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_53852	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_53853	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_53860	=	=	n	n-s---mn-	Case=n|Gender=m|Number=s	=	=	=	nominative masculine singular noun (was present active participle nominative masculine singular)
+t_54035	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_54036	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_54041	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_54042	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_54043	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_54044	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_54045	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_54046	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_54047	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_54048	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_54049	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_54050	=	=	n	n-s---ma-	Case=a|Gender=m|Number=s	=	=	=	masculine (was feminine)
+t_54057	=	=	n	n-s---mn-	Case=n|Gender=m|Number=s	=	=	=	masculine (was neuter)
+t_54062	=	=	v	v3siia---	Mood=i|Number=s|Person=3|Tense=i|Voice=a	=	=	=	imperfect (was pluperfect)
+t_54087	=	τίς	=	=	=	=	=	=	τίς, not τις
+t_54094	DELETE	=	=	=	=	=	=	=	a quotation mark never closed
+t_54186	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_54187	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_54188	=	=	n	n-s---mn-	Case=n|Gender=m|Number=s	=	=	=	masculine (was feminine)
+t_54192	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_54193	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_54194	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_54195	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_54196	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_54197	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_54198	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_54199	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_54200	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_54201	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_54202	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_54203	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_54204	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_54205	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_54206	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_54207	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_54210	=	=	n	n-s---fd-	Case=d|Gender=f|Number=s	=	=	=	feminine (was neuter)
+t_54211	=	=	n	n-s---mn-	Case=n|Gender=m|Number=s	=	=	=	masculine (was feminine)
+t_54982	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_54983	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_54986	=	=	n	n-s---fn-	Case=n|Gender=f|Number=s	=	=	=	feminine (was masculine)
+t_54988	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_54989	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_54990	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_54991	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_54992	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_54993	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_55031	DELETE	=	=	=	=	=	=	=	a quotation mark never closed
+t_56263	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_56264	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_56267	=	=	n	n-s---nn-	Case=n|Gender=n|Number=s	=	=	=	neuter (was masculine)
+t_56269	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_56270	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_56271	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_56272	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_56273	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_56274	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_56275	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_56276	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_56277	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_56278	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_56279	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_56280	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_56281	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_56282	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_56283	=	=	v	v3siia---	Mood=i|Number=s|Person=3|Tense=i|Voice=a	=	=	=	imperfect active indicative 3rd singular (was genitive masculine plural pronoun)
+t_56304	ἐπέρριψεν	=	=	=	=	=	=	threw-to-it	ἐπέρριψεν: the source prints ἐπέδῥιψψεν; was glossed "ran-up"
+t_56305	=	=	n	n-s---na-	Case=a|Gender=n|Number=s	=	=	=	neuter (was masculine)
+t_56333	=	=	n	n-s---mg-	Case=g|Gender=m|Number=s	=	=	=	masculine (was neuter)
+t_56350	DELETE	=	=	=	=	=	=	=	a quotation mark never closed
+t_56551	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_56552	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_56557	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_56558	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_56559	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_56560	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_56561	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_56562	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_56563	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_56564	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_56565	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_56566	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_56567	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_56568	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_56569	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_56570	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_56571	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_56572	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_56608	DELETE	=	=	=	=	=	=	=	a quotation mark never closed
+t_57782	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_57783	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_57788	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_57789	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_57790	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_57791	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_57792	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_57793	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_57794	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_57795	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_57796	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_57797	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_57798	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_57799	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_57800	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_57801	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_57802	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_57803	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_57804	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_57805	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_57806	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_57807	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_57866	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_57867	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_57870	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_57871	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_57872	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_57873	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_57874	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_57875	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_57876	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_57877	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_57878	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_57922	DELETE	=	=	=	=	=	=	=	a quotation mark never closed
+t_57923	DELETE	=	=	=	=	=	=	=	a quotation mark never closed
+t_58087	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_58088	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_58089	=	=	n	n-s---fn-	Case=n|Gender=f|Number=s	=	=	=	nominative feminine (was genitive masculine)
+t_58091	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_58092	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_58093	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_58094	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_58095	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_58096	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_58097	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_58098	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_58099	DELETE	=	=	=	=	=	=	=	the edition's apparatus: fable number and sigla
+t_58120	=	=	v	v-sapmfg-	Case=g|Gender=f|Mood=p|Number=s|Tense=a|Voice=m	=	=	=	aorist middle (was present)
+t_58142	DELETE	=	=	=	=	=	=	=	a quotation mark never closed
