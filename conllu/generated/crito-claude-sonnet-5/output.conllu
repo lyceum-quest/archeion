@@ -167,7 +167,7 @@
 1	οὐ	οὐ	d	d--------	_	10	AuxZ	_	t_95|gloss=not
 2	μὰ	μά	r	r--------	_	22	AuxP	_	t_96|gloss=by
 3	τὸν	ὁ	l	l-s---ma-	Case=a|Gender=m|Number=s	4	ATR	_	t_97|gloss=the
-4	Δία	Ζεύς	n	n-d---mn-	Case=n|Gender=m|Number=d	2	ExD	_	t_98|gloss=Zeus
+4	Δία	Ζεύς	n	n-s---ma-	Case=a|Gender=m|Number=s	2	ExD	_	t_98|gloss=Zeus
 5	,	,	u	u--------	_	0	AuxX	_	t_99|gloss=,
 6	ὦ	ὦ	i	i--------	_	7	AuxZ	_	t_100|gloss=O-(in-address)
 7	Σώκρατες	Σωκράτης	n	n-s---mv-	Case=v|Gender=m|Number=s	22	ExD	_	t_101|gloss=Socrates
@@ -4628,7 +4628,7 @@
 7	γὰρ	γάρ	d	d--------	_	11	AuxZ	_	t_3198|gloss=for
 8	ἡμᾶς	ἐγώ	p	p1p---ma-	Case=a|Gender=m|Number=p|Person=1	6	OBJ	_	t_3199|gloss=us
 9	ἡ	ὁ	l	l-s---fn-	Case=n|Gender=f|Number=s	10	ATR	_	t_3200|gloss=the
-10	πόλις	πόλις	n	n-p---fa-	Case=a|Gender=f|Number=p	11	SBJ	_	t_3201|gloss=city
+10	πόλις	πόλις	n	n-s---fn-	Case=n|Gender=f|Number=s	11	SBJ	_	t_3201|gloss=city
 11	καὶ	καί	c	c--------	_	5	COORD	_	t_3202|gloss=and
 12	οὐκ	οὐ	d	d--------	_	13	AuxZ	_	t_3203|gloss=not
 13	ὀρθῶς	ὀρθός	d	d--------	_	16	ADV	_	t_3204|gloss=rightly
@@ -4707,7 +4707,7 @@
 17	αἷς	ὅς	p	p-p---fd-	Case=d|Gender=f|Number=p	21	OBJ	_	t_3248|gloss=in-which
 18	ἂν	ἄν	d	d--------	_	21	AuxY	_	t_3249|gloss=ever
 19	ἡ	ὁ	l	l-s---fn-	Case=n|Gender=f|Number=s	20	ATR	_	t_3250|gloss=the
-20	πόλις	πόλις	n	n-p---fa-	Case=a|Gender=f|Number=p	21	SBJ	_	t_3251|gloss=city
+20	πόλις	πόλις	n	n-s---fn-	Case=n|Gender=f|Number=s	21	SBJ	_	t_3251|gloss=city
 21	δικάζῃ	δικάζω	v	v3spsa---	Mood=s|Number=s|Person=3|Tense=p|Voice=a	16	ATR	_	t_3252|gloss=judges
 22	;	;	u	u--------	_	7	AuxK	_	t_3253|gloss=;
 
@@ -4764,7 +4764,7 @@
 6	ἡμῖν	ἐγώ	p	p-p---md-	Case=d|Gender=m|Number=p	7	OBJ	_	t_3289|gloss=with-us
 7	καὶ	καί	c	c--------	_	5	COORD	_	t_3290|gloss=and
 8	τῇ	ὁ	l	l-s---fd-	Case=d|Gender=f|Number=s	9	ATR	_	t_3291|gloss=the
-9	πόλει	πόλις	n	n-d---fn-	Case=n|Gender=f|Number=d	7	OBJ	_	t_3292|gloss=city
+9	πόλει	πόλις	n	n-s---fd-	Case=d|Gender=f|Number=s	7	OBJ	_	t_3292|gloss=city
 10	ἐπιχειρεῖς	ἐπιχειρέω	v	v2spia---	Mood=i|Number=s|Person=2|Tense=p|Voice=a	0	PRED	_	t_3293|gloss=are-you-attempting
 11	ἡμᾶς	ἐγώ	p	p1p---ma-	Case=a|Gender=m|Number=p|Person=1	12	OBJ	_	t_3294|gloss=us
 12	ἀπολλύναι	ἀπόλλυμι	v	v--pna---	Mood=n|Tense=p|Voice=a	10	OBJ	_	t_3295|gloss=to-destroy
@@ -5405,7 +5405,7 @@
 37	τὰ	ὁ	l	l-p---nn-	Case=n|Gender=n|Number=p	41	ATR	_	t_3784|gloss=the-things
 38	ἐν	ἐν	r	r--------	_	41	AuxP	_	t_3785|gloss=in
 39	τῇ	ὁ	l	l-s---fd-	Case=d|Gender=f|Number=s	40	ATR	_	t_3786|gloss=the
-40	πόλει	πόλις	n	n-d---fn-	Case=n|Gender=f|Number=d	38	ATR	_	t_3787|gloss=city
+40	πόλει	πόλις	n	n-s---fd-	Case=d|Gender=f|Number=s	38	ATR	_	t_3787|gloss=city
 41	πράγματα	πρᾶγμα	n	n-p---nn-	Case=n|Gender=n|Number=p	42	OBJ	_	t_3788|gloss=matters
 42	καὶ	καί	c	c--------	_	53	COORD	_	t_3789|gloss=and
 43	ἡμᾶς	ἐγώ	p	p1p---ma-	Case=a|Gender=m|Number=p|Person=1	42	OBJ	_	t_3790|gloss=us
@@ -5461,7 +5461,7 @@
 24	τε	τε	d	d--------	_	25	AuxY	_	t_3832|gloss=both
 25	καὶ	καί	c	c--------	_	22	COORD	_	t_3833|gloss=and
 26	ἡ	ὁ	l	l-s---fn-	Case=n|Gender=f|Number=s	27	ATR	_	t_3834|gloss=the
-27	πόλις	πόλις	n	n-p---fa-	Case=a|Gender=f|Number=p	25	SBJ	_	t_3835|gloss=city
+27	πόλις	πόλις	n	n-s---fn-	Case=n|Gender=f|Number=s	25	SBJ	_	t_3835|gloss=city
 28	,	,	u	u--------	_	9	AuxX	_	t_3836|gloss=,
 29	ἐάντε	ἐάν	c	c--------	_	10	AuxC	_	t_3837|gloss=whether
 30	μετοικεῖν	μετοικέω	v	v--pna---	Mood=n|Tense=p|Voice=a	39	OBJ	_	t_3838|gloss=to-settle-as-metic
@@ -5703,7 +5703,7 @@
 18	ἠρέσκομεν	ἀρέσκω	v	v1piia---	Mood=i|Number=p|Person=1|Tense=i|Voice=a	14	ATR	_	t_4028|gloss=were-pleasing
 19	καὶ	καί	c	c--------	_	18	COORD	_	t_4029|gloss=and
 20	ἡ	ὁ	l	l-s---fn-	Case=n|Gender=f|Number=s	21	ATR	_	t_4030|gloss=the
-21	πόλις	πόλις	n	n-p---fa-	Case=a|Gender=f|Number=p	19	SBJ	_	t_4031|gloss=city
+21	πόλις	πόλις	n	n-s---fn-	Case=n|Gender=f|Number=s	19	SBJ	_	t_4031|gloss=city
 22	·	·	u	u--------	_	1	AuxK	_	t_4032|gloss=·
 
 
@@ -5790,7 +5790,7 @@
 75	καὶ	καί	c	c--------	_	74	COORD	_	t_4107|gloss=and
 76	ἡ	ὁ	l	l-s---fn-	Case=n|Gender=f|Number=s	78	ATR	_	t_4108|gloss=the
 77	ἡμετέρα	ἡμέτερος	a	a-s---fn-	Case=n|Gender=f|Number=s	78	ATR	_	t_4109|gloss=our
-78	πόλις	πόλις	n	n-p---fa-	Case=a|Gender=f|Number=p	75	SBJ	_	t_4110|gloss=city
+78	πόλις	πόλις	n	n-s---fn-	Case=n|Gender=f|Number=s	75	SBJ	_	t_4110|gloss=city
 79	[0]	[0]	-	---------	_	41	ADV	_	e_107
 80	·	·	u	u--------	_	18	AuxK	_	t_4111|gloss=.
 
@@ -6155,7 +6155,7 @@
 6	Ἀθηναίων	Ἀθηναῖος	n	n-p---mg-	Case=g|Gender=m|Number=p	3	ADV	_	t_4384|gloss=Athenians
 7	ἤρεσκεν	ἀρέσκω	v	v3siia---	Mood=i|Number=s|Person=3|Tense=i|Voice=a	16	SBJ	_	t_4385|gloss=were-pleasing
 8	ἡ	ὁ	l	l-s---fn-	Case=n|Gender=f|Number=s	9	ATR	_	t_4386|gloss=the
-9	πόλις	πόλις	n	n-p---fa-	Case=a|Gender=f|Number=p	11	SBJ	_	t_4387|gloss=city
+9	πόλις	πόλις	n	n-s---fn-	Case=n|Gender=f|Number=s	11	SBJ	_	t_4387|gloss=city
 10	τε	τε	d	d--------	_	11	AuxY	_	t_4388|gloss=both
 11	καὶ	καί	c	c--------	_	7	COORD	_	t_4389|gloss=and
 12	ἡμεῖς	ἐγώ	p	p1p---mn-	Case=n|Gender=m|Number=p|Person=1	11	SBJ	_	t_4390|gloss=we

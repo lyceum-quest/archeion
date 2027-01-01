@@ -764,7 +764,7 @@
 31	,	,	u	u--------	_	8	AuxX	_	t_601|gloss=,
 32	καὶ	καί	c	c--------	_	8	COORD	_	t_602|gloss=and
 33	τῆς	ὁ	l	l-s---fg-	Case=g|Gender=f|Number=s	34	ATR	_	t_603|gloss=the
-34	βασιλείας	βασίλεια	n	n-s---fg-	Case=g|Gender=f|Number=s	38	ATR	_	t_604|gloss=kingdom
+34	βασιλείας	βασιλεία	n	n-s---fg-	Case=g|Gender=f|Number=s	38	ATR	_	t_604|gloss=kingdom
 35	αὐτοῦ	αὐτός	p	p-s---mg-	Case=g|Gender=m|Number=s	34	ATR	_	t_605|gloss=his
 36	οὐκ	οὐ	d	d--------	_	37	AuxZ	_	t_606|gloss=not
 37	ἔσται	εἰμί	v	v3sfim---	Mood=i|Number=s|Person=3|Tense=f|Voice=m	32	PRED	_	t_607|gloss=will-be
@@ -1702,7 +1702,7 @@
 12	ταῖς	ὁ	l	l-p---fd-	Case=d|Gender=f|Number=p	13	ATR	_	t_1323|gloss=the
 13	ἐρήμοις	ἔρημος	a	a-p---fd-	Case=d|Gender=f|Number=p	11	PNOM	_	t_1324|gloss=deserts
 14	ἕως	ἕως	r	r--------	_	10	AuxP	_	t_1325|gloss=until
-15	ὴμέρας	ἡμέρα	n	n-s---fg-	Case=g|Gender=f|Number=s	14	ADV	_	t_1326|gloss=day
+15	ἡμέρας	ἡμέρα	n	n-s---fg-	Case=g|Gender=f|Number=s	14	ADV	_	t_1326|gloss=day
 16	ἀναδείξεως	ἀνάδειξις	n	n-s---fg-	Case=g|Gender=f|Number=s	15	ATR	_	t_1327|gloss=of-appearing
 17	αὐτοῦ	αὐτός	p	p-s---mg-	Case=g|Gender=m|Number=s	16	ATR	_	t_1328|gloss=of-him
 18	πρὸς	πρός	r	r--------	_	10	AuxP	_	t_1329|gloss=toward
@@ -1733,7 +1733,7 @@
 16	·	·	u	u--------	_	1	AuxK	_	t_1348|gloss=·
 
 
-# text = ( αὕτη ἀπογραφὴ πρώτη ἐγένετο ἡγεμονεύοντος τῆς Συρίας Κυρηνίο · )
+# text = ( αὕτη ἀπογραφὴ πρώτη ἐγένετο ἡγεμονεύοντος τῆς Συρίας Κυρηνίου · )
 # sentence_id = 64
 # translation_lang = en
 # prose_translation = (This census was the first [taken] while Quirinius was governing Syria.)
@@ -1745,12 +1745,12 @@
 6	ἡγεμονεύοντος	ἡγεμονεύω	v	v-sppamg-	Case=g|Gender=m|Mood=p|Number=s|Tense=p|Voice=a	5	ADV	_	t_1354|gloss=while-governing
 7	τῆς	ὁ	l	l-s---fg-	Case=g|Gender=f|Number=s	8	ATR	_	t_1355|gloss=the
 8	Συρίας	Συρία	n	n-s---fg-	Case=g|Gender=f|Number=s	6	OBJ	_	t_1356|gloss=Syria
-9	Κυρηνίο	Κυρήνιος	n	n-s---mg-	Case=g|Gender=m|Number=s	6	SBJ	_	t_1357|gloss=Quirinius
+9	Κυρηνίου	Κυρήνιος	n	n-s---mg-	Case=g|Gender=m|Number=s	6	SBJ	_	t_1357|gloss=Quirinius
 10	·	·	u	u--------	_	5	AuxK	_	t_1358|gloss=·
 11	)	)	u	u--------	_	5	AuxG	_	t_1359|gloss=)
 
 
-# text = καὶ ἐπορεύοντο πάντες ἀπογράφεσθαι , ἔκαστος εἰς τὴν ἑαυτοῦ πόλιν .
+# text = καὶ ἐπορεύοντο πάντες ἀπογράφεσθαι , ἕκαστος εἰς τὴν ἑαυτοῦ πόλιν .
 # sentence_id = 65
 # translation_lang = en
 # prose_translation = And everyone was going to be registered, each to his own city.
@@ -1759,7 +1759,7 @@
 3	πάντες	πᾶς	a	a-p---mn-	Case=n|Gender=m|Number=p	2	SBJ	_	t_1362|gloss=everyone
 4	ἀπογράφεσθαι	ἀπογράφω	v	v--pne---	Mood=n|Tense=p|Voice=e	2	ADV	_	t_1363|gloss=to-be-registered
 5	,	,	u	u--------	_	2	AuxX	_	t_1364|gloss=,
-6	ἔκαστος	ἕκαστος	a	a-s---mn-	Case=n|Gender=m|Number=s	2	SBJ	_	t_1365|gloss=each-one
+6	ἕκαστος	ἕκαστος	a	a-s---mn-	Case=n|Gender=m|Number=s	2	SBJ	_	t_1365|gloss=each-one
 7	εἰς	εἰς	r	r--------	_	4	AuxP	_	t_1366|gloss=to
 8	τὴν	ὁ	l	l-s---fa-	Case=a|Gender=f|Number=s	10	ATR	_	t_1367|gloss=the
 9	ἑαυτοῦ	ἑαυτοῦ	p	p-s---mg-	Case=g|Gender=m|Number=s	10	ATR	_	t_1368|gloss=his-own
@@ -2247,7 +2247,7 @@
 3	ἄνθρωπος	ἄνθρωπος	n	n-s---mn-	Case=n|Gender=m|Number=s	4	SBJ	_	t_1759|gloss=a-man
 4	ἦν	εἰμί	v	v3siia---	Mood=i|Number=s|Person=3|Tense=i|Voice=a	24	PRED	_	t_1760|gloss=there-was
 5	ἐν	ἐν	r	r--------	_	4	AuxP	_	t_1761|gloss=in
-6	Ἰερουσαλὴμ	ἰερουσαλήμ	n	n-s---fd-	Case=d|Gender=m|Number=s	5	PNOM	_	t_1762|gloss=Jerusalem
+6	Ἰερουσαλὴμ	Ἰερουσαλήμ	n	n-s---fd-	Case=d|Gender=m|Number=s	5	PNOM	_	t_1762|gloss=Jerusalem
 7	ᾧ	ὅς	p	p-s---md-	Case=d|Gender=m|Number=s	6	ATR	_	t_1763|gloss=whose
 8	ὄνομα	ὄνομα	n	n-s---na-	Case=a|Gender=n|Number=s	30	ADV	_	t_1764|gloss=name
 9	Συμεών	Συμεών	n	n-s---mn-	Case=n|Gender=m|Number=s	4	PNOM	_	t_1765|gloss=Simeon
@@ -2551,7 +2551,7 @@
 14	τοῖς	ὁ	l	l-p---nd-	Case=d|Gender=n|Number=p	16	ATR	_	t_2013|gloss=the
 15	προσδεχομένοις	προσδέχομαι	v	v-pppend-	Case=d|Gender=n|Mood=p|Number=p|Tense=p|Voice=e	16	ATR	_	t_2014|gloss=waiting
 16	λύτρωσιν	λύτρωσις	n	n-s---fa-	Case=a|Gender=f|Number=s	10	OBJ	_	t_2015|gloss=redemption
-17	Ἰερουσαλήμ	ἰερουσαλήμ	n	n-s---fn-	Case=n|Gender=f|Number=s	10	SBJ	_	t_2016|gloss=of-Jerusalem
+17	Ἰερουσαλήμ	Ἰερουσαλήμ	n	n-s---fn-	Case=n|Gender=f|Number=s	10	SBJ	_	t_2016|gloss=of-Jerusalem
 18	.	.	u	u--------	_	9	AuxK	_	t_2017|gloss=.
 
 
@@ -2614,7 +2614,7 @@
 6	κατʼ	κατά	r	r--------	_	2	AuxP	_	t_2058|gloss=every
 7	ἔτος	ἔτος	n	n-s---na-	Case=a|Gender=n|Number=s	6	ADV	_	t_2059|gloss=year
 8	εἰς	εἰς	r	r--------	_	2	AuxP	_	t_2060|gloss=to
-9	Ἰερουσαλὴμ	ἰερουσαλήμ	n	n-s---fa-	Case=a|Gender=f|Number=s	8	OBJ	_	t_2061|gloss=Jerusalem
+9	Ἰερουσαλὴμ	Ἰερουσαλήμ	n	n-s---fa-	Case=a|Gender=f|Number=s	8	OBJ	_	t_2061|gloss=Jerusalem
 10	τῇ	ὁ	l	l-s---fd-	Case=d|Gender=f|Number=s	11	ATR	_	t_2062|gloss=the
 11	ἑορτῇ	ἑορτή	n	n-s---fd-	Case=d|Gender=f|Number=s	2	ADV	_	t_2063|gloss=feast
 12	τοῦ	ὁ	p	p-s---ng-	Case=g|Gender=n|Number=s	13	ATR	_	t_2064|gloss=of-the
@@ -2653,7 +2653,7 @@
 25	ὁ	ὁ	l	l-s---mn-	Case=n|Gender=m|Number=s	26	ATR	_	t_2091|gloss=the
 26	παῖς	παῖς	n	n-s---mn-	Case=n|Gender=m|Number=s	23	SBJ	_	t_2092|gloss=boy
 27	ἐν	ἐν	r	r--------	_	23	AuxP	_	t_2093|gloss=in
-28	Ἰερουσαλήμ	ἰερουσαλήμ	n	n-s---fd-	Case=d|Gender=f|Number=s	27	ADV	_	t_2094|gloss=Jerusalem
+28	Ἰερουσαλήμ	Ἰερουσαλήμ	n	n-s---fd-	Case=d|Gender=f|Number=s	27	ADV	_	t_2094|gloss=Jerusalem
 29	,	,	u	u--------	_	23	AuxX	_	t_2095|gloss=,
 30	καὶ	καί	c	c--------	_	1	COORD	_	t_2096|gloss=and
 31	οὐκ	οὐ	d	d--------	_	32	AuxZ	_	t_2097|gloss=not
@@ -2693,7 +2693,7 @@
 23	εὑρόντες	εὑρίσκω	v	v-papamn-	Case=n|Gender=m|Mood=p|Number=p|Tense=a|Voice=a	24	ADV	_	t_2125|gloss=finding
 24	ὑπέστρεψαν	ὑποστρέφω	v	v3paia---	Mood=i|Number=p|Person=3|Tense=a|Voice=a	21	PRED	_	t_2126|gloss=they-returned
 25	εἰς	εἰς	r	r--------	_	24	AuxP	_	t_2127|gloss=to
-26	Ἰερουσαλὴμ	ἰερουσαλήμ	n	n-s---fa-	Case=a|Gender=f|Number=s	25	OBJ	_	t_2128|gloss=Jerusalem
+26	Ἰερουσαλὴμ	Ἰερουσαλήμ	n	n-s---fa-	Case=a|Gender=f|Number=s	25	OBJ	_	t_2128|gloss=Jerusalem
 27	ἀναζητοῦντες	ἀναζητέω	v	v-pppamn-	Case=n|Gender=m|Mood=p|Number=p|Tense=p|Voice=a	24	ADV	_	t_2129|gloss=seeking
 28	αὐτόν	αὐτός	p	p-s---ma-	Case=a|Gender=m|Number=s	27	OBJ	_	t_2130|gloss=him
 29	.	.	u	u--------	_	20	AuxK	_	t_2131|gloss=.
@@ -2713,7 +2713,7 @@
 8	ἐν	ἐν	r	r--------	_	11	AuxP	_	t_2139|gloss=in
 9	τῷ	ὁ	l	l-s---nd-	Case=d|Gender=n|Number=s	10	ATR	_	t_2140|gloss=the
 10	ἱερῷ	ἱερόν	n	n-s---nd-	Case=d|Gender=n|Number=s	8	ADV	_	t_2141|gloss=temple
-11	καθεζόμενον	κατάἕζομαι	v	v-sppema-	Case=a|Gender=m|Mood=p|Number=s|Tense=p|Voice=e	19	OBJ	_	t_2142|gloss=sitting
+11	καθεζόμενον	καθέζομαι	v	v-sppema-	Case=a|Gender=m|Mood=p|Number=s|Tense=p|Voice=e	19	OBJ	_	t_2142|gloss=sitting
 12	ἐν	ἐν	r	r--------	_	11	AuxP	_	t_2143|gloss=in
 13	μέσῳ	μέσος	a	a-s---md-	Case=d|Gender=m|Number=s	12	ADV	_	t_2144|gloss=midst
 14	τῶν	ὁ	l	l-p---mg-	Case=g|Gender=m|Number=p	15	ATR	_	t_2145|gloss=the
@@ -3786,7 +3786,7 @@
 5	αὐτῷ	αὐτός	p	p-s---md-	Case=d|Gender=m|Number=s	4	OBJ	_	t_2984|gloss=to-him
 6	πάσας	πᾶς	a	a-p---fa-	Case=a|Gender=f|Number=p	8	ATR	_	t_2985|gloss=all
 7	τὰς	ὁ	l	l-p---fa-	Case=a|Gender=f|Number=p	8	ATR	_	t_2986|gloss=the
-8	βασιλείας	βασίλεια	n	n-p---fa-	Case=a|Gender=f|Number=p	4	OBJ	_	t_2987|gloss=kingdoms
+8	βασιλείας	βασιλεία	n	n-p---fa-	Case=a|Gender=f|Number=p	4	OBJ	_	t_2987|gloss=kingdoms
 9	τῆς	ὁ	l	l-s---fg-	Case=g|Gender=f|Number=s	10	ATR	_	t_2988|gloss=the
 10	οἰκουμένης	οἰκουμένη	n	n-s---fg-	Case=g|Gender=f|Number=s	8	ATR	_	t_2989|gloss=inhabited-world
 11	ἐν	ἐν	r	r--------	_	4	AuxP	_	t_2990|gloss=in
@@ -3875,7 +3875,7 @@
 2	δὲ	δέ	d	d--------	_	14	AuxY	_	t_3049|gloss=and
 3	αὐτὸν	αὐτός	p	p-s---ma-	Case=a|Gender=m|Number=s	1	OBJ	_	t_3050|gloss=him
 4	εἰς	εἰς	r	r--------	_	1	AuxP	_	t_3051|gloss=to
-5	Ἰερουσαλὴμ	ἰερουσαλήμ	n	n-s---fa-	Case=a|Gender=f|Number=s	4	OBJ	_	t_3052|gloss=Jerusalem
+5	Ἰερουσαλὴμ	Ἰερουσαλήμ	n	n-s---fa-	Case=a|Gender=f|Number=s	4	OBJ	_	t_3052|gloss=Jerusalem
 6	καὶ	καί	d	d--------	_	14	AuxY	_	t_3053|gloss=and
 7	ἔστησεν	ἵστημι	v	v3saia---	Mood=i|Number=s|Person=3|Tense=a|Voice=a	14	PRED	_	t_3054|gloss=he-set
 8	ἐπὶ	ἐπί	r	r--------	_	7	AuxP	_	t_3055|gloss=on
@@ -5332,7 +5332,7 @@
 26	καὶ	καί	d	d--------	_	28	AuxY	_	t_4137|gloss=and
 27	Ἰουδαίας	Ἰουδαία	n	n-s---fg-	Case=g|Gender=f|Number=s	28	ADV	_	t_4138|gloss=Judea
 28	καὶ	καί	c	c--------	_	21	COORD	_	t_4139|gloss=and
-29	Ἰερουσαλήμ	ἰερουσαλήμ	n	n-s---fg-	Case=g|Gender=f|Number=s	28	ADV	_	t_4140|gloss=Jerusalem
+29	Ἰερουσαλήμ	Ἰερουσαλήμ	n	n-s---fg-	Case=g|Gender=f|Number=s	28	ADV	_	t_4140|gloss=Jerusalem
 30	·	·	u	u--------	_	1	AuxK	_	t_4141|gloss=;
 
 
@@ -5658,7 +5658,7 @@
 2	ἐποίησεν	ποιέω	v	v3saia---	Mood=i|Number=s|Person=3|Tense=a|Voice=a	1	PRED	_	t_4377|gloss=made
 3	δοχὴν	δοχή	n	n-s---fa-	Case=a|Gender=f|Number=s	2	OBJ	_	t_4378|gloss=reception
 4	μεγάλην	μέγας	a	a-s---fa-	Case=a|Gender=f|Number=s	3	ATR	_	t_4379|gloss=great
-5	Λευεὶς	λεύσσω	n	n-s---mn-	Case=n|Gender=m|Number=s	2	SBJ	_	t_4380|gloss=Levi
+5	Λευεὶς	Λευεί	n	n-s---mn-	Case=n|Gender=m|Number=s	2	SBJ	_	t_4380|gloss=Levi
 6	αὐτῷ	αὐτός	p	p-s---md-	Case=d|Gender=m|Number=s	2	ADV	_	t_4381|gloss=for-him
 7	ἐν	ἐν	r	r--------	_	2	AuxP	_	t_4382|gloss=in
 8	τῇ	ὁ	l	l-s---fd-	Case=d|Gender=f|Number=s	9	ATR	_	t_4383|gloss=the
@@ -6415,7 +6415,7 @@
 86	τῆς	ὁ	l	l-s---fg-	Case=g|Gender=f|Number=s	87	ATR	_	t_4951|gloss=the
 87	Ἰουδαίας	Ἰουδαία	n	n-s---fg-	Case=g|Gender=f|Number=s	90	ATR	_	t_4952|gloss=Judea
 88	καὶ	καί	d	d--------	_	90	AuxY	_	t_4953|gloss=and
-89	Ἰερουσαλὴμ	ἰερουσαλήμ	n	n-s---fg-	Case=g|Gender=f|Number=s	90	ATR	_	t_4954|gloss=Jerusalem
+89	Ἰερουσαλὴμ	Ἰερουσαλήμ	n	n-s---fg-	Case=g|Gender=f|Number=s	90	ATR	_	t_4954|gloss=Jerusalem
 90	καὶ	καί	c	c--------	_	80	COORD	_	t_4955|gloss=and
 91	τῆς	ὁ	l	l-s---fg-	Case=g|Gender=f|Number=s	92	ATR	_	t_4956|gloss=the
 92	παραλίου	παράλιος	a	a-s---fg-	Case=g|Gender=f|Number=s	94	ATR	_	t_4957|gloss=coastal
@@ -6496,7 +6496,7 @@
 17	ὑμετέρα	ὑμέτερος	a	a-s---fn-	Case=n|Gender=f|Number=s	18	PNOM	_	t_5014|gloss=yours
 18	ἐστὶν	εἰμί	v	v3spia---	Mood=i|Number=s|Person=3|Tense=p|Voice=a	16	OBJ	_	t_5015|gloss=is
 19	ἡ	ὁ	l	l-s---fn-	Case=n|Gender=f|Number=s	20	ATR	_	t_5016|gloss=the
-20	βασιλεία	βασίλεια	n	n-s---fn-	Case=n|Gender=f|Number=s	18	SBJ	_	t_5017|gloss=kingdom
+20	βασιλεία	βασιλεία	n	n-s---fn-	Case=n|Gender=f|Number=s	18	SBJ	_	t_5017|gloss=kingdom
 21	τοῦ	ὁ	l	l-s---mg-	Case=g|Gender=m|Number=s	22	ATR	_	t_5018|gloss=of-the
 22	θεοῦ	θεός	n	n-s---mg-	Case=g|Gender=m|Number=s	20	ATR	_	t_5019|gloss=God
 23	.	.	u	u--------	_	1	AuxK	_	t_5020|gloss=.
@@ -7424,11 +7424,11 @@
 35	.	.	u	u--------	_	17	AuxK	_	t_5669|gloss=.
 
 
-# text = Επειδὴ ἐπλήρωσεν πάντα τὰ ῥήματα αὐτοῦ εἰς τὰς ἀκοὰς τοῦ λαοῦ , εἰσῆλθεν εἰς Καφαρναούμ .
+# text = Ἐπειδὴ ἐπλήρωσεν πάντα τὰ ῥήματα αὐτοῦ εἰς τὰς ἀκοὰς τοῦ λαοῦ , εἰσῆλθεν εἰς Καφαρναούμ .
 # sentence_id = 288
 # translation_lang = en
 # prose_translation = Since he had fulfilled all his words in the hearing of the people, he entered Capernaum.
-1	Επειδὴ	ἐπεί	c	c--------	_	13	AuxC	_	t_5670|gloss=since
+1	Ἐπειδὴ	ἐπειδή	c	c--------	_	13	AuxC	_	t_5670|gloss=since
 2	ἐπλήρωσεν	πληρόω	v	v3saia---	Mood=i|Number=s|Person=3|Tense=a|Voice=a	1	ADV	_	t_5671|gloss=had-fulfilled
 3	πάντα	πᾶς	a	a-p---nn-	Case=n|Gender=n|Number=p	5	ATR	_	t_5672|gloss=all
 4	τὰ	ὁ	l	l-p---nn-	Case=n|Gender=n|Number=p	5	ATR	_	t_5673|gloss=the
@@ -7466,7 +7466,7 @@
 14	.	.	u	u--------	_	7	AuxK	_	t_5699|gloss=.
 
 
-# text = ἀκούσας δὲ περὶ τοῦ Ἰησοῦ ἀπέστειλεν πρὸς αὐτὸν πρεσβυτέρους τῶν Ἰουδαίων , ἐρωτῶν αὐτὸν ὅπως ἐλθὼν διασώσῃ τὸν δοῦλον αυτοῦ .
+# text = ἀκούσας δὲ περὶ τοῦ Ἰησοῦ ἀπέστειλεν πρὸς αὐτὸν πρεσβυτέρους τῶν Ἰουδαίων , ἐρωτῶν αὐτὸν ὅπως ἐλθὼν διασώσῃ τὸν δοῦλον αὐτοῦ .
 # sentence_id = 290
 # translation_lang = en
 # prose_translation = When he heard about Jesus, he sent to him elders of the Jews, asking him to come and save his servant.
@@ -7474,7 +7474,7 @@
 2	δὲ	δέ	d	d--------	_	6	AuxY	_	t_5701|gloss=and
 3	περὶ	περί	r	r--------	_	1	AuxP	_	t_5702|gloss=concerning
 4	τοῦ	ὁ	l	l-s---mg-	Case=g|Gender=m|Number=s	5	ATR	_	t_5703|gloss=-
-5	Ἰησοῦ	Ἰησοῦς	n	n-s---mg-	Case=g|Gender=n|Number=s	3	ADV	_	t_5704|gloss=Jesus
+5	Ἰησοῦ	Ἰησοῦς	n	n-s---mg-	Case=g|Gender=m|Number=s	3	ADV	_	t_5704|gloss=Jesus
 6	ἀπέστειλεν	ἀποστέλλω	v	v3saia---	Mood=i|Number=s|Person=3|Tense=a|Voice=a	0	PRED	_	t_5705|gloss=he-sent
 7	πρὸς	πρός	r	r--------	_	6	AuxP	_	t_5706|gloss=to
 8	αὐτὸν	αὐτός	p	p-s---ma-	Case=a|Gender=m|Number=s	7	OBJ	_	t_5707|gloss=him
@@ -7489,7 +7489,7 @@
 17	διασώσῃ	διασῴζω	v	v3sasa---	Mood=s|Number=s|Person=3|Tense=a|Voice=a	15	OBJ	_	t_5716|gloss=he-would-save
 18	τὸν	ὁ	l	l-s---ma-	Case=a|Gender=m|Number=s	19	ATR	_	t_5717|gloss=the
 19	δοῦλον	δοῦλος	n	n-s---ma-	Case=a|Gender=m|Number=s	17	OBJ	_	t_5718|gloss=servant
-20	αυτοῦ	αὐτός	p	p-s---mg-	Case=g|Gender=m|Number=s	19	ATR	_	t_5719|gloss=his
+20	αὐτοῦ	αὐτός	p	p-s---mg-	Case=g|Gender=m|Number=s	19	ATR	_	t_5719|gloss=his
 21	.	.	u	u--------	_	6	AuxK	_	t_5720|gloss=.
 
 
@@ -7732,7 +7732,7 @@
 21	.	.	u	u--------	_	1	AuxK	_	t_5905|gloss=.
 
 
-# text = ὡς δὲ ἤγγισεν τῇ πύλῃ τῆς πόλεως , καὶ ἰδοὺ ἐξεκομίζετο τεθνηκὼς μονογενὴς υἱὸς τῇ μητρὶ αὐτοῦ , καὶ αὐτὴ ῆν χήρα , καὶ ὄχλος τῆς πόλεως ἱκανὸς ἦν σὺν αὐτῇ .
+# text = ὡς δὲ ἤγγισεν τῇ πύλῃ τῆς πόλεως , καὶ ἰδοὺ ἐξεκομίζετο τεθνηκὼς μονογενὴς υἱὸς τῇ μητρὶ αὐτοῦ , καὶ αὐτὴ ἦν χήρα , καὶ ὄχλος τῆς πόλεως ἱκανὸς ἦν σὺν αὐτῇ .
 # sentence_id = 300
 # translation_lang = en
 # prose_translation = Now as he drew near to the gate of the city, behold, a man who had died was being carried out, the only son of his mother, and she was a widow; and a considerable crowd from the city was with her.
@@ -7756,7 +7756,7 @@
 18	,	,	u	u--------	_	8	AuxX	_	t_5923|gloss=,
 19	καὶ	καί	c	c--------	_	24	COORD	_	t_5924|gloss=and
 20	αὐτὴ	αὐτός	p	p-s---fn-	Case=n|Gender=f|Number=s	21	SBJ	_	t_5925|gloss=she
-21	ῆν	εἰμί	v	v3siia---	Mood=i|Number=s|Person=3|Tense=i|Voice=a	19	PRED	_	t_5926|gloss=was
+21	ἦν	εἰμί	v	v3siia---	Mood=i|Number=s|Person=3|Tense=i|Voice=a	19	PRED	_	t_5926|gloss=was
 22	χήρα	χήρα	n	n-s---fn-	Case=n|Gender=f|Number=s	21	PNOM	_	t_5927|gloss=a-widow
 23	,	,	u	u--------	_	8	AuxX	_	t_5928|gloss=,
 24	καὶ	καί	c	c--------	_	8	COORD	_	t_5929|gloss=and
@@ -9093,7 +9093,7 @@
 2	δὲ	δέ	d	d--------	_	0	COORD	_	t_6864|gloss=and
 3	αὐτὸν	αὐτός	p	p-s---ma-	Case=a|Gender=m|Number=s	1	OBJ	_	t_6865|gloss=him
 4	οἱ	ὁ	l	l-p---mn-	Case=n|Gender=m|Number=p	5	ATR	_	t_6866|gloss=the
-5	μαθηταὶ	μαθητής	n	n-p---mn-	Case=n|Gender=f|Number=p	1	SBJ	_	t_6867|gloss=disciples
+5	μαθηταὶ	μαθητής	n	n-p---mn-	Case=n|Gender=m|Number=p	1	SBJ	_	t_6867|gloss=disciples
 6	αὐτοῦ	αὐτός	p	p-s---mg-	Case=g|Gender=m|Number=s	5	ATR	_	t_6868|gloss=his
 7	τίς	τίς	p	p-s---fn-	Case=n|Gender=f|Number=s	9	PNOM	_	t_6869|gloss=what
 8	αὕτη	οὗτος	a	a-s---fn-	Case=n|Gender=f|Number=s	11	ATR	_	t_6870|gloss=this
@@ -9116,7 +9116,7 @@
 7	τὰ	ὁ	l	l-p---na-	Case=a|Gender=n|Number=p	8	ATR	_	t_6881|gloss=the
 8	μυστήρια	μυστήριον	n	n-p---na-	Case=a|Gender=n|Number=p	6	OBJ	_	t_6882|gloss=mysteries
 9	τῆς	ὁ	l	l-s---fg-	Case=g|Gender=f|Number=s	10	ATR	_	t_6883|gloss=of-the
-10	βασιλείας	βασίλεια	n	n-s---fg-	Case=g|Gender=f|Number=s	8	ATR	_	t_6884|gloss=kingdom
+10	βασιλείας	βασιλεία	n	n-s---fg-	Case=g|Gender=f|Number=s	8	ATR	_	t_6884|gloss=kingdom
 11	τοῦ	ὁ	l	l-s---mg-	Case=g|Gender=m|Number=s	12	ATR	_	t_6885|gloss=of-the
 12	θεοῦ	θεός	n	n-s---mg-	Case=g|Gender=m|Number=s	10	ATR	_	t_6886|gloss=God
 13	,	,	u	u--------	_	3	AuxX	_	t_6887|gloss=,
@@ -10795,7 +10795,7 @@
 5	αὐτοῖς	αὐτός	p	p-p---md-	Case=d|Gender=m|Number=p	4	OBJ	_	t_8112|gloss=to-them
 6	περὶ	περί	r	r--------	_	4	AuxP	_	t_8113|gloss=about
 7	τῆς	ὁ	l	l-s---fg-	Case=g|Gender=f|Number=s	8	ATR	_	t_8114|gloss=the
-8	βασιλείας	βασίλεια	n	n-s---fg-	Case=g|Gender=f|Number=s	6	ADV	_	t_8115|gloss=kingdom
+8	βασιλείας	βασιλεία	n	n-s---fg-	Case=g|Gender=f|Number=s	6	ADV	_	t_8115|gloss=kingdom
 9	τοῦ	ὁ	l	l-s---mg-	Case=g|Gender=m|Number=s	10	ATR	_	t_8116|gloss=the
 10	θεοῦ	θεός	n	n-s---mg-	Case=g|Gender=m|Number=s	8	ATR	_	t_8117|gloss=of-God
 11	,	,	u	u--------	_	0	AuxX	_	t_8118|gloss=,
@@ -11370,7 +11370,7 @@
 23	ἤμελλεν	μέλλω	v	v3siia---	Mood=i|Number=s|Person=3|Tense=i|Voice=a	20	ATR	_	t_8544|gloss=he-was-about
 24	πληροῦν	πληρόω	v	v--pna---	Mood=n|Tense=p|Voice=a	23	OBJ	_	t_8545|gloss=to-fulfill
 25	ἐν	ἐν	r	r--------	_	24	AuxP	_	t_8546|gloss=in
-26	Ἰερουσαλήμ	ἰερουσαλήμ	n	n-s---fd-	Case=d|Gender=f|Number=s	25	ADV	_	t_8547|gloss=Jerusalem
+26	Ἰερουσαλήμ	Ἰερουσαλήμ	n	n-s---fd-	Case=d|Gender=f|Number=s	25	ADV	_	t_8547|gloss=Jerusalem
 27	.	.	u	u--------	_	5	AuxK	_	t_8548|gloss=.
 
 
@@ -11969,7 +11969,7 @@
 16	τοῦ	ὁ	l	l-s---ng-	Case=g|Gender=n|Number=s	17	ATR	_	t_8999|gloss=of-the
 17	πορεύεσθαι	πορεύω	v	v--pne---	Mood=n|Tense=p|Voice=e	14	ATR	_	t_9000|gloss=going
 18	εἰς	εἰς	r	r--------	_	17	AuxP	_	t_9001|gloss=to
-19	Ἰερουσαλήμ	ἰερουσαλήμ	n	n-s---fa-	_	18	OBJ	_	t_9002|gloss=Jerusalem
+19	Ἰερουσαλήμ	Ἰερουσαλήμ	n	n-s---fa-	_	18	OBJ	_	t_9002|gloss=Jerusalem
 20	,	,	u	u--------	_	5	AuxX	_	t_9003|gloss=,
 21	καὶ	καί	c	c--------	_	2	COORD	_	t_9004|gloss=and
 22	ἀπέστειλεν	ἀποστέλλω	v	v3saia---	Mood=i|Number=s|Person=3|Tense=a|Voice=a	21	PRED	_	t_9005|gloss=sent-forth
@@ -12013,7 +12013,7 @@
 10	ἦν	εἰμί	v	v3siia---	Mood=i|Number=s|Person=3|Tense=i|Voice=a	6	ADV	_	t_9031|gloss=was
 11	πορευόμενον	πορεύω	v	v-sppenn-	Case=n|Gender=n|Mood=p|Number=s|Tense=p|Voice=e	10	PNOM	_	t_9032|gloss=going
 12	εἰς	εἰς	r	r--------	_	11	AuxP	_	t_9033|gloss=toward
-13	Ἰερουσαλήμ	ἰερουσαλήμ	n	n-s---fa-	_	12	OBJ	_	t_9034|gloss=Jerusalem
+13	Ἰερουσαλήμ	Ἰερουσαλήμ	n	n-s---fa-	_	12	OBJ	_	t_9034|gloss=Jerusalem
 14	.	.	u	u--------	_	3	AuxK	_	t_9035|gloss=.
 
 
@@ -12501,7 +12501,7 @@
 27	ἐφʼ	ἐπί	r	r--------	_	26	AuxP	_	t_9377|gloss=upon
 28	ὑμᾶς	σύ	p	p-p---ma-	Case=a|Gender=m|Number=p	27	ADV	_	t_9378|gloss=you
 29	ἡ	ὁ	l	l-s---fn-	Case=n|Gender=f|Number=s	30	ATR	_	t_9379|gloss=the
-30	βασιλεία	βασίλεια	n	n-s---fn-	Case=n|Gender=f|Number=s	26	SBJ	_	t_9380|gloss=kingdom
+30	βασιλεία	βασιλεία	n	n-s---fn-	Case=n|Gender=f|Number=s	26	SBJ	_	t_9380|gloss=kingdom
 31	τοῦ	ὁ	l	l-s---mg-	Case=g|Gender=m|Number=s	32	ATR	_	t_9381|gloss=of-the
 32	θεοῦ	θεός	n	n-s---mg-	Case=g|Gender=m|Number=s	30	ATR	_	t_9382|gloss=God
 33	.	.	u	u--------	_	10	AuxK	_	t_9383|gloss=.
@@ -12556,7 +12556,7 @@
 4	ὅτι	ὅτι	c	c--------	_	3	AuxC	_	t_9420|gloss=that
 5	ἤγγικεν	ἔρχομαι	v	v3saia---	Mood=i|Number=s|Person=3|Tense=a|Voice=a	4	SBJ	_	t_9421|gloss=has-come-near
 6	ἡ	ὁ	l	l-s---fn-	Case=n|Gender=f|Number=s	7	ATR	_	t_9422|gloss=the
-7	βασιλεία	βασίλεια	n	n-s---fn-	Case=n|Gender=f|Number=s	5	SBJ	_	t_9423|gloss=kingdom
+7	βασιλεία	βασιλεία	n	n-s---fn-	Case=n|Gender=f|Number=s	5	SBJ	_	t_9423|gloss=kingdom
 8	τοῦ	ὁ	l	l-s---mg-	Case=g|Gender=m|Number=s	9	ATR	_	t_9424|gloss=the
 9	θεοῦ	θεός	n	n-s---mg-	Case=g|Gender=m|Number=s	5	OBJ	_	t_9425|gloss=of-God
 10	.	.	u	u--------	_	3	AuxK	_	t_9426|gloss=.
@@ -13135,7 +13135,7 @@
 6	τις	τις	p	p-s---mn-	Case=n|Gender=m|Number=s	5	ATR	_	t_9834|gloss=certain
 7	κατέβαινεν	καταβαίνω	v	v3siia---	Mood=i|Number=s|Person=3|Tense=i|Voice=a	12	OBJ	_	t_9835|gloss=was-going-down
 8	ἀπὸ	ἀπό	r	r--------	_	7	AuxP	_	t_9836|gloss=from
-9	Ἰερουσαλὴμ	ἰερουσαλήμ	n	n-s---fg-	Case=g|Gender=f|Number=s	8	ADV	_	t_9837|gloss=Jerusalem
+9	Ἰερουσαλὴμ	Ἰερουσαλήμ	n	n-s---fg-	Case=g|Gender=f|Number=s	8	ADV	_	t_9837|gloss=Jerusalem
 10	εἰς	εἰς	r	r--------	_	7	AuxP	_	t_9838|gloss=to
 11	Ἰερειχὼ	Ἰερειχώ	n	n-s---fa-	Case=a|Gender=f|Number=s	10	OBJ	_	t_9839|gloss=Jericho
 12	καὶ	καί	c	c--------	_	4	COORD	_	t_9840|gloss=and
@@ -13552,7 +13552,7 @@
 # prose_translation = Your kingdom come.
 1	ἐλθάτω	ἔρχομαι	v	v3sama---	Mood=m|Number=s|Person=3|Tense=a|Voice=a	0	PRED	_	t_10144|gloss=let-it-come
 2	ἡ	ὁ	l	l-s---fn-	Case=n|Gender=f|Number=s	3	ATR	_	t_10145|gloss=the
-3	βασιλεία	βασίλεια	n	n-s---fn-	Case=n|Gender=f|Number=s	1	SBJ	_	t_10146|gloss=kingdom
+3	βασιλεία	βασιλεία	n	n-s---fn-	Case=n|Gender=f|Number=s	1	SBJ	_	t_10146|gloss=kingdom
 4	σου	σύ	p	p2s---cg-	Case=g|Gender=c|Number=s|Person=2	3	ATR	_	t_10147|gloss=your
 5	·	·	u	u--------	_	1	AuxK	_	t_10148|gloss=·
 
@@ -13957,7 +13957,7 @@
 7	εἶπεν	λέγω	v	v3saia---	Mood=i|Number=s|Person=3|Tense=a|Voice=a	0	PRED	_	t_10424|gloss=said
 8	αὐτοῖς	αὐτός	p	p-p---md-	Case=d|Gender=m|Number=p	7	OBJ	_	t_10425|gloss=to-them
 9	Πᾶσα	πᾶς	a	a-s---fn-	Case=n|Gender=f|Number=s	10	ATR	_	t_10426|gloss=every
-10	βασιλεία	βασίλεια	n	n-s---fn-	Case=n|Gender=f|Number=s	14	SBJ	_	t_10427|gloss=kingdom
+10	βασιλεία	βασιλεία	n	n-s---fn-	Case=n|Gender=f|Number=s	14	SBJ	_	t_10427|gloss=kingdom
 11	ἐφʼ	ἐπί	r	r--------	_	13	AuxP	_	t_10428|gloss=against
 12	ἑαυτὴν	ἑαυτοῦ	p	p-s---fa-	Case=a|Gender=f|Number=s	11	OBJ	_	t_10429|gloss=itself
 13	διαμερισθεῖσα	διαμερίζω	v	v-sappfn-	Case=n|Gender=f|Mood=p|Number=s|Tense=a|Voice=p	14	ADV	_	t_10430|gloss=having-been-divided
@@ -13987,7 +13987,7 @@
 10	πῶς	πῶς	d	d--------	_	11	ADV	_	t_10448|gloss=how
 11	σταθήσεται	ἵστημι	v	v3sfip---	Mood=i|Number=s|Person=3|Tense=f|Voice=p	0	PRED	_	t_10449|gloss=will-stand
 12	ἡ	ὁ	l	l-s---fn-	Case=n|Gender=f|Number=s	13	ATR	_	t_10450|gloss=-
-13	βασιλεία	βασίλεια	n	n-s---fn-	Case=n|Gender=f|Number=s	11	SBJ	_	t_10451|gloss=kingdom
+13	βασιλεία	βασιλεία	n	n-s---fn-	Case=n|Gender=f|Number=s	11	SBJ	_	t_10451|gloss=kingdom
 14	αὐτοῦ	αὐτός	p	p-s---mg-	Case=g|Gender=m|Number=s	13	ATR	_	t_10452|gloss=his
 15	;	;	u	u--------	_	11	AuxK	_	t_10453|gloss=;
 
@@ -14063,7 +14063,7 @@
 15	ἐφʼ	ἐπί	r	r--------	_	14	AuxP	_	t_10500|gloss=upon
 16	ὑμᾶς	σύ	p	p-p---ma-	Case=a|Gender=m|Number=p	15	ADV	_	t_10501|gloss=you
 17	ἡ	ὁ	l	l-s---fn-	Case=n|Gender=f|Number=s	18	ATR	_	t_10502|gloss=the
-18	βασιλεία	βασίλεια	n	n-s---fn-	Case=n|Gender=f|Number=s	14	SBJ	_	t_10503|gloss=kingdom
+18	βασιλεία	βασιλεία	n	n-s---fn-	Case=n|Gender=f|Number=s	14	SBJ	_	t_10503|gloss=kingdom
 19	τοῦ	ὁ	l	l-s---mg-	Case=g|Gender=m|Number=s	20	ATR	_	t_10504|gloss=of-the
 20	θεοῦ	θεός	n	n-s---mg-	Case=g|Gender=m|Number=s	18	ATR	_	t_10505|gloss=God
 21	.	.	u	u--------	_	14	AuxK	_	t_10506|gloss=.
@@ -15104,7 +15104,7 @@
 7	εἴπατε	λέγω	v	v2paia---	Mood=i|Number=p|Person=2|Tense=a|Voice=a	13	SBJ	_	t_11275|gloss=you-said
 8	ἐν	ἐν	r	r--------	_	11	AuxP	_	t_11276|gloss=in
 9	τῷ	ὁ	l	l-s---md-	Case=d|Gender=m|Number=s	10	ATR	_	t_11277|gloss=the
-10	φωτὶ	φώς	n	n-s---md-	Case=d|Gender=m|Number=s	8	ADV	_	t_11278|gloss=light
+10	φωτὶ	φῶς	n	n-s---nd-	Case=d|Gender=n|Number=s	8	ADV	_	t_11278|gloss=light
 11	ἀκουσθήσεται	ἀκούω	v	v3sfip---	Mood=i|Number=s|Person=3|Tense=f|Voice=p	13	PRED	_	t_11279|gloss=will-be-heard
 12	,	,	u	u--------	_	0	AuxX	_	t_11280|gloss=,
 13	καὶ	καί	c	c--------	_	12	COORD	_	t_11281|gloss=and
@@ -16277,7 +16277,7 @@
 18	ἄρξηται	ἄρχω	v	v3sasm---	Mood=s|Number=s|Person=3|Tense=a|Voice=m	17	ADV	_	t_12124|gloss=begins
 19	τύπτειν	τύπτω	v	v--pna---	Mood=n|Tense=p|Voice=a	18	OBJ	_	t_12125|gloss=to-beat
 20	τοὺς	ὁ	l	l-p---ma-	Case=a|Gender=m|Number=p	21	ATR	_	t_12126|gloss=the
-21	παῖδας	παῖς	n	n-p---ma-	Case=a|Number=p	22	OBJ	_	t_12127|gloss=menservants
+21	παῖδας	παῖς	n	n-p---ma-	Case=a|Gender=m|Number=p	22	OBJ	_	t_12127|gloss=menservants
 22	καὶ	καί	c	c--------	_	19	COORD	_	t_12128|gloss=and
 23	τὰς	ὁ	l	l-p---fa-	Case=a|Gender=f|Number=p	24	ATR	_	t_12129|gloss=the
 24	παιδίσκας	παιδίσκη	n	n-p---fa-	Case=a|Gender=f|Number=p	22	OBJ	_	t_12130|gloss=maidservants
@@ -16786,7 +16786,7 @@
 26	ἀνθρώπους	ἄνθρωπος	n	n-p---ma-	Case=a|Gender=m|Number=p	23	ADV	_	t_12520|gloss=men
 27	τοὺς	ὁ	l	l-p---ma-	Case=a|Gender=m|Number=p	26	ATR	_	t_12521|gloss=the-ones
 28	κατοικοῦντας	κατοικέω	v	v-pppama-	Case=a|Gender=m|Mood=p|Number=p|Tense=p|Voice=a	26	ATR	_	t_12522|gloss=dwelling
-29	Ἰερουσαλήμ	ἰερουσαλήμ	n	n-s---fa-	_	28	OBJ	_	t_12523|gloss=Jerusalem
+29	Ἰερουσαλήμ	Ἰερουσαλήμ	n	n-s---fa-	_	28	OBJ	_	t_12523|gloss=Jerusalem
 30	;	;	u	u--------	_	18	AuxK	_	t_12524|gloss=?
 
 
@@ -17191,7 +17191,7 @@
 4	ὁμοία	ὅμοιος	a	a-s---fn-	Case=n|Gender=f|Number=s	5	PNOM	_	t_12816|gloss=like
 5	ἐστὶν	εἰμί	v	v3spia---	Mood=i|Number=s|Person=3|Tense=p|Voice=a	11	OBJ	_	t_12817|gloss=is
 6	ἡ	ὁ	l	l-s---fn-	Case=n|Gender=f|Number=s	7	ATR	_	t_12818|gloss=the
-7	βασιλεία	βασίλεια	n	n-s---fn-	Case=n|Gender=f|Number=s	5	SBJ	_	t_12819|gloss=kingdom
+7	βασιλεία	βασιλεία	n	n-s---fn-	Case=n|Gender=f|Number=s	5	SBJ	_	t_12819|gloss=kingdom
 8	τοῦ	ὁ	l	l-s---mg-	Case=g|Gender=m|Number=s	9	ATR	_	t_12820|gloss=of-the
 9	θεοῦ	θεός	n	n-s---mg-	Case=g|Gender=m|Number=s	7	ATR	_	t_12821|gloss=God
 10	,	,	u	u--------	_	1	AuxX	_	t_12822|gloss=,
@@ -17597,7 +17597,7 @@
 15	προφήτην	προφήτης	n	n-s---ma-	Case=a|Gender=m|Number=s	16	OBJ	_	t_13125|gloss=a-prophet
 16	ἀπολέσθαι	ἀπόλλυμι	v	v--anm---	Mood=n|Tense=a|Voice=m	14	OBJ	_	t_13126|gloss=to-perish
 17	ἔξω	ἔξω	d	d--------	_	16	AuxP	_	t_13127|gloss=outside
-18	Ἰερουσαλήμ	ἰερουσαλήμ	n	n-s---fg-	Case=g|Gender=f|Number=s	16	OBJ	_	t_13128|gloss=Jerusalem
+18	Ἰερουσαλήμ	Ἰερουσαλήμ	n	n-s---fg-	Case=g|Gender=f|Number=s	16	OBJ	_	t_13128|gloss=Jerusalem
 19	.	.	u	u--------	_	2	AuxK	_	t_13129|gloss=.
 
 
@@ -17605,8 +17605,8 @@
 # sentence_id = 733
 # translation_lang = en
 # prose_translation = Jerusalem, Jerusalem, who kills the prophets and stones those who are sent to her — how often I wanted to gather your children together, the way a hen gathers her own brood under her wings, and you were not willing!
-1	Ἰερουσαλήμ	ἰερουσαλήμ	n	n-s---fv-	Case=v|Gender=f|Number=s	8	APOS	_	t_13130|gloss=Jerusalem
-2	Ἰερουσαλήμ	ἰερουσαλήμ	n	n-s---fv-	Case=v|Gender=f|Number=s	1	APOS	_	t_13131|gloss=Jerusalem
+1	Ἰερουσαλήμ	Ἰερουσαλήμ	n	n-s---fv-	Case=v|Gender=f|Number=s	8	APOS	_	t_13130|gloss=Jerusalem
+2	Ἰερουσαλήμ	Ἰερουσαλήμ	n	n-s---fv-	Case=v|Gender=f|Number=s	1	APOS	_	t_13131|gloss=Jerusalem
 3	,	,	u	u--------	_	0	AuxX	_	t_13132|gloss=,
 4	ἡ	ὁ	l	l-s---fn-	Case=n|Gender=f|Number=s	8	ATR	_	t_13133|gloss=the-one
 5	ἀποκτείνουσα	ἀποκτείνω	v	v-sppafn-	Case=n|Gender=f|Mood=p|Number=s|Tense=p|Voice=a	8	ATR	_	t_13134|gloss=killing
@@ -17907,7 +17907,7 @@
 18	σοι	σύ	p	p-s---md-	Case=d|Gender=c|Number=s|Person=2	17	OBJ	_	t_13361|gloss=to-you
 19	Φίλε	φίλος	n	n-s---mv-	Case=v|Gender=m|Number=s	17	ExD	_	t_13362|gloss=friend
 20	,	,	u	u--------	_	5	AuxX	_	t_13363|gloss=,
-21	προσανάβηθι	προσανάβαίνω	v	v2sama---	Mood=m|Number=s|Person=2|Tense=a|Voice=a	11	ADV	_	t_13364|gloss=move-up
+21	προσανάβηθι	προσαναβαίνω	v	v2sama---	Mood=m|Number=s|Person=2|Tense=a|Voice=a	11	ADV	_	t_13364|gloss=move-up
 22	ἀνώτερον	ἀνώτερος	a	a-s---na-	Case=a|Gender=n|Number=s	21	ADV	_	t_13365|gloss=higher
 23	·	·	u	u--------	_	5	AuxK	_	t_13366|gloss=·
 
@@ -18838,7 +18838,7 @@
 17	.	.	u	u--------	_	6	AuxK	_	t_14061|gloss=.
 
 
-# text = Εἶπεν δέ Ἄνθρωπός τις εῖχεν δύο υἱούς .
+# text = Εἶπεν δέ Ἄνθρωπός τις εἶχεν δύο υἱούς .
 # sentence_id = 783
 # translation_lang = en
 # prose_translation = And he said, "A certain man had two sons."
@@ -18846,7 +18846,7 @@
 2	δέ	δέ	d	d--------	_	0	COORD	_	t_14063|gloss=and
 3	Ἄνθρωπός	ἄνθρωπος	n	n-s---mn-	Case=n|Gender=m|Number=s	1	SBJ	_	t_14064|gloss=man
 4	τις	τις	p	p-s---mn-	Case=n|Gender=m|Number=s	3	ATR	_	t_14065|gloss=a-certain
-5	εῖχεν	ἔχω	v	v3siia---	Mood=i|Number=s|Person=3|Tense=i|Voice=a	1	OBJ	_	t_14066|gloss=had
+5	εἶχεν	ἔχω	v	v3siia---	Mood=i|Number=s|Person=3|Tense=i|Voice=a	1	OBJ	_	t_14066|gloss=had
 6	δύο	δύο	m	m--------	_	7	ATR	_	t_14067|gloss=two
 7	υἱούς	υἱός	n	n-p---ma-	Case=a|Gender=m|Number=p	5	OBJ	_	t_14068|gloss=sons
 8	.	.	u	u--------	_	2	AuxK	_	t_14069|gloss=.
@@ -19697,7 +19697,7 @@
 9	τοὺς	ὁ	l	l-p---ma-	Case=a|Gender=m|Number=p	10	ATR	_	t_14686|gloss=the
 10	υἱοὺς	υἱός	n	n-p---ma-	Case=a|Gender=m|Number=p	8	ADV	_	t_14687|gloss=sons
 11	τοῦ	ὁ	l	l-s---mg-	Case=g|Gender=m|Number=s	12	ATR	_	t_14688|gloss=the
-12	φωτὸς	φώς	n	n-s---mg-	Case=g|Gender=m|Number=s	10	ATR	_	t_14689|gloss=light
+12	φωτὸς	φῶς	n	n-s---ng-	Case=g|Gender=n|Number=s	10	ATR	_	t_14689|gloss=light
 13	εἰς	εἰς	r	r--------	_	7	AuxP	_	t_14690|gloss=in-dealing-with
 14	τὴν	ὁ	l	l-s---fa-	Case=a|Gender=f|Number=s	15	ATR	_	t_14691|gloss=the
 15	γενεὰν	γενεά	n	n-s---fa-	Case=a|Gender=f|Number=s	13	ADV	_	t_14692|gloss=generation
@@ -19721,7 +19721,7 @@
 8	φίλους	φίλος	n	n-p---ma-	Case=a|Gender=m|Number=p	7	OBJ	_	t_14704|gloss=friends
 9	ἐκ	ἐκ	r	r--------	_	7	AuxP	_	t_14705|gloss=by-means-of
 10	τοῦ	ὁ	l	l-s---mg-	Case=g|Gender=m|Number=s	11	ATR	_	t_14706|gloss=the
-11	μαμωνᾶ	μαμωνᾶς	n	n-s---ma-	Case=a|Gender=m|Number=s	9	ADV	_	t_14707|gloss=wealth
+11	μαμωνᾶ	μαμωνᾶς	n	n-s---mg-	Case=g|Gender=m|Number=s	9	ADV	_	t_14707|gloss=wealth
 12	τῆς	ὁ	l	l-s---fg-	Case=g|Gender=f|Number=s	13	ATR	_	t_14708|gloss=of-the
 13	ἀδικίας	ἀδικία	n	n-s---fg-	Case=g|Gender=f|Number=s	11	ATR	_	t_14709|gloss=unrighteousness
 14	,	,	u	u--------	_	7	AuxX	_	t_14710|gloss=,
@@ -19871,7 +19871,7 @@
 8	ὑπάρχοντες	ὑπάρχω	v	v-pppamn-	Case=n|Gender=m|Mood=p|Number=p|Tense=p|Voice=a	1	ADV	_	t_14812|gloss=being
 9	,	,	u	u--------	_	0	AuxX	_	t_14813|gloss=,
 10	καὶ	καί	c	c--------	_	9	COORD	_	t_14814|gloss=and
-11	ἐξεμυκτήριζον	ἐκμυκτήρίζω	v	v3piia---	Mood=i|Number=p|Person=3|Tense=i|Voice=a	10	PRED	_	t_14815|gloss=were-sneering-at
+11	ἐξεμυκτήριζον	ἐκμυκτηρίζω	v	v3piia---	Mood=i|Number=p|Person=3|Tense=i|Voice=a	10	PRED	_	t_14815|gloss=were-sneering-at
 12	αὐτόν	αὐτός	p	p-s---ma-	Case=a|Gender=m|Number=s	11	OBJ	_	t_14816|gloss=him
 13	.	.	u	u--------	_	9	AuxK	_	t_14817|gloss=.
 
@@ -19941,7 +19941,7 @@
 1	ἀπὸ	ἀπό	r	r--------	_	7	AuxP	_	t_14856|gloss=from
 2	τότε	τότε	d	d--------	_	1	ADV	_	t_14857|gloss=then
 3	ἡ	ὁ	l	l-s---fn-	Case=n|Gender=f|Number=s	4	ATR	_	t_14858|gloss=the
-4	βασιλεία	βασίλεια	n	n-s---fn-	Case=n|Gender=f|Number=s	7	SBJ	_	t_14859|gloss=kingdom
+4	βασιλεία	βασιλεία	n	n-s---fn-	Case=n|Gender=f|Number=s	7	SBJ	_	t_14859|gloss=kingdom
 5	τοῦ	ὁ	l	l-s---mg-	Case=g|Gender=m|Number=s	6	ATR	_	t_14860|gloss=of-the
 6	θεοῦ	θεός	n	n-s---mg-	Case=g|Gender=m|Number=s	4	ATR	_	t_14861|gloss=God
 7	εὐαγγελίζεται	εὐαγγελίζομαι	v	v3spie---	Mood=i|Number=s|Person=3|Tense=p|Voice=e	8	PRED	_	t_14862|gloss=is-proclaimed
@@ -20643,7 +20643,7 @@
 4	τῷ	ὁ	l	l-s---nd-	Case=d|Gender=n|Number=s	5	ATR	_	t_15382|gloss=the
 5	πορεύεσθαι	πορεύω	v	v--pne---	Mood=n|Tense=p|Voice=e	3	PNOM	_	t_15383|gloss=going
 6	εἰς	εἰς	r	r--------	_	5	AuxP	_	t_15384|gloss=to
-7	Ἰερουσαλὴμ	ἰερουσαλήμ	n	n-s---fa-	Case=a|Gender=f|Number=s	6	OBJ	_	t_15385|gloss=Jerusalem
+7	Ἰερουσαλὴμ	Ἰερουσαλήμ	n	n-s---fa-	Case=a|Gender=f|Number=s	6	OBJ	_	t_15385|gloss=Jerusalem
 8	καὶ	καί	c	c--------	_	0	COORD	_	t_15386|gloss=that
 9	αὐτὸς	αὐτός	p	p-s---mn-	Case=n|Gender=m|Number=s	10	SBJ	_	t_15387|gloss=he-himself
 10	διήρχετο	διέρχομαι	v	v3siie---	Mood=i|Number=s|Person=3|Tense=i|Voice=e	8	PRED	_	t_15388|gloss=was-passing-through
@@ -20848,7 +20848,7 @@
 6	πότε	ποτέ	d	d--------	_	7	ADV	_	t_15519|gloss=when
 7	ἔρχεται	ἔρχομαι	v	v3spie---	Mood=i|Number=s|Person=3|Tense=p|Voice=e	1	OBJ	_	t_15520|gloss=comes
 8	ἡ	ὁ	l	l-s---fn-	Case=n|Gender=f|Number=s	9	ATR	_	t_15521|gloss=the
-9	βασιλεία	βασίλεια	n	n-s---fn-	Case=n|Gender=f|Number=s	7	SBJ	_	t_15522|gloss=kingdom
+9	βασιλεία	βασιλεία	n	n-s---fn-	Case=n|Gender=f|Number=s	7	SBJ	_	t_15522|gloss=kingdom
 10	τοῦ	ὁ	l	l-s---mg-	Case=g|Gender=m|Number=s	11	ATR	_	t_15523|gloss=of-the
 11	θεοῦ	θεός	n	n-s---mg-	Case=g|Gender=m|Number=s	9	ATR	_	t_15524|gloss=God
 12	ἀπεκρίθη	ἀποκρίνω	v	v3saip---	Mood=i|Number=s|Person=3|Tense=a|Voice=p	14	PRED	_	t_15525|gloss=he-answered
@@ -20858,7 +20858,7 @@
 16	Οὐκ	οὐ	d	d--------	_	17	AuxZ	_	t_15529|gloss=not
 17	ἔρχεται	ἔρχομαι	v	v3spie---	Mood=i|Number=s|Person=3|Tense=p|Voice=e	26	OBJ	_	t_15530|gloss=comes
 18	ἡ	ὁ	l	l-s---fn-	Case=n|Gender=f|Number=s	19	ATR	_	t_15531|gloss=the
-19	βασιλεία	βασίλεια	n	n-s---fn-	Case=n|Gender=f|Number=s	17	SBJ	_	t_15532|gloss=kingdom
+19	βασιλεία	βασιλεία	n	n-s---fn-	Case=n|Gender=f|Number=s	17	SBJ	_	t_15532|gloss=kingdom
 20	τοῦ	ὁ	l	l-s---mg-	Case=g|Gender=m|Number=s	21	ATR	_	t_15533|gloss=of-the
 21	θεοῦ	θεός	n	n-s---mg-	Case=g|Gender=m|Number=s	19	ATR	_	t_15534|gloss=God
 22	μετὰ	μετά	r	r--------	_	17	AuxP	_	t_15535|gloss=with
@@ -20882,7 +20882,7 @@
 1	ἰδοὺ	ἰδού	i	i--------	_	9	ExD	_	t_15546|gloss=behold
 2	γὰρ	γάρ	d	d--------	_	9	AuxY	_	t_15547|gloss=for
 3	ἡ	ὁ	l	l-s---fn-	Case=n|Gender=f|Number=s	4	ATR	_	t_15548|gloss=the
-4	βασιλεία	βασίλεια	n	n-s---fn-	Case=n|Gender=f|Number=s	9	SBJ	_	t_15549|gloss=kingdom
+4	βασιλεία	βασιλεία	n	n-s---fn-	Case=n|Gender=f|Number=s	9	SBJ	_	t_15549|gloss=kingdom
 5	τοῦ	ὁ	l	l-s---mg-	Case=g|Gender=m|Number=s	6	ATR	_	t_15550|gloss=of-the
 6	θεοῦ	θεός	n	n-s---mg-	Case=g|Gender=m|Number=s	4	ATR	_	t_15551|gloss=God
 7	ἐντὸς	ἐντός	r	r--------	_	9	AuxP	_	t_15552|gloss=within
@@ -21713,7 +21713,7 @@
 22	τοιούτων	τοιοῦτος	p	p-p---ng-	Case=g|Gender=n|Number=p	23	PNOM	_	t_16162|gloss=such
 23	ἐστὶν	εἰμί	v	v3spia---	Mood=i|Number=s|Person=3|Tense=p|Voice=a	4	PRED	_	t_16163|gloss=is
 24	ἡ	ὁ	l	l-s---fn-	Case=n|Gender=f|Number=s	25	ATR	_	t_16164|gloss=the
-25	βασιλεία	βασίλεια	n	n-s---fn-	Case=n|Gender=f|Number=s	23	SBJ	_	t_16165|gloss=kingdom
+25	βασιλεία	βασιλεία	n	n-s---fn-	Case=n|Gender=f|Number=s	23	SBJ	_	t_16165|gloss=kingdom
 26	τοῦ	ὁ	l	l-s---mg-	Case=g|Gender=m|Number=s	27	ATR	_	t_16166|gloss=of-the
 27	θεοῦ	θεός	n	n-s---mg-	Case=g|Gender=m|Number=s	25	ATR	_	t_16167|gloss=God
 28	.	.	u	u--------	_	4	AuxK	_	t_16168|gloss=.
@@ -22037,7 +22037,7 @@
 21	τέκνα	τέκνον	n	n-p---na-	Case=a|Gender=n|Number=p	20	OBJ	_	t_16394|gloss=children
 22	εἵνεκεν	ἕνεκα	r	r--------	_	12	AuxP	_	t_16395|gloss=for-the-sake-of
 23	τῆς	ὁ	l	l-s---fg-	Case=g|Gender=f|Number=s	24	ATR	_	t_16396|gloss=the
-24	βασιλείας	βασίλεια	n	n-s---fg-	Case=g|Gender=f|Number=s	22	ADV	_	t_16397|gloss=kingdom
+24	βασιλείας	βασιλεία	n	n-s---fg-	Case=g|Gender=f|Number=s	22	ADV	_	t_16397|gloss=kingdom
 25	τοῦ	ὁ	l	l-s---mg-	Case=g|Gender=m|Number=s	26	ATR	_	t_16398|gloss=the
 26	θεοῦ	θεός	n	n-s---mg-	Case=g|Gender=m|Number=s	24	ATR	_	t_16399|gloss=of-God
 27	,	,	u	u--------	_	3	AuxX	_	t_16400|gloss=,
@@ -22075,7 +22075,7 @@
 8	Ἰδοὺ	ἰδού	d	d--------	_	9	OBJ	_	t_16426|gloss=behold
 9	ἀναβαίνομεν	ἀναβαίνω	v	v1ppia---	Mood=i|Number=p|Person=1|Tense=p|Voice=a	13	OBJ	_	t_16427|gloss=we-are-going-up
 10	εἰς	εἰς	r	r--------	_	9	AuxP	_	t_16428|gloss=to
-11	Ἰερουσαλήμ	ἰερουσαλήμ	n	n-s---fa-	_	10	OBJ	_	t_16429|gloss=Jerusalem
+11	Ἰερουσαλήμ	Ἰερουσαλήμ	n	n-s---fa-	_	10	OBJ	_	t_16429|gloss=Jerusalem
 12	,	,	u	u--------	_	5	AuxX	_	t_16430|gloss=,
 13	καὶ	καί	c	c--------	_	5	COORD	_	t_16431|gloss=and
 14	τελεσθήσεται	τελέω	v	v3sfip---	Mood=i|Number=s|Person=3|Tense=f|Voice=p	13	OBJ	_	t_16432|gloss=will-be-accomplished
@@ -22602,7 +22602,7 @@
 9	τὸ	ὁ	l	l-s---na-	Case=a|Gender=n|Number=s	11	ATR	_	t_16796|gloss=the
 10	ἐγγὺς	ἐγγύς	d	d--------	_	11	PNOM	_	t_16797|gloss=near
 11	εἶναι	εἰμί	v	v--pna---	Mood=n|Tense=p|Voice=a	14	ADV	_	t_16798|gloss=being
-12	Ἰερουσαλὴμ	ἰερουσαλήμ	n	n-s---fg-	Case=g|Gender=f|Number=s	11	PNOM	_	t_16799|gloss=Jerusalem
+12	Ἰερουσαλὴμ	Ἰερουσαλήμ	n	n-s---fg-	Case=g|Gender=f|Number=s	11	PNOM	_	t_16799|gloss=Jerusalem
 13	αὐτὸν	αὐτός	p	p-s---ma-	Case=a|Gender=m|Number=s	11	SBJ	_	t_16800|gloss=he
 14	καὶ	καί	c	c--------	_	8	COORD	_	t_16801|gloss=and
 15	δοκεῖν	δοκέω	v	v--pna---	Mood=n|Tense=p|Voice=a	14	ADV	_	t_16802|gloss=supposing
@@ -22611,7 +22611,7 @@
 18	παραχρῆμα	παραχρῆμα	d	d--------	_	19	ADV	_	t_16805|gloss=immediately
 19	μέλλει	μέλλω	v	v3spia---	Mood=i|Number=s|Person=3|Tense=p|Voice=a	17	OBJ	_	t_16806|gloss=was-about
 20	ἡ	ὁ	l	l-s---fn-	Case=n|Gender=f|Number=s	21	ATR	_	t_16807|gloss=the
-21	βασιλεία	βασίλεια	n	n-s---fn-	Case=n|Gender=f|Number=s	19	SBJ	_	t_16808|gloss=kingdom
+21	βασιλεία	βασιλεία	n	n-s---fn-	Case=n|Gender=f|Number=s	19	SBJ	_	t_16808|gloss=kingdom
 22	τοῦ	ὁ	l	l-s---mg-	Case=g|Gender=m|Number=s	23	ATR	_	t_16809|gloss=the
 23	θεοῦ	θεός	n	n-s---mg-	Case=g|Gender=m|Number=s	21	ATR	_	t_16810|gloss=of-God
 24	ἀναφαίνεσθαι	ἀναφαίνω	v	v--pne---	Mood=n|Tense=p|Voice=e	19	OBJ	_	t_16811|gloss=to-appear
@@ -23211,7 +23211,7 @@
 6	τῇ	ὁ	l	l-s---fd-	Case=d|Gender=f|Number=s	7	ATR	_	t_17244|gloss=the
 7	καταβάσει	κατάβασις	n	n-s---fd-	Case=d|Gender=f|Number=s	5	ADV	_	t_17245|gloss=descent
 8	τοῦ	ὁ	l	l-s---ng-	Case=g|Gender=n|Number=s	9	ATR	_	t_17246|gloss=of-the
-9	Ὄρους	ὄρος	n	n-s---ng-	Case=g|Gender=m|Number=s	7	ATR	_	t_17247|gloss=mount
+9	Ὄρους	ὄρος	n	n-s---ng-	Case=g|Gender=n|Number=s	7	ATR	_	t_17247|gloss=mount
 10	τῶν	ὁ	l	l-p---fg-	Case=g|Gender=f|Number=p	11	ATR	_	t_17248|gloss=of-the
 11	Ἐλαιῶν	ἐλαία	n	n-p---fg-	Case=g|Gender=f|Number=p	9	ATR	_	t_17249|gloss=olives
 12	ἤρξαντο	ἄρχω	v	v3paim---	Mood=i|Number=p|Person=3|Tense=a|Voice=m	0	PRED	_	t_17250|gloss=began
@@ -24823,7 +24823,7 @@
 6	ἐπʼ	ἐπί	r	r--------	_	8	AuxP	_	t_18429|gloss=against
 7	ἔθνος	ἔθνος	n	n-s---na-	Case=a|Gender=n|Number=s	6	ATR	_	t_18430|gloss=nation
 8	καὶ	καί	c	c--------	_	4	COORD	_	t_18431|gloss=and
-9	βασιλεία	βασίλεια	n	n-s---fn-	Case=n|Gender=f|Number=s	20	SBJ	_	t_18432|gloss=kingdom
+9	βασιλεία	βασιλεία	n	n-s---fn-	Case=n|Gender=f|Number=s	20	SBJ	_	t_18432|gloss=kingdom
 10	ἐπὶ	ἐπί	r	r--------	_	8	AuxP	_	t_18433|gloss=against
 11	βασιλείαν	βασιλεία	n	n-s---fa-	Case=a|Gender=f|Number=s	10	ADV	_	t_18434|gloss=kingdom
 12	,	,	u	u--------	_	0	AuxX	_	t_18435|gloss=,
@@ -25004,7 +25004,7 @@
 4	κυκλουμένην	κυκλέω	v	v-sppefa-	Case=a|Gender=f|Mood=p|Number=s|Tense=p|Voice=e	3	OBJ	_	t_18568|gloss=being-surrounded
 5	ὑπὸ	ὑπό	r	r--------	_	4	AuxP	_	t_18569|gloss=by
 6	στρατοπέδων	στρατόπεδον	n	n-p---ng-	Case=g|Gender=n|Number=p	5	OBJ	_	t_18570|gloss=armies
-7	Ἰερουσαλήμ	ἰερουσαλήμ	n	n-s---fa-	Case=a|Gender=f|Number=s	4	SBJ	_	t_18571|gloss=Jerusalem
+7	Ἰερουσαλήμ	Ἰερουσαλήμ	n	n-s---fa-	Case=a|Gender=f|Number=s	4	SBJ	_	t_18571|gloss=Jerusalem
 8	,	,	u	u--------	_	10	AuxX	_	t_18572|gloss=,
 9	τότε	τότε	d	d--------	_	10	ADV	_	t_18573|gloss=then
 10	γνῶτε	γιγνώσκω	v	v2pama---	Mood=m|Number=p|Person=2|Tense=a|Voice=a	0	PRED	_	t_18574|gloss=know
@@ -25109,7 +25109,7 @@
 23	πάντα	πᾶς	a	a-p---na-	Case=a|Gender=n|Number=p	22	ATR	_	t_18654|gloss=all
 24	,	,	u	u--------	_	13	AuxX	_	t_18655|gloss=,
 25	καὶ	καί	c	c--------	_	13	COORD	_	t_18656|gloss=and
-26	Ἰερουσαλὴμ	ἰερουσαλήμ	n	n-s---fn-	Case=n|Gender=f|Number=s	27	SBJ	_	t_18657|gloss=Jerusalem
+26	Ἰερουσαλὴμ	Ἰερουσαλήμ	n	n-s---fn-	Case=n|Gender=f|Number=s	27	SBJ	_	t_18657|gloss=Jerusalem
 27	ἔσται	εἰμί	v	v3sfim---	Mood=i|Number=s|Person=3|Tense=f|Voice=m	25	PRED	_	t_18658|gloss=will-be
 28	πατουμένη	πατέω	v	v-sppefn-	Case=n|Gender=f|Mood=p|Number=s|Tense=p|Voice=e	27	PNOM	_	t_18659|gloss=being-trampled
 29	ὑπὸ	ὑπό	r	r--------	_	28	AuxP	_	t_18660|gloss=by
@@ -25284,7 +25284,7 @@
 12	ἐγγύς	ἐγγύς	d	d--------	_	13	PNOM	_	t_18786|gloss=near
 13	ἐστιν	εἰμί	v	v3spia---	Mood=i|Number=s|Person=3|Tense=p|Voice=a	11	OBJ	_	t_18787|gloss=it-is
 14	ἡ	ὁ	l	l-s---fn-	Case=n|Gender=f|Number=s	15	ATR	_	t_18788|gloss=the
-15	βασιλεία	βασίλεια	n	n-s---fn-	Case=n|Gender=f|Number=s	13	SBJ	_	t_18789|gloss=kingdom
+15	βασιλεία	βασιλεία	n	n-s---fn-	Case=n|Gender=f|Number=s	13	SBJ	_	t_18789|gloss=kingdom
 16	τοῦ	ὁ	l	l-s---mg-	Case=g|Gender=m|Number=s	17	ATR	_	t_18790|gloss=of-the
 17	θεοῦ	θεός	n	n-s---mg-	Case=g|Gender=m|Number=s	12	ADV	_	t_18791|gloss=God
 18	.	.	u	u--------	_	10	AuxK	_	t_18792|gloss=.
@@ -25731,7 +25731,7 @@
 8	καὶ	καί	c	c--------	_	7	COORD	_	t_19101|gloss=and
 9	ἡτοίμασαν	ἑτοιμάζω	v	v3paia---	Mood=i|Number=p|Person=3|Tense=a|Voice=a	8	PRED	_	t_19102|gloss=they-prepared
 10	τὸ	ὁ	l	l-s---na-	Case=a|Gender=n|Number=s	11	ATR	_	t_19103|gloss=the
-11	πάσχα	πάσχα	n	n-s---na-	Case=a|Gender=n|Number=p	9	OBJ	_	t_19104|gloss=passover
+11	πάσχα	πάσχα	n	n-s---na-	Case=a|Gender=n|Number=s	9	OBJ	_	t_19104|gloss=passover
 12	.	.	u	u--------	_	7	AuxK	_	t_19105|gloss=.
 
 
@@ -25840,7 +25840,7 @@
 16	ἕως	ἕως	r	r--------	_	7	AuxC	_	t_19180|gloss=until
 17	οὗ	ὅς	p	p-s---ng-	Case=g|Gender=n|Number=s	16	ADV	_	t_19181|gloss=which
 18	ἡ	ὁ	l	l-s---fn-	Case=n|Gender=f|Number=s	19	ATR	_	t_19182|gloss=the
-19	βασιλεία	βασίλεια	n	n-s---fn-	Case=n|Gender=f|Number=s	22	SBJ	_	t_19183|gloss=kingdom
+19	βασιλεία	βασιλεία	n	n-s---fn-	Case=n|Gender=f|Number=s	22	SBJ	_	t_19183|gloss=kingdom
 20	τοῦ	ὁ	l	l-s---mg-	Case=g|Gender=m|Number=s	21	ATR	_	t_19184|gloss=of-the
 21	θεοῦ	θεός	n	n-s---mg-	Case=g|Gender=m|Number=s	19	ATR	_	t_19185|gloss=God
 22	ἔλθῃ	ἔρχομαι	v	v3sasa---	Mood=s|Number=s|Person=3|Tense=a|Voice=a	16	ADV	_	t_19186|gloss=comes
@@ -27865,7 +27865,7 @@
 5	Ἰησοῦς	Ἰησοῦς	n	n-s---mn-	Case=n|Gender=m|Number=s	1	OBJ	_	t_20604|gloss=Jesus
 6	εἶπεν	λέγω	v	v3saia---	Mood=i|Number=s|Person=3|Tense=a|Voice=a	0	PRED	_	t_20605|gloss=said
 7	Θυγατέρες	θυγάτηρ	n	n-p---fv-	Case=v|Gender=f|Number=p	6	ExD	_	t_20606|gloss=daughters
-8	Ἰερουσαλήμ	ἰερουσαλήμ	n	n-s---fv-	Case=v|Gender=f|Number=s	7	ATR	_	t_20607|gloss=of-Jerusalem
+8	Ἰερουσαλήμ	Ἰερουσαλήμ	n	n-s---fv-	Case=v|Gender=f|Number=s	7	ATR	_	t_20607|gloss=of-Jerusalem
 9	,	,	u	u--------	_	6	AuxX	_	t_20608|gloss=,
 10	μὴ	μή	d	d--------	_	11	AuxZ	_	t_20609|gloss=not
 11	κλαίετε	κλαίω	v	v2ppma---	Mood=m|Number=p|Person=2|Tense=p|Voice=a	6	OBJ	_	t_20610|gloss=weep
@@ -28056,7 +28056,7 @@
 # sentence_id = 1200
 # translation_lang = en
 # prose_translation = And the rulers also sneered at him, saying, "He saved others; let him save himself, if this is the Christ of God, the chosen one."
-1	ἐξεμυκτήριζονδὲ	ἐκμυκτήρίζω	d	d--------	_	9	ADV	_	t_20742|gloss=sneered-at
+1	ἐξεμυκτήριζονδὲ	ἐκμυκτηρίζω	d	d--------	_	9	ADV	_	t_20742|gloss=sneered-at
 2	καὶ	καί	c	c--------	_	5	AuxZ	_	t_20743|gloss=and
 3	οἱ	ὁ	l	l-p---mn-	Case=n|Gender=m|Number=p	4	ATR	_	t_20744|gloss=the
 4	ἄρχοντες	ἄρχων	n	n-p---mn-	Case=n|Gender=m|Number=p	7	SBJ	_	t_20745|gloss=rulers
@@ -28351,7 +28351,7 @@
 1	καὶ	καί	d	d--------	_	18	AuxY	_	t_20950|gloss=and
 2	πάντες	πᾶς	a	a-p---mn-	Case=n|Gender=m|Number=p	5	ATR	_	t_20951|gloss=all
 3	οἱ	ὁ	l	l-p---mn-	Case=n|Gender=m|Number=p	5	ATR	_	t_20952|gloss=the
-4	συνπαραγενόμενοι	σύνπαραγίγνομαι	v	v-papmmn-	Case=n|Gender=m|Mood=p|Number=p|Tense=a|Voice=m	5	ATR	_	t_20953|gloss=having-gathered-together
+4	συνπαραγενόμενοι	συμπαραγίγνομαι	v	v-papmmn-	Case=n|Gender=m|Mood=p|Number=p|Tense=a|Voice=m	5	ATR	_	t_20953|gloss=having-gathered-together
 5	ὄχλοι	ὄχλος	n	n-p---mn-	Case=n|Gender=m|Number=p	18	SBJ	_	t_20954|gloss=crowds
 6	ἐπὶ	ἐπί	r	r--------	_	4	AuxP	_	t_20955|gloss=for
 7	τὴν	ὁ	l	l-s---fa-	Case=a|Gender=f|Number=s	8	ATR	_	t_20956|gloss=the
@@ -28831,7 +28831,7 @@
 15	σταδίους	στάδιον	n	n-p---ma-	Case=a|Gender=m|Number=p	14	ADV	_	t_21322|gloss=stades
 16	ἑξήκοντα	ἑξήκοντα	a	a--------	_	15	ATR	_	t_21323|gloss=sixty
 17	ἀπὸ	ἀπό	r	r--------	_	14	AuxP	_	t_21324|gloss=from
-18	Ἰερουσαλήμ	ἰερουσαλήμ	n	n-s---fg-	Case=g|Gender=f|Number=s	17	ATR	_	t_21325|gloss=Jerusalem
+18	Ἰερουσαλήμ	Ἰερουσαλήμ	n	n-s---fg-	Case=g|Gender=f|Number=s	17	ATR	_	t_21325|gloss=Jerusalem
 19	,	,	u	u--------	_	14	AuxX	_	t_21326|gloss=,
 20	ᾗ	ὅς	p	p-s---fd-	Case=d|Gender=f|Number=s	14	ADV	_	t_21327|gloss=which
 21	ὄνομα	ὄνομα	n	n-s---nn-	Case=n|Gender=n|Number=s	22	SBJ	_	t_21328|gloss=name
@@ -28929,7 +28929,7 @@
 9	Σὺ	σύ	p	p2s---cn-	Case=n|Gender=m|Number=s	11	SBJ	_	t_21395|gloss=you
 10	μόνος	μόνος	a	a-s---mn-	Case=n|Gender=m|Number=s	11	ADV	_	t_21396|gloss=alone
 11	παροικεῖς	παροικέω	v	v2spia---	Mood=i|Number=s|Person=2|Tense=p|Voice=a	13	OBJ	_	t_21397|gloss=are-staying-in
-12	Ἰερουσαλὴμ	ἰερουσαλήμ	n	n-s---fn-	Case=n|Gender=f|Number=s	11	OBJ	_	t_21398|gloss=Jerusalem
+12	Ἰερουσαλὴμ	Ἰερουσαλήμ	n	n-s---fn-	Case=n|Gender=f|Number=s	11	OBJ	_	t_21398|gloss=Jerusalem
 13	καὶ	καί	c	c--------	_	6	COORD	_	t_21399|gloss=and
 14	οὐκ	οὐ	d	d--------	_	15	AuxZ	_	t_21400|gloss=not
 15	ἔγνως	γιγνώσκω	v	v2saia---	Mood=i|Number=s|Person=2|Tense=a|Voice=a	13	OBJ	_	t_21401|gloss=do-know
@@ -29329,7 +29329,7 @@
 5	ὥρᾳ	ὥρα	n	n-s---fd-	Case=d|Gender=f|Number=s	2	ADV	_	t_21693|gloss=hour
 6	ὑπέστρεψαν	ὑποστρέφω	v	v3paia---	Mood=i|Number=p|Person=3|Tense=a|Voice=a	10	PRED	_	t_21694|gloss=returned
 7	εἰς	εἰς	r	r--------	_	6	AuxP	_	t_21695|gloss=to
-8	Ἰερουσαλήμ	ἰερουσαλήμ	n	n-s---fa-	_	7	OBJ	_	t_21696|gloss=Jerusalem
+8	Ἰερουσαλήμ	Ἰερουσαλήμ	n	n-s---fa-	_	7	OBJ	_	t_21696|gloss=Jerusalem
 9	,	,	u	u--------	_	2	AuxX	_	t_21697|gloss=,
 10	καὶ	καί	c	c--------	_	1	COORD	_	t_21698|gloss=and
 11	εὗρον	εὑρίσκω	v	v3paia---	Mood=i|Number=p|Person=3|Tense=a|Voice=a	10	PRED	_	t_21699|gloss=found
@@ -29636,7 +29636,7 @@
 43	—	—	u	u--------	_	10	AuxG	_	t_21928|gloss=—
 44	ἀρξάμενοι	ἄρχω	v	v-papmmn-	Case=n|Gender=m|Mood=p|Number=p|Tense=a|Voice=m	11	ADV	_	t_21929|gloss=beginning
 45	ἀπὸ	ἀπό	r	r--------	_	44	AuxP	_	t_21930|gloss=from
-46	Ἰερουσαλήμ	ἰερουσαλήμ	n	n-s---fg-	Case=g|Gender=f|Number=s	45	ADV	_	t_21931|gloss=Jerusalem
+46	Ἰερουσαλήμ	Ἰερουσαλήμ	n	n-s---fg-	Case=g|Gender=f|Number=s	45	ADV	_	t_21931|gloss=Jerusalem
 47	·	·	u	u--------	_	10	AuxK	_	t_21932|gloss=·
 
 
@@ -29745,7 +29745,7 @@
 6	⟧	ʼ	p	p-p---na-	Case=a|Gender=n|Number=p	7	ADV	_	t_22000|gloss=]
 7	ὑπέστρεψαν	ὑποστρέφω	v	v3paia---	Mood=i|Number=p|Person=3|Tense=a|Voice=a	14	PRED	_	t_22001|gloss=returned
 8	εἰς	εἰς	r	r--------	_	7	AuxP	_	t_22002|gloss=to
-9	Ἰερουσαλὴμ	ἰερουσαλήμ	n	n-s---fa-	Case=a|Gender=f|Number=s	8	OBJ	_	t_22003|gloss=Jerusalem
+9	Ἰερουσαλὴμ	Ἰερουσαλήμ	n	n-s---fa-	Case=a|Gender=f|Number=s	8	OBJ	_	t_22003|gloss=Jerusalem
 10	μετὰ	μετά	r	r--------	_	7	AuxP	_	t_22004|gloss=with
 11	χαρᾶς	χαρά	n	n-s---fg-	Case=g|Gender=f|Number=s	10	ADV	_	t_22005|gloss=joy
 12	μεγάλης	μέγας	a	a-s---fg-	Case=g|Gender=f|Number=s	11	ATR	_	t_22006|gloss=great

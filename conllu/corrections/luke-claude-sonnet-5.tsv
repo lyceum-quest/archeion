@@ -140,7 +140,7 @@ t_11289	=	ταμεῖον	=	=	=	=	=	=	ταμείοις: lemma ταμεῖον (w
 t_12304	=	πενθερά	n	n-s---fn-	Case=n|Gender=f|Number=s	=	=	=	πενθερὰ: lemma πενθερά (was νύμφη; OGA's lemmatiser chose a different word); nominative feminine singular noun (was nominative neuter plural adjective)
 t_12831	=	σίναπι	n	n-s---ng-	Case=g|Gender=n|Number=s	=	=	=	σινάπεως: lemma σίναπι (was κόκκος; OGA's lemmatiser chose a different word); neuter (was masculine)
 t_13016	=	Ἰσαάκ	=	=	=	=	=	=	Ἰσαὰκ: lemma ἰσαάκ (was ἀβραάμ; OGA's lemmatiser chose a different word)
-t_14707	=	μαμωνᾶς	=	=	=	=	=	=	μαμωνᾶ: lemma μαμωνᾶς (was πλοῦτος; OGA's lemmatiser chose a different word)
+t_14707	=	μαμωνᾶς	=	n-s---mg-	Case=g|Gender=m|Number=s	=	=	=	μαμωνᾶ: lemma μαμωνᾶς (was πλοῦτος; OGA's lemmatiser chose a different word); τοῦ μαμωνᾶ, genitive; τοῦ μαμωνᾶ, genitive
 t_15280	=	σίναπι	=	=	=	=	=	=	σινάπεως: lemma σίναπι (was κόκκος; OGA's lemmatiser chose a different word)
 t_16093	=	ἱλάσκομαι	v	v2samp---	Mood=m|Number=s|Person=2|Tense=a|Voice=p	=	=	=	ἱλάσθητί: lemma ἱλάσκομαι (was ἀναίθω; OGA's lemmatiser chose a different word); aorist passive imperative 2nd singular (was dative masculine singular adjective)
 t_17942	=	σιγάω	=	=	=	=	=	=	ἐσίγησαν: lemma σιγάω (was σιωπάω; OGA's lemmatiser chose a different word)
@@ -428,7 +428,7 @@ lemma:ἰακὼβ	=	Ἰακώβ	=	=	=	=	=	=	one word with Ἰακώβ, its dict
 lemma:ἰανναί	=	Ἰανναί	=	=	=	=	=	=	a name: a capital
 lemma:ἰερειχώ	=	Ἰερειχώ	=	=	=	=	=	=	a name: a capital
 lemma:ἰεροσόλυμα	=	Ἰεροσόλυμα	=	=	=	=	=	=	a name: a capital
-lemma:ἰερουσαλὴμ	=	ἰερουσαλήμ	=	=	=	=	=	=	one word with ἰερουσαλήμ, its dictionary spelling
+lemma:ἰερουσαλὴμ	=	Ἰερουσαλήμ	=	=	=	=	=	=	one word with ἰερουσαλήμ, its dictionary spelling
 lemma:ἰεσσαί	=	Ἰεσσαί	=	=	=	=	=	=	a name: a capital
 lemma:ἰησοῦς	=	Ἰησοῦς	=	=	=	=	=	=	a name: a capital
 lemma:ἰορδάνης	=	Ἰορδάνης	=	=	=	=	=	=	a name: a capital
@@ -1102,3 +1102,24 @@ t_21931	=	=	n	n-s---fg-	Case=g|Gender=f|Number=s	=	=	=	feminine (was masculine)
 t_21957	=	=	v	v2pasm---	Mood=s|Number=p|Person=2|Tense=a|Voice=m	=	=	=	middle (was active)
 t_22001	=	ὑποστρέφω	=	=	=	=	=	=	ὑποστρέφω, not ἐπανέρχομαι
 t_22003	=	=	n	n-s---fa-	Case=a|Gender=f|Number=s	=	=	=	singular (was plural)
+lemma:βασίλεια	=	βασιλεία	=	=	=	=	=	=	"kingdom" is βασιλεία; βασίλεια is "queen"
+lemma:ἰερουσαλήμ	=	Ἰερουσαλήμ	=	=	=	=	=	=	a name: a capital
+lemma:ἐκμυκτήρίζω	=	ἐκμυκτηρίζω	=	=	=	=	=	=	ἐκμυκτηρίζω, not ἐκμυκτήρίζω
+lemma:κατάἕζομαι	=	καθέζομαι	=	=	=	=	=	=	καθέζομαι, not κατάἕζομαι
+lemma:προσανάβαίνω	=	προσαναβαίνω	=	=	=	=	=	=	προσαναβαίνω, not προσανάβαίνω
+lemma:σύνπαραγίγνομαι	=	συμπαραγίγνομαι	=	=	=	=	=	=	συμπαραγίγνομαι, not σύνπαραγίγνομαι
+t_4380	=	Λευεί	=	=	=	=	=	=	the name Λευεί, not λεύσσω
+t_11278	=	φῶς	=	n-s---nd-	Case=d|Gender=n|Number=s	=	=	=	"light" is φῶς; φώς is "man"; φῶς is neuter
+t_14689	=	φῶς	=	n-s---ng-	Case=g|Gender=n|Number=s	=	=	=	"light" is φῶς; φώς is "man"; φῶς is neuter
+t_5704	=	=	=	n-s---mg-	Case=g|Gender=m|Number=s	=	=	=	τοῦ Ἰησοῦ, masculine; τοῦ Ἰησοῦ, masculine
+t_6867	=	=	=	n-p---mn-	Case=n|Gender=m|Number=p	=	=	=	οἱ μαθηταί, masculine; οἱ μαθηταί, masculine
+t_12127	=	=	=	n-p---ma-	Case=a|Gender=m|Number=p	=	=	=	τοὺς παῖδας, masculine; τοὺς παῖδας, masculine
+t_17247	=	=	=	n-s---ng-	Case=g|Gender=n|Number=s	=	=	=	ὄρος is neuter; ὄρος is neuter
+t_19104	=	=	=	n-s---na-	Case=a|Gender=n|Number=s	=	=	=	τὸ πάσχα, singular; τὸ πάσχα, singular
+t_14066	εἶχεν	=	=	=	=	=	=	=	the breathing; the breathing
+t_1326	ἡμέρας	=	=	=	=	=	=	=	the breathing; the breathing
+t_5670	Ἐπειδὴ	ἐπειδή	=	=	=	=	=	=	the breathing; ἐπειδή; the breathing; ἐπειδή
+t_5719	αὐτοῦ	=	=	=	=	=	=	=	the breathing; the breathing
+t_5926	ἦν	=	=	=	=	=	=	=	the breathing; the breathing
+t_1357	Κυρηνίου	=	=	=	=	=	=	=	the genitive Κυρηνίου, its last letter lost
+t_1365	ἕκαστος	=	=	=	=	=	=	=	the breathing

@@ -3804,7 +3804,7 @@
 # prose_translation = To what host?
 1	τίνα	τίς	p	p-s---ca-	Case=a|Gender=m|Number=s	2	OBJ	_	t_2529|gloss=what
 2	πρὸς	πρός	r	r--------	_	4	AuxP	_	t_2530|gloss=to
-3	ξενίαν	ξενίας	n	n-s---fa-	Case=a|Gender=f|Number=s	2	OBJ	_	t_2531|gloss=hospitality
+3	ξενίαν	ξενία	n	n-s---fa-	Case=a|Gender=f|Number=s	2	OBJ	_	t_2531|gloss=hospitality
 4	[0]	[0]	-	---------	_	0	PRED	_	e_64
 5	;	;	u	u--------	_	4	AuxK	_	t_2532|gloss=;
 
@@ -4755,7 +4755,7 @@
 3	κἀκ	ἐκ	r	r--------	_	6	AuxP	_	t_3170|gloss=from
 4	τῶνδʼ	ὅδε	p	p-p---ng-	Case=g|Gender=n|Number=p	3	ADV	_	t_3171|gloss=these-matters
 5	οὐκ	οὐ	d	d--------	_	6	AuxZ	_	t_3172|gloss=not
-6	ἀπειρηκὼς	ἀπόἐρῶ	v	v-srpamn-	Case=n|Gender=m|Mood=p|Number=s|Tense=r|Voice=a	8	ADV	_	t_3173|gloss=having-given-up
+6	ἀπειρηκὼς	ἀπεῖπον	v	v-srpamn-	Case=n|Gender=m|Mood=p|Number=s|Tense=r|Voice=a	8	ADV	_	t_3173|gloss=having-given-up
 7	φίλοις	φίλος	a	a-p---md-	Case=d|Gender=m|Number=p	6	OBJ	_	t_3174|gloss=friends
 8	ἥκω	ἥκω	v	v1spia---	Mood=i|Number=s|Person=1|Tense=p|Voice=a	0	PRED	_	t_3175|gloss=I-have-come
 9	,	,	u	u--------	_	15	AuxX	_	t_3176|gloss=,
@@ -7081,7 +7081,7 @@
 10	;	;	u	u--------	_	7	AuxK	_	t_4800|gloss=;
 
 
-# text = Πιτθεύς τις ἔστι , γῆς ἄναξ Tροζηνίας . . . .
+# text = Πιτθεύς τις ἔστι , γῆς ἄναξ Τροζηνίας . . . .
 # sentence_id = 393
 # translation_lang = en
 # prose_translation = There is a certain Pittheus, lord of the land of Troezen —
@@ -7091,7 +7091,7 @@
 4	,	,	u	u--------	_	3	AuxX	_	t_4804|gloss=,
 5	γῆς	γῆ	n	n-s---fg-	Case=g|Gender=f|Number=s	6	ATR	_	t_4805|gloss=of-land
 6	ἄναξ	ἄναξ	n	n-s---mn-	Case=n|Gender=m|Number=s	1	APOS	_	t_4806|gloss=lord
-7	Tροζηνίας	Tροζηνία	a	a-s---fg-	Case=g|Gender=f|Number=s	6	ATR	_	t_4807|gloss=Troezenian
+7	Τροζηνίας	Τροζηνία	a	a-s---fg-	Case=g|Gender=f|Number=s	6	ATR	_	t_4807|gloss=Troezenian
 8	.	.	u	u--------	_	3	AuxK	_	t_4808|gloss=.
 9	.	.	u	u--------	_	3	AuxK	_	t_4809|gloss=.
 10	.	.	u	u--------	_	3	AuxK	_	t_4810|gloss=.
@@ -8847,7 +8847,7 @@
 32	Μούσας	μοῦσα	n	n-p---fa-	Case=a|Gender=f|Number=p	36	OBJ	_	t_5930|gloss=Muses
 33	λέγουσι	λέγω	v	v3ppia---	Mood=i|Number=p|Person=3|Tense=p|Voice=a	25	ATR	_	t_5931|gloss=they-say
 34	ξανθὰν	ξανθός	a	a-s---fa-	Case=a|Gender=f|Number=s	35	ATR	_	t_5932|gloss=golden-haired
-35	Ἁρμονίαν	ἁρμονία	n	n-s---fa-	Case=a|Gender=f|Number=s	36	OBJ	_	t_5933|gloss=Harmonia
+35	Ἁρμονίαν	Ἁρμονία	n	n-s---fa-	Case=a|Gender=f|Number=s	36	OBJ	_	t_5933|gloss=Harmonia
 36	φυτεῦσαι	φυτεύω	v	v--ana---	Mood=n|Tense=a|Voice=a	33	OBJ	_	t_5934|gloss=to-give-birth-to
 37	[0]	[0]	-	---------	_	0	PRED	_	e_133
 38	·	·	u	u--------	_	37	AuxK	_	t_5935|gloss=·

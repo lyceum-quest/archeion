@@ -2955,7 +2955,7 @@
 10	ἰδεῖν	εἶδον	v	v--ana---	Mood=n|Tense=a|Voice=a	3	ADV	_	t_123182|gloss=to-see
 11	βαίην	βαίνω	v	v1saoa---	Mood=o|Number=s|Person=1|Tense=a|Voice=a	0	PRED	_	t_123183|gloss=I-would-go
 12	δόμον	δόμος	n	n-s---ma-	Case=a|Gender=m|Number=s	14	OBJ	_	t_123184|gloss=house
-13	Ἄϊδος	Ἀΐδης	n	n-s---mg-	_	12	ATR	_	t_123185|gloss=of-Hades
+13	Ἄϊδος	Ἀΐδης	n	n-s---mg-	Case=g|Gender=m|Number=s	12	ATR	_	t_123185|gloss=of-Hades
 14	εἴσω	εἴσω	r	r--------	_	11	AuxP	_	t_123186|gloss=within
 15	.	.	u	u--------	_	11	AuxK	_	t_123187|gloss=.
 
@@ -3010,7 +3010,7 @@
 19	ἀγαθόν	ἀγαθός	a	a-s---ma-	Case=a|Gender=m|Number=s	21	ATR	_	t_123219|gloss=good-at
 20	τε	τε	g	g--------	_	26	AuxY	_	t_123220|gloss=and
 21	Πολίτην	πολίτης	n	n-s---ma-	Case=a|Gender=m|Number=s	26	OBJ	_	t_123221|gloss=Polites
-22	Δηΐφοβόν	δηί	n	n-s---ma-	Case=a|Gender=m|Number=s	26	OBJ	_	t_123222|gloss=Deiphobus
+22	Δηΐφοβόν	Δηΐφοβος	n	n-s---ma-	Case=a|Gender=m|Number=s	26	OBJ	_	t_123222|gloss=Deiphobus
 23	τε	τε	g	g--------	_	26	AuxY	_	t_123223|gloss=and
 24	καὶ	καί	c	c--------	_	26	AuxY	_	t_123224|gloss=and
 25	Ἱππόθοον	Ἱππόθοος	n	n-s---ma-	Case=a|Gender=m|Number=s	26	OBJ	_	t_123225|gloss=Hippothous
@@ -3429,7 +3429,7 @@
 5	ἔπειτα	ἔπειτα	d	d--------	_	2	ADV	_	t_123540|gloss=then
 6	κελαινεφέϊ	κελαινεφής	a	a-s----d-	Case=d|Number=s	7	ATR	_	t_123541|gloss=dark-clouded
 7	Κρονίωνι	Κρονίων	n	n-s---md-	Case=d|Gender=m|Number=s	2	OBJ	_	t_123542|gloss=son-of-Cronus
-8	Ἰδαίῳ	ʼἰδαῖος	a	a-s---md-	Case=d|Gender=m|Number=s	7	ATR	_	t_123543|gloss=Idaean
+8	Ἰδαίῳ	Ἰδαῖος	a	a-s---md-	Case=d|Gender=m|Number=s	7	ATR	_	t_123543|gloss=Idaean
 9	,	,	u	u--------	_	18	AuxX	_	t_123544|gloss=,
 10	ὅς	ὅς	p	p-s---mn-	Case=n|Gender=m|Number=s	18	SBJ	_	t_123545|gloss=who
 11	τε	τε	g	g--------	_	18	AuxY	_	t_123546|gloss=indeed
@@ -6761,7 +6761,7 @@
 2	δὲ	δέ	g	g--------	_	8	AuxY	_	t_125934|gloss=but
 3	γὰρ	γάρ	g	g--------	_	6	AuxY	_	t_125935|gloss=for
 4	ἂν	ἄν	g	g--------	_	6	AuxZ	_	t_125936|gloss=would
-5	φυλάκους	φυλακός	n	n-p---ma-	Case=a|Gender=m|Number=p	6	OBJ	_	t_125937|gloss=guards
+5	φυλάκους	φύλακος	n	n-p---ma-	Case=a|Gender=m|Number=p	6	OBJ	_	t_125937|gloss=guards
 6	λάθοι	λανθάνω	v	v3saoa---	Mood=o|Number=s|Person=3|Tense=a|Voice=a	8	PRED	_	t_125938|gloss=escape-notice-of
 7	,	,	u	u--------	_	8	AuxX	_	t_125939|gloss=,
 8	οὐδέ	οὐδέ	d	d--------	_	0	COORD	_	t_125940|gloss=nor
@@ -7046,7 +7046,7 @@
 7	κε	ἄν	g	g--------	_	8	AuxZ	_	t_126164|gloss=[0]
 8	πύθηαι	πυνθάνομαι	v	v2sase---	Mood=s|Number=s|Person=2|Tense=a|Voice=e	6	ADV	_	t_126165|gloss=you-learn
 9	εἰν	ἐν	r	r--------	_	8	AuxP	_	t_126166|gloss=in
-10	Ἄϊδός	Ἀΐδης	x	x--------	Case=g|Gender=m|Number=s	12	PNOM	_	t_126167|gloss=of-Hades
+10	Ἄϊδός	Ἀΐδης	n	n--------	Case=g|Gender=m|Number=s	12	PNOM	_	t_126167|gloss=of-Hades
 11	περ	πέρ	g	g--------	_	12	AuxZ	_	t_126168|gloss=although
 12	ἐὼν	εἰμί	v	v-sppamn-	Case=n|Gender=m|Mood=p|Number=s|Tense=p|Voice=a	8	ADV	_	t_126169|gloss=being
 13	ὅτι	ὅτι	c	c--------	_	8	AuxC	_	t_126170|gloss=that

@@ -140,7 +140,7 @@ lemma:ἔνδειξις	=	ἀνάδειξις	=	=	=	=	=	=	ἀνάδειξις, n
 lemma:ἕλλην	=	Ἕλλην	=	=	=	=	=	=	a name: a capital
 lemma:ἤ1	=	ἤ	=	=	=	=	=	=	one word with ἤ: the homograph number goes
 lemma:ἦ	=	ἠμί	=	=	=	=	=	=	ἠμί, not ἦ
-lemma:ἰερουσαλὴμ	=	ἰερουσαλήμ	=	=	=	=	=	=	one word with ἰερουσαλήμ, its dictionary spelling
+lemma:ἰερουσαλὴμ	=	Ἰερουσαλήμ	=	=	=	=	=	=	one word with ἰερουσαλήμ, its dictionary spelling
 lemma:ἰουδαῖος	=	Ἰουδαῖος	=	=	=	=	=	=	a name: a capital
 lemma:ἰσραήλ	=	Ἰσραήλ	=	=	=	=	=	=	a name: a capital
 lemma:ὑπερερρέω	=	ὑπερρέω	=	=	=	=	=	=	ὑπερρέω, not ὑπερερρέω
@@ -149,7 +149,7 @@ lemma:ᾅδης	=	ᾍδης	=	=	=	=	=	=	a name: a capital
 lemma:ῥέω	=	ῥεῦσις	=	=	=	=	=	=	ῥεῦσις, not ῥέω
 lemma:ῥυάσσω	=	φρυάσσομαι	=	=	=	=	=	=	φρυάσσομαι, not ῥυάσσω
 t_42	=	=	v	v--pna---	Mood=n|Tense=p|Voice=a	=	=	=	infinitive (was participle nominative neuter singular)
-t_246	=	=	=	=	=	=	=	of-Greeks	a name: a capital
+t_246	Ἑλλήνων	=	=	=	=	=	=	of-Greeks	a name: a capital; the breathing; the breathing
 t_321	=	=	v	v3spia---	Mood=i|Number=s|Person=3|Tense=p|Voice=a	=	=	=	active indicative (was subjunctive)
 t_328	=	=	n	n-s---fn-	Case=n|Gender=f|Number=s	=	=	=	nominative feminine singular noun (was genitive feminine singular adjective)
 t_444	=	=	=	=	=	=	=	Greeks	a name: a capital
@@ -256,3 +256,7 @@ t_5866	=	=	l	l-s---ng-	Case=g|Gender=n|Number=s	=	=	=	neuter (was masculine)
 t_5935	=	=	v	v1ppia---	Mood=i|Number=p|Person=1|Tense=p|Voice=a	=	=	=	present (was future)
 t_6004	=	=	p	p-s---md-	Case=d|Gender=m|Number=s	=	=	=	dative masculine singular pronoun (was nominative feminine singular adjective)
 t_6011	=	=	i	i--------	_	=	=	=	interjection (was nominative masculine singular noun)
+lemma:βασίλεια	=	βασιλεία	=	=	=	=	=	=	"kingdom" is βασιλεία; βασίλεια is "queen"
+lemma:ἰερουσαλήμ	=	Ἰερουσαλήμ	=	=	=	=	=	=	a name: a capital
+lemma:σύνεἶδον	=	συνεῖδον	=	=	=	=	=	=	συνεῖδον, not σύνεἶδον
+t_733	=	φῶς	=	n-s---ng-	Case=g|Gender=n|Number=s	=	=	=	"light" is φῶς; φώς is "man"; φῶς is neuter

@@ -303,7 +303,7 @@
 16	.	.	u	u--------	_	15	AuxK	_	t_239|gloss=.
 
 
-# text = αἱ μὲν οὖν δύο παισὶν ‘ Ελλήνων ἐπαίχθησαν , καὶ παιζέσθωσαν .
+# text = αἱ μὲν οὖν δύο παισὶν ‘ Ἑλλήνων ἐπαίχθησαν , καὶ παιζέσθωσαν .
 # sentence_id = 11
 # translation_lang = en
 # prose_translation = The two [sayings] were made sport of by children of the Greeks, so to speak, and let them go on being made sport of.
@@ -313,7 +313,7 @@
 4	δύο	δύο	a	a--------	_	10	SBJ	_	t_243|gloss=two-sayings
 5	παισὶν	παῖς	n	n-p---md-	Case=d|Gender=m|Number=p	8	OBJ	_	t_244|gloss=by-children
 6	‘	‘	u	u--------	_	9	AuxX	_	t_245|gloss=‘
-7	Ελλήνων	Ἕλλην	m	m--------	Case=g|Gender=m|Number=p	8	OBJ	_	t_246|gloss=of-Greeks
+7	Ἑλλήνων	Ἕλλην	m	m--------	Case=g|Gender=m|Number=p	8	OBJ	_	t_246|gloss=of-Greeks
 8	ἐπαίχθησαν	ἐπᾴσσω	v	v3paip---	Mood=i|Number=p|Person=3|Tense=a|Voice=p	10	PRED	_	t_247|gloss=were-made-sport-of
 9	,	,	u	u--------	_	0	AuxX	_	t_248|gloss=,
 10	καὶ	καί	c	c--------	_	9	COORD	_	t_249|gloss=and
@@ -1044,7 +1044,7 @@
 2	δὲ	δέ	g	g--------	_	1	AuxZ	_	t_730|gloss=but
 3	γὰρ	γάρ	g	g--------	_	7	AuxY	_	t_731|gloss=for
 4	τοῦ	ὁ	l	l-s---mg-	Case=g|Gender=m|Number=s	5	ATR	_	t_732|gloss=of-the
-5	φωτὸς	φώς	n	n-s---mg-	Case=g|Gender=m|Number=s	6	ATR	_	t_733|gloss=light
+5	φωτὸς	φῶς	n	n-s---ng-	Case=g|Gender=n|Number=s	6	ATR	_	t_733|gloss=light
 6	ἥλιος	ἥλιος	n	n-s---mn-	Case=n|Gender=m|Number=s	7	PNOM	_	t_734|gloss=sun
 7	[0]	[0]	-	---------	_	0	PRED	_	e_42
 8	.	.	u	u--------	_	7	AuxK	_	t_735|gloss=.
@@ -1308,7 +1308,7 @@
 3	δʼ	δέ	c	c--------	_	2	AuxY	_	t_912|gloss=yet
 4	ἐκεῖνο	ἐκεῖνος	p	p-s---na-	Case=a|Gender=n|Number=s	7	OBJ	_	t_913|gloss=that-other-point
 5	δύνασαι	δύναμαι	v	v2spie---	Mood=i|Number=s|Person=2|Tense=p|Voice=e	0	PRED	_	t_914|gloss=you-are-able
-6	συνιδεῖν	σύνεἶδον	v	v--ana---	Mood=n|Tense=a|Voice=a	5	OBJ	_	t_915|gloss=to-comprehend
+6	συνιδεῖν	συνεῖδον	v	v--ana---	Mood=n|Tense=a|Voice=a	5	OBJ	_	t_915|gloss=to-comprehend
 7	,	,	u	u--------	_	6	APOS	_	t_916|gloss=,
 8	ὅτι	ὅτι	c	c--------	_	7	AuxC	_	t_917|gloss=namely-that
 9	ᾧ	ὅς	p	p-s---nd-	Case=d|Gender=n|Number=s	8	OBJ	_	t_918|gloss=by-which
@@ -6950,7 +6950,7 @@
 5	ἡ	ὁ	l	l-s---fn-	Case=n|Gender=f|Number=s	6	ATR	_	t_4704|gloss=the
 6	ῥάβδος	ῥάβδος	n	n-s---fn-	Case=n|Gender=f|Number=s	10	SBJ	_	t_4705|gloss=scepter
 7	τῆς	ὁ	l	l-s---fg-	Case=g|Gender=f|Number=s	8	ATR	_	t_4706|gloss=the
-8	βασιλείας	βασίλεια	n	n-s---fg-	Case=g|Gender=f|Number=s	6	ATR	_	t_4707|gloss=kingdom
+8	βασιλείας	βασιλεία	n	n-s---fg-	Case=g|Gender=f|Number=s	6	ATR	_	t_4707|gloss=kingdom
 9	σου	σύ	p	p2s---cg-	Case=g|Gender=c|Number=s|Person=2	8	ATR	_	t_4708|gloss=your
 10	[0]	[0]	-	---------	_	0	PRED	_	e_300
 11	·	·	u	u--------	_	10	AuxK	_	t_4709|gloss=;
@@ -8022,7 +8022,7 @@
 7	σώζει	σῴζω	v	v3spia---	Mood=i|Number=s|Person=3|Tense=p|Voice=a	6	ADV	_	t_5484|gloss=he-saves
 8	τὸν	ὁ	l	l-s---ma-	Case=a|Gender=m|Number=s	11	ATR	_	t_5485|gloss=the-one
 9	ἀπὸ	ἀπό	r	r--------	_	11	AuxP	_	t_5486|gloss=from
-10	Ἰερουσαλὴμ	ἰερουσαλήμ	n	n-s---fg-	Case=g|Gender=f|Number=s	9	ADV	_	t_5487|gloss=Jerusalem
+10	Ἰερουσαλὴμ	Ἰερουσαλήμ	n	n-s---fg-	Case=g|Gender=f|Number=s	9	ADV	_	t_5487|gloss=Jerusalem
 11	καταβαίνοντα	καταβαίνω	v	v-sppama-	Case=a|Gender=m|Mood=p|Number=s|Tense=p|Voice=a	12	SBJ	_	t_5488|gloss=going-down
 12	καὶ	καί	c	c--------	_	7	COORD	_	t_5489|gloss=and
 13	λῃσταῖς	ληιστής	n	n-p---md-	Case=d|Gender=m|Number=p	14	ADV	_	t_5490|gloss=robbers

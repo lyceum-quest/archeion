@@ -573,7 +573,7 @@
 16	καὶ	καί	c	c--------	_	18	AuxY	_	t_334|gloss=and
 17	προβάτοις	πρόβατον	n	n-p---nd-	Case=d|Gender=n|Number=p	18	OBJ	_	t_335|gloss=with-sheep
 18	καὶ	καί	c	c--------	_	14	COORD	_	t_336|gloss=and
-19	στεμφύλοις	στέμφύλον	a	a-p---nd-	Case=d|Gender=n|Number=p	18	OBJ	_	t_337|gloss=with-olive-pulp
+19	στεμφύλοις	στέμφυλον	a	a-p---nd-	Case=d|Gender=n|Number=p	18	OBJ	_	t_337|gloss=with-olive-pulp
 20	.	.	u	u--------	_	3	AuxK	_	t_338|gloss=.
 
 
@@ -3520,7 +3520,7 @@
 1	ὦ	ὦ	i	i--------	_	3	AuxZ	_	t_2011|gloss=O-(in-address)
 2	δέσποτʼ	δεσπότης	n	n-s---mv-	Case=v|Gender=m|Number=s	5	ATR	_	t_2012|gloss=master
 3	ἄναξ	ἄναξ	n	n-s---mv-	Case=v|Gender=m|Number=s	5	ATR	_	t_2013|gloss=lord
-4	ἀμέτρητʼ	ἀμετρητος	a	a-s---mv-	Case=v|Gender=m|Number=s	5	ATR	_	t_2014|gloss=boundless
+4	ἀμέτρητʼ	ἀμέτρητος	a	a-s---mv-	Case=v|Gender=m|Number=s	5	ATR	_	t_2014|gloss=boundless
 5	Ἀήρ	ἀήρ	n	n-s---mn-	Case=n|Gender=m|Number=s	29	ExD	_	t_2015|gloss=Air
 6	,	,	u	u--------	_	3	AuxX	_	t_2016|gloss=,
 7	ὃς	ὅς	p	p-s---mn-	Case=n|Gender=m|Number=s	8	SBJ	_	t_2017|gloss=who
@@ -4068,7 +4068,7 @@
 3	δευρὶ	δεῦρο	d	d--------	_	1	ADV	_	t_2408|gloss=over-here
 4	πρὸς	πρός	r	r--------	_	1	AuxP	_	t_2409|gloss=toward
 5	τὴν	ὁ	l	l-s---fa-	Case=a|Gender=f|Number=s	6	ATR	_	t_2410|gloss=the
-6	Πάρνηθʼ	πάρνης	n	n-s---fa-	Case=a|Gender=f|Number=s	4	OBJ	_	t_2411|gloss=Parnes
+6	Πάρνηθʼ	Πάρνης	n	n-s---fa-	Case=a|Gender=f|Number=s	4	OBJ	_	t_2411|gloss=Parnes
 7	·	·	u	u--------	_	1	AuxK	_	t_2412|gloss=·
 
 
@@ -5375,7 +5375,7 @@
 2	τὸν	ὁ	l	l-s---ma-	Case=a|Gender=m|Number=s	5	ATR	_	t_3245|gloss=the
 3	αὑτοῦ	ἑαυτοῦ	p	p-s---mg-	Case=g|Gender=m|Number=s	5	ATR	_	t_3246|gloss=his-own
 4	γε	γε	g	g--------	_	6	ADV	_	t_3247|gloss=indeed
-5	νεὼν	ναός	n	n-s---ma-	Case=n|Gender=m|Mood=p|Number=s|Tense=a|Voice=a	6	SBJ	_	t_3248|gloss=temple
+5	νεὼν	ναός	n	n-s---ma-	Case=a|Gender=m|Number=s	6	SBJ	_	t_3248|gloss=temple
 6	βάλλει	βάλλω	v	v3spia---	Mood=i|Number=s|Person=3|Tense=p|Voice=a	0	PRED	_	t_3249|gloss=hurls
 7	καὶ	καί	c	c--------	_	11	AuxY	_	t_3250|gloss=and
 8	Σούνιον	Σούνιον	n	n-s---na-	Case=a|Gender=n|Number=s	11	OBJ	_	t_3251|gloss=Sunium
@@ -14916,7 +14916,7 @@
 7	;	;	u	u--------	_	6	AuxK	_	t_9208|gloss=;
 
 
-# text = ἵνʼ ὦ μέλε παρόντες οἱ φεύγοντες ἡμέρᾳ μιᾷ πρότερον ἀπαλλάττοινθʼ ἑκόντες , εἰ δὲ μή , ἕωθεν ὑπανιῷντο τῇ νουμηνία [0] .
+# text = ἵνʼ ὦ μέλε παρόντες οἱ φεύγοντες ἡμέρᾳ μιᾷ πρότερον ἀπαλλάττοινθʼ ἑκόντες , εἰ δὲ μή , ἕωθεν ὑπανιῷντο τῇ νουμηνίᾳ [0] .
 # sentence_id = 927
 # translation_lang = en
 # prose_translation = So that, my friend, the defendants might come one day before and settle of their own accord, and if not, be distressed from early on the new moon.
@@ -14939,7 +14939,7 @@
 17	ἕωθεν	ἕωθεν	d	d--------	_	18	ADV	_	t_9225|gloss=early-in-the-morning
 18	ὑπανιῷντο	ὑπανιάομαι	v	v3ppoe---	Mood=o|Number=p|Person=3|Tense=p|Voice=e	0	PRED	_	t_9226|gloss=would-be-distressed
 19	τῇ	ὁ	l	l-s---fd-	Case=d|Gender=f|Number=s	20	ATR	_	t_9227|gloss=on-the
-20	νουμηνία	νουμηνία	n	n-s---fn-	Case=n|Gender=f|Number=s	18	SBJ	_	t_9228|gloss=new-moon-day
+20	νουμηνίᾳ	νουμηνία	n	n-s---fd-	Case=d|Gender=f|Number=s	18	SBJ	_	t_9228|gloss=new-moon-day
 21	[0]	[0]	-	---------	_	13	ADV	_	e_270
 22	.	.	u	u--------	_	18	AuxK	_	t_9229|gloss=.
 
@@ -16117,7 +16117,7 @@
 13	τἀργύριον	ἀργύριον	n	n-s---nn-	Case=n|Gender=n|Number=s	15	SBJ	_	t_9936|gloss=money
 14	ἀεὶ	ἀεί	d	d--------	_	15	ADV	_	t_9937|gloss=always
 15	γίγνεται	γίγνομαι	v	v3spie---	Mood=i|Number=s|Person=3|Tense=p|Voice=e	0	PRED	_	t_9938|gloss=becomes
-16	ὑπορρέοντος	ὑπόρρέω	v	v-sppamg-	Case=g|Gender=m|Mood=p|Number=s|Tense=p|Voice=a	15	ADV	_	t_9939|gloss=slipping-by
+16	ὑπορρέοντος	ὑπορρέω	v	v-sppamg-	Case=g|Gender=m|Mood=p|Number=s|Tense=p|Voice=a	15	ADV	_	t_9939|gloss=slipping-by
 17	τοῦ	ὁ	l	l-s---mg-	Case=g|Gender=m|Number=s	18	ATR	_	t_9940|gloss=the
 18	χρόνου	χρόνος	n	n-s---mg-	Case=g|Gender=m|Number=s	16	SBJ	_	t_9941|gloss=time
 19	[0]	[0]	-	---------	_	5	ADV	_	e_291
@@ -16598,7 +16598,7 @@
 1	πάττε	πάσσω	v	v2spma---	Mood=m|Number=s|Person=2|Tense=p|Voice=a	0	PRED	_	t_10208|gloss=strew-yourself
 2	πολλοῖς	πολύς	a	a-p---nd-	Case=d|Gender=n|Number=p	4	ATR	_	t_10209|gloss=many
 3	τοῖς	ὁ	l	l-p---nd-	Case=d|Gender=n|Number=p	4	ATR	_	t_10210|gloss=[0]
-4	ῥόδοις	ῥόδον	n	n-p---nd-	Case=d|Gender=m|Number=p	1	ADV	_	t_10211|gloss=with-roses
+4	ῥόδοις	ῥόδον	n	n-p---nd-	Case=d|Gender=n|Number=p	1	ADV	_	t_10211|gloss=with-roses
 5	.	.	u	u--------	_	1	AuxK	_	t_10212|gloss=.
 
 
@@ -17174,7 +17174,7 @@
 7	με	ἐγώ	p	p1s---ca-	Case=a|Gender=c|Number=s|Person=1	6	OBJ	_	t_10591|gloss=at-me
 8	κἀσπόδει	σποδέω	v	v3siia---	Mood=i|Number=s|Person=3|Tense=i|Voice=a	4	PRED	_	t_10593|gloss=kept-beating-me
 9	κἄπνιγε	πνίγω	v	v3siia---	Mood=i|Number=s|Person=3|Tense=i|Voice=a	4	PRED	_	t_10595|gloss=and-kept-choking
-10	κἀπέθλιβεν	ἀποθλιβω	v	v3saia---	Mood=i|Number=s|Person=3|Tense=a|Voice=a	4	PRED	_	t_10597|gloss=kept-squeezing-the-life-out-of-me
+10	κἀπέθλιβεν	ἀποθλίβω	v	v3saia---	Mood=i|Number=s|Person=3|Tense=a|Voice=a	4	PRED	_	t_10597|gloss=kept-squeezing-the-life-out-of-me
 11	.	.	u	u--------	_	4	AuxK	_	t_10598|gloss=.
 
 
