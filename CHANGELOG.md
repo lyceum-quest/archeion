@@ -17,6 +17,20 @@ Commits:
 - 44a0a92 data: publish v2026.11.04 from Lyceum production
 -->
 
+### Fixed
+
+- Translations read against the Greek again in the texts a learner meets first: 1 John, Iliad 1, Euthyphro, Crito,
+  Meditations 1, Medea, Clouds, John, Luke, and single sentences elsewhere. Reversed senses, wrong speakers and pronouns, and lost
+  negatives are corrected, and no stray "[0]" is left in any translation.
+- Word analyses: wrong persons, tenses, cases and genders (men's names tagged as women, articles that disagreed with
+  their nouns), and dictionary forms under one spelling, names with a capital.
+- Aesop's fables no longer carry the edition's numbers and sigla in their text.
+- θοἰμάτιον in the Clouds prints once, not three times.
+
+### Internal
+
+- `kai run fix-tokens` corrects translations too, from `conllu/corrections/<work>.translations.tsv`.
+
 ## [2026-11-04]
 
 ### Added
