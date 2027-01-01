@@ -2,5 +2,18 @@
 token	form	lemma	upos	xpos	feats	head	deprel	gloss	note
 t_1	Ὁ	ὁ	=	=	=	=	=	=	capitals: WH prints the opening in capitals
 t_2	πρεσβύτερος	πρεσβύτερος	=	=	=	=	=	=	capitals
-t_3	=	γάϊος	=	=	=	=	=	=	Gaius (was γαῖα)
-lemma:δημ́ητριος	=	δημήτριος	=	=	=	=	=	=	stray combining accent on μ
+t_3	=	Γάϊος	=	=	=	=	=	=	Gaius (was γαῖα)
+lemma:δημ́ητριος	=	Δημήτριος	=	=	=	=	=	=	stray combining accent on μ
+lemma:γάϊος	=	Γάϊος	=	=	=	=	=	=	a name: a capital
+lemma:γιγνώσκω	=	γίγνομαι	=	=	=	=	=	=	γίγνομαι, not γιγνώσκω
+lemma:δημήτριος	=	Δημήτριος	=	=	=	=	=	=	a name: a capital
+lemma:διοτρέφης	=	Διοτρέφης	=	=	=	=	=	=	a name: a capital
+lemma:εὐθύς2	=	εὐθύς	=	=	=	=	=	=	one word with εὐθύς: the homograph number goes
+lemma:μείων	=	μέγας	=	=	=	=	=	=	μέγας, not μείων
+lemma:ξένος1	=	ξένος	=	=	=	=	=	=	one word with ξένος: the homograph number goes
+lemma:πιστός1	=	πιστός	=	=	=	=	=	=	one word with πιστός: the homograph number goes
+lemma:ἀγαθοποιός	=	ἀγαθοποιέω	=	=	=	=	=	=	ἀγαθοποιέω, not ἀγαθοποιός
+t_180	=	=	v	v-sppamn-	Case=n|Gender=m|Mood=p|Number=s|Tense=p|Voice=a	=	=	=	present active participle nominative masculine singular (was nominative masculine singular adjective)
+t_189	=	=	v	v3sria---	Mood=i|Number=s|Person=3|Tense=r|Voice=a	=	=	=	perfect (was imperfect)
+t_235	=	=	d	d--------	_	=	=	=	adverb (was perfect active infinitive)
+t_239	=	=	n	n-s---na-	Case=a|Gender=n|Number=s	=	=	=	singular (was plural)

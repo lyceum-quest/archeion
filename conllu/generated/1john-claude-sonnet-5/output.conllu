@@ -22,7 +22,7 @@
 18	αἱ	ὁ	l	l-p---fn-	Case=n|Gender=f|Number=p	19	ATR	_	t_18|gloss=the
 19	χεῖρες	χείρ	n	n-p---fn-	Case=n|Gender=f|Number=p	21	SBJ	_	t_19|gloss=hands
 20	ἡμῶν	ἐγώ	p	p1p---mg-	Case=g|Gender=m|Number=p|Person=1	19	ATR	_	t_20|gloss=our
-21	ἐψηλάφησαν	ψηλαφάω	v	v3paip---	Mood=i|Number=p|Person=3|Tense=a|Voice=p	17	ATR	_	t_21|gloss=touched
+21	ἐψηλάφησαν	ψηλαφάω	v	v3paia---	Mood=i|Number=p|Person=3|Tense=a|Voice=a	17	ATR	_	t_21|gloss=touched
 22	,	,	u	u--------	_	1	AuxX	_	t_22|gloss=,
 23	περὶ	περί	r	r--------	_	33	AuxP	_	t_23|gloss=concerning
 24	τοῦ	ὁ	l	l-s---mg-	Case=g|Gender=m|Number=s	25	ATR	_	t_24|gloss=the
@@ -34,12 +34,12 @@
 30	καὶ	καί	d	d--------	_	35	AuxY	_	t_30|gloss=and
 31	ἡ	ὁ	l	l-s---fn-	Case=n|Gender=f|Number=s	32	ATR	_	t_31|gloss=the
 32	ζωὴ	ζωή	n	n-s---fn-	Case=n|Gender=f|Number=s	33	SBJ	_	t_32|gloss=life
-33	ἐφανερώθη	ἐμφανίζω	v	v3saip---	Mood=i|Number=s|Person=3|Tense=a|Voice=p	35	ATR	_	t_33|gloss=was-made-manifest
+33	ἐφανερώθη	φανερόω	v	v3saip---	Mood=i|Number=s|Person=3|Tense=a|Voice=p	35	ATR	_	t_33|gloss=was-made-manifest
 34	,	,	u	u--------	_	1	AuxX	_	t_34|gloss=,
 35	καὶ	καί	d	d--------	_	39	AuxY	_	t_35|gloss=and
 36	ἑωράκαμεν	ὁράω	v	v1pria---	Mood=i|Number=p|Person=1|Tense=r|Voice=a	39	PRED	_	t_36|gloss=we-have-seen
 37	καὶ	καί	d	d--------	_	39	AuxY	_	t_37|gloss=and
-38	μαρτυροῦμεν	μαρτυρέω	v	v1pfia---	Mood=i|Number=p|Person=1|Tense=f|Voice=a	39	PRED	_	t_38|gloss=we-testify
+38	μαρτυροῦμεν	μαρτυρέω	v	v1ppia---	Mood=i|Number=p|Person=1|Tense=p|Voice=a	39	PRED	_	t_38|gloss=we-testify
 39	καὶ	καί	c	c--------	_	60	COORD	_	t_39|gloss=and
 40	ἀπαγγέλλομεν	ἀπαγγέλλω	v	v1ppia---	Mood=i|Number=p|Person=1|Tense=p|Voice=a	39	PRED	_	t_40|gloss=we-declare
 41	ὑμῖν	σύ	p	p-p---md-	Case=d|Gender=m|Number=p	40	OBJ	_	t_41|gloss=to-you
@@ -53,7 +53,7 @@
 49	τὸν	ὁ	l	l-s---ma-	Case=a|Gender=m|Number=s	50	ATR	_	t_49|gloss=the
 50	πατέρα	πατήρ	n	n-s---ma-	Case=a|Gender=m|Number=s	48	PNOM	_	t_50|gloss=Father
 51	καὶ	καί	c	c--------	_	43	COORD	_	t_51|gloss=and
-52	ἐφανερώθη	ἐμφανίζω	v	v3saip---	Mood=i|Number=s|Person=3|Tense=a|Voice=p	51	ATR	_	t_52|gloss=was-made-manifest
+52	ἐφανερώθη	φανερόω	v	v3saip---	Mood=i|Number=s|Person=3|Tense=a|Voice=p	51	ATR	_	t_52|gloss=was-made-manifest
 53	ἡμῖν	ἐγώ	p	p1p---md-	Case=d|Gender=m|Number=p|Person=1	52	OBJ	_	t_53|gloss=to-us
 54	,	,	u	u--------	_	1	AuxX	_	t_54|gloss=,
 55	—	—	u	u--------	_	1	AuxG	_	t_55|gloss=—
@@ -93,8 +93,8 @@
 12	τοῦ	ὁ	l	l-s---mg-	Case=g|Gender=m|Number=s	13	ATR	_	t_83|gloss=the
 13	υἱοῦ	υἱός	n	n-s---mg-	Case=g|Gender=m|Number=s	11	ADV	_	t_84|gloss=Son
 14	αὐτοῦ	αὐτός	p	p-s---mg-	Case=g|Gender=m|Number=s	13	ATR	_	t_85|gloss=his
-15	Ἰησοῦ	ἰησοῦς	n	n-s---mg-	Case=g|Gender=m|Number=s	13	ATR	_	t_86|gloss=Jesus
-16	Χριστοῦ	χριστός	n	n-s---mg-	Case=g|Gender=m|Number=s	13	ATR	_	t_87|gloss=Christ
+15	Ἰησοῦ	Ἰησοῦς	n	n-s---mg-	Case=g|Gender=m|Number=s	13	ATR	_	t_86|gloss=Jesus
+16	Χριστοῦ	Χριστός	n	n-s---mg-	Case=g|Gender=m|Number=s	13	ATR	_	t_87|gloss=Christ
 17	[0]	[0]	-	---------	_	0	PRED	_	e_1
 18	·	·	u	u--------	_	17	AuxK	_	t_88|gloss=;
 
@@ -126,7 +126,7 @@
 4	ἡ	ὁ	l	l-s---fn-	Case=n|Gender=f|Number=s	5	ATR	_	t_103|gloss=the
 5	ἀγγελία	ἀγγελία	n	n-s---fn-	Case=n|Gender=f|Number=s	2	PNOM	_	t_104|gloss=message
 6	ἣν	ὅς	p	p-s---fa-	Case=a|Gender=f|Number=s	7	OBJ	_	t_105|gloss=which
-7	ἀκηκόαμεν	ἀκούω	v	v1paia---	Mood=i|Number=p|Person=1|Tense=a|Voice=a	10	ATR	_	t_106|gloss=we-have-heard
+7	ἀκηκόαμεν	ἀκούω	v	v1pria---	Mood=i|Number=p|Person=1|Tense=r|Voice=a	10	ATR	_	t_106|gloss=we-have-heard
 8	ἀπʼ	ἀπό	r	r--------	_	7	AuxP	_	t_107|gloss=from
 9	αὐτοῦ	αὐτός	p	p-s---mg-	Case=g|Gender=m|Number=s	8	ADV	_	t_108|gloss=him
 10	καὶ	καί	c	c--------	_	5	COORD	_	t_109|gloss=and
@@ -153,7 +153,7 @@
 # translation_lang = en
 # prose_translation = If we say that we have fellowship with him and walk in the darkness, we lie and do not do the truth;
 1	Ἐὰν	ἐάν	c	c--------	_	15	AuxC	_	t_126|gloss=if
-2	εἴπωμεν	εἶπον	v	v1pasa---	Mood=s|Number=p|Person=1|Tense=a|Voice=a	1	ADV	_	t_127|gloss=we-say
+2	εἴπωμεν	λέγω	v	v1pasa---	Mood=s|Number=p|Person=1|Tense=a|Voice=a	1	ADV	_	t_127|gloss=we-say
 3	ὅτι	ὅτι	c	c--------	_	2	AuxC	_	t_128|gloss=that
 4	κοινωνίαν	κοινωνία	n	n-s---fa-	Case=a|Gender=f|Number=s	5	OBJ	_	t_129|gloss=fellowship
 5	ἔχομεν	ἔχω	v	v1ppia---	Mood=i|Number=p|Person=1|Tense=p|Voice=a	8	OBJ	_	t_130|gloss=we-have
@@ -163,7 +163,7 @@
 9	ἐν	ἐν	r	r--------	_	12	AuxP	_	t_134|gloss=in
 10	τῷ	ὁ	l	l-s---nd-	Case=d|Gender=n|Number=s	11	ATR	_	t_135|gloss=the
 11	σκότει	σκότος	n	n-s---nd-	Case=d|Gender=n|Number=s	9	ADV	_	t_136|gloss=darkness
-12	περιπατῶμεν	περιπατέω	v	v1ppia---	Mood=i|Number=p|Person=1|Tense=p|Voice=a	8	OBJ	_	t_137|gloss=we-walk
+12	περιπατῶμεν	περιπατέω	v	v1ppsa---	Mood=s|Number=p|Person=1|Tense=p|Voice=a	8	OBJ	_	t_137|gloss=we-walk
 13	,	,	u	u--------	_	0	AuxX	_	t_138|gloss=,
 14	ψευδόμεθα	ψεύδω	v	v1ppie---	Mood=i|Number=p|Person=1|Tense=p|Voice=e	15	PRED	_	t_139|gloss=we-lie
 15	καὶ	καί	c	c--------	_	13	COORD	_	t_140|gloss=and
@@ -182,7 +182,7 @@
 2	δὲ	δέ	d	d--------	_	18	AuxY	_	t_147|gloss=but
 3	ἐν	ἐν	r	r--------	_	6	AuxP	_	t_148|gloss=in
 4	τῷ	ὁ	l	l-s---nd-	Case=d|Gender=n|Number=s	5	ATR	_	t_149|gloss=the
-5	φωτὶ	φώς	n	n-s---nd-	Case=d|Gender=n|Number=s	3	ADV	_	t_150|gloss=light
+5	φωτὶ	φῶς	n	n-s---nd-	Case=d|Gender=n|Number=s	3	ADV	_	t_150|gloss=light
 6	περιπατῶμεν	περιπατέω	v	v1ppsa---	Mood=s|Number=p|Person=1|Tense=p|Voice=a	1	ADV	_	t_151|gloss=we-walk
 7	ὡς	ὡς	c	c--------	_	6	AuxC	_	t_152|gloss=as
 8	αὐτὸς	αὐτός	p	p-s---mn-	Case=n|Gender=m|Number=s	9	SBJ	_	t_153|gloss=he
@@ -198,7 +198,7 @@
 18	καὶ	καί	c	c--------	_	13	COORD	_	t_163|gloss=and
 19	τὸ	ὁ	l	l-s---nn-	Case=n|Gender=n|Number=s	20	ATR	_	t_164|gloss=the
 20	αἷμα	αἷμα	n	n-s---nn-	Case=n|Gender=n|Number=s	25	SBJ	_	t_165|gloss=blood
-21	Ἰησοῦ	ἰησοῦς	n	n-s---mg-	Case=g|Gender=m|Number=s	20	ATR	_	t_166|gloss=of-Jesus
+21	Ἰησοῦ	Ἰησοῦς	n	n-s---mg-	Case=g|Gender=m|Number=s	20	ATR	_	t_166|gloss=of-Jesus
 22	τοῦ	ὁ	l	l-s---mg-	Case=g|Gender=m|Number=s	21	ATR	_	t_167|gloss=the
 23	υἱοῦ	υἱός	n	n-s---mg-	Case=g|Gender=m|Number=s	21	ATR	_	t_168|gloss=son
 24	αὐτοῦ	αὐτός	p	p-s---mg-	Case=g|Gender=m|Number=s	23	ATR	_	t_169|gloss=his
@@ -215,7 +215,7 @@
 # translation_lang = en
 # prose_translation = If we say that we have no sin, we deceive ourselves, and the truth is not in us.
 1	Ἐὰν	ἐάν	c	c--------	_	9	AuxC	_	t_176|gloss=if
-2	εἴπωμεν	εἶπον	v	v1pasa---	Mood=s|Number=p|Person=1|Tense=a|Voice=a	1	ADV	_	t_177|gloss=we-say
+2	εἴπωμεν	λέγω	v	v1pasa---	Mood=s|Number=p|Person=1|Tense=a|Voice=a	1	ADV	_	t_177|gloss=we-say
 3	ὅτι	ὅτι	c	c--------	_	2	AuxC	_	t_178|gloss=that
 4	ἁμαρτίαν	ἁμαρτία	n	n-s---fa-	Case=a|Gender=f|Number=s	6	OBJ	_	t_179|gloss=sin
 5	οὐκ	οὐ	d	d--------	_	6	AuxZ	_	t_180|gloss=not
@@ -253,7 +253,7 @@
 14	τὰς	ὁ	l	l-p---fa-	Case=a|Gender=f|Number=p	15	ATR	_	t_206|gloss=the
 15	ἁμαρτίας	ἁμαρτία	n	n-p---fa-	Case=a|Gender=f|Number=p	12	OBJ	_	t_207|gloss=sins
 16	καὶ	καί	c	c--------	_	11	COORD	_	t_208|gloss=and
-17	καθαρίσῃ	καθαίρω	v	v3sasa---	Mood=s|Number=s|Person=3|Tense=a|Voice=a	16	ADV	_	t_209|gloss=he-may-cleanse
+17	καθαρίσῃ	καθαρίζω	v	v3sasa---	Mood=s|Number=s|Person=3|Tense=a|Voice=a	16	ADV	_	t_209|gloss=he-may-cleanse
 18	ἡμᾶς	ἐγώ	p	p1p---ma-	Case=a|Gender=m|Number=p|Person=1	17	OBJ	_	t_210|gloss=us
 19	ἀπὸ	ἀπό	r	r--------	_	17	AuxP	_	t_211|gloss=from
 20	πάσης	πᾶς	a	a-s---fg-	Case=g|Gender=f|Number=s	21	ATR	_	t_212|gloss=all
@@ -266,7 +266,7 @@
 # translation_lang = en
 # prose_translation = If we say that we have not sinned, we make him a liar, and his word is not in us.
 1	Ἐὰν	ἐάν	c	c--------	_	10	AuxC	_	t_215|gloss=if
-2	εἴπωμεν	εἶπον	v	v1pasa---	Mood=s|Number=p|Person=1|Tense=a|Voice=a	1	ADV	_	t_216|gloss=we-say
+2	εἴπωμεν	λέγω	v	v1pasa---	Mood=s|Number=p|Person=1|Tense=a|Voice=a	1	ADV	_	t_216|gloss=we-say
 3	ὅτι	ὅτι	c	c--------	_	2	AuxC	_	t_217|gloss=that
 4	οὐχ	οὐ	d	d--------	_	5	AuxZ	_	t_218|gloss=not
 5	ἡμαρτήκαμεν	ἁμαρτάνω	v	v1pria---	Mood=i|Number=p|Person=1|Tense=r|Voice=a	3	OBJ	_	t_219|gloss=we-have-sinned
@@ -289,7 +289,7 @@
 # sentence_id = 10
 # translation_lang = en
 # prose_translation = My little children, I write these things to you so that you may not sin.
-1	Τεκνία	τεκνία	n	n-s---mv-	Case=v|Gender=f|Number=s	5	ExD	_	t_233|gloss=little-children
+1	Τεκνία	τεκνίον	n	n-p---nv-	Case=v|Gender=n|Number=p	5	ExD	_	t_233|gloss=little-children
 2	μου	ἐγώ	p	p1s---mg-	Case=g|Gender=m|Number=s|Person=1	1	ATR	_	t_234|gloss=my
 3	,	,	u	u--------	_	5	AuxX	_	t_235|gloss=,
 4	ταῦτα	οὗτος	p	p-p---na-	Case=a|Gender=n|Number=p	5	OBJ	_	t_236|gloss=these-things
@@ -304,7 +304,7 @@
 # text = καὶ ἐάν τις ἁμάρτῃ , παράκλητον ἔχομεν πρὸς τὸν πατέρα Ἰησοῦν Χριστὸν δίκαιον , καὶ αὐτὸς ἱλασμός ἐστιν περὶ τῶν ἁμαρτιῶν ἡμῶν , οὐ περὶ τῶν ἡμετέρων δὲ μόνον ἀλλὰ καὶ περὶ ὅλου τοῦ κόσμου .
 # sentence_id = 11
 # translation_lang = en
-# prose_translation = And if anyone sins, we have an advocate with the Father, Jesus Christ the righteous; and he himself is a propitiation for our sins, not for ours only, but also for the whole world's.
+# prose_translation = And if anyone sins, we have an advocate with the Father, Jesus Christ the righteous; and he himself is a propitiation for our sins, not for ours only, but also for the whole world.
 1	καὶ	καί	d	d--------	_	15	AuxY	_	t_243|gloss=and
 2	ἐάν	ἐάν	c	c--------	_	15	AuxC	_	t_244|gloss=if
 3	τις	τις	p	p-s---mn-	Case=n|Gender=m|Number=s	4	SBJ	_	t_245|gloss=anyone
@@ -315,8 +315,8 @@
 8	πρὸς	πρός	r	r--------	_	7	AuxP	_	t_250|gloss=with
 9	τὸν	ὁ	l	l-s---ma-	Case=a|Gender=m|Number=s	10	ATR	_	t_251|gloss=the
 10	πατέρα	πατήρ	n	n-s---ma-	Case=a|Gender=m|Number=s	8	ADV	_	t_252|gloss=Father
-11	Ἰησοῦν	ἰησοῦς	n	n-s---ma-	Case=a|Gender=m|Number=s	10	ATR	_	t_253|gloss=Jesus
-12	Χριστὸν	χριστός	n	n-s---ma-	Case=a|Gender=m|Number=s	7	OBJ	_	t_254|gloss=Christ
+11	Ἰησοῦν	Ἰησοῦς	n	n-s---ma-	Case=a|Gender=m|Number=s	10	ATR	_	t_253|gloss=Jesus
+12	Χριστὸν	Χριστός	n	n-s---ma-	Case=a|Gender=m|Number=s	7	OBJ	_	t_254|gloss=Christ
 13	δίκαιον	δίκαιος	a	a-s---ma-	Case=a|Gender=m|Number=s	12	ATR	_	t_255|gloss=righteous
 14	,	,	u	u--------	_	5	AuxX	_	t_256|gloss=,
 15	καὶ	καί	c	c--------	_	5	COORD	_	t_257|gloss=and
@@ -368,7 +368,7 @@
 # translation_lang = en
 # prose_translation = The one who says, "I have known him," and does not keep his commandments, is a liar, and the truth is not in him.
 1	ὁ	ὁ	l	l-s---mn-	Case=n|Gender=m|Number=s	2	ATR	_	t_293|gloss=the-one
-2	λέγων	λέγω3	v	v-sppamn-	Case=n|Gender=m|Mood=p|Number=s|Tense=p|Voice=a	21	SBJ	_	t_294|gloss=saying
+2	λέγων	λέγω	v	v-sppamn-	Case=n|Gender=m|Mood=p|Number=s|Tense=p|Voice=a	21	SBJ	_	t_294|gloss=saying
 3	ὅτι	ὅτι	c	c--------	_	2	AuxC	_	t_295|gloss=that
 4	Ἔγνωκα	γιγνώσκω	v	v1sria---	Mood=i|Number=s|Person=1|Tense=r|Voice=a	3	OBJ	_	t_296|gloss=I-have-known
 5	αὐτόν	αὐτός	p	p-s---ma-	Case=a|Gender=m|Number=s	4	OBJ	_	t_297|gloss=him
@@ -433,7 +433,7 @@
 # translation_lang = en
 # prose_translation = The one who says he remains in him ought himself also to walk just as that one walked.
 1	ὁ	ὁ	l	l-s---mn-	Case=n|Gender=m|Number=s	2	ATR	_	t_340|gloss=the-one
-2	λέγων	λέγω3	v	v-sppamn-	Case=n|Gender=m|Mood=p|Number=s|Tense=p|Voice=a	6	SBJ	_	t_341|gloss=saying
+2	λέγων	λέγω	v	v-sppamn-	Case=n|Gender=m|Mood=p|Number=s|Tense=p|Voice=a	6	SBJ	_	t_341|gloss=saying
 3	ἐν	ἐν	r	r--------	_	5	AuxP	_	t_342|gloss=in
 4	αὐτῷ	αὐτός	p	p-s---md-	Case=d|Gender=n|Number=s	3	ADV	_	t_343|gloss=him
 5	μένειν	μένω	v	v--pna---	Mood=n|Tense=p|Voice=a	2	OBJ	_	t_344|gloss=to-remain
@@ -523,10 +523,10 @@
 # translation_lang = en
 # prose_translation = The one who says he is in the light and hates his brother is in darkness until now.
 1	Ὁ	ὁ	l	l-s---mn-	Case=n|Gender=m|Number=s	2	ATR	_	t_406|gloss=the-one
-2	λέγων	λέγω3	v	v-sppamn-	Case=n|Gender=m|Mood=p|Number=s|Tense=p|Voice=a	15	ADV	_	t_407|gloss=saying
+2	λέγων	λέγω	v	v-sppamn-	Case=n|Gender=m|Mood=p|Number=s|Tense=p|Voice=a	15	ADV	_	t_407|gloss=saying
 3	ἐν	ἐν	r	r--------	_	6	AuxP	_	t_408|gloss=in
 4	τῷ	ὁ	l	l-s---nd-	Case=d|Gender=n|Number=s	5	ATR	_	t_409|gloss=the
-5	φωτὶ	φώς	n	n-s---nd-	Case=d|Gender=n|Number=s	3	PNOM	_	t_410|gloss=light
+5	φωτὶ	φῶς	n	n-s---nd-	Case=d|Gender=n|Number=s	3	PNOM	_	t_410|gloss=light
 6	εἶναι	εἰμί	v	v--pna---	Mood=n|Tense=p|Voice=a	2	OBJ	_	t_411|gloss=to-be
 7	καὶ	καί	d	d--------	_	9	AuxZ	_	t_412|gloss=and
 8	τὸν	ὁ	l	l-s---ma-	Case=a|Gender=m|Number=s	9	ATR	_	t_413|gloss=the
@@ -608,10 +608,10 @@
 1	Γράφω	γράφω	v	v1spia---	Mood=i|Number=s|Person=1|Tense=p|Voice=a	0	PRED	_	t_471|gloss=I-write
 2	ὑμῖν	σύ	p	p-p---md-	Case=d|Gender=c|Number=p|Person=2	1	OBJ	_	t_472|gloss=to-you
 3	,	,	u	u--------	_	1	AuxX	_	t_473|gloss=,
-4	τεκνία	τεκνία	a	a-s---fv-	Case=a|Gender=n|Number=p	1	ExD	_	t_474|gloss=little-children
+4	τεκνία	τεκνίον	n	n-p---nv-	Case=v|Gender=n|Number=p	1	ExD	_	t_474|gloss=little-children
 5	,	,	u	u--------	_	1	AuxX	_	t_475|gloss=,
 6	ὅτι	ὅτι	c	c--------	_	1	AuxC	_	t_476|gloss=because
-7	ἀφέωνται	ἀφίημι	v	v3pasm---	Mood=s|Number=p|Person=3|Tense=a|Voice=m	6	OBJ	_	t_477|gloss=have-been-forgiven
+7	ἀφέωνται	ἀφίημι	v	v3prie---	Mood=i|Number=p|Person=3|Tense=r|Voice=e	6	OBJ	_	t_477|gloss=have-been-forgiven
 8	ὑμῖν	σύ	p	p-p---md-	Case=d|Gender=m|Number=p	7	OBJ	_	t_478|gloss=to-you
 9	αἱ	ὁ	l	l-p---fn-	Case=n|Gender=f|Number=p	10	ATR	_	t_479|gloss=the
 10	ἁμαρτίαι	ἁμαρτία	n	n-p---fn-	Case=n|Gender=f|Number=p	7	SBJ	_	t_480|gloss=sins
@@ -632,7 +632,7 @@
 4	πατέρες	πατήρ	n	n-p---mv-	Case=v|Gender=m|Number=p	1	ExD	_	t_489|gloss=fathers
 5	,	,	u	u--------	_	1	AuxX	_	t_490|gloss=,
 6	ὅτι	ὅτι	c	c--------	_	1	AuxC	_	t_491|gloss=because
-7	ἐγνώκατε	γιγνώσκω	v	v2paia---	Mood=i|Number=p|Person=2|Tense=a|Voice=a	6	OBJ	_	t_492|gloss=you-have-known
+7	ἐγνώκατε	γιγνώσκω	v	v2pria---	Mood=i|Number=p|Person=2|Tense=r|Voice=a	6	OBJ	_	t_492|gloss=you-have-known
 8	τὸν	ὁ	l	l-s---ma-	Case=a|Gender=m|Number=s	7	OBJ	_	t_493|gloss=the-one
 9	ἀπʼ	ἀπό	r	r--------	_	8	AuxP	_	t_494|gloss=from
 10	ἀρχῆς	ἀρχή	n	n-s---fg-	Case=g|Gender=f|Number=s	9	ATR	_	t_495|gloss=beginning
@@ -681,7 +681,7 @@
 4	πατέρες	πατήρ	n	n-p---mv-	Case=v|Gender=m|Number=p	1	ExD	_	t_520|gloss=fathers
 5	,	,	u	u--------	_	1	AuxX	_	t_521|gloss=,
 6	ὅτι	ὅτι	c	c--------	_	1	AuxC	_	t_522|gloss=because
-7	ἐγνώκατε	γιγνώσκω	v	v2paia---	Mood=i|Number=p|Person=2|Tense=a|Voice=a	6	OBJ	_	t_523|gloss=you-have-known
+7	ἐγνώκατε	γιγνώσκω	v	v2pria---	Mood=i|Number=p|Person=2|Tense=r|Voice=a	6	OBJ	_	t_523|gloss=you-have-known
 8	τὸν	ὁ	l	l-s---ma-	Case=a|Gender=m|Number=s	7	OBJ	_	t_524|gloss=the-one
 9	ἀπʼ	ἀπό	r	r--------	_	8	AuxP	_	t_525|gloss=from
 10	ἀρχῆς	ἀρχή	n	n-s---fg-	Case=g|Gender=f|Number=s	9	ATR	_	t_526|gloss=beginning
@@ -722,7 +722,7 @@
 # translation_lang = en
 # prose_translation = Do not love the world, nor the things in the world.
 1	Μὴ	μή	d	d--------	_	2	AuxZ	_	t_551|gloss=not
-2	ἀγαπᾶτε	ἀγαπάω	v	v2ppia---	Mood=i|Number=p|Person=2|Tense=p|Voice=a	0	PRED	_	t_552|gloss=love
+2	ἀγαπᾶτε	ἀγαπάω	v	v2ppma---	Mood=m|Number=p|Person=2|Tense=p|Voice=a	0	PRED	_	t_552|gloss=love
 3	τὸν	ὁ	l	l-s---ma-	Case=a|Gender=m|Number=s	4	ATR	_	t_553|gloss=the
 4	κόσμον	κόσμος	n	n-s---ma-	Case=a|Gender=m|Number=s	6	OBJ	_	t_554|gloss=world
 5	μη	μή	d	d--------	_	7	AuxZ	_	t_555|gloss=nor
@@ -828,7 +828,7 @@
 # sentence_id = 33
 # translation_lang = en
 # prose_translation = Children, it is the last hour, and just as you heard that antichrist is coming, even now many antichrists have come to be;
-1	Παιδία	παιδίον	n	n-s---fv-	Case=v|Gender=f|Number=s	7	ExD	_	t_634|gloss=children
+1	Παιδία	παιδίον	n	n-s---nv-	Case=v|Gender=n|Number=s	7	ExD	_	t_634|gloss=children
 2	,	,	u	u--------	_	0	AuxX	_	t_635|gloss=,
 3	ἐσχάτη	ἔσχατος	a	a-s---fn-	Case=n|Gender=f|Number=s	4	ATR	_	t_636|gloss=last
 4	ὥρα	ὥρα	n	n-s---fn-	Case=n|Gender=f|Number=s	5	SBJ	_	t_637|gloss=hour
@@ -901,7 +901,7 @@
 # prose_translation = but [it was] so that they might be made manifest, that they all are not of us.
 1	ἀλλʼ	ἀλλά	d	d--------	_	10	AuxY	_	t_681|gloss=but
 2	ἵνα	ἵνα	c	c--------	_	10	AuxC	_	t_682|gloss=so-that
-3	φανερωθῶσιν	φανερῶ	v	v3pasp---	Mood=s|Number=p|Person=3|Tense=a|Voice=p	2	ADV	_	t_683|gloss=they-might-be-made-manifest
+3	φανερωθῶσιν	φανερόω	v	v3pasp---	Mood=s|Number=p|Person=3|Tense=a|Voice=p	2	ADV	_	t_683|gloss=they-might-be-made-manifest
 4	ὅτι	ὅτι	c	c--------	_	3	AuxC	_	t_684|gloss=that
 5	οὐκ	οὐ	d	d--------	_	6	AuxZ	_	t_685|gloss=not
 6	εἰσὶν	εἰμί	v	v3ppia---	Mood=i|Number=p|Person=3|Tense=p|Voice=a	4	OBJ	_	t_686|gloss=they-are
@@ -962,8 +962,8 @@
 # text = Τίς ἐστιν ὁ ψεύστης εἰ μὴ ὁ ἀρνούμενος ὅτι Ἰησοῦς οὐκ ἔστιν ὁ χριστός [0] ;
 # sentence_id = 40
 # translation_lang = en
-# prose_translation = Who is the liar, if not the one who denies that Jesus is not the Christ?
-1	Τίς	τις	n	n-s---fn-	Case=n|Gender=f|Number=s	2	SBJ	_	t_726|gloss=who
+# prose_translation = Who is the liar, if not the one who denies that Jesus is the Christ?
+1	Τίς	τις	p	p-s---mn-	Case=n|Gender=m|Number=s	2	SBJ	_	t_726|gloss=who
 2	ἐστιν	εἰμί	v	v3spia---	Mood=i|Number=s|Person=3|Tense=p|Voice=a	0	PRED	_	t_727|gloss=is
 3	ὁ	ὁ	l	l-s---mn-	Case=n|Gender=m|Number=s	4	ATR	_	t_728|gloss=the
 4	ψεύστης	ψεύστης	n	n-s---mn-	Case=n|Gender=m|Number=s	2	PNOM	_	t_729|gloss=liar
@@ -972,11 +972,11 @@
 7	ὁ	ὁ	l	l-s---mn-	Case=n|Gender=m|Number=s	8	ATR	_	t_732|gloss=the-one
 8	ἀρνούμενος	ἀρνέομαι	v	v-sppemn-	Case=n|Gender=m|Mood=p|Number=s|Tense=p|Voice=e	15	SBJ	_	t_733|gloss=denying
 9	ὅτι	ὅτι	c	c--------	_	8	AuxC	_	t_734|gloss=that
-10	Ἰησοῦς	ἰησοῦς	n	n-s---mn-	Case=n|Gender=m|Number=s	12	PNOM	_	t_735|gloss=Jesus
+10	Ἰησοῦς	Ἰησοῦς	n	n-s---mn-	Case=n|Gender=m|Number=s	12	PNOM	_	t_735|gloss=Jesus
 11	οὐκ	οὐ	d	d--------	_	12	AuxZ	_	t_736|gloss=not
 12	ἔστιν	εἰμί	v	v3spia---	Mood=i|Number=s|Person=3|Tense=p|Voice=a	9	OBJ	_	t_737|gloss=is
 13	ὁ	ὁ	l	l-s---mn-	Case=n|Gender=m|Number=s	14	ATR	_	t_738|gloss=the
-14	χριστός	χριστός	n	n-s---mn-	Case=n|Gender=m|Number=s	12	PNOM	_	t_739|gloss=Christ
+14	χριστός	Χριστός	n	n-s---mn-	Case=n|Gender=m|Number=s	12	PNOM	_	t_739|gloss=Christ
 15	[0]	[0]	-	---------	_	5	ADV	_	e_3
 16	;	;	u	u--------	_	2	AuxK	_	t_740|gloss=;
 
@@ -1055,7 +1055,7 @@
 1	ἐὰν	ἐάν	c	c--------	_	21	AuxC	_	t_784|gloss=if
 2	ἐν	ἐν	r	r--------	_	4	AuxP	_	t_785|gloss=in
 3	ὑμῖν	σύ	p	p-p---md-	Case=d|Gender=m|Number=p	2	ADV	_	t_786|gloss=you
-4	μείνῃ	μένω	v	v3spsa---	Mood=s|Number=s|Person=3|Tense=p|Voice=a	1	ADV	_	t_787|gloss=remains
+4	μείνῃ	μένω	v	v3sasa---	Mood=s|Number=s|Person=3|Tense=a|Voice=a	1	ADV	_	t_787|gloss=remains
 5	ὃ	ὅς	p	p-s---na-	Case=a|Gender=n|Number=s	8	OBJ	_	t_788|gloss=what
 6	ἀπʼ	ἀπό	r	r--------	_	8	AuxP	_	t_789|gloss=from
 7	ἀρχῆς	ἀρχή	n	n-s---fg-	Case=g|Gender=f|Number=s	6	ADV	_	t_790|gloss=beginning
@@ -1072,7 +1072,7 @@
 18	]	]	u	u--------	_	21	AuxX	_	t_801|gloss=]
 19	τῷ	ὁ	l	l-s---md-	Case=d|Gender=m|Number=s	20	ATR	_	t_802|gloss=the
 20	πατρὶ	πατήρ	n	n-s---md-	Case=d|Gender=m|Number=s	17	ADV	_	t_803|gloss=father
-21	μενεῖτε	μένω	v	v2ppia---	Mood=i|Number=p|Person=2|Tense=p|Voice=a	0	PRED	_	t_804|gloss=will-remain
+21	μενεῖτε	μένω	v	v2pfia---	Mood=i|Number=p|Person=2|Tense=f|Voice=a	0	PRED	_	t_804|gloss=will-remain
 22	.	.	u	u--------	_	21	AuxK	_	t_805|gloss=.
 
 
@@ -1178,7 +1178,7 @@
 1	Καὶ	καί	c	c--------	_	0	COORD	_	t_877|gloss=and
 2	νῦν	νῦν	d	d--------	_	6	ADV	_	t_878|gloss=now
 3	,	,	u	u--------	_	4	AuxX	_	t_879|gloss=,
-4	τεκνία	τεκνία	n	n-p---nv-	Case=v|Gender=n|Number=p	6	ExD	_	t_880|gloss=little-children
+4	τεκνία	τεκνίον	n	n-p---nv-	Case=v|Gender=n|Number=p	6	ExD	_	t_880|gloss=little-children
 5	,	,	u	u--------	_	4	AuxX	_	t_881|gloss=,
 6	μένετε	μένω	v	v2ppma---	Mood=m|Number=p|Person=2|Tense=p|Voice=a	1	PRED	_	t_882|gloss=remain
 7	ἐν	ἐν	r	r--------	_	6	AuxP	_	t_883|gloss=in
@@ -1191,7 +1191,7 @@
 14	παρρησίαν	παρρησία	n	n-s---fa-	Case=a|Gender=f|Number=s	13	OBJ	_	t_890|gloss=confidence
 15	καὶ	καί	c	c--------	_	10	COORD	_	t_891|gloss=and
 16	μὴ	μή	d	d--------	_	17	AuxZ	_	t_892|gloss=not
-17	αἰσχυνθῶμεν	αἰσχύνω	v	v1ppsa---	Mood=s|Number=p|Person=1|Tense=p|Voice=a	15	ADV	_	t_893|gloss=be-put-to-shame
+17	αἰσχυνθῶμεν	αἰσχύνω	v	v1pasp---	Mood=s|Number=p|Person=1|Tense=a|Voice=p	15	ADV	_	t_893|gloss=be-put-to-shame
 18	ἀπʼ	ἀπό	r	r--------	_	17	AuxP	_	t_894|gloss=from
 19	αὐτοῦ	αὐτός	p	p-s---mg-	Case=g|Gender=m|Number=s	18	ADV	_	t_895|gloss=him
 20	ἐν	ἐν	r	r--------	_	17	AuxP	_	t_896|gloss=at
@@ -1228,7 +1228,7 @@
 # sentence_id = 52
 # translation_lang = en
 # prose_translation = See what kind of love the Father has given us, that we should be called children of God, and we are.
-1	Ἴδετε	εἶδον	d	d--------	_	4	ADV	_	t_918|gloss=see
+1	Ἴδετε	εἶδον	v	v2pama---	Mood=m|Number=p|Person=2|Tense=a|Voice=a	4	ADV	_	t_918|gloss=see
 2	ποταπὴν	ποδαπός	a	a-s---fa-	Case=a|Gender=f|Number=s	3	ATR	_	t_919|gloss=what-kind-of
 3	ἀγάπην	ἀγάπη	n	n-s---fa-	Case=a|Gender=f|Number=s	4	OBJ	_	t_920|gloss=love
 4	δέδωκεν	δίδωμι	v	v3sria---	Mood=i|Number=s|Person=3|Tense=r|Voice=a	13	PRED	_	t_921|gloss=has-given
@@ -1238,7 +1238,7 @@
 8	ἵνα	ἵνα	c	c--------	_	4	AuxC	_	t_925|gloss=that
 9	τέκνα	τέκνον	n	n-p---nn-	Case=n|Gender=n|Number=p	11	PNOM	_	t_926|gloss=children
 10	θεοῦ	θεός	n	n-s---mg-	Case=g|Gender=m|Number=s	9	ATR	_	t_927|gloss=of-God
-11	κληθῶμεν	καλέω	v	v1pasa---	Mood=s|Number=p|Person=1|Tense=a|Voice=a	13	ADV	_	t_928|gloss=we-should-be-called
+11	κληθῶμεν	καλέω	v	v1pasp---	Mood=s|Number=p|Person=1|Tense=a|Voice=p	13	ADV	_	t_928|gloss=we-should-be-called
 12	,	,	u	u--------	_	0	AuxX	_	t_929|gloss=,
 13	καί	καί	c	c--------	_	12	COORD	_	t_930|gloss=and
 14	ἐσμεν	εἰμί	v	v1ppia---	Mood=i|Number=p|Person=1|Tense=p|Voice=a	13	PRED	_	t_931|gloss=we-are
@@ -1276,7 +1276,7 @@
 7	,	,	u	u--------	_	2	AuxX	_	t_951|gloss=,
 8	καὶ	καί	c	c--------	_	2	COORD	_	t_952|gloss=and
 9	οὔπω	οὔπω	d	d--------	_	10	AuxZ	_	t_953|gloss=not-yet
-10	ἐφανερώθη	ἐμφανίζω	v	v3saip---	Mood=i|Number=s|Person=3|Tense=a|Voice=p	8	PRED	_	t_954|gloss=it-has-been-revealed
+10	ἐφανερώθη	φανερόω	v	v3saip---	Mood=i|Number=s|Person=3|Tense=a|Voice=p	8	PRED	_	t_954|gloss=it-has-been-revealed
 11	τί	τίς	p	p-s---nn-	Case=n|Gender=n|Number=s	12	PNOM	_	t_955|gloss=what
 12	ἐσόμεθα	εἰμί	v	v1pfim---	Mood=i|Number=p|Person=1|Tense=f|Voice=m	10	OBJ	_	t_956|gloss=we-will-be
 13	.	.	u	u--------	_	2	AuxK	_	t_957|gloss=.
@@ -1355,11 +1355,11 @@
 2	οἴδατε	οἶδα	v	v2pria---	Mood=i|Number=p|Person=2|Tense=r|Voice=a	0	PRED	_	t_1006|gloss=you-know
 3	ὅτι	ὅτι	c	c--------	_	2	AuxC	_	t_1007|gloss=that
 4	ἐκεῖνος	ἐκεῖνος	p	p-s---mn-	Case=n|Gender=m|Number=s	5	SBJ	_	t_1008|gloss=he
-5	ἐφανερώθη	ἐμφανίζω	v	v3saip---	Mood=i|Number=s|Person=3|Tense=a|Voice=p	11	OBJ	_	t_1009|gloss=was-revealed
+5	ἐφανερώθη	φανερόω	v	v3saip---	Mood=i|Number=s|Person=3|Tense=a|Voice=p	11	OBJ	_	t_1009|gloss=was-revealed
 6	ἵνα	ἵνα	c	c--------	_	5	AuxC	_	t_1010|gloss=in-order-that
 7	τὰς	ὁ	l	l-p---fa-	Case=a|Gender=f|Number=p	8	ATR	_	t_1011|gloss=the
 8	ἁμαρτίας	ἁμαρτία	n	n-p---fa-	Case=a|Gender=f|Number=p	9	OBJ	_	t_1012|gloss=sins
-9	ἄρῃ	αἴρω	v	v3spsa---	Mood=s|Number=s|Person=3|Tense=p|Voice=a	6	ADV	_	t_1013|gloss=he-might-take-away
+9	ἄρῃ	αἴρω	v	v3sasa---	Mood=s|Number=s|Person=3|Tense=a|Voice=a	6	ADV	_	t_1013|gloss=he-might-take-away
 10	,	,	u	u--------	_	2	AuxX	_	t_1014|gloss=,
 11	καὶ	καί	c	c--------	_	3	COORD	_	t_1015|gloss=and
 12	ἁμαρτία	ἁμαρτία	n	n-s---fn-	Case=n|Gender=f|Number=s	16	SBJ	_	t_1016|gloss=sin
@@ -1392,7 +1392,7 @@
 2	ὁ	ὁ	l	l-s---mn-	Case=n|Gender=m|Number=s	3	ATR	_	t_1031|gloss=the-one
 3	ἁμαρτάνων	ἁμαρτάνω	v	v-sppamn-	Case=n|Gender=m|Mood=p|Number=s|Tense=p|Voice=a	8	SBJ	_	t_1032|gloss=sinning
 4	οὐχ	οὐ	d	d--------	_	5	AuxZ	_	t_1033|gloss=not
-5	ἑώρακεν	ὁράω	v	v3siia---	Mood=i|Number=s|Person=3|Tense=i|Voice=a	8	PRED	_	t_1034|gloss=has-seen
+5	ἑώρακεν	ὁράω	v	v3sria---	Mood=i|Number=s|Person=3|Tense=r|Voice=a	8	PRED	_	t_1034|gloss=has-seen
 6	αὐτὸν	αὐτός	p	p-s---ma-	Case=a|Gender=m|Number=s	5	OBJ	_	t_1035|gloss=him
 7	οὐ	οὐ	d	d--------	_	9	AuxZ	_	t_1036|gloss=not
 8	δὲ	δέ	c	c--------	_	0	COORD	_	t_1037|gloss=and
@@ -1405,7 +1405,7 @@
 # sentence_id = 61
 # translation_lang = en
 # prose_translation = Little children, let no one deceive you;
-1	Τεκνία	τεκνία	n	n-s---fv-	Case=v|Gender=f|Number=s	4	ExD	_	t_1041|gloss=little-children
+1	Τεκνία	τεκνίον	n	n-p---nv-	Case=v|Gender=n|Number=p	4	ExD	_	t_1041|gloss=little-children
 2	,	,	u	u--------	_	1	AuxX	_	t_1042|gloss=,
 3	μηδεὶς	μηδείς	p	p-s---mn-	Case=n|Gender=m|Number=s	4	SBJ	_	t_1043|gloss=no-one
 4	πλανάτω	πλανάω	v	v3spma---	Mood=m|Number=s|Person=3|Tense=p|Voice=a	0	PRED	_	t_1044|gloss=let-deceive
@@ -1459,7 +1459,7 @@
 # prose_translation = For this purpose the Son of God was revealed, that he might destroy the works of the devil.
 1	εἰς	εἰς	r	r--------	_	3	AuxP	_	t_1075|gloss=for
 2	τοῦτο	οὗτος	p	p-s---na-	Case=a|Gender=n|Number=s	1	ADV	_	t_1076|gloss=this
-3	ἐφανερώθη	ἐμφανίζω	v	v3saip---	Mood=i|Number=s|Person=3|Tense=a|Voice=p	0	PRED	_	t_1077|gloss=was-revealed
+3	ἐφανερώθη	φανερόω	v	v3saip---	Mood=i|Number=s|Person=3|Tense=a|Voice=p	0	PRED	_	t_1077|gloss=was-revealed
 4	ὁ	ὁ	l	l-s---mn-	Case=n|Gender=m|Number=s	5	ATR	_	t_1078|gloss=the
 5	υἱὸς	υἱός	n	n-s---mn-	Case=n|Gender=m|Number=s	3	SBJ	_	t_1079|gloss=son
 6	τοῦ	ὁ	l	l-s---mg-	Case=g|Gender=m|Number=s	7	ATR	_	t_1080|gloss=the
@@ -1579,7 +1579,7 @@
 # prose_translation = Not as Cain was of the evil one and slew his brother.
 1	οὐ	οὐ	d	d--------	_	7	AuxZ	_	t_1164|gloss=not
 2	καθὼς	καθώς	d	d--------	_	7	ADV	_	t_1165|gloss=as
-3	Καὶν	καίν	d	d--------	_	7	SBJ	_	t_1166|gloss=Cain
+3	Καὶν	Κάϊν	d	d--------	_	7	SBJ	_	t_1166|gloss=Cain
 4	ἐκ	ἐκ	r	r--------	_	7	AuxP	_	t_1167|gloss=of
 5	τοῦ	ὁ	l	l-s---mg-	Case=g|Gender=m|Number=s	6	ATR	_	t_1168|gloss=the
 6	πονηροῦ	πονηρός	a	a-s---mg-	Case=g|Gender=m|Number=s	4	PNOM	_	t_1169|gloss=evil-one
@@ -1598,7 +1598,7 @@
 # prose_translation = And for what reason did he slay him?
 1	καὶ	καί	d	d--------	_	4	AuxY	_	t_1177|gloss=and
 2	χάριν	χάρις	n	n-s---fa-	Case=a|Gender=f|Number=s	4	OBJ	_	t_1178|gloss=reason
-3	τίνος	τις	p	p-s---ng-	Case=g|Gender=n|Number=s	2	ATR	_	t_1179|gloss=of-what
+3	τίνος	τίς	p	p-s---ng-	Case=g|Gender=n|Number=s	2	ATR	_	t_1179|gloss=of-what
 4	ἔσφαξεν	σφάζω	v	v3saia---	Mood=i|Number=s|Person=3|Tense=a|Voice=a	0	PRED	_	t_1180|gloss=he-slew
 5	αὐτόν	αὐτός	p	p-s---ma-	Case=a|Gender=m|Number=s	4	OBJ	_	t_1181|gloss=him
 6	;	;	u	u--------	_	4	AuxK	_	t_1182|gloss=;
@@ -1607,7 +1607,7 @@
 # text = ὅτι τὰ ἔργα αὐτοῦ πονηρὰ ἦν , τὰ δὲ τοῦ ἀδελφοῦ αὐτοῦ δίκαια [0] .
 # sentence_id = 71
 # translation_lang = en
-# prose_translation = because his works were evil, but [the works] of his brother's were righteous.
+# prose_translation = because his works were evil, but his brother's were righteous.
 1	ὅτι	ὅτι	d	d--------	_	9	AuxY	_	t_1183|gloss=because
 2	τὰ	ὁ	l	l-p---nn-	Case=n|Gender=n|Number=p	3	ATR	_	t_1184|gloss=the
 3	ἔργα	ἔργον	n	n-p---nn-	Case=n|Gender=n|Number=p	6	SBJ	_	t_1185|gloss=works
@@ -1630,7 +1630,7 @@
 # translation_lang = en
 # prose_translation = Do not be surprised, brothers, if the world hates you.
 1	Μὴ	μή	d	d--------	_	2	AuxZ	_	t_1197|gloss=not
-2	θαυμάζετε	θαυμάζω	v	v2ppia---	Mood=i|Number=p|Person=2|Tense=p|Voice=a	0	PRED	_	t_1198|gloss=be-surprised
+2	θαυμάζετε	θαυμάζω	v	v2ppma---	Mood=m|Number=p|Person=2|Tense=p|Voice=a	0	PRED	_	t_1198|gloss=be-surprised
 3	,	,	u	u--------	_	4	AuxX	_	t_1199|gloss=,
 4	ἀδελφοί	ἀδελφός	n	n-p---mv-	Case=v|Gender=m|Number=p	2	ExD	_	t_1200|gloss=brothers
 5	,	,	u	u--------	_	4	AuxX	_	t_1201|gloss=,
@@ -1733,7 +1733,7 @@
 # prose_translation = And we ought to lay down our lives for the brothers.
 1	καὶ	καί	d	d--------	_	3	AuxY	_	t_1269|gloss=and
 2	ἡμεῖς	ἐγώ	p	p1p---mn-	Case=n|Gender=m|Number=p|Person=1	3	SBJ	_	t_1270|gloss=we
-3	ὀφείλομεν	ὀφείλω	v	v1paia---	Mood=i|Number=p|Person=1|Tense=a|Voice=a	0	PRED	_	t_1271|gloss=ought
+3	ὀφείλομεν	ὀφείλω	v	v1ppia---	Mood=i|Number=p|Person=1|Tense=p|Voice=a	0	PRED	_	t_1271|gloss=ought
 4	ὑπὲρ	ὑπέρ	r	r--------	_	9	AuxP	_	t_1272|gloss=for
 5	τῶν	ὁ	l	l-p---mg-	Case=g|Gender=m|Number=p	6	ATR	_	t_1273|gloss=the
 6	ἀδελφῶν	ἀδελφός	n	n-p---mg-	Case=g|Gender=m|Number=p	4	ADV	_	t_1274|gloss=brothers
@@ -1785,7 +1785,7 @@
 # sentence_id = 79
 # translation_lang = en
 # prose_translation = Little children, let us not love in word nor in tongue, but in deed and truth.
-1	Τεκνία	τεκνία	n	n-s---fv-	Case=v|Gender=f|Number=s	4	ExD	_	t_1311|gloss=little-children
+1	Τεκνία	τεκνίον	n	n-p---nv-	Case=v|Gender=n|Number=p	4	ExD	_	t_1311|gloss=little-children
 2	,	,	u	u--------	_	1	AuxX	_	t_1312|gloss=,
 3	μὴ	μή	c	c--------	_	4	AuxZ	_	t_1313|gloss=not
 4	ἀγαπῶμεν	ἀγαπάω	v	v1ppsa---	Mood=s|Number=p|Person=1|Tense=p|Voice=a	0	PRED	_	t_1314|gloss=let-us-love
@@ -1805,7 +1805,7 @@
 # text = Ἐν τούτῳ γνωσόμεθα ὅτι ἐκ τῆς ἀληθείας ἐσμέν , καὶ ἔμπροσθεν αὐτοῦ πείσομεν τὴν καρδίαν ἡμῶν ὅτι ἐὰν καταγινώσκῃ ἡμῶν ἡ καρδία , ὅτι μείζων ἐστὶν ὁ θεὸς τῆς καρδίας ἡμῶν καὶ γινώσκει πάντα .
 # sentence_id = 80
 # translation_lang = en
-# prose_translation = By this we will know that we are of the truth, and will persuade our heart before Him, that if our heart condemns us, [that] God is greater than our heart and knows all things.
+# prose_translation = By this we will know that we are of the truth, and will persuade our heart before Him, because, if our heart condemns us, God is greater than our heart and knows all things.
 1	Ἐν	ἐν	r	r--------	_	3	AuxP	_	t_1326|gloss=by
 2	τούτῳ	οὗτος	p	p-s---nd-	Case=d|Gender=n|Number=s	1	ADV	_	t_1327|gloss=this
 3	γνωσόμεθα	γιγνώσκω	v	v1pfim---	Mood=i|Number=p|Person=1|Tense=f|Voice=m	10	PRED	_	t_1328|gloss=we-will-know
@@ -1901,8 +1901,8 @@
 12	τοῦ	ὁ	l	l-s---mg-	Case=g|Gender=m|Number=s	13	ATR	_	t_1406|gloss=the
 13	υἱοῦ	υἱός	n	n-s---mg-	Case=g|Gender=m|Number=s	11	ATR	_	t_1407|gloss=son
 14	αὐτοῦ	αὐτός	p	p-s---mg-	Case=g|Gender=m|Number=s	13	ATR	_	t_1408|gloss=his
-15	Ἰησοῦ	ἰησοῦς	n	n-s---mg-	Case=g|Gender=m|Number=s	13	ATR	_	t_1409|gloss=Jesus
-16	Χριστοῦ	χριστός	n	n-s---mg-	Case=g|Gender=m|Number=s	13	ATR	_	t_1410|gloss=Christ
+15	Ἰησοῦ	Ἰησοῦς	n	n-s---mg-	Case=g|Gender=m|Number=s	13	ATR	_	t_1409|gloss=Jesus
+16	Χριστοῦ	Χριστός	n	n-s---mg-	Case=g|Gender=m|Number=s	13	ATR	_	t_1410|gloss=Christ
 17	καὶ	καί	c	c--------	_	8	COORD	_	t_1411|gloss=and
 18	ἀγαπῶμεν	ἀγαπάω	v	v1ppsa---	Mood=s|Number=p|Person=1|Tense=p|Voice=a	17	ADV	_	t_1412|gloss=we-should-love
 19	ἀλλήλους	ἀλλήλων	p	p-p---ma-	Case=a|Gender=m|Number=p	18	OBJ	_	t_1413|gloss=one-another
@@ -1979,7 +1979,7 @@
 17	,	,	u	u--------	_	9	AuxX	_	t_1466|gloss=,
 18	ὅτι	ὅτι	c	c--------	_	9	AuxC	_	t_1467|gloss=because
 19	πολλοὶ	πολύς	a	a-p---mn-	Case=n|Gender=m|Number=p	20	ATR	_	t_1468|gloss=many
-20	ψευδοπροφῆται	ψευδής	n	n-p---mn-	Case=n|Gender=m|Number=p	21	SBJ	_	t_1469|gloss=false-prophets
+20	ψευδοπροφῆται	ψευδοπροφήτης	n	n-p---mn-	Case=n|Gender=m|Number=p	21	SBJ	_	t_1469|gloss=false-prophets
 21	ἐξεληλύθασιν	ἐξέρχομαι	v	v3pria---	Mood=i|Number=p|Person=3|Tense=r|Voice=a	18	ADV	_	t_1470|gloss=have-gone-out
 22	εἰς	εἰς	r	r--------	_	21	AuxP	_	t_1471|gloss=into
 23	τὸν	ὁ	l	l-s---ma-	Case=a|Gender=m|Number=s	24	ATR	_	t_1472|gloss=the
@@ -1993,7 +1993,7 @@
 # prose_translation = By this you know the Spirit of God:
 1	Ἐν	ἐν	r	r--------	_	3	AuxP	_	t_1475|gloss=by
 2	τούτῳ	οὗτος	p	p-s---nd-	Case=d|Gender=n|Number=s	1	ADV	_	t_1476|gloss=this
-3	γινώσκετε	γιγνώσκω	v	v2ppma---	Mood=m|Number=p|Person=2|Tense=p|Voice=a	0	PRED	_	t_1477|gloss=you-know
+3	γινώσκετε	γιγνώσκω	v	v2ppia---	Mood=i|Number=p|Person=2|Tense=p|Voice=a	0	PRED	_	t_1477|gloss=you-know
 4	τὸ	ὁ	l	l-s---na-	Case=a|Gender=n|Number=s	5	ATR	_	t_1478|gloss=the
 5	πνεῦμα	πνεῦμα	n	n-s---na-	Case=a|Gender=n|Number=s	3	OBJ	_	t_1479|gloss=Spirit
 6	τοῦ	ὁ	l	l-s---mg-	Case=g|Gender=m|Number=s	7	ATR	_	t_1480|gloss=of-the
@@ -2009,8 +2009,8 @@
 2	πνεῦμα	πνεῦμα	n	n-s---nn-	Case=n|Gender=n|Number=s	13	SBJ	_	t_1484|gloss=spirit
 3	ὃ	ὅς	p	p-s---nn-	Case=n|Gender=n|Number=s	4	SBJ	_	t_1485|gloss=that
 4	ὁμολογεῖ	ὁμολογέω	v	v3spia---	Mood=i|Number=s|Person=3|Tense=p|Voice=a	2	ATR	_	t_1486|gloss=confesses
-5	Ἰησοῦν	ἰησοῦς	n	n-s---fa-	Case=a|Gender=m|Number=s	4	OBJ	_	t_1487|gloss=Jesus
-6	Χριστὸν	χριστός	n	n-s---ma-	Case=a|Gender=m|Number=s	5	ATR	_	t_1488|gloss=Christ
+5	Ἰησοῦν	Ἰησοῦς	n	n-s---ma-	Case=a|Gender=m|Number=s	4	OBJ	_	t_1487|gloss=Jesus
+6	Χριστὸν	Χριστός	n	n-s---ma-	Case=a|Gender=m|Number=s	5	ATR	_	t_1488|gloss=Christ
 7	ἐν	ἐν	r	r--------	_	9	AuxP	_	t_1489|gloss=in
 8	σαρκὶ	σάρξ	n	n-s---fd-	Case=d|Gender=f|Number=s	7	ADV	_	t_1490|gloss=flesh
 9	ἐληλυθότα	ἔρχομαι	v	v-prpann-	Case=a|Gender=m|Mood=p|Number=s|Tense=a|Voice=p	13	ADV	_	t_1491|gloss=having-come
@@ -2026,7 +2026,7 @@
 19	μὴ	μή	d	d--------	_	20	AuxZ	_	t_1501|gloss=not
 20	ὁμολογεῖ	ὁμολογέω	v	v3spia---	Mood=i|Number=s|Person=3|Tense=p|Voice=a	17	ATR	_	t_1502|gloss=confesses
 21	τὸν	ὁ	l	l-s---ma-	Case=a|Gender=m|Number=s	22	ATR	_	t_1503|gloss=the
-22	Ἰησοῦν	ἰησοῦς	n	n-s---ma-	Case=a|Gender=m|Number=s	20	OBJ	_	t_1504|gloss=Jesus
+22	Ἰησοῦν	Ἰησοῦς	n	n-s---ma-	Case=a|Gender=m|Number=s	20	OBJ	_	t_1504|gloss=Jesus
 23	ἐκ	ἐκ	r	r--------	_	20	AuxP	_	t_1505|gloss=from
 24	τοῦ	ὁ	l	l-s---mg-	Case=g|Gender=m|Number=s	25	ATR	_	t_1506|gloss=the
 25	θεοῦ	θεός	n	n-s---mg-	Case=g|Gender=m|Number=s	23	ADV	_	t_1507|gloss=God
@@ -2044,7 +2044,7 @@
 3	ἐστιν	εἰμί	v	v3spia---	Mood=i|Number=s|Person=3|Tense=p|Voice=a	0	PRED	_	t_1513|gloss=is
 4	τὸ	ὁ	l	l-s---nn-	Case=n|Gender=n|Number=s	3	SBJ	_	t_1514|gloss=the-[spirit]
 5	τοῦ	ὁ	l	l-s---ng-	Case=g|Gender=n|Number=s	6	ATR	_	t_1515|gloss=of-the
-6	ἀντιχρίστου	ἀντίχριστος	a	a-s---ng-	Case=g|Gender=n|Number=s	4	ATR	_	t_1516|gloss=antichrist
+6	ἀντιχρίστου	ἀντίχριστος	a	a-s---mg-	Case=g|Gender=m|Number=s	4	ATR	_	t_1516|gloss=antichrist
 7	,	,	u	u--------	_	3	AuxX	_	t_1517|gloss=,
 8	ὃ	ὅς	p	p-s---na-	Case=a|Gender=n|Number=s	11	SBJ	_	t_1518|gloss=which
 9	ἀκηκόατε	ἀκούω	v	v2pria---	Mood=i|Number=p|Person=2|Tense=r|Voice=a	13	ATR	_	t_1519|gloss=you-have-heard
@@ -2071,7 +2071,7 @@
 4	θεοῦ	θεός	n	n-s---mg-	Case=g|Gender=m|Number=s	2	PNOM	_	t_1534|gloss=God
 5	ἐστέ	εἰμί	v	v2ppia---	Mood=i|Number=p|Person=2|Tense=p|Voice=a	9	PRED	_	t_1535|gloss=are
 6	,	,	u	u--------	_	0	AuxX	_	t_1536|gloss=,
-7	τεκνία	τεκνία	n	n-p---nv-	Case=v|Gender=f|Number=s	9	ExD	_	t_1537|gloss=little-children
+7	τεκνία	τεκνίον	n	n-p---nv-	Case=v|Gender=f|Number=s	9	ExD	_	t_1537|gloss=little-children
 8	,	,	u	u--------	_	6	AuxX	_	t_1538|gloss=,
 9	καὶ	καί	c	c--------	_	6	COORD	_	t_1539|gloss=and
 10	νενικήκατε	νικάω	v	v2pria---	Mood=i|Number=p|Person=2|Tense=r|Voice=a	9	PRED	_	t_1540|gloss=have-overcome
@@ -2083,7 +2083,7 @@
 16	ὁ	ὁ	l	l-s---mn-	Case=n|Gender=m|Number=s	15	SBJ	_	t_1546|gloss=the-one
 17	ἐν	ἐν	r	r--------	_	16	AuxP	_	t_1547|gloss=in
 18	ὑμῖν	σύ	p	p-p---md-	Case=d|Gender=m|Number=p	17	ATR	_	t_1548|gloss=you
-19	ἢ	ἤ1	c	c--------	_	14	AuxC	_	t_1549|gloss=than
+19	ἢ	ἤ	c	c--------	_	14	AuxC	_	t_1549|gloss=than
 20	ὁ	ὁ	l	l-s---mn-	Case=n|Gender=m|Number=s	24	SBJ	_	t_1550|gloss=the-one
 21	ἐν	ἐν	r	r--------	_	20	AuxP	_	t_1551|gloss=in
 22	τῷ	ὁ	l	l-s---md-	Case=d|Gender=m|Number=s	23	ATR	_	t_1552|gloss=the
@@ -2107,7 +2107,7 @@
 # text = διὰ τοῦτο ἐκ τοῦ κόσμου λαλοῦσιν καὶ ὁ κόσμος αὐτῶν ἀκούεὶ .
 # sentence_id = 91
 # translation_lang = en
-# prose_translation = Because of this they speak from the world, and the world listens to them.
+# prose_translation = because of this they speak from the world, and the world listens to them.
 1	διὰ	διά	r	r--------	_	6	AuxP	_	t_1561|gloss=because-of
 2	τοῦτο	οὗτος	p	p-s---na-	Case=a|Gender=n|Number=s	1	ADV	_	t_1562|gloss=this
 3	ἐκ	ἐκ	r	r--------	_	6	AuxP	_	t_1563|gloss=from
@@ -2118,7 +2118,7 @@
 8	ὁ	ὁ	l	l-s---mn-	Case=n|Gender=m|Number=s	9	ATR	_	t_1568|gloss=the
 9	κόσμος	κόσμος	n	n-s---mn-	Case=n|Gender=m|Number=s	6	SBJ	_	t_1569|gloss=world
 10	αὐτῶν	αὐτός	p	p-p---mg-	Case=g|Gender=m|Number=p	9	ATR	_	t_1570|gloss=them
-11	ἀκούεὶ	ἀκούω	d	d--------	_	6	ADV	_	t_1571|gloss=listens
+11	ἀκούεὶ	ἀκούω	v	v3spia---	Mood=i|Number=s|Person=3|Tense=p|Voice=a	6	ADV	_	t_1571|gloss=listens
 12	.	.	u	u--------	_	6	AuxK	_	t_1572|gloss=.
 
 
@@ -2234,7 +2234,7 @@
 # prose_translation = In this the love of God was made manifest in us, that God has sent his Son, the only-begotten, into the world, that we might live through him.
 1	ἐν	ἐν	r	r--------	_	3	AuxP	_	t_1649|gloss=in
 2	τούτῳ	οὗτος	p	p-s---nd-	Case=d|Gender=n|Number=s	1	ADV	_	t_1650|gloss=this
-3	ἐφανερώθη	ἐμφανίζω	v	v3saip---	Mood=i|Number=s|Person=3|Tense=a|Voice=p	0	PRED	_	t_1651|gloss=was-made-manifest
+3	ἐφανερώθη	φανερόω	v	v3saip---	Mood=i|Number=s|Person=3|Tense=a|Voice=p	0	PRED	_	t_1651|gloss=was-made-manifest
 4	ἡ	ὁ	l	l-s---fn-	Case=n|Gender=f|Number=s	5	ATR	_	t_1652|gloss=the
 5	ἀγάπη	ἀγάπη	n	n-s---fn-	Case=n|Gender=f|Number=s	3	SBJ	_	t_1653|gloss=love
 6	τοῦ	ὁ	l	l-s---mg-	Case=g|Gender=m|Number=s	7	ATR	_	t_1654|gloss=of
@@ -2248,7 +2248,7 @@
 14	αὐτοῦ	αὐτός	p	p-s---mg-	Case=g|Gender=m|Number=s	13	ATR	_	t_1662|gloss=his
 15	τὸν	ὁ	l	l-s---ma-	Case=a|Gender=m|Number=s	13	ATR	_	t_1663|gloss=the
 16	μονογενῆ	μονογενής	a	a-s---ma-	Case=a|Gender=m|Number=s	13	ATR	_	t_1664|gloss=only-begotten
-17	ἀπέσταλκεν	ἀποστέλλω	v	v3siia---	Mood=i|Number=s|Person=3|Tense=i|Voice=a	11	SBJ	_	t_1665|gloss=has-sent
+17	ἀπέσταλκεν	ἀποστέλλω	v	v3sria---	Mood=i|Number=s|Person=3|Tense=r|Voice=a	11	SBJ	_	t_1665|gloss=has-sent
 18	ὁ	ὁ	l	l-s---mn-	Case=n|Gender=m|Number=s	19	ATR	_	t_1666|gloss=the
 19	θεὸς	θεός	n	n-s---mn-	Case=n|Gender=m|Number=s	17	SBJ	_	t_1667|gloss=God
 20	εἰς	εἰς	r	r--------	_	17	AuxP	_	t_1668|gloss=into
@@ -2311,9 +2311,9 @@
 9	,	,	u	u--------	_	12	AuxX	_	t_1713|gloss=,
 10	καὶ	καί	d	d--------	_	11	AuxZ	_	t_1714|gloss=also
 11	ἡμεῖς	ἐγώ	p	p1p---cn-	Case=n|Gender=c|Number=p|Person=1	12	SBJ	_	t_1715|gloss=we
-12	ὀφείλομεν	ὀφείλω	v	v1paia---	Mood=i|Number=p|Person=1|Tense=a|Voice=a	0	PRED	_	t_1716|gloss=ought
+12	ὀφείλομεν	ὀφείλω	v	v1ppia---	Mood=i|Number=p|Person=1|Tense=p|Voice=a	0	PRED	_	t_1716|gloss=ought
 13	ἀλλήλους	ἀλλήλων	p	p-p---ma-	Case=a|Gender=m|Number=p	12	OBJ	_	t_1717|gloss=one-another
-14	ἀγαπᾷν	ἀγαπάω	v	v-sppamn-	Case=n|Gender=m|Mood=p|Number=s|Tense=p|Voice=a	12	ADV	_	t_1718|gloss=to-love
+14	ἀγαπᾷν	ἀγαπάω	v	v--pna---	Mood=n|Tense=p|Voice=a	12	ADV	_	t_1718|gloss=to-love
 15	.	.	u	u--------	_	12	AuxK	_	t_1719|gloss=.
 
 
@@ -2324,7 +2324,7 @@
 1	θεὸν	θεός	n	n-s---ma-	Case=a|Gender=m|Number=s	4	OBJ	_	t_1720|gloss=God
 2	οὐδεὶς	οὐδείς	a	a-s---mn-	Case=n|Gender=m|Number=s	4	SBJ	_	t_1721|gloss=no-one
 3	πώποτε	πώποτε	g	g--------	_	4	ADV	_	t_1722|gloss=ever
-4	τεθέαται	θεάομαι	v	v3sfim---	Mood=i|Number=s|Person=3|Tense=f|Voice=m	0	PRED	_	t_1723|gloss=has-seen
+4	τεθέαται	θεάομαι	v	v3srie---	Mood=i|Number=s|Person=3|Tense=r|Voice=e	0	PRED	_	t_1723|gloss=has-seen
 5	·	·	u	u--------	_	4	AuxK	_	t_1724|gloss=.
 
 
@@ -2390,7 +2390,7 @@
 6	ὅτι	ὅτι	c	c--------	_	5	AuxC	_	t_1768|gloss=that
 7	ὁ	ὁ	l	l-s---mn-	Case=n|Gender=m|Number=s	8	ATR	_	t_1769|gloss=the
 8	πατὴρ	πατήρ	n	n-s---mn-	Case=n|Gender=m|Number=s	9	SBJ	_	t_1770|gloss=Father
-9	ἀπέσταλκεν	ἀποστέλλω	v	v3saia---	Mood=i|Number=s|Person=3|Tense=a|Voice=a	6	OBJ	_	t_1771|gloss=has-sent
+9	ἀπέσταλκεν	ἀποστέλλω	v	v3sria---	Mood=i|Number=s|Person=3|Tense=r|Voice=a	6	OBJ	_	t_1771|gloss=has-sent
 10	τὸν	ὁ	l	l-s---ma-	Case=a|Gender=m|Number=s	11	ATR	_	t_1772|gloss=the
 11	υἱὸν	υἱός	n	n-s---ma-	Case=a|Gender=m|Number=s	9	OBJ	_	t_1773|gloss=Son
 12	σωτῆρα	σωτήρ	n	n-s---ma-	Case=a|Gender=m|Number=s	11	ATV	_	t_1774|gloss=as-savior
@@ -2407,9 +2407,9 @@
 2	ἐὰν	ἐάν	c	c--------	_	20	AuxC	_	t_1779|gloss=if
 3	ὁμολογήσῃ	ὁμολογέω	v	v3sasa---	Mood=s|Number=s|Person=3|Tense=a|Voice=a	2	ADV	_	t_1780|gloss=confesses
 4	ὅτι	ὅτι	c	c--------	_	3	AuxC	_	t_1781|gloss=that
-5	Ἰησοῦς	ἰησοῦς	n	n-s---mn-	Case=n|Gender=m|Number=s	9	PNOM	_	t_1782|gloss=Jesus
+5	Ἰησοῦς	Ἰησοῦς	n	n-s---mn-	Case=n|Gender=m|Number=s	9	PNOM	_	t_1782|gloss=Jesus
 6	[	[	u	u--------	_	14	AuxG	_	t_1783|gloss=[
-7	Χριστός	χριστός	n	n-s---mn-	Case=n|Gender=m|Number=s	9	PNOM	_	t_1784|gloss=Christ
+7	Χριστός	Χριστός	n	n-s---mn-	Case=n|Gender=m|Number=s	9	PNOM	_	t_1784|gloss=Christ
 8	]	]	u	u--------	_	14	AuxX	_	t_1785|gloss=]
 9	ἐστιν	εἰμί	v	v3spia---	Mood=i|Number=s|Person=3|Tense=p|Voice=a	4	OBJ	_	t_1786|gloss=is
 10	ὁ	ὁ	l	l-s---mn-	Case=n|Gender=m|Number=s	11	ATR	_	t_1787|gloss=the
@@ -2435,7 +2435,7 @@
 # translation_lang = en
 # prose_translation = And we have known and believed the love that God has in us.
 1	Καὶ	καί	c	c--------	_	0	COORD	_	t_1803|gloss=and
-2	ἡμεῖς	ἐγώ	p	p1s---fn-	Case=n|Gender=f|Number=s|Person=1	4	SBJ	_	t_1804|gloss=we
+2	ἡμεῖς	ἐγώ	p	p1p---mn-	Case=n|Gender=m|Number=p|Person=1	4	SBJ	_	t_1804|gloss=we
 3	ἐγνώκαμεν	γιγνώσκω	v	v1pria---	Mood=i|Number=p|Person=1|Tense=r|Voice=a	4	PRED	_	t_1805|gloss=have-known
 4	καὶ	καί	c	c--------	_	1	COORD	_	t_1806|gloss=and
 5	πεπιστεύκαμεν	πιστεύω	v	v1pria---	Mood=i|Number=p|Person=1|Tense=r|Voice=a	4	PRED	_	t_1807|gloss=have-believed
@@ -2503,7 +2503,7 @@
 17	,	,	u	u--------	_	3	AuxX	_	t_1857|gloss=,
 18	ὅτι	ὅτι	c	c--------	_	3	AuxC	_	t_1858|gloss=because
 19	καθὼς	καθώς	c	c--------	_	11	AuxC	_	t_1859|gloss=as
-20	ἐκεῖνός	ἐκεῖνος	a	a-s---nn-	Case=n|Gender=n|Number=s	21	SBJ	_	t_1860|gloss=that-one
+20	ἐκεῖνός	ἐκεῖνος	p	p-s---mn-	Case=n|Gender=m|Number=s	21	SBJ	_	t_1860|gloss=that-one
 21	ἐστιν	εἰμί	v	v3spia---	Mood=i|Number=s|Person=3|Tense=p|Voice=a	22	ADV	_	t_1861|gloss=is
 22	καὶ	καί	c	c--------	_	19	COORD	_	t_1862|gloss=also
 23	ἡμεῖς	ἐγώ	p	p1p---mn-	Case=n|Gender=m|Number=p|Person=1	24	SBJ	_	t_1863|gloss=we
@@ -2573,7 +2573,7 @@
 # prose_translation = If someone says, "I love God," and hates his brother, he is a liar;
 1	ἐάν	ἐάν	c	c--------	_	16	AuxC	_	t_1910|gloss=if
 2	τις	τις	p	p-s---mn-	Case=n|Gender=m|Number=s	3	SBJ	_	t_1911|gloss=someone
-3	εἴπῃ	εἶπον	v	v3sasa---	Mood=s|Number=s|Person=3|Tense=a|Voice=a	1	ADV	_	t_1912|gloss=says
+3	εἴπῃ	λέγω	v	v3sasa---	Mood=s|Number=s|Person=3|Tense=a|Voice=a	1	ADV	_	t_1912|gloss=says
 4	ὅτι	ὅτι	c	c--------	_	3	AuxC	_	t_1913|gloss=that
 5	Ἀγαπῶ	ἀγαπάω	v	v1spia---	Mood=i|Number=s|Person=1|Tense=p|Voice=a	4	OBJ	_	t_1914|gloss=I-love
 6	τὸν	ὁ	l	l-s---ma-	Case=a|Gender=m|Number=s	5	ATR	_	t_1915|gloss=the
@@ -2611,7 +2611,7 @@
 15	ἑώρακεν	ὁράω	v	v3sria---	Mood=i|Number=s|Person=3|Tense=r|Voice=a	12	ATR	_	t_1941|gloss=he-has-seen
 16	οὐ	οὐ	d	d--------	_	17	AuxZ	_	t_1942|gloss=not
 17	δύναται	δύναμαι	v	v3spie---	Mood=i|Number=s|Person=3|Tense=p|Voice=e	0	PRED	_	t_1943|gloss=is-able
-18	ἀγαπᾷν	ἀγαπάω	v	v-sppamn-	Case=n|Gender=m|Mood=p|Number=s|Tense=p|Voice=a	17	OBJ	_	t_1944|gloss=to-love
+18	ἀγαπᾷν	ἀγαπάω	v	v--pna---	Mood=n|Tense=p|Voice=a	17	OBJ	_	t_1944|gloss=to-love
 19	.	.	u	u--------	_	17	AuxK	_	t_1945|gloss=.
 
 
@@ -2648,10 +2648,10 @@
 2	ὁ	ὁ	l	l-s---mn-	Case=n|Gender=m|Number=s	1	ATR	_	t_1966|gloss=the-one-who
 3	πιστεύων	πιστεύω	v	v-sppamn-	Case=n|Gender=m|Mood=p|Number=s|Tense=p|Voice=a	12	ADV	_	t_1967|gloss=believes
 4	ὅτι	ὅτι	c	c--------	_	3	AuxC	_	t_1968|gloss=that
-5	Ἰησοῦς	ἰησοῦς	n	n-s---fg-	Case=g|Gender=f|Number=s	6	PNOM	_	t_1969|gloss=Jesus
+5	Ἰησοῦς	Ἰησοῦς	n	n-s---mn-	Case=n|Gender=m|Number=s	6	PNOM	_	t_1969|gloss=Jesus
 6	ἐστὶν	εἰμί	v	v3spia---	Mood=i|Number=s|Person=3|Tense=p|Voice=a	4	OBJ	_	t_1970|gloss=is
 7	ὁ	ὁ	l	l-s---mn-	Case=n|Gender=m|Number=s	8	ATR	_	t_1971|gloss=the
-8	χριστὸς	χριστός	a	a-s---mn-	Case=n|Gender=m|Number=s	6	PNOM	_	t_1972|gloss=Christ
+8	χριστὸς	Χριστός	a	a-s---mn-	Case=n|Gender=m|Number=s	6	PNOM	_	t_1972|gloss=Christ
 9	ἐκ	ἐκ	r	r--------	_	8	AuxP	_	t_1973|gloss=from
 10	τοῦ	ὁ	l	l-s---mg-	Case=g|Gender=m|Number=s	11	ATR	_	t_1974|gloss=the
 11	θεοῦ	θεός	n	n-s---mg-	Case=g|Gender=m|Number=s	9	ADV	_	t_1975|gloss=God
@@ -2759,7 +2759,7 @@
 # sentence_id = 117
 # translation_lang = en
 # prose_translation = Who is [the one who] overcomes the world, but the one who believes that Jesus is the Son of God?
-1	τίς	τις	p	p-s---mn-	Case=n|Gender=m|Number=s	2	SBJ	_	t_2056|gloss=who
+1	τίς	τίς	p	p-s---mn-	Case=n|Gender=m|Number=s	2	SBJ	_	t_2056|gloss=who
 2	ἐστιν	εἰμί	v	v3spia---	Mood=i|Number=s|Person=3|Tense=p|Voice=a	0	PRED	_	t_2057|gloss=is
 3	[	[	u	u--------	_	2	AuxX	_	t_2058|gloss=[
 4	δὲ	δέ	d	d--------	_	2	AuxY	_	t_2059|gloss=but
@@ -2773,7 +2773,7 @@
 12	ὁ	ὁ	l	l-s---mn-	Case=n|Gender=m|Number=s	13	ATR	_	t_2067|gloss=the-one
 13	πιστεύων	πιστεύω	v	v-sppamn-	Case=n|Gender=m|Mood=p|Number=s|Tense=p|Voice=a	10	ADV	_	t_2068|gloss=believing
 14	ὅτι	ὅτι	c	c--------	_	13	AuxC	_	t_2069|gloss=that
-15	Ἰησοῦς	ἰησοῦς	n	n-s---mn-	Case=n|Gender=m|Number=s	16	PNOM	_	t_2070|gloss=Jesus
+15	Ἰησοῦς	Ἰησοῦς	n	n-s---mn-	Case=n|Gender=m|Number=s	16	PNOM	_	t_2070|gloss=Jesus
 16	ἐστὶν	εἰμί	v	v3spia---	Mood=i|Number=s|Person=3|Tense=p|Voice=a	14	OBJ	_	t_2071|gloss=is
 17	ὁ	ὁ	l	l-s---mn-	Case=n|Gender=m|Number=s	18	ATR	_	t_2072|gloss=the
 18	υἱὸς	υἱός	n	n-s---mn-	Case=n|Gender=m|Number=s	16	PNOM	_	t_2073|gloss=Son
@@ -2795,8 +2795,8 @@
 7	καὶ	καί	c	c--------	_	5	COORD	_	t_2083|gloss=and
 8	αἵματος	αἷμα	n	n-s---ng-	Case=g|Gender=n|Number=s	7	ADV	_	t_2084|gloss=blood
 9	,	,	u	u--------	_	2	APOS	_	t_2085|gloss=,
-10	Ἰησοῦς	ἰησοῦς	n	n-s---fg-	Case=g|Gender=f|Number=s	11	ATR	_	t_2086|gloss=Jesus
-11	Χριστός	χριστός	n	n-s---mn-	Case=n|Gender=m|Number=s	9	SBJ	_	t_2087|gloss=Christ
+10	Ἰησοῦς	Ἰησοῦς	n	n-s---mn-	Case=n|Gender=m|Number=s	11	ATR	_	t_2086|gloss=Jesus
+11	Χριστός	Χριστός	n	n-s---mn-	Case=n|Gender=m|Number=s	9	SBJ	_	t_2087|gloss=Christ
 12	·	·	u	u--------	_	2	AuxK	_	t_2088|gloss=·
 
 
@@ -2825,7 +2825,7 @@
 # text = καὶ τὸ πνεῦμά ἐστιν τὸ μαρτυροῦν , ὅτι τὸ πνεῦμά ἐστιν ἡ ὅτι τρεῖς εἰσὶν οἱ μαρτυροῦντες , ἀλήθεια .
 # sentence_id = 120
 # translation_lang = en
-# prose_translation = And it is the Spirit that testifies, because the Spirit is the truth, because the three that testify are one: the truth.
+# prose_translation = And it is the Spirit that testifies, because the Spirit is the truth; for there are three that testify:
 1	καὶ	καί	d	d--------	_	4	AuxY	_	t_2103|gloss=and
 2	τὸ	ὁ	l	l-s---nn-	Case=n|Gender=n|Number=s	3	ATR	_	t_2104|gloss=the
 3	πνεῦμά	πνεῦμα	n	n-s---nn-	Case=n|Gender=n|Number=s	4	SBJ	_	t_2105|gloss=Spirit
@@ -2851,7 +2851,7 @@
 # text = τὸ πνεῦμα καὶ τὸ ὕδωρ καὶ τὸ αἷμα , καὶ οἱ τρεῖς εἰς τὸ ἕν εἰσιν [0] .
 # sentence_id = 121
 # translation_lang = en
-# prose_translation = the Spirit and the water and the blood, and the three are [agreed] into one.
+# prose_translation = the Spirit and the water and the blood, and the three agree as one.
 1	τὸ	ὁ	l	l-s---nn-	Case=n|Gender=n|Number=s	2	ATR	_	t_2123|gloss=the
 2	πνεῦμα	πνεῦμα	n	n-s---nn-	Case=n|Gender=n|Number=s	6	SBJ	_	t_2124|gloss=Spirit
 3	καὶ	καί	d	d--------	_	6	AuxY	_	t_2125|gloss=and
@@ -3145,7 +3145,7 @@
 1	οὐ	οὐ	d	d--------	_	4	AuxZ	_	t_2340|gloss=not
 2	περὶ	περί	r	r--------	_	4	AuxP	_	t_2341|gloss=about
 3	ἐκείνης	ἐκεῖνος	p	p-s---fg-	Case=g|Gender=f|Number=s	2	ADV	_	t_2342|gloss=that-[matter]
-4	λέγω	λέγω3	v	v1spia---	Mood=i|Number=s|Person=1|Tense=p|Voice=a	0	PRED	_	t_2343|gloss=I-am-saying
+4	λέγω	λέγω	v	v1spia---	Mood=i|Number=s|Person=1|Tense=p|Voice=a	0	PRED	_	t_2343|gloss=I-am-saying
 5	ἵνα	ἵνα	c	c--------	_	4	AuxC	_	t_2344|gloss=that
 6	ἐρωτήσῃ	ἐρωτάω	v	v3sasa---	Mood=s|Number=s|Person=3|Tense=a|Voice=a	5	ADV	_	t_2345|gloss=he-should-ask
 7	.	.	u	u--------	_	4	AuxK	_	t_2346|gloss=.
@@ -3262,8 +3262,8 @@
 8	τῷ	ὁ	l	l-s---md-	Case=d|Gender=m|Number=s	9	ATR	_	t_2427|gloss=the
 9	υἱῷ	υἱός	n	n-s---md-	Case=d|Gender=m|Number=s	7	ADV	_	t_2428|gloss=son
 10	αὐτοῦ	αὐτός	p	p-s---mg-	Case=g|Gender=m|Number=s	11	ATR	_	t_2429|gloss=his
-11	Ἰησοῦ	ἰησοῦς	n	n-s---mg-	Case=g|Gender=m|Number=s	12	ATR	_	t_2430|gloss=Jesus
-12	Χριστῷ	χριστός	n	n-s---md-	Case=d|Gender=m|Number=s	9	APOS	_	t_2431|gloss=Christ
+11	Ἰησοῦ	Ἰησοῦς	n	n-s---mg-	Case=g|Gender=m|Number=s	12	ATR	_	t_2430|gloss=Jesus
+12	Χριστῷ	Χριστός	n	n-s---md-	Case=d|Gender=m|Number=s	9	APOS	_	t_2431|gloss=Christ
 13	.	.	u	u--------	_	2	AuxK	_	t_2432|gloss=.
 
 
@@ -3286,7 +3286,7 @@
 # sentence_id = 140
 # translation_lang = en
 # prose_translation = Little children, guard yourselves from idols.
-1	Τεκνία	τεκνία	n	n-s---fv-	Case=v|Gender=f|Number=s	3	ExD	_	t_2442|gloss=little-children
+1	Τεκνία	τεκνίον	n	n-p---nv-	Case=v|Gender=n|Number=p	3	ExD	_	t_2442|gloss=little-children
 2	,	,	u	u--------	_	3	AuxX	_	t_2443|gloss=,
 3	φυλάξατε	φυλάσσω	v	v2pama---	Mood=m|Number=p|Person=2|Tense=a|Voice=a	0	PRED	_	t_2444|gloss=guard
 4	ἑαυτὰ	ἑαυτοῦ	p	p-p---na-	Case=v|Gender=n|Number=p	3	OBJ	_	t_2445|gloss=yourselves

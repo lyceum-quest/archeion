@@ -56,7 +56,7 @@
 2	μεθʼ	μετά	r	r--------	_	1	AuxP	_	t_45|gloss=with
 3	ἡμῶν	ἐγώ	p	p-p---mg-	Case=g|Gender=m|Number=p	2	PNOM	_	t_46|gloss=us
 4	χάρις	χάρις	n	n-s---fn-	Case=n|Gender=f|Number=s	1	SBJ	_	t_47|gloss=grace
-5	ἔλεος	ἔλεος	n	n-s---mg-	Case=g|Gender=m|Number=s	4	ATR	_	t_48|gloss=mercy
+5	ἔλεος	ἔλεος	n	n-s---nn-	Case=n|Gender=n|Number=s	4	ATR	_	t_48|gloss=mercy
 6	εἰρήνη	εἰρήνη	n	n-s---fn-	Case=n|Gender=f|Number=s	1	SBJ	_	t_49|gloss=peace
 7	παρὰ	παρά	r	r--------	_	11	AuxP	_	t_50|gloss=from
 8	θεοῦ	θεός	n	n-s---mg-	Case=g|Gender=m|Number=s	7	ATR	_	t_51|gloss=God
@@ -64,8 +64,8 @@
 10	,	,	u	u--------	_	1	AuxX	_	t_53|gloss=,
 11	καὶ	καί	c	c--------	_	1	COORD	_	t_54|gloss=and
 12	παρὰ	παρά	r	r--------	_	11	AuxP	_	t_55|gloss=from
-13	Ἰησοῦ	ἰησοῦς	n	n-s---mg-	Case=g|Gender=m|Number=s	12	ADV	_	t_56|gloss=Jesus
-14	Χριστοῦ	χριστός	n	n-s---mg-	Case=g|Gender=m|Number=s	13	ATR	_	t_57|gloss=Christ
+13	Ἰησοῦ	Ἰησοῦς	n	n-s---mg-	Case=g|Gender=m|Number=s	12	ADV	_	t_56|gloss=Jesus
+14	Χριστοῦ	Χριστός	n	n-s---mg-	Case=g|Gender=m|Number=s	13	ATR	_	t_57|gloss=Christ
 15	τοῦ	ὁ	l	l-s---mg-	Case=g|Gender=m|Number=s	14	ATR	_	t_58|gloss=the
 16	υἱοῦ	υἱός	n	n-s---mg-	Case=g|Gender=m|Number=s	14	ATR	_	t_59|gloss=Son
 17	τοῦ	ὁ	l	l-s---mg-	Case=g|Gender=m|Number=s	16	ATR	_	t_60|gloss=the
@@ -112,7 +112,7 @@
 3	ἐρωτῶ	ἐρωτάω	v	v1spia---	Mood=i|Number=s|Person=1|Tense=p|Voice=a	0	PRED	_	t_89|gloss=I-ask
 4	σε	σύ	p	p-s---ma-	Case=a|Gender=m|Number=s	3	OBJ	_	t_90|gloss=you
 5	,	,	u	u--------	_	3	AuxX	_	t_91|gloss=,
-6	κυρία	κύριος	n	n-s---mv-	Case=v|Gender=m|Number=s	3	ExD	_	t_92|gloss=lady
+6	κυρία	κυρία	n	n-s---fv-	Case=v|Gender=f|Number=s	3	ExD	_	t_92|gloss=lady
 7	,	,	u	u--------	_	3	AuxX	_	t_93|gloss=,
 8	οὐχ	οὐ	d	d--------	_	10	AuxZ	_	t_94|gloss=not
 9	ὡς	ὡς	d	d--------	_	10	AuxZ	_	t_95|gloss=as
@@ -121,7 +121,7 @@
 12	σοι	σύ	p	p-s---md-	Case=d|Gender=m|Number=s	11	OBJ	_	t_98|gloss=to-you
 13	καινὴν	καινός	a	a-s---fa-	Case=a|Gender=f|Number=s	10	ATR	_	t_99|gloss=new
 14	ἀλλὰ	ἀλλά	c	c--------	_	3	COORD	_	t_100|gloss=but
-15	ἣν	ὅς	p	p-p---ng-	Case=a|Gender=f|Number=s	16	OBJ	_	t_101|gloss=which
+15	ἣν	ὅς	p	p-s---fa-	Case=a|Gender=f|Number=s	16	OBJ	_	t_101|gloss=which
 16	εἴχαμεν	ἔχω	v	v1paia---	Mood=i|Number=p|Person=1|Tense=a|Voice=a	14	OBJ	_	t_102|gloss=we-were-having
 17	ἀπʼ	ἀπό	r	r--------	_	16	AuxP	_	t_103|gloss=from
 18	ἀρχῆς	ἀρχή	n	n-s---fg-	Case=g|Gender=f|Number=s	17	ADV	_	t_104|gloss=beginning
@@ -187,8 +187,8 @@
 9	οἱ	ὁ	l	l-p---mn-	Case=n|Gender=m|Number=p	3	ATR	_	t_146|gloss=the-ones
 10	μὴ	μή	d	d--------	_	11	AuxZ	_	t_147|gloss=not
 11	ὁμολογοῦντες	ὁμολογέω	v	v-pppamn-	Case=n|Gender=m|Mood=p|Number=p|Tense=p|Voice=a	3	ATR	_	t_148|gloss=confessing
-12	Ἰησοῦν	ἰησοῦς	n	n-s---ma-	Case=a|Gender=m|Number=s	13	ATR	_	t_149|gloss=Jesus
-13	Χριστὸν	χριστός	n	n-s---ma-	Case=a|Gender=m|Number=s	14	SBJ	_	t_150|gloss=Christ
+12	Ἰησοῦν	Ἰησοῦς	n	n-s---ma-	Case=a|Gender=m|Number=s	13	ATR	_	t_149|gloss=Jesus
+13	Χριστὸν	Χριστός	n	n-s---ma-	Case=a|Gender=m|Number=s	14	SBJ	_	t_150|gloss=Christ
 14	ἐρχόμενον	ἔρχομαι	v	v-sppema-	Case=a|Gender=m|Mood=p|Number=s|Tense=p|Voice=e	11	OBJ	_	t_151|gloss=coming
 15	ἐν	ἐν	r	r--------	_	14	AuxP	_	t_152|gloss=in
 16	σαρκί	σάρξ	n	n-s---fd-	Case=d|Gender=f|Number=s	15	ADV	_	t_153|gloss=flesh
@@ -214,7 +214,7 @@
 # translation_lang = en
 # prose_translation = Watch yourselves, so that you do not lose what we have worked for, but may receive a full reward.
 # literal_translation = Watch yourselves, that you may not lose the things which we worked, but may receive a full reward.
-1	βλέπετε	βλέπω	v	v2ppia---	Mood=i|Number=p|Person=2|Tense=p|Voice=a	0	PRED	_	t_163|gloss=watch
+1	βλέπετε	βλέπω	v	v2ppma---	Mood=m|Number=p|Person=2|Tense=p|Voice=a	0	PRED	_	t_163|gloss=watch
 2	ἑαυτούς	ἑαυτοῦ	p	p-p---ma-	Case=a|Gender=m|Number=p	1	OBJ	_	t_164|gloss=yourselves
 3	,	,	u	u--------	_	1	AuxX	_	t_165|gloss=,
 4	ἵνα	ἵνα	c	c--------	_	1	AuxC	_	t_166|gloss=so-that
@@ -244,7 +244,7 @@
 8	τῇ	ὁ	l	l-s---fd-	Case=d|Gender=f|Number=s	9	ATR	_	t_184|gloss=the
 9	διδαχῇ	διδαχή	n	n-s---fd-	Case=d|Gender=f|Number=s	7	ADV	_	t_185|gloss=teaching
 10	τοῦ	ὁ	l	l-s---mg-	Case=g|Gender=m|Number=s	11	ATR	_	t_186|gloss=the
-11	χριστοῦ	χριστός	n	n-s---mg-	Case=g|Gender=m|Number=s	9	ATR	_	t_187|gloss=Christ
+11	χριστοῦ	Χριστός	n	n-s---mg-	Case=g|Gender=m|Number=s	9	ATR	_	t_187|gloss=Christ
 12	θεὸν	θεός	n	n-s---ma-	Case=a|Gender=m|Number=s	14	OBJ	_	t_188|gloss=God
 13	οὐκ	οὐ	d	d--------	_	14	AuxZ	_	t_189|gloss=not
 14	ἔχει	ἔχω	v	v3spia---	Mood=i|Number=s|Person=3|Tense=p|Voice=a	0	PRED	_	t_190|gloss=has
@@ -255,7 +255,7 @@
 # translation_lang = en
 # prose_translation = Whoever remains in the teaching, this one has both the Father and the Son.
 # literal_translation = The [one] remaining in the teaching, this one has both the Father and the Son.
-1	ὁ	ὁ	v	v-sppemg-	Case=g|Gender=m|Mood=p|Number=p|Tense=p|Voice=e	14	ADV	_	t_192|gloss=the-[one]
+1	ὁ	ὁ	l	l-s---mn-	Case=n|Gender=m|Number=s	14	ADV	_	t_192|gloss=the-[one]
 2	μένων	μένω	v	v-sppamn-	Case=n|Gender=m|Mood=p|Number=s|Tense=p|Voice=a	14	ADV	_	t_193|gloss=remaining
 3	ἐν	ἐν	r	r--------	_	2	AuxP	_	t_194|gloss=in
 4	τῇ	ὁ	l	l-s---fd-	Case=d|Gender=f|Number=s	5	ATR	_	t_195|gloss=the
@@ -289,7 +289,7 @@
 11	φέρει	φέρω	v	v3spia---	Mood=i|Number=s|Person=3|Tense=p|Voice=a	6	ADV	_	t_217|gloss=brings
 12	,	,	u	u--------	_	0	AuxX	_	t_218|gloss=,
 13	μὴ	μή	d	d--------	_	14	AuxZ	_	t_219|gloss=not
-14	λαμβάνετε	λαμβάνω	v	v2ppia---	Mood=i|Number=p|Person=2|Tense=p|Voice=a	18	PRED	_	t_220|gloss=receive
+14	λαμβάνετε	λαμβάνω	v	v2ppma---	Mood=m|Number=p|Person=2|Tense=p|Voice=a	18	PRED	_	t_220|gloss=receive
 15	αὐτὸν	αὐτός	p	p-s---ma-	Case=a|Gender=m|Number=s	14	OBJ	_	t_221|gloss=him
 16	εἰς	εἰς	r	r--------	_	14	AuxP	_	t_222|gloss=into
 17	οἰκίαν	οἰκία	n	n-s---fa-	Case=a|Gender=f|Number=s	16	OBJ	_	t_223|gloss=house
@@ -297,7 +297,7 @@
 19	χαίρειν	χαίρω	v	v--pna---	Mood=n|Tense=p|Voice=a	22	OBJ	_	t_225|gloss=to-rejoice
 20	αὐτῷ	αὐτός	p	p-s---md-	Case=d|Gender=m|Number=s	19	OBJ	_	t_226|gloss=to-him
 21	μὴ	μή	d	d--------	_	22	AuxZ	_	t_227|gloss=not
-22	λέγετε	λέγω3	v	v2ppma---	Mood=m|Number=p|Person=2|Tense=p|Voice=a	18	PRED	_	t_228|gloss=say
+22	λέγετε	λέγω	v	v2ppma---	Mood=m|Number=p|Person=2|Tense=p|Voice=a	18	PRED	_	t_228|gloss=say
 23	·	·	u	u--------	_	12	AuxK	_	t_229|gloss=·
 
 
@@ -306,7 +306,7 @@
 # prose_translation = For the one who says a greeting to him shares in his wicked works.
 # literal_translation = For the one saying to him, Rejoice, shares in his works, the wicked [ones].
 1	ὁ	ὁ	l	l-s---mn-	Case=n|Gender=m|Number=s	2	ATR	_	t_230|gloss=the-one
-2	λέγων	λέγω3	v	v-sppamn-	Case=n|Gender=m|Mood=p|Number=s|Tense=p|Voice=a	6	SBJ	_	t_231|gloss=saying
+2	λέγων	λέγω	v	v-sppamn-	Case=n|Gender=m|Mood=p|Number=s|Tense=p|Voice=a	6	SBJ	_	t_231|gloss=saying
 3	γὰρ	γάρ	d	d--------	_	6	AuxY	_	t_232|gloss=for
 4	αὐτῷ	αὐτός	p	p-s---md-	Case=d|Gender=m|Number=s	5	OBJ	_	t_233|gloss=to-him
 5	χαίρειν	χαίρω	v	v--pna---	Mood=n|Tense=p|Voice=a	2	OBJ	_	t_234|gloss=rejoice

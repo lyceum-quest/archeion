@@ -4,7 +4,7 @@
 # literal_translation = The elder, to Gaius the beloved, whom I love in truth [I write/greet].
 1	Ὁ	ὁ	l	l-s---mn-	Case=n|Gender=m|Number=s	2	ATR	_	t_1|gloss=the
 2	πρεσβύτερος	πρεσβύτερος	n	n-s---mn-	Case=n|Gender=m|Number=s	12	SBJ	_	t_2|gloss=elder
-3	Γαίῳ	γάϊος	n	n-s---md-	Case=d|Gender=m|Number=s	12	OBJ	_	t_3|gloss=Gaius
+3	Γαίῳ	Γάϊος	n	n-s---md-	Case=d|Gender=m|Number=s	12	OBJ	_	t_3|gloss=Gaius
 4	τῷ	ὁ	l	l-s---md-	Case=d|Gender=m|Number=s	3	ATR	_	t_4|gloss=the
 5	ἀγαπητῷ	ἀγαπητός	a	a-s---md-	Case=d|Gender=m|Number=s	3	ATR	_	t_5|gloss=beloved
 6	,	,	u	u--------	_	12	AuxX	_	t_6|gloss=,
@@ -66,7 +66,7 @@
 # translation_lang = en
 # prose_translation = I have no greater joy than this, than to hear that my children are walking in the truth.
 # literal_translation = Greater than these things I do not have joy, that I hear my children walking in the truth.
-1	μειζοτέραν	μείων	a	a-s---fac	Case=a|Degree=c|Gender=f|Number=s	5	ATR	_	t_46|gloss=greater
+1	μειζοτέραν	μέγας	a	a-s---fac	Case=a|Degree=c|Gender=f|Number=s	5	ATR	_	t_46|gloss=greater
 2	τούτων	οὗτος	p	p-p---ng-	Case=g|Gender=n|Number=p	1	ADV	_	t_47|gloss=than-these-things
 3	οὐκ	οὐ	d	d--------	_	4	AuxZ	_	t_48|gloss=not
 4	ἔχω	ἔχω	v	v1spia---	Mood=i|Number=s|Person=1|Tense=p|Voice=a	0	PRED	_	t_49|gloss=I-have
@@ -90,7 +90,7 @@
 # literal_translation = Beloved, [you] do a faithful thing, whatever you work for the brothers, and this [for] strangers, who testified to your love before [the] church, whom you will do well, having sent forward worthily of God.
 1	Ἀγαπητέ	ἀγαπητός	n	n-s---mv-	Case=v|Gender=m|Number=s	4	ExD	_	t_62|gloss=beloved
 2	,	,	u	u--------	_	4	AuxX	_	t_63|gloss=,
-3	πιστὸν	πιστός1	a	a-s---na-	Case=a|Gender=n|Number=s	4	OCOMP	_	t_64|gloss=faithful
+3	πιστὸν	πιστός	a	a-s---na-	Case=a|Gender=n|Number=s	4	OCOMP	_	t_64|gloss=faithful
 4	ποιεῖς	ποιέω	v	v2spia---	Mood=i|Number=s|Person=2|Tense=p|Voice=a	0	PRED	_	t_65|gloss=you-do
 5	ὃ	ὅς	p	p-s---na-	Case=a|Gender=n|Number=s	7	OBJ	_	t_66|gloss=whatever
 6	ἐὰν	ἐάν	c	c--------	_	7	AuxC	_	t_67|gloss=if
@@ -100,7 +100,7 @@
 10	ἀδελφοὺς	ἀδελφός	n	n-p---ma-	Case=a|Gender=m|Number=p	11	OBJ	_	t_71|gloss=brothers
 11	καὶ	καί	c	c--------	_	8	COORD	_	t_72|gloss=and
 12	τοῦτο	οὗτος	p	p-s---na-	Case=a|Gender=n|Number=s	11	ADV	_	t_73|gloss=this
-13	ξένους	ξένος1	n	n-p---ma-	Case=a|Gender=m|Number=p	11	OBJ	_	t_74|gloss=strangers
+13	ξένους	ξένος	n	n-p---ma-	Case=a|Gender=m|Number=p	11	OBJ	_	t_74|gloss=strangers
 14	,	,	u	u--------	_	4	AuxX	_	t_75|gloss=,
 15	οἳ	ὅς	p	p-p---mn-	Case=n|Gender=m|Number=p	16	SBJ	_	t_76|gloss=who
 16	ἐμαρτύρησάν	μαρτυρέω	v	v3paia---	Mood=i|Number=p|Person=3|Tense=a|Voice=a	13	ATR	_	t_77|gloss=testified
@@ -150,7 +150,7 @@
 7	,	,	u	u--------	_	3	AuxX	_	t_109|gloss=,
 8	ἵνα	ἵνα	c	c--------	_	4	AuxC	_	t_110|gloss=in-order-that
 9	συνεργοὶ	συνεργός	a	a-p---mn-	Case=n|Gender=m|Number=p	10	PNOM	_	t_111|gloss=fellow-workers
-10	γινώμεθα	γιγνώσκω	v	v1ppse---	Mood=s|Number=p|Person=1|Tense=p|Voice=e	8	ADV	_	t_112|gloss=we-may-become
+10	γινώμεθα	γίγνομαι	v	v1ppse---	Mood=s|Number=p|Person=1|Tense=p|Voice=e	8	ADV	_	t_112|gloss=we-may-become
 11	τῇ	ὁ	l	l-s---fd-	Case=d|Gender=f|Number=s	12	ATR	_	t_113|gloss=the
 12	ἀληθείᾳ	ἀλήθεια	n	n-s---fd-	Case=d|Gender=f|Number=s	9	ADV	_	t_114|gloss=truth
 13	.	.	u	u--------	_	3	AuxK	_	t_115|gloss=.
@@ -175,7 +175,7 @@
 2	ὁ	ὁ	l	l-s---mn-	Case=n|Gender=m|Number=s	3	ATR	_	t_122|gloss=the-[one]
 3	φιλοπρωτεύων	φιλοπρωτεύω	v	v-sppamn-	Case=n|Gender=m|Mood=p|Number=s|Tense=p|Voice=a	5	ATR	_	t_123|gloss=loving-to-be-first
 4	αὐτῶν	αὐτός	p	p-p---ng-	Case=g|Gender=n|Number=p	3	OBJ	_	t_124|gloss=of-them
-5	Διοτρέφης	διοτρέφης	n	n-s---mn-	Case=n|Gender=m|Number=s	7	SBJ	_	t_125|gloss=Diotrephes
+5	Διοτρέφης	Διοτρέφης	n	n-s---mn-	Case=n|Gender=m|Number=s	7	SBJ	_	t_125|gloss=Diotrephes
 6	οὐκ	οὐ	d	d--------	_	7	AuxZ	_	t_126|gloss=not
 7	ἐπιδέχεται	ἐπιδέχομαι	v	v3spie---	Mood=i|Number=s|Person=3|Tense=p|Voice=e	0	PRED	_	t_127|gloss=receives
 8	ἡμᾶς	ἐγώ	p	p1p---ca-	Case=a|Gender=c|Number=p|Person=1	7	OBJ	_	t_128|gloss=us
@@ -248,7 +248,7 @@
 # prose_translation = The one who does good is of God.
 # literal_translation = The [one] doing-good is of God.
 1	ὁ	ὁ	l	l-s---mn-	Case=n|Gender=m|Number=s	2	ATR	_	t_179|gloss=the-[one]
-2	ἀγαθοποιῶν	ἀγαθοποιός	a	a-s---mn-	Case=n|Gender=m|Mood=p|Number=s|Tense=p|Voice=a	6	SBJ	_	t_180|gloss=doing-good
+2	ἀγαθοποιῶν	ἀγαθοποιέω	v	v-sppamn-	Case=n|Gender=m|Mood=p|Number=s|Tense=p|Voice=a	6	SBJ	_	t_180|gloss=doing-good
 3	ἐκ	ἐκ	r	r--------	_	2	AuxP	_	t_181|gloss=from
 4	τοῦ	ὁ	l	l-s---mg-	Case=g|Gender=m|Number=s	5	ATR	_	t_182|gloss=the
 5	θεοῦ	θεός	n	n-s---mg-	Case=g|Gender=m|Number=s	3	PNOM	_	t_183|gloss=God
@@ -263,7 +263,7 @@
 1	ὁ	ὁ	l	l-s---mn-	Case=n|Gender=m|Number=s	2	ATR	_	t_186|gloss=the
 2	κακοποιῶν	κακοποιός	v	v-sppamn-	Case=n|Gender=m|Mood=p|Number=s|Tense=p|Voice=a	4	SBJ	_	t_187|gloss=doing-evil
 3	οὐχ	οὐ	d	d--------	_	4	AuxZ	_	t_188|gloss=not
-4	ἑώρακεν	ὁράω	v	v3siia---	Mood=i|Number=s|Person=3|Tense=i|Voice=a	0	PRED	_	t_189|gloss=has-seen
+4	ἑώρακεν	ὁράω	v	v3sria---	Mood=i|Number=s|Person=3|Tense=r|Voice=a	0	PRED	_	t_189|gloss=has-seen
 5	τὸν	ὁ	l	l-s---ma-	Case=a|Gender=m|Number=s	6	ATR	_	t_190|gloss=the
 6	θεόν	θεός	n	n-s---ma-	Case=a|Gender=m|Number=s	4	OBJ	_	t_191|gloss=God
 7	.	.	u	u--------	_	4	AuxK	_	t_192|gloss=.
@@ -273,7 +273,7 @@
 # translation_lang = en
 # prose_translation = Demetrius has been testified to by everyone, and by the truth itself;
 # literal_translation = To Demetrius it has been testified by all, and by the truth itself;
-1	Δημητρίῳ	δημήτριος	n	n-s---md-	Case=d|Gender=m|Number=s	2	OBJ	_	t_193|gloss=Demetrius
+1	Δημητρίῳ	Δημήτριος	n	n-s---md-	Case=d|Gender=m|Number=s	2	OBJ	_	t_193|gloss=Demetrius
 2	μεμαρτύρηται	μαρτυρέω	v	v3srie---	Mood=i|Number=s|Person=3|Tense=r|Voice=e	0	PRED	_	t_194|gloss=has-been-testified-to
 3	ὑπὸ	ὑπό	r	r--------	_	5	AuxP	_	t_195|gloss=by
 4	πάντων	πᾶς	a	a-p---ng-	Case=g|Gender=n|Number=p	3	OBJ	_	t_196|gloss=all
@@ -332,12 +332,12 @@
 # literal_translation = I hope but to see you at once, and mouth to mouth we will speak.
 1	ἐλπίζω	ἐλπίζω	v	v1spia---	Mood=i|Number=s|Person=1|Tense=p|Voice=a	7	PRED	_	t_232|gloss=I-hope
 2	σὲ	σύ	p	p-s---ma-	Case=a|Number=s	5	OBJ	_	t_233|gloss=you
-3	εὐθέως	εὐθύς2	d	d--------	_	5	ADV	_	t_234|gloss=at-once
-4	δε	δέ	v	v--rna---	Mood=n|Tense=r|Voice=a	1	OBJ	_	t_235|gloss=but
+3	εὐθέως	εὐθύς	d	d--------	_	5	ADV	_	t_234|gloss=at-once
+4	δε	δέ	d	d--------	_	1	OBJ	_	t_235|gloss=but
 5	ἰδεῖν	εἶδον	v	v--ana---	Mood=n|Tense=a|Voice=a	1	OBJ	_	t_236|gloss=to-see
 6	,	,	u	u--------	_	7	AuxX	_	t_237|gloss=,
 7	καὶ	καί	c	c--------	_	0	COORD	_	t_238|gloss=and
-8	στόμα	στόμα	n	n-p---na-	Case=a|Gender=n|Number=s	11	ADV	_	t_239|gloss=mouth
+8	στόμα	στόμα	n	n-s---na-	Case=a|Gender=n|Number=s	11	ADV	_	t_239|gloss=mouth
 9	πρὸς	πρός	r	r--------	_	11	AuxP	_	t_240|gloss=to
 10	στόμα	στόμα	n	n-s---na-	Case=a|Gender=n|Number=s	9	OBJ	_	t_241|gloss=mouth
 11	λαλήσομεν	λαλέω	v	v1pfia---	Mood=i|Number=p|Person=1|Tense=f|Voice=a	7	PRED	_	t_242|gloss=we-will-speak

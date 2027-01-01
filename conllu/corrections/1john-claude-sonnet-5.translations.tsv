@@ -1,0 +1,20 @@
+# Translation corrections for conllu/generated/1john-claude-sonnet-5 (kai run fix-tokens); see scripts/generate/fix-tokens.roc.
+at	field	was	now	note
+t_243	prose	*	And if anyone sins, we have an advocate with the Father, Jesus Christ the righteous; and he himself is a propitiation for our sins, not for ours only, but also for the whole world.	a stray possessive
+t_726	prose	denies that Jesus is not the Christ	denies that Jesus is the Christ	the οὐκ after ἀρνούμενος only repeats the denial: English says it once
+t_1183	prose	but [the works] of his brother's were righteous	but his brother's were righteous	not English
+t_1326	prose	that if our heart condemns us, [that] God is greater	because, if our heart condemns us, God is greater	ὅτι … ὅτι read as one English clause
+t_2103	prose	*	And it is the Spirit that testifies, because the Spirit is the truth; for there are three that testify:	the source's word order runs the two clauses together
+t_2123	prose	and the three are [agreed] into one.	and the three agree as one.	not English
+t_1561	prose	*	because of this they speak from the world, and the world listens to them.	the sentence before was given again
+2.22	prose	*	=	its sentences joined, as corrected
+3.12	prose	*	=	its sentences joined, as corrected
+4.5	prose	*	=	its sentences joined, as corrected
+5.8	prose	*	=	its sentences joined, as corrected
+2.20	prose	And you have an anointing from the Holy One. You all know. I have not written to you because you do not know the truth	And you have an anointing from the Holy One, and you all know.	the passage repeated 2:21
+2.2	prose	but also for the whole world's	but also for the whole world.	a stray possessive
+3.20	prose	that if our heart condemns us, [that] God is greater	because, if our heart condemns us, God is greater	ὅτι … ὅτι read as one English clause
+4.2	prose	every spirit that confesses Jesus Christ having come in the flesh is from God, and every spirit that does not confess Jesus is not from God;	every spirit that confesses that Jesus Christ has come in the flesh is from God,	the passage repeated 4:3
+4.4	prose	greater is he who is in you than he who is in the world. They are of the world;	greater is he who is in you than he who is in the world.	αὐτοὶ ἐκ τοῦ κόσμου εἰσίν opens 4:5
+5.7	prose	because the three that testify are one: the truth.	For there are three that testify:	ὅτι τρεῖς εἰσὶν οἱ μαρτυροῦντες
+5.16	prose	sinning a sin not unto death, he will ask, and he will give him life, [that is], to those who sin not unto death. there is sin [that leads] to death I am not saying [this] about that, that he should ask.	sinning a sin that does not lead to death, he shall ask, and God will give him life, to those whose sin does not lead to death. There is sin that leads to death; I do not say that he should ask about that.	not English

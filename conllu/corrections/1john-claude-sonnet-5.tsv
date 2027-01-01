@@ -14,4 +14,56 @@ t_1914	=	=	v	v1spia---	Mood=i|Number=s|Person=1|Tense=p|Voice=a	t_1913	OBJ	=	Ἀ
 t_1916	=	=	=	=	=	t_1914	OBJ	=	τὸν θεόν, the object of Ἀγαπῶ
 lemma:μη	=	μή	=	=	=	=	=	=	the negative's lemma, accented as everywhere else
 t_466	=	τυφλόω	=	=	=	=	=	=	ἐτύφλωσεν: lemma τυφλόω (was σκοτόω; OGA's lemmatiser chose a different word)
-t_477	=	ἀφίημι	=	=	=	=	=	=	ἀφέωνται: lemma ἀφίημι (was ἀφίζω; OGA's lemmatiser chose a different word)
+t_477	=	ἀφίημι	v	v3prie---	Mood=i|Number=p|Person=3|Tense=r|Voice=e	=	=	=	ἀφέωνται: lemma ἀφίημι (was ἀφίζω; OGA's lemmatiser chose a different word); perfect indicative (was aorist middle subjunctive)
+lemma:εἶπον	=	λέγω	=	=	=	=	=	=	one verb with λέγω, as the other works have it
+lemma:καίν	=	Κάϊν	=	=	=	=	=	=	one word with Κάϊν, its dictionary spelling
+lemma:καθαίρω	=	καθαρίζω	=	=	=	=	=	=	καθαρίζω, not καθαίρω
+lemma:λέγω3	=	λέγω	=	=	=	=	=	=	one word with λέγω: the homograph number goes
+lemma:τεκνία	=	τεκνίον	=	=	=	=	=	=	τεκνίον, not τεκνία
+lemma:φανερῶ	=	φανερόω	=	=	=	=	=	=	φανερόω, not φανερῶ
+lemma:χριστός	=	Χριστός	=	=	=	=	=	=	a name: a capital
+lemma:ψευδής	=	ψευδοπροφήτης	=	=	=	=	=	=	ψευδοπροφήτης, not ψευδής
+lemma:ἐμφανίζω	=	φανερόω	=	=	=	=	=	=	φανερόω, not ἐμφανίζω
+lemma:ἤ1	=	ἤ	=	=	=	=	=	=	one word with ἤ: the homograph number goes
+lemma:ἰησοῦς	=	Ἰησοῦς	=	=	=	=	=	=	a name: a capital
+t_21	=	=	v	v3paia---	Mood=i|Number=p|Person=3|Tense=a|Voice=a	=	=	=	active (was passive)
+t_38	=	=	v	v1ppia---	Mood=i|Number=p|Person=1|Tense=p|Voice=a	=	=	=	present (was future)
+t_106	=	=	v	v1pria---	Mood=i|Number=p|Person=1|Tense=r|Voice=a	=	=	=	perfect (was aorist)
+t_137	=	=	v	v1ppsa---	Mood=s|Number=p|Person=1|Tense=p|Voice=a	=	=	=	subjunctive (was indicative)
+t_150	=	φῶς	=	=	=	=	=	=	φῶς, not φώς
+t_233	=	=	n	n-p---nv-	Case=v|Gender=n|Number=p	=	=	=	neuter plural (was masculine singular)
+t_410	=	φῶς	=	=	=	=	=	=	φῶς, not φώς
+t_474	=	=	n	n-p---nv-	Case=v|Gender=n|Number=p	=	=	=	vocative neuter plural noun (was vocative feminine singular adjective)
+t_492	=	=	v	v2pria---	Mood=i|Number=p|Person=2|Tense=r|Voice=a	=	=	=	perfect (was aorist)
+t_523	=	=	v	v2pria---	Mood=i|Number=p|Person=2|Tense=r|Voice=a	=	=	=	perfect (was aorist)
+t_552	=	=	v	v2ppma---	Mood=m|Number=p|Person=2|Tense=p|Voice=a	=	=	=	imperative (was indicative)
+t_634	=	=	n	n-s---nv-	Case=v|Gender=n|Number=s	=	=	=	neuter (was feminine)
+t_726	=	=	p	p-s---mn-	Case=n|Gender=m|Number=s	=	=	=	nominative masculine singular pronoun (was nominative feminine singular noun)
+t_787	=	=	v	v3sasa---	Mood=s|Number=s|Person=3|Tense=a|Voice=a	=	=	=	aorist (was present)
+t_804	=	=	v	v2pfia---	Mood=i|Number=p|Person=2|Tense=f|Voice=a	=	=	=	future (was present)
+t_893	=	=	v	v1pasp---	Mood=s|Number=p|Person=1|Tense=a|Voice=p	=	=	=	aorist passive (was present active)
+t_918	=	=	v	v2pama---	Mood=m|Number=p|Person=2|Tense=a|Voice=a	=	=	=	aorist active imperative 2nd plural (was adverb)
+t_928	=	=	v	v1pasp---	Mood=s|Number=p|Person=1|Tense=a|Voice=p	=	=	=	passive (was active)
+t_1013	=	=	v	v3sasa---	Mood=s|Number=s|Person=3|Tense=a|Voice=a	=	=	=	aorist (was present)
+t_1034	=	=	v	v3sria---	Mood=i|Number=s|Person=3|Tense=r|Voice=a	=	=	=	perfect (was imperfect)
+t_1041	=	=	n	n-p---nv-	Case=v|Gender=n|Number=p	=	=	=	neuter plural (was feminine singular)
+t_1179	=	τίς	=	=	=	=	=	=	τίς, not τις
+t_1198	=	=	v	v2ppma---	Mood=m|Number=p|Person=2|Tense=p|Voice=a	=	=	=	imperative (was indicative)
+t_1271	=	=	v	v1ppia---	Mood=i|Number=p|Person=1|Tense=p|Voice=a	=	=	=	present (was aorist)
+t_1311	=	=	n	n-p---nv-	Case=v|Gender=n|Number=p	=	=	=	neuter plural (was feminine singular)
+t_1477	=	=	v	v2ppia---	Mood=i|Number=p|Person=2|Tense=p|Voice=a	=	=	=	indicative (was imperative)
+t_1487	=	=	n	n-s---ma-	Case=a|Gender=m|Number=s	=	=	=	masculine (was feminine)
+t_1516	=	=	a	a-s---mg-	Case=g|Gender=m|Number=s	=	=	=	masculine (was neuter)
+t_1571	=	=	v	v3spia---	Mood=i|Number=s|Person=3|Tense=p|Voice=a	=	=	=	present active indicative 3rd singular (was adverb)
+t_1665	=	=	v	v3sria---	Mood=i|Number=s|Person=3|Tense=r|Voice=a	=	=	=	perfect (was imperfect)
+t_1716	=	=	v	v1ppia---	Mood=i|Number=p|Person=1|Tense=p|Voice=a	=	=	=	present (was aorist)
+t_1718	=	=	v	v--pna---	Mood=n|Tense=p|Voice=a	=	=	=	infinitive (was participle nominative masculine singular)
+t_1723	=	=	v	v3srie---	Mood=i|Number=s|Person=3|Tense=r|Voice=e	=	=	=	perfect (was future middle)
+t_1771	=	=	v	v3sria---	Mood=i|Number=s|Person=3|Tense=r|Voice=a	=	=	=	perfect (was aorist)
+t_1804	=	=	p	p1p---mn-	Case=n|Gender=m|Number=p|Person=1	=	=	=	masculine plural (was feminine singular)
+t_1860	=	=	p	p-s---mn-	Case=n|Gender=m|Number=s	=	=	=	nominative masculine singular pronoun (was nominative neuter singular adjective)
+t_1944	=	=	v	v--pna---	Mood=n|Tense=p|Voice=a	=	=	=	infinitive (was participle nominative masculine singular)
+t_1969	=	=	n	n-s---mn-	Case=n|Gender=m|Number=s	=	=	=	nominative masculine (was genitive feminine)
+t_2056	=	τίς	=	=	=	=	=	=	τίς, not τις
+t_2086	=	=	n	n-s---mn-	Case=n|Gender=m|Number=s	=	=	=	nominative masculine (was genitive feminine)
+t_2442	=	=	n	n-p---nv-	Case=v|Gender=n|Number=p	=	=	=	neuter plural (was feminine singular)
