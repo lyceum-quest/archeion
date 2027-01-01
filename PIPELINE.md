@@ -41,6 +41,11 @@ sentences they introduce. Words split at a line break (ἀνθρώ - πων) are
 from OGA) and before releasing; a second run changes nothing. The corrections are machine-made from context, like the
 glosses, and want human review.
 
+Wrong translations are corrected in `conllu/corrections/<work>-<model>.translations.tsv`, one row each: the sentence (by
+one of its tokens) or passage, `prose` or `literal`, the words as they were (`*` for all of them), the words now, and why.
+A passage row with `*` and `=` joins its sentences' translations again, naming each speaker once. `fix-tokens` applies
+them with the token corrections and says when a row no longer finds its text.
+
 ### Continuing a work with apo (stopgap)
 
 [apo](https://github.com/lyceum-quest/apo) 0.1.0 glosses and translates OGA CoNLL-U with any model, but writes no

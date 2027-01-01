@@ -21,9 +21,22 @@ import Greek
 #    word of its own (Euripides: τέκν ’, which OGA tags as a word, not punctuation) rejoins its word as ʼ (τέκνʼ).
 # 3. A dialogue's speaker labels, sentences of one word in capitals (`ΣΩ .`, which OGA keeps from the edition), are
 #    folded into the sentences they introduce as `# speaker = ΣΩ` and `# speaker_name = Socrates` (the label's
-#    gloss), and leave their passages; the sentences are numbered again.
+#    gloss), and leave their passages; the sentences are numbered again. A sentence left with no tokens of its own (an
+#    edition's apparatus, deleted word by word) goes too.
+# 4. A sentence's translation does not open with its own speaker's name, which `# speaker_name` gives, and
+#    conllu/corrections/<work-model>.translations.tsv, if there is one, corrects translations. Tab-separated, `#` lines
+#    are comments:
+#
+#        at  field  was  now  note
+#
+#    `at` is a token's ID (t_N), for the translation of the sentence holding it, or a passage's ref, for the passage's in
+#    units.jsonl. `field` is `prose` or `literal`. `was` is the text replaced (its first occurrence), or `*` for all of
+#    it. `now` is the new text; for a passage, `=` with `*` joins its sentences' translations as corrected, naming each
+#    speaker who takes over. A row whose text is no longer there is named, and changes nothing.
 Row : List(Str)
 Block : { blank : U64, comments : List(Str), rows : List(Row) }
+TextFix : { at : Str, field : Str, was : Str, now : Str }
+Unit : { label : Str, literal : Str, prose : Str, ref : Str, tokens : List(Str) }
 Fix : { form : Str, lemma : Str, upos : Str, xpos : Str, feats : Str, head : Str, deprel : Str, gloss : Str }
 
 main! = |args| {
@@ -51,19 +64,153 @@ fix_work! = |dir| {
 		$removed = List.concat($removed, fixed.deleted)
 		$corrected = List.append($corrected, fixed.block)
 	}
-	folded = fold_speakers($corrected)
+	kept = List.keep_if($corrected, |block| List.any(block.rows, |r| Str.starts_with(row_id(r), "t_")))
+	occupied = List.map_with_index(kept, |block, i| if i == 0 { ..block, blank: (List.first($corrected) ?? block).blank } else block)
+	folded = fold_speakers(occupied)
 	all_removed = List.concat($removed, folded.removed)
-	numbered = if folded.labels > 0 renumber(folded.blocks) else folded.blocks
-	text = render_text(numbered, parsed.trailing)
+	numbered = if folded.labels > 0 or List.len(occupied) != List.len($corrected) renumber(folded.blocks) else folded.blocks
+	translations_file = Path.utf8("conllu/corrections/${name}.translations.tsv")
+	text_fixes = if Path.exists!(translations_file) ?? Bool.False parse_text_fixes(Path.read_utf8!(translations_file)?) else []
+	told = List.map(numbered, |block| fix_sentence(block, text_fixes))
+	text = render_text(told, parsed.trailing)
 	if text != output {
 		Path.write_utf8!(Path.utf8("${dir}/output.conllu"), text)?
 	}
 	units = Path.read_utf8!(Path.utf8("${dir}/units.jsonl"))?
-	new_units = drop_tokens(units, all_removed)
+	new_units = fix_units(drop_tokens(units, all_removed), told, text_fixes)?
 	if new_units != units {
 		Path.write_utf8!(Path.utf8("${dir}/units.jsonl"), new_units)?
 	}
-	Stdout.line!("${dir}: ${U64.to_str($changed)} sentence(s) corrected, ${U64.to_str(List.len($removed))} token(s) deleted, ${U64.to_str(folded.labels)} speaker label(s) folded")
+	Stdout.line!("${dir}: ${U64.to_str($changed)} sentence(s) corrected, ${U64.to_str(List.len($removed))} token(s) deleted, ${U64.to_str(folded.labels)} speaker label(s) folded")?
+	for fix in text_fixes {
+		if !text_fix_holds(fix, told, new_units) {
+			Stdout.line!("${dir}: the translation at ${fix.at} (${fix.field}) no longer reads \"${fix.was}\"")?
+		}
+	}
+	Ok({})
+}
+
+# ---------- translations ----------
+
+parse_text_fixes : Str -> List(TextFix)
+parse_text_fixes = |text| {
+	var $fixes = []
+	for line in Str.split_on(Str.replace_each(text, "\r\n", "\n"), "\n") {
+		if !Str.starts_with(line, "#") {
+			match Str.split_on(line, "\t") {
+				[at, field, was, now, ..] if at != "at" => {
+					$fixes = List.append($fixes, { at, field, was, now })
+				}
+				_ => {}
+			}
+		}
+	}
+	$fixes
+}
+
+# The text with one correction made. A correction already made changes nothing, also where the new text holds the old.
+fix_text : Str, TextFix -> Str
+fix_text = |text, fix| if fix.was == "*" {
+	fix.now
+} else if Str.contains(fix.now, fix.was) and Str.contains(text, fix.now) {
+	text
+} else {
+	match Str.split_on(text, fix.was) {
+		[before, .. as rest] if !List.is_empty(rest) => "${before}${fix.now}${Str.join_with(rest, fix.was)}"
+		_ => text
+	}
+}
+
+comment_value : Block, Str -> Str
+comment_value = |block, key| {
+	prefix = "# ${key} = "
+	match List.keep_if(block.comments, |c| Str.starts_with(c, prefix)) {
+		[c, ..] => Str.drop_prefix(c, prefix)
+		[] => ""
+	}
+}
+
+fix_sentence : Block, List(TextFix) -> Block
+fix_sentence = |block, fixes| {
+	speaker = comment_value(block, "speaker_name")
+	mine = List.keep_if(fixes, |f| Str.starts_with(f.at, "t_") and List.any(block.rows, |r| row_id(r) == f.at))
+	comments = List.map(block.comments, |c| {
+		spoken = if speaker != "" and Str.starts_with(c, "# prose_translation = ${speaker}: ") "# prose_translation = ${Str.drop_prefix(c, "# prose_translation = ${speaker}: ")}" else c
+		var $c = spoken
+		for fix in mine {
+			prefix = "# ${fix.field}_translation = "
+			if Str.starts_with($c, prefix) {
+				$c = "${prefix}${fix_text(Str.drop_prefix($c, prefix), fix)}"
+			}
+		}
+		$c
+	})
+	{ ..block, comments }
+}
+
+# The sentences a passage has tokens in, in order, and the speaker of the one before its first.
+passage_sentences : Unit, List(Block) -> { sentences : List(Block), before : Str }
+passage_sentences = |unit, blocks| {
+	var $found = []
+	var $before = ""
+	var $last = ""
+	for block in blocks {
+		if List.any(block.rows, |r| List.contains(unit.tokens, row_id(r))) {
+			if List.is_empty($found) {
+				$before = $last
+			}
+			$found = List.append($found, block)
+		}
+		$last = comment_value(block, "speaker_name")
+	}
+	{ sentences: $found, before: $before }
+}
+
+joined : Unit, List(Block), Str -> Str
+joined = |unit, blocks, field| {
+	found = passage_sentences(unit, blocks)
+	var $speaker = found.before
+	var $parts = []
+	for sentence in found.sentences {
+		translation = comment_value(sentence, "${field}_translation")
+		speaker = comment_value(sentence, "speaker_name")
+		if translation != "" {
+			$parts = List.append($parts, if field == "prose" and speaker != "" and speaker != $speaker "${speaker}: ${translation}" else translation)
+			$speaker = speaker
+		}
+	}
+	Str.join_with($parts, " ")
+}
+
+fix_units = |units, blocks, fixes| if List.is_empty(fixes) Ok(units) else {
+	var $lines = []
+	for line in Str.split_on(units, "\n") {
+		if Str.trim(line) == "" {
+			$lines = List.append($lines, line)
+		} else {
+			unit : Unit
+			unit = Json.parse(line)?
+			mine = List.keep_if(fixes, |f| f.at == unit.ref)
+			var $unit = unit
+			for fix in mine {
+				change = |old| if fix.was == "*" and fix.now == "=" joined(unit, blocks, fix.field) else fix_text(old, fix)
+				$unit = if fix.field == "literal" { ..$unit, literal: change($unit.literal) } else { ..$unit, prose: change($unit.prose) }
+			}
+			$lines = List.append($lines, if $unit == unit line else Json.to_str_try($unit)?)
+		}
+	}
+	Ok(Str.join_with($lines, "\n"))
+}
+
+# Whether a correction is in the text, so that a row gone stale (the work regenerated, the row mistyped) is named.
+text_fix_holds : TextFix, List(Block), Str -> Bool
+text_fix_holds = |fix, blocks, units| if fix.was == "*" Bool.True else {
+	if Str.starts_with(fix.at, "t_") {
+		List.any(blocks, |b| List.any(b.comments, |c| Str.starts_with(c, "# ${fix.field}_translation = ") and Str.contains(c, fix.now)) and List.any(b.rows, |r| row_id(r) == fix.at))
+	} else {
+		quoted = Str.replace_each(fix.now, "\"", "\\\"")
+		List.any(Str.split_on(units, "\n"), |line| Str.contains(line, "\"ref\":\"${fix.at}\"") and Str.contains(line, quoted))
+	}
 }
 
 parse_fixes = |text| {
