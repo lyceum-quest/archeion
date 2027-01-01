@@ -5,7 +5,7 @@ t_1063	=	αἰδέομαι	=	v2samp---	Mood=m|Number=s|Person=2|Tense=a|Voice=p	
 t_1094	=	=	a	a-s---nd-	Case=d|Gender=n|Number=s	=	=	=	adjective ἐμβριθής (was a participle)
 t_1297	=	=	v	v2spma---	Mood=m|Number=s|Person=2|Tense=p|Voice=a	0	PRED	=	imperative of καλέω, a clause of its own (was a vocative noun)
 t_1298	=	=	=	=	=	t_1297	=	=	comma after κάλει
-t_2145	=	νικήτης	=	=	=	=	=	=	the name Nicetes, not νικάω
+t_2145	=	Νικήτης	=	=	=	=	=	=	the name Nicetes, not νικάω
 t_2221	=	=	a	a-p---mg-	Case=g|Gender=m|Number=p	=	=	=	adjective ἁμαρτωλός (was a participle)
 t_2572	=	καλάνδαι	=	n-p---fg-	Case=g|Gender=f|Number=p	=	=	=	noun καλάνδαι (calends), not καλέω
 t_2602	=	=	p	p-s---md-	Case=d|Gender=m|Number=s	e_28	ADV	=	relative ᾧ, dative (to whom)
@@ -22,6 +22,112 @@ t_2270	=	=	v	v-sapamn-	Case=n|Gender=m|Mood=p|Number=s|Tense=a|Voice=a	=	ADV	=	a
 t_2273	=	κεντυρίων	=	=	Case=n|Gender=m|Number=s	t_2289	SBJ	=	the centurion, subject of ἔκαυσεν (feats had verb features)
 t_2272	=	=	=	=	=	t_2273	=	=	article of κεντυρίων
 e_10	=	=	=	=	=	t_1297	ADV	=	the γάρ clause hangs on the imperative Κάλει, the root
-t_139	=	μάστιξ	=	=	=	=	=	=	μάστιξιν: lemma μάστιξ (was βάσανος; OGA's lemmatiser chose a different word)
+t_139	=	μάστιξ	n	n-p---fd-	Case=d|Gender=f|Number=p	=	=	=	μάστιξιν: lemma μάστιξ (was βάσανος; OGA's lemmatiser chose a different word); dative plural (was accusative singular)
 t_230	=	ἐξαγοράζω	=	=	=	=	=	=	ἐξαγοραζόμενοι: lemma ἐξαγοράζω (was ὑπομιμνήσκω; OGA's lemmatiser chose a different word)
 t_2319	=	ἀγαλλίασις	=	=	=	=	=	=	ἀγαλλιάσει: lemma ἀγαλλίασις (was χαρά; OGA's lemmatiser chose a different word)
+lemma:γαῗος	=	Γάϊος	=	=	=	=	=	=	one word with Γάϊος, its dictionary spelling
+lemma:γερμανικός	=	Γερμανικός	=	=	=	=	=	=	a name: a capital
+lemma:γρύξω	=	γρύζω	=	=	=	=	=	=	γρύζω, not γρύξω
+lemma:εἰρηναῖος	=	Εἰρηναῖος	=	=	=	=	=	=	a name: a capital
+lemma:εἶπον	=	λέγω	=	=	=	=	=	=	one verb with λέγω, as the other works have it
+lemma:εὐθύς2	=	εὐθύς	=	=	=	=	=	=	one word with εὐθύς: the homograph number goes
+lemma:θάσσων	=	θάσσω	=	=	=	=	=	=	θάσσω, not θάσσων
+lemma:καταδικάζω	=	κατακρίνω	=	=	=	=	=	=	κατακρίνω, not καταδικάζω
+lemma:καῖσαρ	=	Καῖσαρ	=	=	=	=	=	=	a name: a capital
+lemma:κυνηγεσία	=	κυνηγέσιον	=	=	=	=	=	=	κυνηγέσιον, not κυνηγεσία
+lemma:κόδρος	=	Κόδρος	=	=	=	=	=	=	a name: a capital
+lemma:κόιντος	=	Κόιντος	=	=	=	=	=	=	a name: a capital
+lemma:κόρινθος	=	Κόρινθος	=	=	=	=	=	=	a name: a capital
+lemma:λέγω3	=	λέγω	=	=	=	=	=	=	one word with λέγω: the homograph number goes
+lemma:λαγχάνω	=	κληρόω	=	=	=	=	=	=	κληρόω, not λαγχάνω
+lemma:μαρκίων	=	Μαρκίων	=	=	=	=	=	=	a name: a capital
+lemma:μαρκιωνιστής	=	Μαρκιωνιστής	=	=	=	=	=	=	a name: a capital
+lemma:μαρτίος	=	Μαρτίος	=	=	=	=	=	=	a name: a capital
+lemma:μεταννοέω	=	μετανοέω	=	=	=	=	=	=	μετανοέω, not μεταννοέω
+lemma:νικήτης	=	Νικήτης	=	=	=	=	=	=	a name: a capital
+lemma:ξανθικός	=	Ξανθικός	=	=	=	=	=	=	a name: a capital
+lemma:παραβαίνω	=	παραβύω	=	=	=	=	=	=	παραβύω, not παραβαίνω
+lemma:πιόνιος	=	Πιόνιος	=	=	=	=	=	=	a name: a capital
+lemma:πολύκαρπος	=	Πολύκαρπος	=	=	=	=	=	=	a name: a capital
+lemma:προεφανερέω	=	προφανερόω	=	=	=	=	=	=	προφανερόω, not προεφανερέω
+lemma:προθνήσκω	=	προαθλέω	=	=	=	=	=	=	προαθλέω, not προθνήσκω
+lemma:σατανᾶς	=	Σατανᾶς	=	=	=	=	=	=	a name: a capital
+lemma:σμύρνα	=	Σμύρνα	=	=	=	=	=	=	a name: a capital
+lemma:σμύρνη	=	Σμύρνη	=	=	=	=	=	=	a name: a capital
+lemma:στατία	=	Στάτιος	=	=	=	=	=	=	Στάτιος, not στατία
+lemma:συνέρχομαι	=	συνεπέρχομαι	=	=	=	=	=	=	συνεπέρχομαι, not συνέρχομαι
+lemma:σωκράτης	=	Σωκράτης	=	=	=	=	=	=	a name: a capital
+lemma:σώζω	=	σῴζω	=	=	=	=	=	=	one word with σῴζω, its dictionary spelling
+lemma:τελειώσω	=	τελειόω	=	=	=	=	=	=	τελειόω, not τελειώσω
+lemma:τραλλιανὸς	=	τραλλιανός	=	=	=	=	=	=	one word with τραλλιανός, its dictionary spelling
+lemma:φίλιππος	=	Φίλιππος	=	=	=	=	=	=	a name: a capital
+lemma:φρυγία	=	Φρυγία	=	=	=	=	=	=	a name: a capital
+lemma:φρύνον	=	φρύγανον	=	=	=	=	=	=	φρύγανον, not φρύνον
+lemma:φρύξ	=	Φρύξ	=	=	=	=	=	=	a name: a capital
+lemma:χριστιανισμός	=	Χριστιανισμός	=	=	=	=	=	=	a name: a capital
+lemma:χριστιανός	=	Χριστιανός	=	=	=	=	=	=	a name: a capital
+lemma:χριστός	=	Χριστός	=	=	=	=	=	=	a name: a capital
+lemma:ἀκάθεκτος	=	ἀκατάσχετος	=	=	=	=	=	=	ἀκατάσχετος, not ἀκάθεκτος
+lemma:ἀνδρίζου	=	ἀνδρίζω	=	=	=	=	=	=	ἀνδρίζω, not ἀνδρίζου
+lemma:ἀποβλέπω	=	ἀναβλέπω	=	=	=	=	=	=	ἀναβλέπω, not ἀποβλέπω
+lemma:ἀποσυλάω	=	ἀποσύρω	=	=	=	=	=	=	ἀποσύρω, not ἀποσυλάω
+lemma:ἀσία	=	Ἀσία	=	=	=	=	=	=	a name: a capital
+lemma:ἀσιάρχης	=	Ἀσιάρχης	=	=	=	=	=	=	a name: a capital
+lemma:ἄλκη	=	Ἄλκη	=	=	=	=	=	=	a name: a capital
+lemma:ἄρωμα1	=	ἄρωμα	=	=	=	=	=	=	one word with ἄρωμα: the homograph number goes
+lemma:ἐνἀντίκειμαι	=	ἀντίκειμαι	=	=	=	=	=	=	ἀντίκειμαι, not ἐνἀντίκειμαι
+lemma:ἐπαφή	=	ἐπαφίημι	=	=	=	=	=	=	ἐπαφίημι, not ἐπαφή
+lemma:ἐπιμόνος	=	ἐπίμονος	=	=	=	=	=	=	one word with ἐπίμονος, its dictionary spelling
+lemma:ἑπτὰ	=	ἑπτά	=	=	=	=	=	=	one word with ἑπτά, its dictionary spelling
+lemma:ἡμός	=	ἀμήν	=	=	=	=	=	=	ἀμήν, not ἡμός
+lemma:ἡρώδης	=	Ἡρῴδης	=	=	=	=	=	=	one word with Ἡρῴδης, its dictionary spelling
+lemma:ἤ1	=	ἤ	=	=	=	=	=	=	one word with ἤ: the homograph number goes
+lemma:ἰησοῦς	=	Ἰησοῦς	=	=	=	=	=	=	a name: a capital
+lemma:ἰουδαῖος	=	Ἰουδαῖος	=	=	=	=	=	=	a name: a capital
+lemma:ἰούδας	=	Ἰούδας	=	=	=	=	=	=	a name: a capital
+lemma:ἰσοκράτης	=	Ἰσοκράτης	=	=	=	=	=	=	a name: a capital
+lemma:ὄις	=	ὅς	=	=	=	=	=	=	ὅς, not ὄις
+lemma:ὑπισχνέομαι	=	ὑπέχω	=	=	=	=	=	=	ὑπέχω, not ὑπισχνέομαι
+lemma:ὑποστρωννύω	=	ὑποστρώννυμι	=	=	=	=	=	=	ὑποστρώννυμι, not ὑποστρωννύω
+lemma:ῥωμαῖος	=	Ῥωμαῖος	=	=	=	=	=	=	a name: a capital
+lemma:ῥώμη	=	Ῥώμη	=	=	=	=	=	=	a name: a capital
+t_133	=	τίς	=	=	=	=	=	=	τίς, not τις
+t_419	=	=	=	=	=	=	=	Christians	a name: a capital
+t_542	=	οἰκουμένη	=	=	=	=	=	=	οἰκουμένη, not οἰκέω
+t_582	=	=	v	v--anp---	Mood=n|Tense=a|Voice=p	=	=	=	passive (was active)
+t_692	=	=	n	n-s---ma-	Case=a|Gender=m|Number=s	=	=	=	masculine (was feminine)
+t_871	=	=	n	n-s---ng-	Case=g|Gender=n|Number=s	=	=	=	neuter (was masculine)
+t_898	=	=	p	p-s---na-	Case=a|Gender=n|Number=s	=	=	=	accusative neuter singular pronoun (was punctuation)
+t_905	=	=	n	n-s---mn-	Case=n|Gender=m|Number=s	=	=	=	nominative (was vocative)
+t_1071	=	=	a	a-p---na-	Case=a|Gender=n|Number=p	=	=	=	accusative neuter plural adjective (was perfect active indicative 1st singular)
+t_1191	=	=	n	n-s---mg-	Case=g|Gender=m|Number=s	=	=	=	genitive masculine singular noun (was nominative feminine singular adjective)
+t_1198	=	=	v	v2spie---	Mood=i|Number=s|Person=2|Tense=p|Voice=e	=	=	=	2nd (was active 3rd)
+t_1203	=	τίς	=	=	=	=	=	=	τίς, not τις
+t_1327	=	=	n	n-s---nd-	Case=d|Gender=n|Number=s	=	=	=	neuter (was masculine)
+t_1447	=	=	=	=	=	=	=	of-Jews	a name: a capital
+t_1450	=	=	=	=	=	=	=	Smyrna	a name: a capital
+t_1555	=	=	v	v--anp---	Mood=n|Tense=a|Voice=p	=	=	=	passive (was active)
+t_1583	=	=	=	=	=	=	=	Jews	a name: a capital
+t_1611	=	=	v	v--pna---	Mood=n|Tense=p|Voice=a	=	=	=	present (was future)
+t_1704	=	=	v	v-sappmn-	Case=n|Gender=m|Mood=p|Number=s|Tense=a|Voice=p	=	=	=	passive (was active)
+t_1813	=	=	p	p-p---md-	Case=d|Gender=m|Number=p	=	=	=	dative masculine plural pronoun (was dative masculine plural noun)
+t_1825	=	προετοιμάζω	=	=	=	=	=	=	προετοιμάζω, not ἑτοιμάζω
+t_1886	=	=	i	i--------	_	=	=	=	interjection (was accusative neuter singular adjective)
+t_1894	=	=	n	n-s---nn-	Case=n|Gender=n|Number=s	=	=	=	neuter (was masculine)
+t_1949	=	=	n	n-s---fn-	Case=n|Gender=f|Number=s	=	=	=	feminine (was masculine)
+t_1962	=	=	n	n-s---fd-	Case=d|Gender=f|Number=s	=	=	=	feminine (was masculine)
+t_2179	=	=	=	=	=	=	=	they-said	was glossed "he-said"
+t_2327	=	=	l	l-s---ng-	Case=g|Gender=n|Number=s	=	=	=	neuter (was masculine)
+t_2328	=	=	n	n-s---ng-	Case=g|Gender=n|Number=s	=	=	=	neuter (was masculine)
+t_2359	=	=	n	n-s---mn-	Case=n|Gender=m|Number=s	=	=	=	nominative (was genitive)
+t_2409	=	ἄρχων	=	=	=	=	=	=	ἄρχων, not ἄρχω
+t_2575	=	=	n	n-s---nd-	Case=d|Gender=n|Number=s	=	=	=	neuter (was masculine)
+t_2590	=	ἀνθυπατεύω	=	=	=	=	=	=	ἀνθυπατεύω, not ἀνθύπατος
+t_2636	=	δοκέω	=	=	=	=	=	=	δοκέω, not δόξα
+t_2658	=	=	p	p-s---mg-	Case=g|Gender=m|Number=s	=	=	=	genitive masculine singular pronoun (was adverb)
+t_2757	=	=	p	p-s---md-	Case=d|Gender=m|Number=s	=	=	=	dative masculine singular pronoun (was adverb)
+t_2892	=	=	l	l-s---mg-	Case=g|Gender=m|Number=s	=	=	=	masculine (was neuter)
+t_2893	=	=	n	n-s---mg-	Case=g|Gender=m|Number=s	=	=	Satan	genitive masculine singular noun (was accusative masculine singular adjective); a name: a capital
+t_2901	=	=	l	l-s---mg-	Case=g|Gender=m|Number=s	=	=	=	masculine (was neuter)
+t_2902	=	=	n	n-s---mg-	Case=g|Gender=m|Number=s	=	=	=	masculine (was neuter)
+t_2999	=	=	p	p-s---md-	Case=d|Gender=m|Number=s	=	=	=	dative masculine singular pronoun (was nominative feminine singular adjective)

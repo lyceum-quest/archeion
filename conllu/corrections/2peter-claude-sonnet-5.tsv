@@ -1,14 +1,56 @@
 # 2 Peter: Westcott-Hort's capitals at 1:1, and OGA's tagging slips that check-tokens finds.
 token	form	lemma	upos	xpos	feats	head	deprel	gloss	note
-t_1	Σίμων	σίμων	=	=	=	=	=	=	capitals: WH prints the opening in capitals
-t_2	Πέτρος	πέτρος	=	=	=	=	=	=	capitals
+t_1	Σίμων	Σίμων	=	=	=	=	=	=	capitals: WH prints the opening in capitals
+t_2	Πέτρος	Πέτρος	=	=	=	=	=	=	capitals
 t_29	=	ἐπίγνωσις	=	=	=	=	=	=	noun ἐπίγνωσις, not γιγνώσκω
 t_795	=	ἐπίγνωσις	=	=	=	=	=	=	noun ἐπίγνωσις, not γιγνώσκω
 t_114	=	γνῶσις	=	=	=	=	=	=	noun γνῶσις, not γιγνώσκω
 t_1219	=	γνῶσις	=	=	=	=	=	=	noun γνῶσις, not γιγνώσκω
 t_610	=	δόξα	=	=	=	=	=	=	noun δόξα, not δοκέω
-t_486	=	ἔκπαλαι	=	=	=	=	=	=	ἔκπαλαι: lemma ἔκπαλαι (was ἀνέκαθεν; OGA's lemmatiser chose a different word)
+t_486	=	ἔκπαλαι	d	d--------	_	=	=	=	ἔκπαλαι: lemma ἔκπαλαι (was ἀνέκαθεν; OGA's lemmatiser chose a different word); adverb (was aorist active infinitive)
 t_553	=	ἄθεσμος	=	=	=	=	=	=	ἀθέσμων: lemma ἄθεσμος (was ἄνομος; OGA's lemmatiser chose a different word)
 t_945	=	ἔκπαλαι	=	=	=	=	=	=	ἔκπαλαι: lemma ἔκπαλαι (was ἀνέκαθεν; OGA's lemmatiser chose a different word)
 t_1129	=	ἄσπιλος	=	=	=	=	=	=	ἄσπιλοι: lemma ἄσπιλος (was ἄμωμος; OGA's lemmatiser chose a different word)
 t_1206	=	ἄθεσμος	=	=	=	=	=	=	ἀθέσμων: lemma ἄθεσμος (was ἄνομος; OGA's lemmatiser chose a different word)
+lemma:βαλαάμ	=	Βαλαάμ	=	=	=	=	=	=	a name: a capital
+lemma:βεὼρ	=	βεώρ	=	=	=	=	=	=	one word with βεώρ, its dictionary spelling
+lemma:γομόρρα	=	Γόμορρα	=	=	=	=	=	=	one word with Γόμορρα, its dictionary spelling
+lemma:θεῖος1	=	θεῖος	=	=	=	=	=	=	one word with θεῖος: the homograph number goes
+lemma:καταίρω	=	κατάρα	=	=	=	=	=	=	κατάρα, not καταίρω
+lemma:καταδικάζω	=	κατακρίνω	=	=	=	=	=	=	κατακρίνω, not καταδικάζω
+lemma:καταδουλόω	=	δουλόω	=	=	=	=	=	=	δουλόω, not καταδουλόω
+lemma:λέγω3	=	λέγω	=	=	=	=	=	=	one word with λέγω: the homograph number goes
+lemma:λὼτ	=	Λώτ	=	=	=	=	=	=	one word with Λώτ, its dictionary spelling
+lemma:ματαιότητ	=	ματαιότης	=	=	=	=	=	=	ματαιότης, not ματαιότητ
+lemma:μεγαλοπρέπεια	=	μεγαλειότης	=	=	=	=	=	=	μεγαλειότης, not μεγαλοπρέπεια
+lemma:μοιχίς	=	μοιχαλίς	=	=	=	=	=	=	μοιχαλίς, not μοιχίς
+lemma:νῶε	=	Νῶε	=	=	=	=	=	=	a name: a capital
+lemma:πέτρος	=	Πέτρος	=	=	=	=	=	=	a name: a capital
+lemma:παῦλος	=	Παῦλος	=	=	=	=	=	=	a name: a capital
+lemma:σίμων	=	Σίμων	=	=	=	=	=	=	a name: a capital
+lemma:συνευωχέω	=	συνευωχέομαι	=	=	=	=	=	=	συνευωχέομαι, not συνευωχέω
+lemma:σόδομα	=	Σόδομα	=	=	=	=	=	=	a name: a capital
+lemma:ταρταρέω	=	ταρταρόω	=	=	=	=	=	=	ταρταρόω, not ταρταρέω
+lemma:ταχύς	=	ταχινός	=	=	=	=	=	=	ταχινός, not ταχύς
+lemma:φιλαδέλφεια	=	φιλαδελφία	=	=	=	=	=	=	φιλαδελφία, not φιλαδέλφεια
+lemma:χριστός	=	Χριστός	=	=	=	=	=	=	a name: a capital
+lemma:ψευδής	=	ψευδοπροφήτης	=	=	=	=	=	=	ψευδοπροφήτης, not ψευδής
+lemma:ἀνόμοιος	=	ἄνομος	=	=	=	=	=	=	ἄνομος, not ἀνόμοιος
+lemma:ἐμπλακῆναι	=	ἐμπλέκω	=	=	=	=	=	=	ἐμπλέκω, not ἐμπλακῆναι
+lemma:ἤ1	=	ἤ	=	=	=	=	=	=	one word with ἤ: the homograph number goes
+lemma:ἰησοῦς	=	Ἰησοῦς	=	=	=	=	=	=	a name: a capital
+t_63	=	=	p	p-p---ng-	Case=g|Gender=n|Number=p	=	=	=	genitive neuter plural (was accusative feminine singular)
+t_167	=	=	p	p-s---md-	Case=d|Gender=m|Number=s	=	=	=	dative masculine singular (was accusative neuter plural)
+t_375	=	=	p	p-s---nd-	Case=d|Gender=n|Number=s	=	=	=	dative singular (was accusative plural)
+t_535	=	=	n	n-p---ng-	Case=g|Gender=n|Number=p	=	=	=	neuter (was masculine)
+t_543	=	=	a	a-p---md-	Case=d|Gender=m|Number=p	=	=	=	dative masculine plural adjective (was accusative feminine singular noun)
+t_643	=	=	n	n-s---fa-	Case=a|Gender=f|Number=s	=	=	=	accusative feminine singular (was dative masculine plural)
+t_657	=	=	v	v3pfip---	Mood=i|Number=p|Person=3|Tense=f|Voice=p	=	=	=	passive (was middle)
+t_782	=	=	v	v3srie---	Mood=i|Number=s|Person=3|Tense=r|Voice=e	=	=	=	perfect indicative (was present subjunctive)
+t_850	=	=	n	n-s---fn-	Case=n|Gender=f|Number=s	=	=	=	nominative feminine singular noun (was conjunction)
+t_906	=	=	n	n-p---mn-	Case=n|Gender=m|Number=p	=	=	=	nominative masculine plural noun (was present indicative 3rd plural)
+t_991	=	=	a	a-s---nn-	Case=n|Gender=n|Number=s	=	=	=	nominative neuter singular adjective (was genitive neuter plural pronoun)
+t_1023	=	=	n	n-s---fa-	Case=a|Gender=f|Number=s	=	=	=	feminine (was masculine)
+t_1057	=	καυσόομαι	=	=	=	=	=	=	καυσόομαι, not καίω
+t_1102	=	=	v	v-pfpmnn-	Case=n|Gender=n|Mood=p|Number=p|Tense=f|Voice=m	=	=	=	future (was aorist)
+t_1144	=	=	v	v2ppme---	Mood=m|Number=p|Person=2|Tense=p|Voice=e	=	=	=	present imperative (was imperfect indicative)
