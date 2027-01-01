@@ -3,7 +3,7 @@ token	form	lemma	upos	xpos	feats	head	deprel	gloss	note
 lemma:μη	=	μή	=	=	=	=	=	=	unaccented duplicate of the lemma μή
 t_27650	=	=	=	v3siia---	Mood=i|Number=s|Person=3|Tense=i|Voice=a	=	=	=	imperfect of συλάω
 t_28987	=	=	=	=	=	t_28991	=	=	re-hung on the verb τάμον
-t_28988	=	=	=	=	=	t_28991	=	=	re-hung on the verb τάμον
+t_28988	=	ἕ	=	=	=	t_28991	=	=	re-hung on the verb τάμον; ἕ, not ὁ
 t_28989	=	=	=	=	=	t_28991	=	=	re-hung on the verb τάμον
 t_28990	=	=	=	=	=	t_28991	=	=	re-hung on the verb τάμον
 t_28991	=	=	v	v3paia---	Mood=i|Number=p|Person=3|Tense=a|Voice=a	0	PRED	=	τάμον is the verb (aorist of τέμνω)
@@ -15,7 +15,347 @@ t_30236	=	=	n	n-p---na-	Case=a|Gender=n|Number=p	=	=	=	noun αἶσχος
 t_30497	=	=	=	=	=	t_30508	=	=	re-hung on ἐξοίχεται
 t_30498	=	=	=	=	=	t_30508	=	=	re-hung on ἐξοίχεται
 t_30500	=	=	=	=	=	t_30508	=	=	re-hung on ἐξοίχεται
-t_30502	=	εἰνάτηρ	n	n-p---fg-	Case=g|Gender=f|Number=p	t_30498	OBJ	=	noun εἰνάτηρ, after ἐς like γαλόων
+t_30502	=	εἰνάτερες	n	n-p---fg-	Case=g|Gender=f|Number=p	t_30498	OBJ	=	noun εἰνάτηρ, after ἐς like γαλόων
 t_30503	=	=	a	a-p---fg-	Case=g|Gender=f|Number=p	t_30502	ATR	=	adjective, not a verb
-t_27583	=	δρῆσος	=	=	=	=	=	=	Δρῆσον, the Trojan Dresus (lemma was δράω)
+t_27583	=	Δρῆσος	=	=	=	=	=	=	Δρῆσον, the Trojan Dresus (lemma was δράω)
 t_30800	=	ὀρεστιάς	=	=	=	=	=	=	ὀρεστιάδες: lemma ὀρεστιάς (was αἵγες; OGA's lemmatiser chose a different word)
+lemma:αἰνείας	=	Αἰνείας	=	=	=	=	=	=	a name: a capital
+lemma:αἰολίη	=	Αἰολίδης	=	=	=	=	=	=	Αἰολίδης, not αἰολίη
+lemma:αἴας	=	Αἴας	=	=	=	=	=	=	a name: a capital
+lemma:αἴσηπος	=	Αἴσηπος	=	=	=	=	=	=	a name: a capital
+lemma:βελλεροφόντης	=	Βελλεροφόντης	=	=	=	=	=	=	a name: a capital
+lemma:βουκολίον	=	Βουκολίων	=	=	=	=	=	=	Βουκολίων, not βουκολίον
+lemma:βουκολίων	=	Βουκολίων	=	=	=	=	=	=	a name: a capital
+lemma:βουλευτής	=	βουλευτός	=	=	=	=	=	=	βουλευτός, not βουλευτής
+lemma:γαλόος	=	γάλως	=	=	=	=	=	=	γάλως, not γαλόος
+lemma:γλαύκος	=	Γλαῦκος	=	=	=	=	=	=	one word with Γλαῦκος, its dictionary spelling
+lemma:γλαῦκος	=	Γλαῦκος	=	=	=	=	=	=	a name: a capital
+lemma:γνῶσις	=	γιγνώσκω	=	=	=	=	=	=	γιγνώσκω, not γνῶσις
+lemma:δαμάω	=	δαμάζω	=	=	=	=	=	=	δαμάζω, not δαμάω
+lemma:δαναοί	=	Δαναοί	=	=	=	=	=	=	a name: a capital
+lemma:διομήδης	=	Διομήδης	=	=	=	=	=	=	a name: a capital
+lemma:διόνυσος	=	Διόνυσος	=	=	=	=	=	=	a name: a capital
+lemma:δρύας	=	Δρύας	=	=	=	=	=	=	a name: a capital
+lemma:δρῆσος	=	Δρῆσος	=	=	=	=	=	=	a name: a capital
+lemma:δᾶερ	=	δαήρ	=	=	=	=	=	=	one word with δαήρ, its dictionary spelling
+lemma:εἰνάτηρ	=	εἰνάτερες	=	=	=	=	=	=	εἰνάτερες, not εἰνάτηρ
+lemma:εἶπον	=	λέγω	=	=	=	=	=	=	one verb with λέγω, as the other works have it
+lemma:εὐρύαλος	=	Εὐρύαλος	=	=	=	=	=	=	a name: a capital
+lemma:εὐρύπυλος	=	Εὐρύπυλος	=	=	=	=	=	=	a name: a capital
+lemma:εὔσσυτος	=	Εὔσσυτος	=	=	=	=	=	=	a name: a capital
+lemma:ζεύς	=	Ζεύς	=	=	=	=	=	=	a name: a capital
+lemma:ζώγρει	=	ζωγρέω	=	=	=	=	=	=	ζωγρέω, not ζώγρει
+lemma:θέτις	=	Θέτις	=	=	=	=	=	=	a name: a capital
+lemma:θαρσέω	=	θάρσος	=	=	=	=	=	=	θάρσος, not θαρσέω
+lemma:θεανώ	=	Θεανώ	=	=	=	=	=	=	a name: a capital
+lemma:θεῖος1	=	θεῖος	=	=	=	=	=	=	one word with θεῖος: the homograph number goes
+lemma:θνῄσκω	=	θνήσκω	=	=	=	=	=	=	one word with θνήσκω, its dictionary spelling
+lemma:θρᾷξ	=	Θρᾷξ	=	=	=	=	=	=	a name: a capital
+lemma:κίλιξ	=	Κίλιξ	=	=	=	=	=	=	a name: a capital
+lemma:κακομηχάνω	=	κακομήχανος	=	=	=	=	=	=	κακομήχανος, not κακομηχάνω
+lemma:καλάσιος	=	Καλάσιος	=	=	=	=	=	=	a name: a capital
+lemma:καρτίστην	=	κάρτιστος	=	=	=	=	=	=	κάρτιστος, not καρτίστην
+lemma:καταχεύω	=	καταχέω	=	=	=	=	=	=	καταχέω, not καταχεύω
+lemma:κισσηίς	=	Κισσηίς	=	=	=	=	=	=	a name: a capital
+lemma:κραίνω	=	κροαίνω	=	=	=	=	=	=	κροαίνω, not κραίνω
+lemma:κρονίδης	=	Κρονίδης	=	=	=	=	=	=	a name: a capital
+lemma:κρονίων	=	Κρονίων	=	=	=	=	=	=	a name: a capital
+lemma:κρόνος	=	Κρόνος	=	=	=	=	=	=	a name: a capital
+lemma:κυδιανείρα	=	κυδιάνειρα	=	=	=	=	=	=	one word with κυδιάνειρα, its dictionary spelling
+lemma:λήιτος	=	Λήιτος	=	=	=	=	=	=	a name: a capital
+lemma:λαοδάμεια	=	Λαοδάμεια	=	=	=	=	=	=	a name: a capital
+lemma:λαοδίκη	=	Λαοδίκη	=	=	=	=	=	=	a name: a capital
+lemma:λαοδαμείη	=	Λαοδαμείη	=	=	=	=	=	=	a name: a capital
+lemma:λαομέδων	=	Λαομέδων	=	=	=	=	=	=	a name: a capital
+lemma:λαπάρη	=	λαπάρα	=	=	=	=	=	=	λαπάρα, not λαπάρη
+lemma:λυκία	=	Λυκία	=	=	=	=	=	=	a name: a capital
+lemma:λυκοῦργος	=	Λυκοῦργος	=	=	=	=	=	=	a name: a capital
+lemma:λυκόοργος	=	Λυκόοργος	=	=	=	=	=	=	a name: a capital
+lemma:λύκιος	=	Λύκιος	=	=	=	=	=	=	a name: a capital
+lemma:μείλινος	=	μέλινος	=	=	=	=	=	=	μέλινος, not μείλινος
+lemma:μελάνθιος	=	Μελάνθιος	=	=	=	=	=	=	a name: a capital
+lemma:μενέλαος	=	Μενέλαος	=	=	=	=	=	=	a name: a capital
+lemma:μεσηίς	=	Μεσηίς	=	=	=	=	=	=	a name: a capital
+lemma:μετασεύω	=	μετασσεύομαι	=	=	=	=	=	=	μετασσεύομαι, not μετασεύω
+lemma:μετεράω	=	μετέρχομαι	=	=	=	=	=	=	μετέρχομαι, not μετεράω
+lemma:μηκιστηιάδης	=	Μηκιστηιάδης	=	=	=	=	=	=	a name: a capital
+lemma:νέστωρ	=	Νέστωρ	=	=	=	=	=	=	a name: a capital
+lemma:νεστορίδης	=	Νεστορίδης	=	=	=	=	=	=	a name: a capital
+lemma:νυσήιος	=	Νυσήιος	=	=	=	=	=	=	a name: a capital
+lemma:ξάνθος	=	Ξάνθος	=	=	=	=	=	=	a name: a capital
+lemma:ξάνθός	=	Ξάνθος	=	=	=	=	=	=	one word with Ξάνθος, its dictionary spelling
+lemma:οἰνεύς	=	Οἰνεύς	=	=	=	=	=	=	a name: a capital
+lemma:οὐράνιος	=	ἐπουράνιος	=	=	=	=	=	=	ἐπουράνιος, not οὐράνιος
+lemma:πάρις	=	Πάρις	=	=	=	=	=	=	a name: a capital
+lemma:πέργαμον	=	Πέργαμον	=	=	=	=	=	=	a name: a capital
+lemma:πήδασος	=	Πήδασος	=	=	=	=	=	=	a name: a capital
+lemma:παλλάς	=	Παλλάς	=	=	=	=	=	=	a name: a capital
+lemma:περκώσιος	=	Περκώσιος	=	=	=	=	=	=	a name: a capital
+lemma:πιδύτης	=	Πιδύτης	=	=	=	=	=	=	a name: a capital
+lemma:πλάξ	=	Πλάκος	=	=	=	=	=	=	Πλάκος, not πλάξ
+lemma:πολυποίτης	=	Πολυποίτης	=	=	=	=	=	=	a name: a capital
+lemma:πομπή	=	πομπεύς	=	=	=	=	=	=	πομπεύς, not πομπή
+lemma:πρίαμος	=	Πρίαμος	=	=	=	=	=	=	a name: a capital
+lemma:πριαμίδης	=	Πριαμίδης	=	=	=	=	=	=	a name: a capital
+lemma:προῖτος	=	Προῖτος	=	=	=	=	=	=	a name: a capital
+lemma:πρόειμι	=	Προῖτος	=	=	=	=	=	=	Προῖτος, not πρόειμι
+lemma:πρόιτος	=	Προῖτος	=	=	=	=	=	=	one word with Προῖτος, its dictionary spelling
+lemma:πόρκη	=	πόρκης	=	=	=	=	=	=	πόρκης, not πόρκη
+lemma:πόρος	=	πόρω	=	=	=	=	=	=	πόρω, not πόρος
+lemma:πῆλος	=	πάλλω	=	=	=	=	=	=	πάλλω, not πῆλος
+lemma:σίσυφος	=	Σίσυφος	=	=	=	=	=	=	a name: a capital
+lemma:σαρπηδών	=	Σαρπηδών	=	=	=	=	=	=	a name: a capital
+lemma:σατνιόεις	=	Σατνιόεις	=	=	=	=	=	=	a name: a capital
+lemma:σιδόνιος	=	Σιδόνιος	=	=	=	=	=	=	a name: a capital
+lemma:σιμόεις	=	Σιμόεις	=	=	=	=	=	=	a name: a capital
+lemma:σκαμάνδριος	=	Σκαμάνδριος	=	=	=	=	=	=	a name: a capital
+lemma:συνίημι	=	σύνειμι2	=	=	=	=	=	=	σύνειμι2, not συνίημι
+lemma:σόλυμοι	=	Σόλυμοι	=	=	=	=	=	=	a name: a capital
+lemma:τέγος	=	τέγεος	=	=	=	=	=	=	τέγεος, not τέγος
+lemma:τελαμών	=	Τελαμών	=	=	=	=	=	=	a name: a capital
+lemma:τευθρανίδης	=	Τευθρανίδης	=	=	=	=	=	=	a name: a capital
+lemma:τεῦκρος	=	Τεῦκρος	=	=	=	=	=	=	a name: a capital
+lemma:τροία	=	Τροία	=	=	=	=	=	=	a name: a capital
+lemma:τρώς	=	Τρώς	=	=	=	=	=	=	a name: a capital
+lemma:τρῳάς	=	Τρῳάς	=	=	=	=	=	=	a name: a capital
+lemma:τυδείδης	=	Τυδείδης	=	=	=	=	=	=	a name: a capital
+lemma:τυδεύς	=	Τυδεύς	=	=	=	=	=	=	a name: a capital
+lemma:χήρ	=	χήρα	=	=	=	=	=	=	χήρα, not χήρ
+lemma:χήρης	=	χήρα	=	=	=	=	=	=	χήρα, not χήρης
+lemma:ἀίδης	=	Ἀΐδης	=	=	=	=	=	=	Ἀΐδης, not ἀίδης
+lemma:ἀβάρβαρος	=	Ἀβάρβαρος	=	=	=	=	=	=	a name: a capital
+lemma:ἀγαμέμνων	=	Ἀγαμέμνων	=	=	=	=	=	=	a name: a capital
+lemma:ἀδελφειός	=	ἀδελφός	=	=	=	=	=	=	ἀδελφός, not ἀδελφειός
+lemma:ἀθήνη	=	Ἀθήνη	=	=	=	=	=	=	a name: a capital
+lemma:ἀκάμας	=	Ἀκάμας	=	=	=	=	=	=	a name: a capital
+lemma:ἀλάλημαι	=	ἀολλίζω	=	=	=	=	=	=	ἀολλίζω, not ἀλάλημαι
+lemma:ἀλέξανδρος	=	Ἀλέξανδρος	=	=	=	=	=	=	a name: a capital
+lemma:ἀλήιος	=	Ἀλήιος	=	=	=	=	=	=	a name: a capital
+lemma:ἀλεώμεθα	=	ἀλάομαι	=	=	=	=	=	=	ἀλάομαι, not ἀλεώμεθα
+lemma:ἀμαζών	=	Ἀμαζών	=	=	=	=	=	=	a name: a capital
+lemma:ἀνάλωσις	=	ἀνάλκεια	=	=	=	=	=	=	ἀνάλκεια, not ἀνάλωσις
+lemma:ἀναστρέφω	=	ἀνατρέπω	=	=	=	=	=	=	ἀνατρέπω, not ἀναστρέφω
+lemma:ἀνδρομάχη	=	Ἀνδρομάχη	=	=	=	=	=	=	a name: a capital
+lemma:ἀντήνωρ	=	Ἀντήνωρ	=	=	=	=	=	=	a name: a capital
+lemma:ἀντίλοχος	=	Ἀντίλοχος	=	=	=	=	=	=	a name: a capital
+lemma:ἀποέρσω	=	ἀπόερσε	=	=	=	=	=	=	ἀπόερσε, not ἀποέρσω
+lemma:ἀράω	=	ἀράομαι	=	=	=	=	=	=	ἀράομαι, not ἀράω
+lemma:ἀρίσβη	=	Ἀρίσβη	=	=	=	=	=	=	a name: a capital
+lemma:ἀργεῖος	=	Ἀργεῖος	=	=	=	=	=	=	a name: a capital
+lemma:ἀρετάων	=	Ἀρετάων	=	=	=	=	=	=	a name: a capital
+lemma:ἀστυάναξ	=	Ἀστυάναξ	=	=	=	=	=	=	a name: a capital
+lemma:ἀστύαλος	=	Ἀστύαλος	=	=	=	=	=	=	a name: a capital
+lemma:ἀτέρπους	=	ἄτερπος	=	=	=	=	=	=	ἄτερπος, not ἀτέρπους
+lemma:ἀτρείδης	=	Ἀτρείδης	=	=	=	=	=	=	a name: a capital
+lemma:ἀτρεύς	=	Ἀτρεύς	=	=	=	=	=	=	a name: a capital
+lemma:ἀτυχέω	=	ἀτύζομαι	=	=	=	=	=	=	ἀτύζομαι, not ἀτυχέω
+lemma:ἀφαμαρτέω	=	ἀφαμαρτάνω	=	=	=	=	=	=	ἀφαμαρτάνω, not ἀφαμαρτέω
+lemma:ἀχαιός	=	Ἀχαιός	=	=	=	=	=	=	a name: a capital
+lemma:ἀχιλλεύς	=	Ἀχιλλεύς	=	=	=	=	=	=	a name: a capital
+lemma:ἄβληρος	=	Ἄβληρος	=	=	=	=	=	=	a name: a capital
+lemma:ἄδρηστος	=	ἄδραστος	=	=	=	=	=	=	ἄδραστος, not ἄδρηστος
+lemma:ἄντεια	=	Ἄντεια	=	=	=	=	=	=	a name: a capital
+lemma:ἄξυλος	=	Ἄξυλος	=	=	=	=	=	=	a name: a capital
+lemma:ἄργος	=	Ἄργος	=	=	=	=	=	=	a name: a capital
+lemma:ἄρειος	=	Ἄρειος	=	=	=	=	=	=	a name: a capital
+lemma:ἄρης	=	Ἄρης	=	=	=	=	=	=	a name: a capital
+lemma:ἄρτεμις	=	Ἄρτεμις	=	=	=	=	=	=	a name: a capital
+lemma:ἐγκλείω	=	ἐγκλίνω	=	=	=	=	=	=	ἐγκλίνω, not ἐγκλείω
+lemma:ἐνεικέω	=	νεικέω	=	=	=	=	=	=	νεικέω, not ἐνεικέω
+lemma:ἐντροπαλίζω	=	ἐντροπαλίζομαι	=	=	=	=	=	=	ἐντροπαλίζομαι, not ἐντροπαλίζω
+lemma:ἐξαπολοία	=	ἐξαπόλλυμι	=	=	=	=	=	=	ἐξαπόλλυμι, not ἐξαπολοία
+lemma:ἐποτρύνητος	=	ἐποτρύνω	=	=	=	=	=	=	ἐποτρύνω, not ἐποτρύνητος
+lemma:ἐρινεόν	=	ἐρινεός	=	=	=	=	=	=	ἐρινεός, not ἐρινεόν
+lemma:ἐρυκακέω	=	ἐρύκω	=	=	=	=	=	=	ἐρύκω, not ἐρυκακέω
+lemma:ἐφύρα	=	Ἐφύρα	=	=	=	=	=	=	a name: a capital
+lemma:ἐφύρομαι	=	Ἐφύρη	=	=	=	=	=	=	Ἐφύρη, not ἐφύρομαι
+lemma:ἑκάβη	=	Ἑκάβη	=	=	=	=	=	=	a name: a capital
+lemma:ἑκτορίδης	=	Ἑκτορίδης	=	=	=	=	=	=	a name: a capital
+lemma:ἑλένη	=	Ἑλένη	=	=	=	=	=	=	a name: a capital
+lemma:ἑλκεσιπέπλοος	=	ἑλκεσίπεπλος	=	=	=	=	=	=	ἑλκεσίπεπλος, not ἑλκεσιπέπλοος
+lemma:ἑπτὰ	=	ἑπτά	=	=	=	=	=	=	one word with ἑπτά, its dictionary spelling
+lemma:ἔλατος	=	Ἔλατος	=	=	=	=	=	=	a name: a capital
+lemma:ἔστε	=	εἰμί	=	=	=	=	=	=	εἰμί, not ἔστε
+lemma:ἔτος	=	ἔτης	=	=	=	=	=	=	ἔτης, not ἔτος
+lemma:ἕκτωρ	=	Ἕκτωρ	=	=	=	=	=	=	a name: a capital
+lemma:ἕλενος	=	Ἕλενος	=	=	=	=	=	=	a name: a capital
+lemma:ἠετίων	=	Ἠετίων	=	=	=	=	=	=	a name: a capital
+lemma:ἠκέστης	=	ἤκεστος	=	=	=	=	=	=	ἤκεστος, not ἠκέστης
+lemma:ἤ1	=	ἤ	=	=	=	=	=	=	one word with ἤ: the homograph number goes
+lemma:ἰδομενεύς	=	Ἰδομενεύς	=	=	=	=	=	=	a name: a capital
+lemma:ἰός	=	ἴος	=	=	=	=	=	=	ἴος, not ἰός
+lemma:ἱερόν	=	ἱερός	=	=	=	=	=	=	ἱερός, not ἱερόν
+lemma:ἱπποδάμας	=	ἱππόδαμος	=	=	=	=	=	=	ἱππόδαμος, not ἱπποδάμας
+lemma:ἱππόλοχος	=	Ἱππόλοχος	=	=	=	=	=	=	a name: a capital
+lemma:ἴλιον	=	Ἴλιον	=	=	=	=	=	=	a name: a capital
+lemma:ἴλιος	=	Ἴλιος	=	=	=	=	=	=	a name: a capital
+lemma:ἴσανδρος	=	Ἴσανδρος	=	=	=	=	=	=	a name: a capital
+lemma:ἴσανδρός	=	Ἴσανδρος	=	=	=	=	=	=	one word with Ἴσανδρος, its dictionary spelling
+lemma:ὀδυσσεύς	=	Ὀδυσσεύς	=	=	=	=	=	=	a name: a capital
+lemma:ὀλύμπιος	=	Ὀλύμπιος	=	=	=	=	=	=	a name: a capital
+lemma:ὀφέλτιος	=	Ὀφέλτιος	=	=	=	=	=	=	a name: a capital
+lemma:ὀχέω	=	ὄχος	=	=	=	=	=	=	ὄχος, not ὀχέω
+lemma:ὑπέρειμι	=	Ὑπέρεια	=	=	=	=	=	=	Ὑπέρεια, not ὑπέρειμι
+lemma:ὑπείροχος	=	ὑπέροχος	=	=	=	=	=	=	ὑπέροχος, not ὑπείροχος
+lemma:ὑποπλακίη	=	ὑποπλάκιος	=	=	=	=	=	=	ὑποπλάκιος, not ὑποπλακίη
+t_27436	=	οἰόομαι	=	=	=	=	=	=	οἰόομαι, not οἴομαι
+t_27495	=	κόρυθος	=	=	=	=	=	=	κόρυθος, not κόρυς
+t_27549	=	ἕ	=	=	=	=	=	=	ἕ, not ὁ
+t_27574	=	=	v	v3siia---	Mood=i|Number=s|Person=3|Tense=i|Voice=a	=	=	=	active (was imperfect indicative 3rd singular)
+t_27581	=	=	v	v3daia---	Mood=i|Number=d|Person=3|Tense=a|Voice=a	=	=	=	aorist (was imperfect)
+t_27606	=	=	n	n-s---mn-	Case=n|Gender=m|Number=s	=	=	=	nominative singular (was genitive plural)
+t_27692	=	=	n	n-s---ma-	Case=a|Gender=m|Number=s	=	=	=	masculine (was feminine)
+t_27724	=	=	v	v-dappmn-	Case=n|Gender=m|Mood=p|Number=d|Tense=a|Voice=p	=	=	=	dual (was plural)
+t_27725	=	=	a	a-s---md-	Case=d|Gender=m|Number=s	=	=	=	masculine (was neuter)
+t_27760	=	ἕ	=	=	=	=	=	=	ἕ, not ὁ
+t_27803	=	=	p	p2s---cd-	Case=d|Gender=c|Number=s|Person=2	=	=	=	dative singular pronoun (was dative singular pronoun)
+t_27818	=	=	v	v3saim---	Mood=i|Number=s|Person=3|Tense=a|Voice=m	=	=	=	middle (was aorist indicative 3rd singular)
+t_28053	=	αὐτοῦ	=	=	=	=	=	=	αὐτοῦ, not αὐτός
+t_28057	=	=	v	v2pama---	Mood=m|Number=p|Person=2|Tense=a|Voice=a	=	=	=	aorist (was present)
+t_28079	=	=	v	v2dasa---	Mood=s|Number=d|Person=2|Tense=a|Voice=a	=	=	=	aorist subjunctive 2nd dual (was imperfect indicative 3rd plural)
+t_28131	=	ἕ	=	=	=	=	=	=	ἕ, not ὁ
+t_28140	=	ἕ	=	=	=	=	=	=	ἕ, not ὁ
+t_28152	=	ἕ	=	=	=	=	=	=	ἕ, not ὁ
+t_28158	=	=	n	n-p---fa-	Case=a|Gender=f|Number=p	=	=	=	accusative plural (was nominative singular)
+t_28201	=	=	v	v1plia---	Mood=i|Number=p|Person=1|Tense=l|Voice=a	=	=	=	pluperfect (was imperfect)
+t_28218	=	ἕ	=	=	=	=	=	=	ἕ, not ὁ
+t_28274	=	=	v	v3piia---	Mood=i|Number=p|Person=3|Tense=i|Voice=a	=	=	=	imperfect (was aorist)
+t_28301	=	=	v	v2ppma---	Mood=m|Number=p|Person=2|Tense=p|Voice=a	=	=	=	imperative (was indicative)
+t_28317	=	=	n	n-p---md-	Case=d|Gender=m|Number=p	=	=	=	dative masculine plural (was accusative feminine singular)
+t_28340	=	=	n	n-p---na-	Case=a|Gender=n|Number=p	=	=	=	accusative neuter plural (was nominative feminine singular)
+t_28363	=	=	v	v3diia---	Mood=i|Number=d|Person=3|Tense=i|Voice=a	=	=	=	imperfect indicative 3rd dual (was present infinitive)
+t_28364	=	=	v	v-drpamn-	Case=n|Gender=m|Mood=p|Number=d|Tense=r|Voice=a	=	=	=	perfect participle nominative masculine dual (was future indicative 1st singular)
+t_28384	=	τίς	=	=	=	=	=	=	τίς, not τις
+t_28425	=	μένος	=	=	=	=	=	=	μένος, not μένω
+t_28483	=	=	n	n-s---md-	Case=d|Gender=m|Number=s	=	=	=	masculine (was feminine)
+t_28504	=	=	n	n-s---fd-	Case=d|Gender=f|Number=s	=	=	=	feminine (was masculine)
+t_28609	=	=	p	p-s---fn-	Case=n|Gender=f|Number=s	=	=	=	nominative feminine singular pronoun (was adverb)
+t_28612	=	=	p	p-s---fn-	Case=n|Gender=f|Number=s	=	=	=	nominative feminine singular pronoun (was adverb)
+t_28622	=	=	c	c--------	_	=	=	=	conjunction (was accusative feminine singular noun)
+t_28644	=	=	v	v3siia---	Mood=i|Number=s|Person=3|Tense=i|Voice=a	=	=	=	active (was imperfect indicative 3rd singular)
+t_28678	=	ἕ	=	=	=	=	=	=	ἕ, not ὁ
+t_28688	=	=	v	v3saia---	Mood=i|Number=s|Person=3|Tense=a|Voice=a	=	=	=	aorist (was imperfect)
+t_28699	=	ἕ	=	=	=	=	=	=	ἕ, not ὁ
+t_28732	=	=	v	v2sroa---	Mood=o|Number=s|Person=2|Tense=r|Voice=a	=	=	=	perfect active optative (was aorist passive indicative)
+t_28737	=	=	v	v2sama---	Mood=m|Number=s|Person=2|Tense=a|Voice=a	=	=	=	aorist (was present)
+t_28749	=	=	v	v3saim---	Mood=i|Number=s|Person=3|Tense=a|Voice=m	=	=	=	middle (was aorist indicative 3rd singular)
+t_28791	=	=	v	v3slia---	Mood=i|Number=s|Person=3|Tense=l|Voice=a	=	=	=	3rd (was 1st)
+t_28794	=	=	c	c--------	_	=	=	=	conjunction (was nominative feminine singular noun)
+t_28847	=	ἕ	=	=	=	=	=	=	ἕ, not ὁ
+t_28867	=	=	v	v--ana---	Mood=n|Tense=a|Voice=a	=	=	=	aorist (was perfect)
+t_28924	=	=	a	a-p---fa-	Case=a|Gender=f|Number=p	=	=	=	accusative feminine plural adjective (was aorist active participle nominative masculine singular)
+t_28967	=	αὐτοῦ	=	=	=	=	=	=	αὐτοῦ, not αὐτός
+t_28980	=	ἕ	=	=	=	=	=	=	ἕ, not ὁ
+t_29008	=	=	n	n-s---md-	Case=d|Gender=m|Number=s	=	=	=	masculine (was feminine)
+t_29025	=	=	a	a-s---ma-	Case=a|Gender=m|Number=s	=	=	=	masculine (was feminine)
+t_29026	=	=	n	n-s---ma-	Case=a|Gender=m|Number=s	=	=	=	masculine (was feminine)
+t_29027	=	=	a	a-s---ma-	Case=a|Gender=m|Number=s	=	=	=	masculine (was feminine)
+t_29056	=	ἕ	=	=	=	=	=	=	ἕ, not ὁ
+t_29121	=	τοι	=	=	=	=	=	=	τοι, not σύ
+t_29130	=	=	v	v3saim---	Mood=i|Number=s|Person=3|Tense=a|Voice=m	=	=	=	middle (was aorist indicative 3rd singular)
+t_29217	=	Θῆβαι	=	=	=	=	=	=	Θῆβαι, not θήβη
+t_29222	=	τῷ	=	=	=	=	=	=	τῷ, not ὁ
+t_29267	=	=	v	v1sasa---	Mood=s|Number=s|Person=1|Tense=a|Voice=a	=	=	=	aorist subjunctive (was present indicative)
+t_29282	=	=	v	v1pasa---	Mood=s|Number=p|Person=1|Tense=a|Voice=a	=	=	=	aorist subjunctive (was future indicative)
+t_29303	=	=	v	v3daia---	Mood=i|Number=d|Person=3|Tense=a|Voice=a	=	=	=	active dual (was middle plural)
+t_29318	=	=	n	n-s---ma-	Case=a|Gender=m|Number=s	=	=	=	masculine singular (was neuter plural)
+t_29327	=	=	n	n-s---mn-	Case=n|Gender=m|Number=s	=	=	=	masculine (was feminine)
+t_29334	=	=	n	n-s---fa-	Case=a|Gender=f|Number=s	=	=	=	feminine (was masculine)
+t_29340	=	=	=	=	=	=	=	of-Trojans	a name: a capital
+t_29342	=	=	=	=	=	=	=	they-ran	was glossed "came-running"
+t_29350	=	=	n	n-p---ma-	Case=a|Gender=m|Number=p	=	=	=	masculine (was feminine)
+t_29427	=	ἕ	=	=	=	=	=	=	ἕ, not ὁ
+t_29441	=	ἕ	=	=	=	=	=	=	ἕ, not ὁ
+t_29464	=	=	=	=	=	=	=	of-the-Achaeans	a name: a capital
+t_29483	=	=	v	v2spma---	Mood=m|Number=s|Person=2|Tense=p|Voice=a	=	=	=	present active imperative 2nd singular (was particle)
+t_29484	=	=	c	c--------	_	=	=	=	conjunction (was accusative neuter plural noun)
+t_29486	=	=	p	p2s---cd-	Case=d|Gender=c|Number=s|Person=2	=	=	=	dative singular pronoun (was dative singular pronoun)
+t_29518	=	=	p	p2s---mn-	Case=n|Gender=m|Number=s|Person=2	=	=	=	nominative masculine singular pronoun (was nominative feminine singular noun)
+t_29522	=	=	n	n-p---md-	Case=d|Gender=m|Number=p	=	=	for-kinsmen	masculine (was feminine); was glossed "through-years"
+t_29536	=	=	a	a-s---ma-	Case=a|Gender=m|Number=s	=	=	=	accusative masculine singular adjective (was vocative feminine singular noun)
+t_29562	=	=	n	n-s---md-	Case=d|Gender=m|Number=s	=	=	=	dative masculine singular noun (was dative neuter singular adjective)
+t_29587	=	=	p	p2s---cd-	Case=d|Gender=c|Number=s|Person=2	=	=	=	dative singular pronoun (was dative singular pronoun)
+t_29595	=	=	p	p2s---cd-	Case=d|Gender=c|Number=s|Person=2	=	=	=	dative singular pronoun (was particle)
+t_29608	=	ἕ	=	=	=	=	=	=	ἕ, not ὁ
+t_29614	=	=	n	n-p---fa-	Case=a|Gender=f|Number=p	=	=	=	accusative plural (was nominative singular)
+t_29654	=	=	n	n-s---ma-	Case=a|Gender=m|Number=s	=	=	=	masculine (was feminine)
+t_29666	=	ἕ	=	=	=	=	=	=	ἕ, not ὁ
+t_29669	=	=	v	v3saoa---	Mood=o|Number=s|Person=3|Tense=a|Voice=a	=	=	=	aorist (was present)
+t_29691	=	=	n	n-s---mg-	Case=g|Gender=m|Number=s	=	=	=	masculine (was feminine)
+t_29695	=	=	n	n-s---fa-	Case=a|Gender=f|Number=s	=	=	=	feminine singular (was neuter plural)
+t_29707	=	=	n	n-p---na-	Case=a|Gender=n|Number=p	=	=	=	plural (was singular)
+t_29728	=	ἕ	=	=	=	=	=	=	ἕ, not ὁ
+t_29741	=	=	v	v-sapamn-	Case=n|Gender=m|Mood=p|Number=s|Tense=a|Voice=a	=	=	=	aorist (was perfect)
+t_29844	=	=	a	a-s---fv-	Case=v|Gender=f|Number=s	=	=	=	vocative (was nominative)
+t_29847	=	ἄγνυμι	=	=	=	=	=	=	ἄγνυμι, not ἄγω
+t_29863	=	=	p	p2s---cd-	Case=d|Gender=c|Number=s|Person=2	=	=	=	dative singular pronoun (was dative singular pronoun)
+t_29870	=	=	n	n-p---fa-	Case=a|Gender=f|Number=p	=	=	=	accusative plural (was nominative singular)
+t_29929	=	ἕ	=	=	=	=	=	=	ἕ, not ὁ
+t_29987	=	=	v	v-sppama-	Case=a|Gender=m|Mood=p|Number=s|Tense=p|Voice=a	=	=	=	present (was future)
+t_30017	=	ἐντίθημι	v	v2saim---	Mood=i|Number=s|Person=2|Tense=a|Voice=m	=	=	=	indicative (was imperative); ἐντίθημι, not ἔρχομαι
+t_30051	=	=	v	v-sppama-	Case=a|Gender=m|Mood=p|Number=s|Tense=p|Voice=a	=	=	=	present active (was aorist passive)
+t_30084	=	τοὔνεκα	=	=	=	=	=	=	τοὔνεκα, not οὕνεκα
+t_30085	=	=	p	p2s---cd-	Case=d|Gender=c|Number=s|Person=2	=	=	=	dative singular pronoun (was dative singular pronoun)
+t_30096	=	τοι	=	=	=	=	=	=	τοι, not σύ
+t_30098	=	=	=	=	=	=	=	Trojans	a name: a capital
+t_30103	=	=	n	n-s---fd-	Case=d|Gender=f|Number=s	=	=	=	feminine singular (was masculine plural)
+t_30104	=	κάθημαι	=	=	=	=	=	=	κάθημαι, not ἧμαι
+t_30160	=	=	v	v3saim---	Mood=i|Number=s|Person=3|Tense=a|Voice=m	=	=	=	middle (was aorist indicative 3rd singular)
+t_30233	=	νέμεσις	=	=	=	=	=	=	νέμεσις, not νέμω
+t_30246	=	=	n	n-p---fn-	Case=n|Gender=f|Number=p	=	=	=	feminine (was masculine)
+t_30252	=	=	v	v3pfim---	Mood=i|Number=p|Person=3|Tense=f|Voice=m	=	=	=	middle (was future indicative 3rd plural)
+t_30275	=	=	n	n-p---fa-	Case=a|Gender=f|Number=p	=	=	=	feminine (was masculine)
+t_30325	=	=	=	=	=	=	=	Trojans	a name: a capital
+t_30385	=	=	v	v3pfia---	Mood=i|Number=p|Person=3|Tense=f|Voice=a	=	=	=	future (was present)
+t_30406	=	=	n	n-s---fa-	Case=a|Gender=f|Number=s	=	=	=	feminine (was masculine)
+t_30421	=	=	v	v-sppafn-	Case=n|Gender=f|Mood=p|Number=s|Tense=p|Voice=a	=	=	=	present (was future)
+t_30432	=	=	v	v3saia---	Mood=i|Number=s|Person=3|Tense=a|Voice=a	=	=	=	indicative 3rd singular (was infinitive)
+t_30444	=	=	c	c--------	_	=	=	=	conjunction (was interjection)
+t_30450	=	=	v	v2pamm---	Mood=m|Number=p|Person=2|Tense=a|Voice=m	=	=	=	middle imperative 2nd plural (was optative 1st singular)
+t_30464	=	εἰνάτερες	n	n-p---fg-	Case=g|Gender=f|Number=p	=	=	=	genitive feminine plural noun (was genitive masculine plural adjective); εἰνάτερες, not εἷς
+t_30474	=	Τρωιός	=	=	=	=	=	=	a name: a capital
+t_30513	=	Τρῳάς	=	=	=	=	=	=	Τρῳάς, not τρωιός
+t_30543	=	=	v	v3spia---	Mood=i|Number=s|Person=3|Tense=p|Voice=a	=	=	=	present (was imperfect)
+t_30553	=	ἠμί	=	=	=	=	=	=	ἠμί, not ἦ
+t_30577	=	=	a	a-p---fa-	Case=a|Gender=f|Number=p	=	=	=	accusative feminine plural adjective (was genitive feminine singular noun)
+t_30602	=	Θήβη	=	=	=	=	=	=	a name: a capital
+t_30617	=	ἕ	=	=	=	=	=	=	ἕ, not ὁ
+t_30667	=	ἕ	=	=	=	=	=	=	ἕ, not ὁ
+t_30676	=	ἕ	=	=	=	=	=	=	ἕ, not ὁ
+t_30713	=	=	=	=	=	=	=	Achaeans	a name: a capital
+t_30723	=	=	v	v-sapafd-	Case=d|Gender=f|Mood=p|Number=s|Tense=a|Voice=a	=	=	=	aorist (was present)
+t_30731	=	=	v	v3sfim---	Mood=i|Number=s|Person=3|Tense=f|Voice=m	=	=	=	middle (was future indicative 3rd singular)
+t_30740	=	ἀχέω2	=	=	=	=	=	=	ἀχέω2, not ἄχος
+t_30765	=	Θήβη	=	=	=	=	=	=	a name: a capital
+t_30793	=	χέω	=	=	=	=	=	=	χέω, not ἔχω
+t_30816	=	=	a	a-s---nd-	Case=d|Gender=n|Number=s	=	=	=	dative neuter singular adjective (was present subjunctive 2nd singular)
+t_30819	=	=	n	n-s---mg-	Case=g|Gender=m|Number=s	=	=	=	masculine (was feminine)
+t_30893	=	αὐτοῦ	=	=	=	=	=	=	αὐτοῦ, not αὐτός
+t_30901	=	=	v	v2sasa---	Mood=s|Number=s|Person=2|Tense=a|Voice=a	=	=	=	aorist (was present)
+t_30931	=	=	n	n-d---ma-	Case=a|Gender=m|Number=d	=	=	=	dual (was singular)
+t_30949	=	=	n	n-p---ng-	Case=g|Gender=n|Number=p	=	=	=	genitive neuter plural noun (was genitive masculine plural adjective)
+t_30984	=	=	n	n-p---fa-	Case=a|Gender=f|Number=p	=	=	=	feminine (was masculine)
+t_31008	=	=	=	=	=	=	=	Trojans	a name: a capital
+t_31035	=	=	v	v3srsa---	Mood=s|Number=s|Person=3|Tense=r|Voice=a	=	=	=	perfect (was aorist)
+t_31048	=	=	=	=	=	=	=	of-Trojans	a name: a capital
+t_31057	=	=	=	=	=	=	=	of-Hecuba	a name: a capital
+t_31060	=	=	=	=	=	=	=	of-Priam	a name: a capital
+t_31085	=	=	=	=	=	=	=	of-Achaeans	a name: a capital
+t_31185	=	=	p	p-s---mn-	Case=n|Gender=m|Number=s	=	=	=	nominative masculine singular pronoun (was nominative masculine singular article)
+t_31207	=	=	n	n-s---fg-	Case=g|Gender=f|Number=s	=	=	=	genitive feminine (was accusative neuter)
+t_31265	=	=	v	v--anm---	Mood=n|Tense=a|Voice=m	=	=	=	middle (was aorist infinitive)
+t_31272	=	=	a	a-s---fa-	Case=a|Gender=f|Number=s	=	=	=	accusative (was nominative)
+t_31278	=	=	a	a-s---ma-	Case=a|Gender=m|Number=s	=	=	=	masculine (was feminine)
+t_31306	=	=	v	v3saop---	Mood=o|Number=s|Person=3|Tense=a|Voice=p	=	=	=	aorist passive (was present active)
+t_31424	=	=	v	v3saim---	Mood=i|Number=s|Person=3|Tense=a|Voice=m	=	=	=	middle (was aorist indicative 3rd singular)
+t_31464	=	=	p	p-p---fn-	Case=n|Gender=f|Number=p	=	=	they	nominative feminine plural pronoun (was interjection); was glossed "who"
+t_31478	=	=	v	v3paim---	Mood=i|Number=p|Person=3|Tense=a|Voice=m	=	=	=	middle (was aorist indicative 3rd plural)
+t_31491	=	=	n	n-s---mn-	Case=n|Gender=m|Number=s	=	=	=	masculine (was feminine)
+t_31529	=	=	v	v-sppamn-	Case=n|Gender=m|Mood=p|Number=s|Tense=p|Voice=a	=	=	=	present active participle nominative masculine singular (was genitive masculine plural noun)
+t_31551	=	=	d	d--------	_	=	=	=	adverb (was accusative neuter plural noun)
+t_31552	=	=	p	p-s---ma-	Case=a|Gender=m|Number=s	=	=	him	accusative masculine singular pronoun (was accusative neuter plural adjective); was glossed "his"
+t_31575	=	=	v	v-sppamn-	Case=n|Gender=m|Mood=p|Number=s|Tense=p|Voice=a	=	=	=	present active participle nominative masculine singular (was genitive feminine plural noun)
+t_31596	=	=	p	p-s---fd-	Case=d|Gender=f|Number=s	=	=	=	dative (was nominative)
+t_31613	=	=	v	v1spia---	Mood=i|Number=s|Person=1|Tense=p|Voice=a	=	=	=	present active indicative 1st singular (was adverb)
+t_31634	=	=	p	p2s---cd-	Case=d|Gender=c|Number=s|Person=2	=	=	=	dative singular pronoun (was dative singular pronoun)
+t_31669	=	=	=	=	=	=	=	Trojans	a name: a capital

@@ -1,10 +1,10 @@
 # Corrections for Republic 1 (kai run fix-tokens; the lone τ and κ of lost crases are joined by the tool itself).
 token	form	lemma	upos	xpos	feats	head	deprel	gloss	note
-t_382	=	χαρμαντίδης	=	=	=	=	=	=	the name Charmantides (lemma was χαρμαντις)
-t_565	=	κέφαλος	=	=	=	=	=	=	Κέφαλε, vocative of Cephalus (lemma was φαίνω)
-t_984	=	κέφαλος	=	=	=	=	=	=	Κέφαλε, vocative of Cephalus (lemma was φαίνω)
-t_1133	=	κέφαλος	=	=	=	=	=	=	Κέφαλε, vocative of Cephalus (lemma was φαίνω)
-t_1632	=	κέφαλος	=	=	=	=	=	=	Κέφαλε, vocative of Cephalus (lemma was φαίνω)
+t_382	=	Χαρμαντίδης	=	=	=	=	=	Charmantides	the name Charmantides (lemma was χαρμαντις); a name: a capital
+t_565	=	Κέφαλος	=	=	=	=	=	=	Κέφαλε, vocative of Cephalus (lemma was φαίνω)
+t_984	=	Κέφαλος	=	=	=	=	=	=	Κέφαλε, vocative of Cephalus (lemma was φαίνω)
+t_1133	=	Κέφαλος	=	=	=	=	=	=	Κέφαλε, vocative of Cephalus (lemma was φαίνω)
+t_1632	=	Κέφαλος	=	=	=	=	=	=	Κέφαλε, vocative of Cephalus (lemma was φαίνω)
 t_1933	=	ἀποδοτέος	=	=	=	=	=	=	verbal adjective in -τέος: its own lemma, not ἀποδίδωμι
 t_2047	=	ἀποδοτέος	=	=	=	=	=	=	verbal adjective in -τέος: its own lemma, not ἀποδίδωμι
 t_3860	=	=	=	=	Case=n|Gender=n|Mood=p|Number=s|Tense=p|Voice=a	=	=	=	τὸ λυσιτελοῦν, a participle (the tag said so; the features lacked Mood)
@@ -17,3 +17,253 @@ t_10780	=	=	=	=	Mood=o|Number=s|Person=2|Tense=a|Voice=a	=	=	=	ἀκούσαις
 lemma:μη	=	μή	=	=	=	=	=	=	the negative's lemma, accented as everywhere else
 t_851	=	λυττάω	=	=	=	=	=	=	λυττῶντά: lemma λυττάω (was μαίνομαι; OGA's lemmatiser chose a different word)
 t_1436	=	ἀναλογίζομαι	=	=	=	=	=	=	ἀναλογίζεται: lemma ἀναλογίζομαι (was ἐπισυνάγω; OGA's lemmatiser chose a different word)
+lemma:αὐτόλυκος	=	Αὐτόλυκος	=	=	=	=	=	=	a name: a capital
+lemma:βίας	=	Βίας	=	=	=	=	=	=	a name: a capital
+lemma:βενδίδιος	=	Βενδίδεια	=	=	=	=	=	=	Βενδίδεια, not βενδίδιος
+lemma:γίνομαι	=	γίγνομαι	=	=	=	=	=	=	one word with γίγνομαι, its dictionary spelling
+lemma:γλαύκων	=	Γλαύκων	=	=	=	=	=	=	a name: a capital
+lemma:διαπορρήγνυμι	=	διαπράσσω	=	=	=	=	=	=	διαπράσσω, not διαπορρήγνυμι
+lemma:διασκεράομαι	=	διασκέπτομαι	=	=	=	=	=	=	διασκέπτομαι, not διασκεράομαι
+lemma:εἶπον	=	λέγω	=	=	=	=	=	=	one verb with λέγω, as the other works have it
+lemma:εὐήθιζω	=	εὐηθίζομαι	=	=	=	=	=	=	εὐηθίζομαι, not εὐήθιζω
+lemma:εὐθύδημος	=	Εὐθύδημος	=	=	=	=	=	=	a name: a capital
+lemma:εὐθύς2	=	εὐθύς	=	=	=	=	=	=	one word with εὐθύς: the homograph number goes
+lemma:ζεύς	=	Ζεύς	=	=	=	=	=	=	a name: a capital
+lemma:θεμιστοκλῆς	=	Θεμιστοκλῆς	=	=	=	=	=	=	a name: a capital
+lemma:θεῖος2	=	θεῖος	=	=	=	=	=	=	one word with θεῖος: the homograph number goes
+lemma:θηβαῖος	=	Θηβαῖος	=	=	=	=	=	=	a name: a capital
+lemma:θρασύμαχος	=	Θρασύμαχος	=	=	=	=	=	=	a name: a capital
+lemma:θρᾷξ	=	Θρᾷξ	=	=	=	=	=	=	a name: a capital
+lemma:κέφαλος	=	Κέφαλος	=	=	=	=	=	=	a name: a capital
+lemma:καλχηδόνιον	=	καλχηδόνιος	=	=	=	=	=	=	καλχηδόνιος, not καλχηδόνιον
+lemma:καρπός1	=	καρπός	=	=	=	=	=	=	one word with καρπός: the homograph number goes
+lemma:καταπαύω	=	διαπαύω	=	=	=	=	=	=	διαπαύω, not καταπαύω
+lemma:κλειτοφῶν	=	Κλειτοφῶν	=	=	=	=	=	=	a name: a capital
+lemma:κοινωνίαμα	=	κοινώνημα	=	=	=	=	=	=	κοινώνημα, not κοινωνίαμα
+lemma:κορυζών	=	κορυζάω	=	=	=	=	=	=	κορυζάω, not κορυζών
+lemma:κρατύς	=	κρείσσων	=	=	=	=	=	=	κρείσσων, not κρατύς
+lemma:λέγω3	=	λέγω	=	=	=	=	=	=	one word with λέγω: the homograph number goes
+lemma:λυσίας	=	Λυσίας	=	=	=	=	=	=	a name: a capital
+lemma:λυσανίας	=	Λυσανίας	=	=	=	=	=	=	a name: a capital
+lemma:μάθως	=	μανθάνω	=	=	=	=	=	=	μανθάνω, not μάθως
+lemma:νικήρατος	=	Νικήρατος	=	=	=	=	=	=	a name: a capital
+lemma:νικίας	=	Νικίας	=	=	=	=	=	=	a name: a capital
+lemma:ξέρξης	=	Ξέρξης	=	=	=	=	=	=	a name: a capital
+lemma:πίνδαρος	=	Πίνδαρος	=	=	=	=	=	=	a name: a capital
+lemma:παιανιεύς	=	Παιανιεύς	=	=	=	=	=	=	a name: a capital
+lemma:πειραιεύς	=	Πειραιεύς	=	=	=	=	=	=	a name: a capital
+lemma:περίανδρος	=	Περίανδρος	=	=	=	=	=	=	a name: a capital
+lemma:περδίκκας	=	Περδίκκας	=	=	=	=	=	=	a name: a capital
+lemma:πιττακός	=	Πιττακός	=	=	=	=	=	=	a name: a capital
+lemma:πλοῦτος1	=	πλοῦτος	=	=	=	=	=	=	one word with πλοῦτος: the homograph number goes
+lemma:πολέμαρχος	=	Πολέμαρχος	=	=	=	=	=	=	a name: a capital
+lemma:πουλυδάμας	=	Πουλυδάμας	=	=	=	=	=	=	a name: a capital
+lemma:προπηλακίζω	=	προπηλάκισις	=	=	=	=	=	=	προπηλάκισις, not προπηλακίζω
+lemma:προσχράω	=	προσχράομαι	=	=	=	=	=	=	προσχράομαι, not προσχράω
+lemma:πρόσταξις	=	προσστάζω	=	=	=	=	=	=	προσστάζω, not πρόσταξις
+lemma:σερίφιος	=	Σερίφιος	=	=	=	=	=	=	a name: a capital
+lemma:σιμωνίδης	=	Σιμωνίδης	=	=	=	=	=	=	a name: a capital
+lemma:σοφοκλῆς	=	Σοφοκλῆς	=	=	=	=	=	=	a name: a capital
+lemma:συμφάω	=	σύμφημι	=	=	=	=	=	=	σύμφημι, not συμφάω
+lemma:σωκράτης	=	Σωκράτης	=	=	=	=	=	=	a name: a capital
+lemma:τύχη	=	τυγχάνω	=	=	=	=	=	=	τυγχάνω, not τύχη
+lemma:χαρμαντίδης	=	Χαρμαντίδης	=	=	=	=	=	=	a name: a capital
+lemma:ἀγείρω	=	ἐγείρω	=	=	=	=	=	=	ἐγείρω, not ἀγείρω
+lemma:ἀδείμαντος	=	Ἀδείμαντος	=	=	=	=	=	=	a name: a capital
+lemma:ἀθηναῖος	=	Ἀθηναῖος	=	=	=	=	=	=	a name: a capital
+lemma:ἀνέζομαι	=	ἄνεσις	=	=	=	=	=	=	ἄνεσις, not ἀνέζομαι
+lemma:ἀναμιμνῄσκω	=	ἀναμιμνήσκω	=	=	=	=	=	=	one word with ἀναμιμνήσκω, its dictionary spelling
+lemma:ἀπέρχομαι	=	ἄπειμι2	=	=	=	=	=	=	ἄπειμι2, not ἀπέρχομαι
+lemma:ἀπομαραίνω	=	ἀπομαραίνομαι	=	=	=	=	=	=	ἀπομαραίνομαι, not ἀπομαραίνω
+lemma:ἀποπληρώω	=	ἀποπληρόω	=	=	=	=	=	=	ἀποπληρόω, not ἀποπληρώω
+lemma:ἀρίστων	=	Ἀρίστων	=	=	=	=	=	=	a name: a capital
+lemma:ἀριστωνύμος	=	Ἀριστωνύμος	=	=	=	=	=	=	a name: a capital
+lemma:ἁσμένιστος	=	ἄσμενος	=	=	=	=	=	=	ἄσμενος, not ἁσμένιστος
+lemma:ἄλλῃ	=	ἄλλος	=	=	=	=	=	=	ἄλλος, not ἄλλῃ
+lemma:ἅδος	=	ἅδην	=	=	=	=	=	=	ἅδην, not ἅδος
+lemma:ἐλαχύς	=	ἐλάχιστος	=	=	=	=	=	=	ἐλάχιστος, not ἐλαχύς
+lemma:ἐνέγκω	=	φέρω	=	=	=	=	=	=	φέρω, not ἐνέγκω
+lemma:ἐνεἰμί	=	ἔνειμι	=	=	=	=	=	=	one word with ἔνειμι, its dictionary spelling
+lemma:ἐξαπάτη	=	ἐξαπατάω	=	=	=	=	=	=	ἐξαπατάω, not ἐξαπάτη
+lemma:ἐπεκτάω	=	ἐπικτάομαι	=	=	=	=	=	=	ἐπικτάομαι, not ἐπεκτάω
+lemma:ἐρέω	=	ἐρῶ	=	=	=	=	=	=	one word with ἐρῶ, its dictionary spelling
+lemma:ἑστιάσεις	=	ἑστιάω	=	=	=	=	=	=	ἑστιάω, not ἑστιάσεις
+lemma:ἔλεγχος	=	ἐλέγχω	=	=	=	=	=	=	ἐλέγχω, not ἔλεγχος
+lemma:ἔρος	=	ἔρομαι	=	=	=	=	=	=	ἔρομαι, not ἔρος
+lemma:ἡρακλέης	=	Ἡρακλέης	=	=	=	=	=	=	a name: a capital
+lemma:ἤ1	=	ἤ	=	=	=	=	=	=	one word with ἤ: the homograph number goes
+lemma:ἰσμήνιος	=	Ἰσμήνιος	=	=	=	=	=	=	a name: a capital
+lemma:ὀδυσσεύς	=	Ὀδυσσεύς	=	=	=	=	=	=	a name: a capital
+lemma:ὅμηρος	=	Ὅμηρος	=	=	=	=	=	=	a name: a capital
+lemma:ὑπολογίζομαι	=	ὑπολογιστέον	=	=	=	=	=	=	ὑπολογιστέον, not ὑπολογίζομαι
+lemma:ὑποτρέμων	=	ὑποτρέμω	=	=	=	=	=	=	ὑποτρέμω, not ὑποτρέμων
+lemma:ᾅδης	=	ᾍδης	=	=	=	=	=	=	a name: a capital
+t_1	=	=	v	v1saia---	Mood=i|Number=s|Person=1|Tense=a|Voice=a	=	=	=	active (was passive)
+t_19	=	τίς	=	=	=	=	=	=	τίς, not τις
+t_44	=	=	p	p-s---fa-	Case=a|Gender=f|Number=s	=	=	=	accusative feminine singular (was genitive neuter plural)
+t_68	=	=	v	v-sapama-	Case=a|Gender=m|Mood=p|Number=s|Tense=a|Voice=a	=	=	=	aorist (was present)
+t_124	=	=	p	p-s---mn-	Case=n|Gender=m|Number=s	=	=	=	nominative masculine singular pronoun (was nominative masculine singular article)
+t_154	=	=	v	v2ppia---	Mood=i|Number=p|Person=2|Tense=p|Voice=a	=	=	=	indicative (was imperative)
+t_191	=	=	v	v2paim---	Mood=i|Number=p|Person=2|Tense=a|Voice=m	=	=	=	aorist (was future)
+t_244	=	=	n	n-s---mn-	Case=n|Gender=m|Number=s	=	=	=	nominative (was genitive)
+t_355	=	=	v	v1piia---	Mood=i|Number=p|Person=1|Tense=i|Voice=a	=	=	=	imperfect (was present)
+t_360	=	=	=	=	=	=	=	Polemarchus	a name: a capital
+t_363	=	=	=	=	=	=	=	Lysias	a name: a capital
+t_368	=	=	=	=	=	=	=	Euthydemus	a name: a capital
+t_372	=	=	=	=	=	=	=	Polemarchus	a name: a capital
+t_378	=	=	=	=	=	=	=	Thrasymachus	a name: a capital
+t_384	=	=	=	=	=	=	=	of-Paeania	a name: a capital
+t_386	=	=	=	=	=	=	=	Cleitophon	a name: a capital
+t_388	=	=	=	=	=	=	=	son-of-Aristonymus	a name: a capital
+t_412	=	=	v	v1slia---	Mood=i|Number=s|Person=1|Tense=l|Voice=a	=	=	I-had-seen	pluperfect active 1st (was aorist passive 3rd); was glossed "he-had-seen"
+t_477	=	ἠμί	=	=	=	=	=	=	ἠμί, not ἦ
+t_543	=	σύνειμι	=	=	=	=	=	=	σύνειμι, not σύνοιδα
+t_586	=	=	p	p-s---fa-	Case=a|Gender=f|Number=s	=	=	=	accusative feminine singular (was genitive neuter plural)
+t_652	=	=	=	=	=	=	=	Zeus	a name: a capital
+t_656	=	=	=	=	=	=	=	Socrates	a name: a capital
+t_778	=	πάσχω	v	v1slia---	Mood=i|Number=s|Person=1|Tense=l|Voice=a	=	=	I-would-have-felt	pluperfect active 1st (was aorist passive 3rd); πάσχω, not ποιέω; was glossed "have-been-affected"
+t_807	=	=	=	=	=	=	=	to-Sophocles	a name: a capital
+t_1065	=	=	v	v3spoa---	Mood=o|Number=s|Person=3|Tense=p|Voice=a	=	=	=	optative (was indicative)
+t_1182	=	=	=	=	=	=	=	Lysanias	a name: a capital
+t_1212	=	τοι	=	=	=	=	=	=	τοι, not σύ
+t_1214	=	ἀρόω	=	=	=	=	=	=	ἀρόω, not ἔρομαι
+t_1216	=	ἠμί	v	v1siia---	Mood=i|Number=s|Person=1|Tense=i|Voice=a	=	=	=	1st (was 3rd); ἠμί, not εἰμί
+t_1270	=	χρηματίζω	=	=	=	=	=	=	χρηματίζω, not χρηματιστής
+t_1372	=	εἴσειμι	=	=	=	=	=	=	εἴσειμι, not εἰσέρχομαι
+t_1374	=	=	p	p-p---mn-	Case=n|Gender=m|Number=p	=	=	=	nominative masculine plural pronoun (was nominative masculine plural article)
+t_1382	=	=	=	=	=	=	=	Hades'-realm	a name: a capital
+t_1494	=	τοι	=	=	=	=	=	=	τοι, not σύ
+t_1514	=	ἕ	=	=	=	=	=	=	ἕ, not ὁ
+t_1516	=	=	v	v-sppafn-	Case=n|Gender=f|Mood=p|Number=s|Tense=p|Voice=a	=	=	=	present participle nominative feminine (was aorist optative 3rd)
+t_1693	=	=	v	v3spoa---	Mood=o|Number=s|Person=3|Tense=p|Voice=a	=	=	=	optative (was indicative)
+t_1785	=	=	n	n-p---ng-	Case=g|Gender=n|Number=p	=	=	=	neuter (was feminine)
+t_1907	=	=	v	v1piia---	Mood=i|Number=p|Person=1|Tense=i|Voice=a	=	=	=	imperfect (was present)
+t_1944	=	=	v	v3spoa---	Mood=o|Number=s|Person=3|Tense=p|Voice=a	=	=	=	optative (was indicative)
+t_2024	=	=	p	p-s---mn-	Case=n|Gender=m|Number=s	=	=	=	nominative masculine singular pronoun (was nominative masculine singular article)
+t_2123	=	=	v	v2spie---	Mood=i|Number=s|Person=2|Tense=p|Voice=e	=	=	=	present indicative 2nd singular (was active)
+t_2129	=	=	=	=	=	=	=	Zeus	a name: a capital
+t_2145	=	τίς	=	=	=	=	=	=	τίς, not τις
+t_2148	=	=	v	v-sppafn-	Case=n|Gender=f|Mood=p|Number=s|Tense=p|Voice=a	=	=	=	present (was aorist)
+t_2195	=	εἶεν	=	=	=	=	=	=	εἶεν, not εἰμί
+t_2200	=	τίς	=	=	=	=	=	=	τίς, not τις
+t_2252	=	τίς	=	=	=	=	=	=	τίς, not τις
+t_2267	=	=	n	n-s---mn-	Case=n|Gender=m|Number=s	=	=	=	nominative (was genitive)
+t_2269	=	τίς	=	=	=	=	=	=	τίς, not τις
+t_2286	=	τίς	=	=	=	=	=	=	τίς, not τις
+t_2301	=	=	v	v--pna---	Mood=n|Tense=p|Voice=a	=	=	=	present (was aorist)
+t_2310	=	εἶεν	=	=	=	=	=	=	εἶεν, not εἰμί
+t_2437	=	=	n	n-p---mg-	Case=g|Gender=m|Number=p	=	=	=	masculine (was neuter)
+t_2467	=	τίς	=	=	=	=	=	=	τίς, not τις
+t_2563	=	σῶς	a	a-s---na-	Case=a|Gender=n|Number=s	=	=	safe	accusative neuter (was comparative nominative masculine); σῶς, not σός; was glossed "sane"
+t_2692	=	=	v	v-sppann-	Case=n|Gender=n|Mood=p|Number=s|Tense=p|Voice=a	=	=	=	neuter (was masculine)
+t_2821	=	=	=	=	=	=	=	Odysseus	a name: a capital
+t_2825	=	=	=	=	=	=	=	Autolycus	a name: a capital
+t_3005	=	=	p	p-p---mn-	Case=n|Gender=m|Number=p	=	=	=	nominative masculine plural pronoun (was nominative masculine plural article)
+t_3099	=	ἐρῶ	=	=	=	=	=	=	ἐρῶ, not λέγω
+t_3152	=	=	v	v1pasm---	Mood=s|Number=p|Person=1|Tense=a|Voice=m	=	=	=	aorist subjunctive (was future indicative)
+t_3420	=	=	n	n-p---ma-	Case=a|Gender=m|Number=p	=	=	=	accusative (was nominative)
+t_3439	=	=	a	a-p---ma-	Case=a|Gender=m|Number=p	=	=	=	accusative (was nominative)
+t_3544	=	=	v	v--pne---	Mood=n|Tense=p|Voice=e	=	=	=	present (was future middle)
+t_3582	=	=	v	v1pfim---	Mood=i|Number=p|Person=1|Tense=f|Voice=m	=	=	=	future middle (was present)
+t_3634	=	=	p	p-s---ng-	Case=g|Gender=n|Number=s	=	=	=	genitive neuter singular pronoun (was adverb)
+t_3655	=	τίς	=	=	=	=	=	=	τίς, not τις
+t_3670	=	=	=	=	=	=	=	Theban	a name: a capital
+t_3777	=	τίς	=	=	=	=	=	=	τίς, not τις
+t_3814	=	=	v	v2spme---	Mood=m|Number=s|Person=2|Tense=p|Voice=e	=	=	=	present imperative 2nd singular (was adverb)
+t_3907	=	=	v	v1slia---	Mood=i|Number=s|Person=1|Tense=l|Voice=a	=	=	I-had-seen	pluperfect active 1st (was aorist passive 3rd); was glossed "had-seen"
+t_3911	=	=	p	p1s---ma-	Case=a|Gender=m|Number=s|Person=1	=	=	=	accusative (was nominative)
+t_4081	=	=	v	v2sfoa---	Mood=o|Number=s|Person=2|Tense=f|Voice=a	=	=	=	active optative (was middle indicative)
+t_4083	=	=	v	v2sfom---	Mood=o|Number=s|Person=2|Tense=f|Voice=m	=	=	=	future middle (was present)
+t_4088	=	=	v	v2sfoa---	Mood=o|Number=s|Person=2|Tense=f|Voice=a	=	=	=	future (was present)
+t_4090	=	=	v	v2sfom---	Mood=o|Number=s|Person=2|Tense=f|Voice=m	=	=	=	future middle (was present)
+t_4122	=	=	v	v-sapmmn-	Case=n|Gender=m|Mood=p|Number=s|Tense=a|Voice=m	=	=	=	aorist middle (was present)
+t_4170	=	=	v	v3sfom---	Mood=o|Number=s|Person=3|Tense=f|Voice=m	=	=	=	future (was aorist)
+t_4259	=	=	v	v--fnm---	Mood=n|Tense=f|Voice=m	=	=	=	future middle (was present)
+t_4310	=	=	v	v1sasa---	Mood=s|Number=s|Person=1|Tense=a|Voice=a	=	=	=	aorist subjunctive (was future indicative)
+t_4339	=	=	v	v-srpamd-	Case=d|Gender=m|Mood=p|Number=s|Tense=r|Voice=a	=	=	=	perfect (was present)
+t_4421	=	=	v	v2spie---	Mood=i|Number=s|Person=2|Tense=p|Voice=e	=	=	=	indicative 2nd (was active subjunctive 3rd)
+t_4437	=	=	v	v3saom---	Mood=o|Number=s|Person=3|Tense=a|Voice=m	=	=	=	aorist middle (was present)
+t_4511	=	=	p	p-s---mn-	Case=n|Gender=m|Number=s	=	=	=	nominative masculine singular pronoun (was nominative masculine singular article)
+t_4647	=	=	v	v2spse---	Mood=s|Number=s|Person=2|Tense=p|Voice=e	=	=	=	present 2nd (was aorist active 3rd)
+t_4750	=	ἥσσων	=	=	=	=	=	=	ἥσσων, not ὅστις
+t_4824	=	=	v	v-sppann-	Case=n|Gender=n|Mood=p|Number=s|Tense=p|Voice=a	=	=	=	present active participle nominative neuter singular (was nominative neuter singular noun)
+t_4953	=	=	v	v2saim---	Mood=i|Number=s|Person=2|Tense=a|Voice=m	=	=	=	aorist middle 2nd (was present active 1st)
+t_4963	=	=	v	v1sfom---	Mood=o|Number=s|Person=1|Tense=f|Voice=m	=	=	=	future (was aorist)
+t_5061	=	ἄρχων	=	=	=	=	=	=	ἄρχων, not ἄρχω
+t_5126	=	=	v	v3pasm---	Mood=s|Number=p|Person=3|Tense=a|Voice=m	=	=	=	aorist subjunctive (was future indicative)
+t_5201	=	ἄρχων	=	=	=	=	=	=	ἄρχων, not ἄρχω
+t_5245	=	=	v	v3ppsa---	Mood=s|Number=p|Person=3|Tense=p|Voice=a	=	=	=	present (was aorist)
+t_5289	=	ἥσσων	=	=	=	=	=	=	ἥσσων, not ὅστις
+t_5368	=	=	a	a-s---mgc	Case=g|Degree=c|Gender=m|Number=s	=	=	=	genitive masculine (was accusative neuter)
+t_5429	=	=	v	v3spoe---	Mood=o|Number=s|Person=3|Tense=p|Voice=e	=	=	=	present optative (was imperfect middle indicative)
+t_5478	=	=	p	p-s---mg-	Case=g|Gender=m|Number=s	=	=	=	genitive masculine singular pronoun (was adverb)
+t_5479	=	=	v	v1ppse---	Mood=s|Number=p|Person=1|Tense=p|Voice=e	=	=	=	subjunctive (was indicative)
+t_5491	=	=	v	v2siie---	Mood=i|Number=s|Person=2|Tense=i|Voice=e	=	=	=	2nd (was active 3rd)
+t_5500	=	=	v	v-sppann-	Case=n|Gender=n|Mood=p|Number=s|Tense=p|Voice=a	=	=	=	participle nominative neuter singular (was infinitive)
+t_5503	=	=	a	a-s---mdc	Case=d|Degree=c|Gender=m|Number=s	=	=	=	dative masculine (was accusative neuter)
+t_5657	=	=	p	p-s---nd-	Case=d|Gender=n|Number=s	=	=	=	neuter (was feminine)
+t_5711	=	ἄρχω	=	=	=	=	=	=	ἄρχω, not ἄρχων
+t_5745	=	εἶεν	=	=	=	=	=	=	εἶεν, not εἰμί
+t_5829	=	=	v	v2samm---	Mood=m|Number=s|Person=2|Tense=a|Voice=m	=	=	=	middle imperative 2nd singular (was active infinitive)
+t_5919	=	=	v	v-sppamn-	Case=n|Gender=m|Mood=p|Number=s|Tense=p|Voice=a	=	=	=	nominative masculine (was accusative neuter)
+t_5982	=	=	n	n-p---mg-	Case=g|Gender=m|Number=p	=	=	=	genitive masculine plural noun (was present active participle nominative masculine singular)
+t_5983	=	=	n	n-s---mn-	Case=n|Gender=m|Number=s	=	=	ruler	nominative masculine singular noun (was imperfect active indicative 1st singular); was glossed "ruling-over"
+t_6201	=	=	v	v-sfpmfg-	Case=g|Gender=f|Mood=p|Number=s|Tense=f|Voice=m	=	=	=	future middle (was present)
+t_6204	=	=	v	v-sfpafg-	Case=g|Gender=f|Mood=p|Number=s|Tense=f|Voice=a	=	=	=	future (was present)
+t_6212	=	ἔνειμι	=	=	=	=	=	=	ἔνειμι, not ἐν
+t_6279	=	=	p	p-s---nd-	Case=d|Gender=n|Number=s	=	=	=	neuter (was feminine)
+t_6504	=	=	p	p-s---mn-	Case=n|Gender=m|Number=s	=	=	=	nominative masculine singular pronoun (was nominative masculine singular article)
+t_6510	=	ἄρχω	=	=	=	=	=	=	ἄρχω, not ἄρχων
+t_6550	=	ἄρχω	=	=	=	=	=	=	ἄρχω, not ἄρχων
+t_6566	=	=	p	p-s---md-	Case=d|Gender=m|Number=s	=	=	=	dative masculine singular (was accusative neuter plural)
+t_6569	=	δημιουργέω	=	=	=	=	=	=	δημιουργέω, not δημιουργός
+t_6679	=	=	v	v2spie---	Mood=i|Number=s|Person=2|Tense=p|Voice=e	=	=	=	2nd (was active 3rd)
+t_6690	=	=	l	l-p---fg-	Case=g|Gender=f|Number=p	=	=	=	feminine (was masculine)
+t_6921	=	=	n	n-p---fn-	Case=n|Gender=f|Number=p	=	=	receipts	nominative feminine plural noun (was aorist passive indicative 3rd plural); was glossed "there-are-receipts"
+t_7096	=	=	v	v3spie---	Mood=i|Number=s|Person=3|Tense=p|Voice=e	=	=	=	present indicative 3rd singular (was nominative masculine plural noun)
+t_7145	=	=	=	=	=	=	=	they-are-called	was glossed "he-is-called"
+t_7203	=	=	v	v1siia---	Mood=i|Number=s|Person=1|Tense=i|Voice=a	=	=	=	1st singular (was 3rd plural)
+t_7395	=	=	a	a-s---nac	Case=a|Degree=c|Gender=n|Number=s	=	=	=	neuter (was feminine)
+t_7497	=	=	v	v1sasa---	Mood=s|Number=s|Person=1|Tense=a|Voice=a	=	=	=	aorist subjunctive (was future indicative)
+t_7525	=	=	v	v2spse---	Mood=s|Number=s|Person=2|Tense=p|Voice=e	=	=	=	2nd (was active 3rd)
+t_7528	=	=	v	v2spme---	Mood=m|Number=s|Person=2|Tense=p|Voice=e	=	=	=	present imperative (was imperfect indicative)
+t_7560	=	=	v	v2siie---	Mood=i|Number=s|Person=2|Tense=i|Voice=e	=	=	=	2nd (was active 3rd)
+t_7568	=	=	v	v2spie---	Mood=i|Number=s|Person=2|Tense=p|Voice=e	=	=	=	2nd (was active 3rd)
+t_7697	=	ἄρχω	=	=	=	=	=	=	ἄρχω, not ἄρχων
+t_8188	=	=	v	v--fna---	Mood=n|Tense=f|Voice=a	=	=	=	future (was present)
+t_8223	=	=	p	p-s---fa-	Case=a|Gender=f|Number=s	=	=	=	feminine singular (was neuter plural)
+t_8233	=	=	v	v1saia---	Mood=i|Number=s|Person=1|Tense=a|Voice=a	=	=	=	aorist (was perfect)
+t_8244	=	=	v	v2spia---	Mood=i|Number=s|Person=2|Tense=p|Voice=a	=	=	=	present (was future)
+t_8317	=	=	n	n-p---mn-	Case=n|Gender=m|Number=p	=	=	thieves	nominative masculine plural noun (was perfect indicative 3rd singular); was glossed "is-called-a-thief"
+t_8373	=	=	p	p-s---fa-	Case=a|Gender=f|Number=s	=	=	=	accusative feminine singular (was genitive masculine plural)
+t_8446	=	ἄρχω	=	=	=	=	=	=	ἄρχω, not ἄρχων
+t_8647	=	=	v	v-pfpamg-	Case=g|Gender=m|Mood=p|Number=p|Tense=f|Voice=a	=	=	=	future (was present)
+t_8697	=	=	v	v2samm---	Mood=m|Number=s|Person=2|Tense=a|Voice=m	=	=	=	aorist middle imperative 2nd singular (was present active infinitive)
+t_8741	=	=	v	v2spia---	Mood=i|Number=s|Person=2|Tense=p|Voice=a	=	=	=	present (was future)
+t_8809	=	=	v	v2spia---	Mood=i|Number=s|Person=2|Tense=p|Voice=a	=	=	=	present (was future)
+t_8833	=	=	p	p-p---mn-	Case=n|Gender=m|Number=p	=	=	=	nominative masculine plural pronoun (was nominative masculine plural article)
+t_9376	=	εἶεν	=	=	=	=	=	=	εἶεν, not εἰμί
+t_9388	=	=	a	a-s---ma-	Case=a|Gender=m|Number=s	=	=	=	accusative masculine singular adjective (was aorist active imperative 2nd singular)
+t_9454	=	=	l	l-p---fg-	Case=g|Gender=f|Number=p	=	=	=	feminine (was neuter)
+t_9455	=	=	n	n-p---fg-	Case=g|Gender=f|Number=p	=	=	=	feminine (was neuter)
+t_9791	=	εἶεν	=	=	=	=	=	=	εἶεν, not εἰμί
+t_9878	=	εἶεν	=	=	=	=	=	=	εἶεν, not εἰμί
+t_9947	=	=	l	l-s---ma-	Case=a|Gender=m|Number=s	=	=	=	accusative masculine singular article (was accusative masculine singular adjective)
+t_9953	=	=	v	v-sppann-	Case=n|Gender=n|Mood=p|Number=s|Tense=p|Voice=a	=	=	=	neuter (was masculine)
+t_10017	=	=	d	d--------	_	=	=	=	adverb (was dative feminine singular noun)
+t_10224	=	=	p	p-s---fn-	Case=n|Gender=f|Number=s	=	=	=	nominative feminine singular pronoun (was nominative feminine singular article)
+t_10228	=	=	n	n-p---na-	Case=a|Gender=n|Number=p	=	=	=	accusative neuter plural (was nominative feminine singular)
+t_10370	=	=	p	p-s---nd-	Case=d|Gender=n|Number=s	=	=	=	neuter (was feminine)
+t_10428	=	=	v	v-sppafn-	Case=n|Gender=f|Mood=p|Number=s|Tense=p|Voice=a	=	=	=	present (was aorist)
+t_10512	=	ἀπέχθομαι	=	=	=	=	=	=	ἀπέχθομαι, not ἀπέχω
+t_10596	=	=	p	p-s---fn-	Case=n|Gender=f|Number=s	=	=	=	feminine singular (was neuter plural)
+t_10611	=	=	p	p-s---fa-	Case=a|Gender=f|Number=s	=	=	=	accusative feminine singular (was genitive neuter plural)
+t_10626	=	=	p	p-p---mn-	Case=n|Gender=m|Number=p	=	=	=	nominative masculine plural pronoun (was nominative masculine plural article)
+t_10700	=	=	v	v-sapang-	Case=g|Gender=n|Mood=p|Number=s|Tense=a|Voice=a	=	=	=	participle genitive neuter singular (was infinitive)
+t_10803	=	=	n	n-s---fg-	Case=g|Gender=f|Number=s	=	=	of-a-vine	genitive feminine singular noun (was aorist middle indicative 2nd singular); was glossed "you-cut"
+t_10805	=	=	v	v2saoa---	Mood=o|Number=s|Person=2|Tense=a|Voice=a	=	=	you-might-cut-off	aorist active optative 2nd singular (was dative masculine plural adjective); was glossed "cutting-off"
+t_10900	=	=	p	p-s---nd-	Case=d|Gender=n|Number=s	=	=	=	neuter (was feminine)
+t_11118	=	ἀποδέω	=	=	=	=	=	=	ἀποδέω, not ἀποδίδωμι
+t_11240	=	=	p	p-s---mn-	Case=n|Gender=m|Number=s	=	=	=	nominative masculine singular pronoun (was nominative masculine singular article)
+t_11309	=	=	v	v3srme---	Mood=m|Number=s|Person=3|Tense=r|Voice=e	=	=	=	perfect (was present)
+t_11431	=	=	l	l-s---mg-	Case=g|Gender=m|Number=s	=	=	=	masculine (was neuter)

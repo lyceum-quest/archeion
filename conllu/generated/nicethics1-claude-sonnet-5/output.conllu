@@ -158,7 +158,7 @@
 12	ὑπὸ	ὑπό	r	r--------	_	15	AuxP	_	t_109|gloss=under
 13	τὴν	ὁ	l	l-s---fa-	Case=a|Gender=f|Number=s	14	ATR	_	t_110|gloss=the
 14	ἱππικὴν	ἱππικός	a	a-s---fa-	Case=a|Gender=f|Number=s	12	ADV	_	t_111|gloss=horsemanship
-15	χαλινοποιικὴ	χαλινοποιός	a	a-s---fn-	Case=n|Gender=f|Number=s	16	SBJ	_	t_112|gloss=bridle-making
+15	χαλινοποιικὴ	χαλινοποιική	a	a-s---fn-	Case=n|Gender=f|Number=s	16	SBJ	_	t_112|gloss=bridle-making
 16	καὶ	καί	c	c--------	_	42	COORD	_	t_113|gloss=and
 17	ὅσαι	ὅσος	p	p-p---fn-	Case=n|Gender=f|Number=p	18	ATR	_	t_114|gloss=as-many-as
 18	ἄλλαι	ἄλλος	p	p-p---fn-	Case=n|Gender=f|Number=p	26	SBJ	_	t_115|gloss=others
@@ -238,7 +238,7 @@
 9	τέλη	τέλος	n	n-p---na-	Case=a|Gender=n|Number=p	7	SBJ	_	t_169|gloss=ends
 10	τῶν	ὁ	l	l-p---fg-	Case=g|Gender=f|Number=p	11	ATR	_	t_170|gloss=of-the
 11	πράξεων	πρᾶξις	n	n-p---fg-	Case=g|Gender=f|Number=p	9	ATR	_	t_171|gloss=actions
-12	ἢ	ἤ1	c	c--------	_	1	AuxC	_	t_172|gloss=or
+12	ἢ	ἤ	c	c--------	_	1	AuxC	_	t_172|gloss=or
 13	παρὰ	παρά	r	r--------	_	23	AuxP	_	t_173|gloss=besides
 14	ταύτας	οὗτος	p	p-p---fa-	Case=a|Gender=f|Number=p	13	ADV	_	t_174|gloss=these
 15	ἄλλο	ἄλλος	a	a-s---nn-	Case=n|Gender=n|Number=s	16	ATR	_	t_175|gloss=other
@@ -247,7 +247,7 @@
 18	καθάπερ	καθά	c	c--------	_	1	AuxC	_	t_178|gloss=as
 19	ἐπὶ	ἐπί	r	r--------	_	24	AuxP	_	t_179|gloss=in-the-case-of
 20	τῶν	ὁ	l	l-p---fg-	Case=g|Gender=f|Number=p	22	ATR	_	t_180|gloss=the
-21	λεχθεισῶν	λέγω3	v	v-pappfg-	Case=g|Gender=f|Mood=p|Number=p|Tense=a|Voice=p	22	ATR	_	t_181|gloss=mentioned
+21	λεχθεισῶν	λέγω	v	v-pappfg-	Case=g|Gender=f|Mood=p|Number=p|Tense=a|Voice=p	22	ATR	_	t_181|gloss=mentioned
 22	ἐπιστημῶν	ἐπιστήμη	n	n-p---fg-	Case=g|Gender=f|Number=p	19	ADV	_	t_182|gloss=sciences
 23	[0]	[0]	-	---------	_	18	ADV	_	e_8
 24	[1]	[1]	-	---------	_	18	ADV	_	e_9
@@ -287,7 +287,7 @@
 27	οὕτω	οὕτως	d	d--------	_	25	ADV	_	t_211|gloss=thus
 28	γʼ	γε	d	d--------	_	27	AuxZ	_	t_212|gloss=indeed
 29	εἰς	εἰς	r	r--------	_	25	AuxP	_	t_213|gloss=to
-30	ἄπειρον	ἄπειρος1	a	a-s---na-	Case=a|Gender=n|Number=s	29	ADV	_	t_214|gloss=infinity
+30	ἄπειρον	ἄπειρος	a	a-s---na-	Case=a|Gender=n|Number=s	29	ADV	_	t_214|gloss=infinity
 31	,	,	u	u--------	_	25	AuxX	_	t_215|gloss=,
 32	ὥστʼ	ὥστε	c	c--------	_	25	AuxC	_	t_216|gloss=so-that
 33	εἶναι	εἰμί	v	v--pna---	Mood=n|Tense=p|Voice=a	32	ADV	_	t_217|gloss=to-be
@@ -358,10 +358,10 @@
 11	ποτʼ	ποτέ	d	d--------	_	12	ADV	_	t_270|gloss=ever
 12	ἐστὶ	εἰμί	v	v3spia---	Mood=i|Number=s|Person=3|Tense=p|Voice=a	8	OBJ	_	t_271|gloss=is
 13	καὶ	καί	c	c--------	_	12	COORD	_	t_272|gloss=and
-14	τίνος	τις	p	p-s---mg-	Case=g|Gender=f|Number=s	17	ATR	_	t_273|gloss=which
+14	τίνος	τίς	p	p-s---mg-	Case=g|Gender=f|Number=s	17	ATR	_	t_273|gloss=which
 15	τῶν	ὁ	l	l-p---fg-	Case=g|Gender=f|Number=p	16	ATR	_	t_274|gloss=the
 16	ἐπιστημῶν	ἐπιστήμη	n	n-p---fg-	Case=g|Gender=f|Number=p	17	ATR	_	t_275|gloss=sciences
-17	ἢ	ἤ1	c	c--------	_	13	COORD	_	t_276|gloss=or
+17	ἢ	ἤ	c	c--------	_	13	COORD	_	t_276|gloss=or
 18	δυνάμεων	δύναμις	n	n-p---fg-	Case=g|Gender=f|Number=p	17	ATR	_	t_277|gloss=capacities
 19	[0]	[0]	-	---------	_	1	ADV	_	e_11
 20	.	.	u	u--------	_	5	AuxK	_	t_278|gloss=.
@@ -398,7 +398,7 @@
 # sentence_id = 17
 # translation_lang = en
 # prose_translation = For this [science] prescribes which of the sciences there must be in city-states, and what sort [of sciences] each [group of people] must learn, and up to what point;
-1	τίνας	τις	p	p-p---ma-	Case=a|Gender=m|Number=p	3	SBJ	_	t_294|gloss=which
+1	τίνας	τίς	p	p-p---ma-	Case=a|Gender=m|Number=p	3	SBJ	_	t_294|gloss=which
 2	γὰρ	γάρ	d	d--------	_	20	AuxY	_	t_295|gloss=for
 3	εἶναι	εἰμί	v	v--pna---	Mood=n|Tense=p|Voice=a	15	OBJ	_	t_296|gloss=must-be
 4	χρεὼν	χρεών	n	n-s---fn-	Case=n|Gender=f|Number=s	3	PNOM	_	t_297|gloss=necessary
@@ -414,7 +414,7 @@
 14	μανθάνειν	μανθάνω	v	v--pna---	Mood=n|Tense=p|Voice=a	21	SBJ	_	t_307|gloss=to-learn
 15	καὶ	καί	c	c--------	_	20	COORD	_	t_308|gloss=and
 16	μέχρι	μέχρι	r	r--------	_	15	AuxP	_	t_309|gloss=up-to
-17	τίνος	τις	p	p-s---ng-	Case=g|Gender=n|Number=s	16	ADV	_	t_310|gloss=what-point
+17	τίνος	τίς	p	p-s---ng-	Case=g|Gender=n|Number=s	16	ADV	_	t_310|gloss=what-point
 18	,	,	u	u--------	_	20	AuxX	_	t_311|gloss=,
 19	αὕτη	οὗτος	p	p-s---fn-	Case=n|Gender=f|Number=s	20	SBJ	_	t_312|gloss=this-[science]
 20	διατάσσει	διατάσσω	v	v3spia---	Mood=i|Number=s|Person=3|Tense=p|Voice=a	0	PRED	_	t_313|gloss=prescribes
@@ -508,7 +508,7 @@
 18	καὶ	καί	d	d--------	_	20	AuxY	_	t_384|gloss=both
 19	λαβεῖν	λαμβάνω	v	v--ana---	Mood=n|Tense=a|Voice=a	20	SBJ	_	t_385|gloss=to-attain
 20	καὶ	καί	c	c--------	_	17	COORD	_	t_386|gloss=and
-21	σῴζειν	σώζω	v	v--pna---	Mood=n|Tense=p|Voice=a	20	SBJ	_	t_387|gloss=to-preserve
+21	σῴζειν	σῴζω	v	v--pna---	Mood=n|Tense=p|Voice=a	20	SBJ	_	t_387|gloss=to-preserve
 22	·	·	u	u--------	_	17	AuxK	_	t_388|gloss=·
 
 
@@ -526,7 +526,7 @@
 8	κάλλιον	καλός	a	a-s---nac	Case=a|Degree=c|Gender=n|Number=s	10	PNOM	_	t_396|gloss=finer
 9	δὲ	δέ	c	c--------	_	7	COORD	_	t_397|gloss=but
 10	καὶ	καί	c	c--------	_	16	COORD	_	t_398|gloss=and
-11	θειότερον	θεῖος1	a	a-s---nac	Case=a|Degree=c|Gender=n|Number=s	10	PNOM	_	t_399|gloss=more-divine
+11	θειότερον	θεῖος	a	a-s---nac	Case=a|Degree=c|Gender=n|Number=s	10	PNOM	_	t_399|gloss=more-divine
 12	ἔθνει	ἔθνος	n	n-s---nd-	Case=d|Gender=n|Number=s	13	ADV	_	t_400|gloss=nation
 13	καὶ	καί	c	c--------	_	16	COORD	_	t_401|gloss=and
 14	πόλεσιν	πόλις	n	n-p---fd-	Case=d|Gender=f|Number=p	13	ADV	_	t_402|gloss=cities
@@ -556,7 +556,7 @@
 # sentence_id = 23
 # translation_lang = en
 # prose_translation = It would be stated sufficiently, if it were made clear in accordance with the underlying subject matter.
-1	λέγοιτο	λέγω3	v	v3spoe---	Mood=o|Number=s|Person=3|Tense=p|Voice=e	0	PRED	_	t_415|gloss=it-would-be-stated
+1	λέγοιτο	λέγω	v	v3spoe---	Mood=o|Number=s|Person=3|Tense=p|Voice=e	0	PRED	_	t_415|gloss=it-would-be-stated
 2	δʼ	δέ	d	d--------	_	1	AuxY	_	t_416|gloss=[0]
 3	ἂν	ἄν	d	d--------	_	1	AuxY	_	t_417|gloss=[0]
 4	ἱκανῶς	ἱκανός	d	d--------	_	1	ADV	_	t_418|gloss=sufficiently
@@ -660,7 +660,7 @@
 3	τινες	τις	p	p-p---cn-	Case=n|Gender=m|Number=p	4	SBJ	_	t_492|gloss=some
 4	ἀπώλοντο	ἀπόλλυμι	v	v3paim---	Mood=i|Number=p|Person=3|Tense=a|Voice=m	9	PRED	_	t_493|gloss=have-perished
 5	διὰ	διά	r	r--------	_	4	AuxP	_	t_494|gloss=because-of
-6	πλοῦτον	πλοῦτος1	n	n-s---ma-	Case=a|Gender=m|Number=s	5	ADV	_	t_495|gloss=wealth
+6	πλοῦτον	πλοῦτος	n	n-s---ma-	Case=a|Gender=m|Number=s	5	ADV	_	t_495|gloss=wealth
 7	,	,	u	u--------	_	0	AuxX	_	t_496|gloss=,
 8	ἕτεροι	ἕτερος	a	a-p---mn-	Case=n|Gender=m|Number=p	12	SBJ	_	t_497|gloss=others
 9	δὲ	δέ	c	c--------	_	7	COORD	_	t_498|gloss=and
@@ -681,8 +681,8 @@
 5	καὶ	καί	c	c--------	_	8	COORD	_	t_506|gloss=and
 6	ἐκ	ἐκ	r	r--------	_	5	AuxP	_	t_507|gloss=from
 7	τοιούτων	τοιοῦτος	p	p-p---ng-	Case=g|Gender=n|Number=p	6	ADV	_	t_508|gloss=such-premises
-8	λέγοντας	λέγω3	v	v-pppama-	Case=a|Gender=m|Mood=p|Number=p|Tense=p|Voice=a	13	ADV	_	t_509|gloss=speaking
-9	παχυλῶς	παχύς	d	d--------	_	10	ADV	_	t_510|gloss=roughly
+8	λέγοντας	λέγω	v	v-pppama-	Case=a|Gender=m|Mood=p|Number=p|Tense=p|Voice=a	13	ADV	_	t_509|gloss=speaking
+9	παχυλῶς	παχυλός	d	d--------	_	10	ADV	_	t_510|gloss=roughly
 10	καὶ	καί	c	c--------	_	8	COORD	_	t_511|gloss=and
 11	τύπῳ	τύπος	n	n-s---md-	Case=d|Gender=m|Number=s	10	ADV	_	t_512|gloss=in-outline
 12	τἀληθὲς	ἀληθής	a	a-s---na-	Case=a|Gender=n|Number=s	13	OBJ	_	t_514|gloss=truth
@@ -698,7 +698,7 @@
 22	καὶ	καί	c	c--------	_	24	AuxZ	_	t_524|gloss=and
 23	ἐκ	ἐκ	r	r--------	_	25	AuxP	_	t_525|gloss=from
 24	τοιούτων	τοιοῦτος	p	p-p---ng-	Case=g|Gender=n|Number=p	23	ADV	_	t_526|gloss=such-premises
-25	λέγοντας	λέγω3	v	v-pppama-	Case=a|Gender=m|Mood=p|Number=p|Tense=p|Voice=a	28	ADV	_	t_527|gloss=speaking
+25	λέγοντας	λέγω	v	v-pppama-	Case=a|Gender=m|Mood=p|Number=p|Tense=p|Voice=a	28	ADV	_	t_527|gloss=speaking
 26	τοιαῦτα	τοιοῦτος	p	p-p---na-	Case=a|Gender=n|Number=p	28	OBJ	_	t_528|gloss=such-conclusions
 27	καὶ	καί	c	c--------	_	26	AuxZ	_	t_529|gloss=also
 28	συμπεραίνεσθαι	συμπεραίνω	v	v--pne---	Mood=n|Tense=p|Voice=e	15	SBJ	_	t_530|gloss=to-draw
@@ -719,7 +719,7 @@
 7	χρεὼν	χρεών	n	n-s---fn-	Case=n|Gender=m|Mood=p|Number=s|Tense=p|Voice=a	11	PNOM	_	t_538|gloss=[one]-must
 8	ἕκαστα	ἕκαστος	a	a-p---na-	Case=a|Gender=n|Number=p	6	OBJ	_	t_539|gloss=each
 9	τῶν	ὁ	l	l-p---ng-	Case=g|Gender=n|Number=p	10	ATR	_	t_540|gloss=of-the
-10	λεγομένων	λέγω3	v	v-pppeng-	Case=g|Gender=n|Mood=p|Number=p|Tense=p|Voice=e	8	ATR	_	t_541|gloss=things-said
+10	λεγομένων	λέγω	v	v-pppeng-	Case=g|Gender=n|Mood=p|Number=p|Tense=p|Voice=e	8	ATR	_	t_541|gloss=things-said
 11	[0]	[0]	-	---------	_	0	PRED	_	e_18
 12	·	·	u	u--------	_	11	AuxK	_	t_542|gloss=.
 
@@ -884,10 +884,10 @@
 4	νέος	νέος	a	a-s---mn-	Case=n|Gender=m|Number=s	1	SBJ	_	t_652|gloss=young
 5	τὴν	ὁ	l	l-s---fa-	Case=a|Gender=f|Number=s	6	ATR	_	t_653|gloss=the
 6	ἡλικίαν	ἡλικία	n	n-s---fa-	Case=a|Gender=f|Number=s	1	ADV	_	t_654|gloss=in-age
-7	ἢ	ἤ1	c	c--------	_	3	AuxC	_	t_655|gloss=or
+7	ἢ	ἤ	c	c--------	_	3	AuxC	_	t_655|gloss=or
 8	τὸ	ὁ	l	l-s---nn-	Case=n|Gender=n|Number=s	9	ATR	_	t_656|gloss=the
 9	ἦθος	ἦθος	n	n-s---nn-	Case=n|Gender=n|Number=s	11	SBJ	_	t_657|gloss=character
-10	νεαρός	νεαρός	n	n-s---mg-	Case=g|Gender=m|Number=s	9	ATR	_	t_658|gloss=youthful
+10	νεαρός	νεαρός	n	n-s---mn-	Case=n|Gender=m|Number=s	9	ATR	_	t_658|gloss=youthful
 11	[0]	[0]	-	---------	_	7	ADV	_	e_22
 12	·	·	u	u--------	_	1	AuxK	_	t_659|gloss=.
 
@@ -967,7 +967,7 @@
 1	καὶ	καί	d	d--------	_	14	AuxY	_	t_707|gloss=and
 2	περὶ	περί	r	r--------	_	14	AuxP	_	t_708|gloss=concerning
 3	μὲν	μέν	d	d--------	_	14	AuxY	_	t_709|gloss=indeed
-4	ἀκροατοῦ	ἀκροατής	a	a-s---ng-	Case=g|Gender=n|Number=s	10	ADV	_	t_710|gloss=the-hearer
+4	ἀκροατοῦ	ἀκροατής	n	n-s---mg-	Case=g|Gender=m|Number=s	10	ADV	_	t_710|gloss=the-hearer
 5	,	,	u	u--------	_	14	AuxX	_	t_711|gloss=,
 6	καὶ	καί	d	d--------	_	10	AuxY	_	t_712|gloss=and
 7	πῶς	πῶς	d	d--------	_	8	ADV	_	t_713|gloss=how
@@ -977,7 +977,7 @@
 11	τί	τίς	p	p-s---na-	Case=a|Gender=n|Number=s	12	OBJ	_	t_717|gloss=what
 12	προτιθέμεθα	προτίθημι	v	v1ppie---	Mood=i|Number=p|Person=1|Tense=p|Voice=e	10	OBJ	_	t_718|gloss=we-propose
 13	,	,	u	u--------	_	14	AuxX	_	t_719|gloss=,
-14	πεφροιμιάσθω	φράζω	v	v3srme---	Mood=m|Number=s|Person=3|Tense=r|Voice=e	0	PRED	_	t_720|gloss=let-it-be-stated-by-way-of-preface
+14	πεφροιμιάσθω	φροιμιάζομαι	v	v3srme---	Mood=m|Number=s|Person=3|Tense=r|Voice=e	0	PRED	_	t_720|gloss=let-it-be-stated-by-way-of-preface
 15	ταῦτα	οὗτος	p	p-p---nn-	Case=n|Gender=n|Number=p	14	SBJ	_	t_721|gloss=these-things
 16	.	.	u	u--------	_	14	AuxK	_	t_722|gloss=.
 
@@ -1001,8 +1001,8 @@
 13	,	,	u	u--------	_	1	AuxX	_	t_735|gloss=,
 14	τί	τίς	p	p-s---nn-	Case=n|Gender=n|Number=s	15	SBJ	_	t_736|gloss=what
 15	ἐστὶν	εἰμί	v	v3spia---	Mood=i|Number=s|Person=3|Tense=p|Voice=a	21	OBJ	_	t_737|gloss=is
-16	οὗ	ὅς	d	d--------	_	20	ADV	_	t_738|gloss=that-which
-17	λέγομεν	λέγω3	v	v1ppia---	Mood=i|Number=p|Person=1|Tense=p|Voice=a	15	PNOM	_	t_739|gloss=we-say
+16	οὗ	ὅς	p	p-s---ng-	Case=g|Gender=n|Number=s	20	ADV	_	t_738|gloss=that-which
+17	λέγομεν	λέγω	v	v1ppia---	Mood=i|Number=p|Person=1|Tense=p|Voice=a	15	PNOM	_	t_739|gloss=we-say
 18	τὴν	ὁ	l	l-s---fa-	Case=a|Gender=f|Number=s	19	ATR	_	t_740|gloss=the
 19	πολιτικὴν	πολιτικός	a	a-s---fa-	Case=a|Gender=f|Number=s	20	SBJ	_	t_741|gloss=political-art
 20	ἐφίεσθαι	ἐφίημι	v	v--pne---	Mood=n|Tense=p|Voice=e	17	OBJ	_	t_742|gloss=aims-at
@@ -1046,7 +1046,7 @@
 7	καὶ	καί	c	c--------	_	10	COORD	_	t_767|gloss=and
 8	οἱ	ὁ	l	l-p---mn-	Case=n|Gender=m|Number=p	9	ATR	_	t_768|gloss=the
 9	χαρίεντες	χαρίεις	a	a-p---mn-	Case=n|Gender=m|Number=p	7	SBJ	_	t_769|gloss=cultivated
-10	λέγουσιν	λέγω3	v	v3ppia---	Mood=i|Number=p|Person=3|Tense=p|Voice=a	13	PRED	_	t_770|gloss=call
+10	λέγουσιν	λέγω	v	v3ppia---	Mood=i|Number=p|Person=3|Tense=p|Voice=a	13	PRED	_	t_770|gloss=call
 11	,	,	u	u--------	_	0	AuxX	_	t_771|gloss=,
 12	τὸ	ὁ	l	l-s---na-	Case=a|Gender=n|Number=s	15	ATR	_	t_772|gloss=the
 13	δʼ	δέ	c	c--------	_	11	COORD	_	t_773|gloss=but
@@ -1091,7 +1091,7 @@
 # sentence_id = 46
 # translation_lang = en
 # prose_translation = For some [suppose] [it to be] something of the things that are evident and apparent, such as pleasure or wealth or honor, while others [suppose] [it to be] something else — and often even the same person [supposes it to be] a different thing.
-1	οἳ	ὅς	l	l-p---mn-	Case=n|Gender=m|Number=p	18	SBJ	_	t_804|gloss=some
+1	οἳ	ὅς	p	p-p---mn-	Case=n|Gender=m|Number=p	18	SBJ	_	t_804|gloss=some
 2	μὲν	μέν	d	d--------	_	18	AuxY	_	t_805|gloss=on-one-hand
 3	γὰρ	γάρ	d	d--------	_	18	AuxY	_	t_806|gloss=for
 4	τῶν	ὁ	l	l-p---ng-	Case=g|Gender=n|Number=p	5	ATR	_	t_807|gloss=of-the
@@ -1102,9 +1102,9 @@
 9	,	,	u	u--------	_	0	AuxX	_	t_812|gloss=,
 10	οἷον	οἷος	p	p-s---na-	Case=a|Gender=n|Number=s	14	AuxC	_	t_813|gloss=such-as
 11	ἡδονὴν	ἡδονή	n	n-s---fa-	Case=a|Gender=f|Number=s	14	APOS	_	t_814|gloss=pleasure
-12	ἢ	ἤ1	c	c--------	_	14	AuxY	_	t_815|gloss=or
-13	πλοῦτον	πλοῦτος1	n	n-s---ma-	Case=a|Gender=m|Number=s	14	APOS	_	t_816|gloss=wealth
-14	ἢ	ἤ1	c	c--------	_	28	COORD	_	t_817|gloss=or
+12	ἢ	ἤ	c	c--------	_	14	AuxY	_	t_815|gloss=or
+13	πλοῦτον	πλοῦτος	n	n-s---ma-	Case=a|Gender=m|Number=s	14	APOS	_	t_816|gloss=wealth
+14	ἢ	ἤ	c	c--------	_	28	COORD	_	t_817|gloss=or
 15	τιμήν	τιμή	n	n-s---fa-	Case=a|Gender=f|Number=s	14	APOS	_	t_818|gloss=honor
 16	,	,	u	u--------	_	9	AuxX	_	t_819|gloss=,
 17	ἄλλοι	ἄλλος	p	p-p---mn-	Case=n|Gender=m|Number=p	29	SBJ	_	t_820|gloss=others
@@ -1132,9 +1132,9 @@
 3	γὰρ	γάρ	g	g--------	_	9	AuxY	_	t_833|gloss=for
 4	ὑγίειαν	ὑγίεια	n	n-s---fa-	Case=a|Gender=f|Number=s	1	OBJ	_	t_834|gloss=health
 5	,	,	u	u--------	_	7	AuxX	_	t_835|gloss=,
-6	πενόμενος	πένης	v	v-sppemn-	Case=n|Gender=m|Mood=p|Number=s|Tense=p|Voice=e	7	ADV	_	t_836|gloss=being-poor
+6	πενόμενος	πένομαι	v	v-sppemn-	Case=n|Gender=m|Mood=p|Number=s|Tense=p|Voice=e	7	ADV	_	t_836|gloss=being-poor
 7	δὲ	δέ	g	g--------	_	9	COORD	_	t_837|gloss=while
-8	πλοῦτον	πλοῦτος1	n	n-s---ma-	Case=a|Gender=m|Number=s	6	OBJ	_	t_838|gloss=wealth
+8	πλοῦτον	πλοῦτος	n	n-s---ma-	Case=a|Gender=m|Number=s	6	OBJ	_	t_838|gloss=wealth
 9	[0]	[0]	-	---------	_	0	PRED	_	e_30
 10	·	·	u	u--------	_	9	AuxK	_	t_839|gloss=·
 
@@ -1153,7 +1153,7 @@
 8	καὶ	καί	d	d--------	_	11	AuxZ	_	t_847|gloss=even
 9	ὑπὲρ	ὑπέρ	r	r--------	_	11	AuxP	_	t_848|gloss=above
 10	αὐτοὺς	αὐτός	p	p-p---ma-	Case=a|Gender=m|Number=p	9	ADV	_	t_849|gloss=them
-11	λέγοντας	λέγω3	v	v-pppama-	Case=a|Gender=m|Mood=p|Number=p|Tense=p|Voice=a	12	OBJ	_	t_850|gloss=saying
+11	λέγοντας	λέγω	v	v-pppama-	Case=a|Gender=m|Mood=p|Number=p|Tense=p|Voice=a	12	OBJ	_	t_850|gloss=saying
 12	θαυμάζουσιν	θαυμάζω	v	v3ppia---	Mood=i|Number=p|Person=3|Tense=p|Voice=a	0	PRED	_	t_851|gloss=marvel
 13	.	.	u	u--------	_	12	AuxK	_	t_852|gloss=.
 
@@ -1207,7 +1207,7 @@
 13	τὰς	ὁ	l	l-p---fa-	Case=a|Gender=f|Number=p	15	ATR	_	t_889|gloss=the
 14	μάλιστα	μάλιστα	d	d-------s	Degree=s	15	ADV	_	t_890|gloss=most
 15	ἐπιπολαζούσας	ἐπιπολάζω	v	v-pppafa-	Case=a|Gender=f|Mood=p|Number=p|Tense=p|Voice=a	21	SBJ	_	t_891|gloss=prevalent
-16	ἢ	ἤ1	c	c--------	_	14	AuxC	_	t_892|gloss=or
+16	ἢ	ἤ	c	c--------	_	14	AuxC	_	t_892|gloss=or
 17	δοκούσας	δοκέω	v	v-pppafa-	Case=a|Gender=f|Mood=p|Number=p|Tense=p|Voice=a	16	ADV	_	t_893|gloss=seeming
 18	ἔχειν	ἔχω	v	v--pna---	Mood=n|Tense=p|Voice=a	17	OBJ	_	t_894|gloss=to-have
 19	τινὰ	τις	a	a-s---ma-	Case=a|Gender=c|Number=s	20	ATR	_	t_895|gloss=some
@@ -1247,7 +1247,7 @@
 2	γὰρ	γάρ	d	d--------	_	8	AuxY	_	t_916|gloss=for
 3	καὶ	καί	d	d--------	_	5	AuxZ	_	t_917|gloss=also
 4	ὁ	ὁ	l	l-s---mn-	Case=n|Gender=m|Number=s	5	ATR	_	t_918|gloss=[the]
-5	Πλάτων	πλάτων	n	n-s---mn-	Case=n|Gender=m|Number=s	8	SBJ	_	t_919|gloss=Plato
+5	Πλάτων	Πλάτων	n	n-s---mn-	Case=n|Gender=m|Number=s	8	SBJ	_	t_919|gloss=Plato
 6	ἠπόρει	ἀπορέω	v	v3siia---	Mood=i|Number=s|Person=3|Tense=i|Voice=a	8	PRED	_	t_920|gloss=was-puzzled
 7	τοῦτο	οὗτος	p	p-s---na-	Case=a|Gender=n|Number=s	10	OBJ	_	t_921|gloss=this
 8	καὶ	καί	c	c--------	_	0	COORD	_	t_922|gloss=and
@@ -1257,7 +1257,7 @@
 12	ἀπὸ	ἀπό	r	r--------	_	15	AuxP	_	t_926|gloss=from
 13	τῶν	ὁ	l	l-p---fg-	Case=g|Gender=f|Number=p	14	ATR	_	t_927|gloss=the
 14	ἀρχῶν	ἀρχή	n	n-p---fg-	Case=g|Gender=f|Number=p	12	PNOM	_	t_928|gloss=starting-points
-15	ἢ	ἤ1	c	c--------	_	19	COORD	_	t_929|gloss=or
+15	ἢ	ἤ	c	c--------	_	19	COORD	_	t_929|gloss=or
 16	ἐπὶ	ἐπί	r	r--------	_	15	AuxP	_	t_930|gloss=toward
 17	τὰς	ὁ	l	l-p---fa-	Case=a|Gender=f|Number=p	18	ATR	_	t_931|gloss=the
 18	ἀρχάς	ἀρχή	n	n-p---fa-	Case=a|Gender=f|Number=p	16	PNOM	_	t_932|gloss=starting-points
@@ -1267,15 +1267,15 @@
 22	,	,	u	u--------	_	8	AuxX	_	t_936|gloss=,
 23	ὥσπερ	ὥσπερ	c	c--------	_	19	AuxC	_	t_937|gloss=just-as
 24	ἐν	ἐν	r	r--------	_	35	AuxP	_	t_938|gloss=in
-25	τῷ	ὁ	l	l-s---md-	Case=d|Gender=n|Number=s	26	ATR	_	t_939|gloss=the
+25	τῷ	ὁ	l	l-s---nd-	Case=d|Gender=n|Number=s	26	ATR	_	t_939|gloss=the
 26	σταδίῳ	στάδιον	n	n-s---nd-	Case=d|Gender=n|Number=s	24	ADV	_	t_940|gloss=racecourse
 27	ἀπὸ	ἀπό	r	r--------	_	33	AuxP	_	t_941|gloss=from
-28	τῶν	ὁ	l	l-p---ng-	Case=g|Gender=n|Number=p	29	ATR	_	t_942|gloss=the
-29	ἀθλοθετῶν	ἀθλοθετέω	a	a-p---ng-	Case=g|Gender=n|Number=p	27	ADV	_	t_943|gloss=judges
+28	τῶν	ὁ	l	l-p---mg-	Case=g|Gender=m|Number=p	29	ATR	_	t_942|gloss=the
+29	ἀθλοθετῶν	ἀθλοθέτης	n	n-p---mg-	Case=g|Gender=m|Number=p	27	ADV	_	t_943|gloss=the-judges
 30	ἐπὶ	ἐπί	r	r--------	_	33	AuxP	_	t_944|gloss=toward
 31	τὸ	ὁ	l	l-s---na-	Case=a|Gender=n|Number=s	32	ATR	_	t_945|gloss=the
 32	πέρας	πέρας	n	n-s---na-	Case=a|Gender=n|Number=s	30	ADV	_	t_946|gloss=finish-line
-33	ἢ	ἤ1	c	c--------	_	35	COORD	_	t_947|gloss=or
+33	ἢ	ἤ	c	c--------	_	35	COORD	_	t_947|gloss=or
 34	ἀνάπαλιν	ἀνάπαλιν	d	d--------	_	33	ADV	_	t_948|gloss=the-reverse
 35	[0]	[0]	-	---------	_	23	ADV	_	e_32
 36	.	.	u	u--------	_	8	AuxK	_	t_949|gloss=.
@@ -1322,7 +1322,7 @@
 2	οὖν	οὖν	d	d--------	_	5	AuxY	_	t_970|gloss=then
 3	ἡμῖν	ἐγώ	p	p1p---cd-	Case=d|Gender=c|Number=p|Person=1	5	OBJ	_	t_971|gloss=for-us
 4	γε	γε	d	d--------	_	3	AuxZ	_	t_972|gloss=at-least
-5	ἀρκτέον	ἄρχω	a	a-s---nn-	Case=n|Gender=n|Number=s	0	PRED	_	t_973|gloss=one-must-begin
+5	ἀρκτέον	ἀρκτέος	a	a-s---nn-	Case=n|Gender=n|Number=s	0	PRED	_	t_973|gloss=one-must-begin
 6	ἀπὸ	ἀπό	r	r--------	_	5	AuxP	_	t_974|gloss=from
 7	τῶν	ὁ	l	l-p---mg-	Case=g|Gender=m|Number=p	9	ATR	_	t_975|gloss=the-things
 8	ἡμῖν	ἐγώ	p	p1p---cd-	Case=d|Gender=c|Number=p|Person=1	9	ADV	_	t_976|gloss=to-us
@@ -1349,7 +1349,7 @@
 13	ὅλως	ὅλος	d	d--------	_	12	ADV	_	t_991|gloss=in-general
 14	τῶν	ὁ	l	l-p---ng-	Case=g|Gender=n|Number=p	15	ATR	_	t_992|gloss=the
 15	πολιτικῶν	πολιτικός	a	a-p---ng-	Case=g|Gender=n|Number=p	12	ADV	_	t_993|gloss=political-matters
-16	ἀκουσόμενον	ἀκούω	v	v-sapmma-	Case=a|Gender=m|Mood=p|Number=s|Tense=a|Voice=m	5	SBJ	_	t_994|gloss=one-going-to-listen
+16	ἀκουσόμενον	ἀκούω	v	v-sfpmma-	Case=a|Gender=m|Mood=p|Number=s|Tense=f|Voice=m	5	SBJ	_	t_994|gloss=one-going-to-listen
 17	ἱκανῶς	ἱκανός	d	d--------	_	16	ADV	_	t_995|gloss=adequately
 18	.	.	u	u--------	_	2	AuxK	_	t_996|gloss=.
 
@@ -1384,7 +1384,7 @@
 2	δὲ	δέ	d	d--------	_	5	AuxY	_	t_1014|gloss=and
 3	τοιοῦτος	τοιοῦτος	p	p-s---mn-	Case=n|Gender=m|Number=s	4	OBJ	_	t_1015|gloss=such
 4	ἔχει	ἔχω	v	v3spia---	Mood=i|Number=s|Person=3|Tense=p|Voice=a	5	PRED	_	t_1016|gloss=has
-5	ἢ	ἤ1	c	c--------	_	0	COORD	_	t_1017|gloss=or
+5	ἢ	ἤ	c	c--------	_	0	COORD	_	t_1017|gloss=or
 6	λάβοι	λαμβάνω	v	v3saoa---	Mood=o|Number=s|Person=3|Tense=a|Voice=a	5	PRED	_	t_1018|gloss=could-grasp
 7	ἂν	ἄν	d	d--------	_	6	AuxY	_	t_1019|gloss=would
 8	ἀρχὰς	ἀρχή	n	n-p---fa-	Case=a|Gender=f|Number=p	6	OBJ	_	t_1020|gloss=starting-points
@@ -1396,7 +1396,7 @@
 # sentence_id = 59
 # translation_lang = en
 # prose_translation = But whoever has neither of these, let him listen to [the words] of Hesiod;
-1	ᾧ	ὅς	p	p-p---na-	Case=d|Gender=n|Number=s	4	OBJ	_	t_1023|gloss=whoever
+1	ᾧ	ὅς	p	p-s---md-	Case=d|Gender=m|Number=s	4	OBJ	_	t_1023|gloss=whoever
 2	δὲ	δέ	d	d--------	_	7	AuxY	_	t_1024|gloss=but
 3	μηδέτερον	μηδέτερος	a	a-s---nn-	Case=n|Gender=n|Number=s	4	SBJ	_	t_1025|gloss=neither
 4	ὑπάρχει	ὑπάρχω	v	v3spia---	Mood=i|Number=s|Person=3|Tense=p|Voice=a	8	ATR	_	t_1026|gloss=belongs
@@ -1404,7 +1404,7 @@
 6	,	,	u	u--------	_	7	AuxX	_	t_1028|gloss=,
 7	ἀκουσάτω	ἀκούω	v	v3sama---	Mood=m|Number=s|Person=3|Tense=a|Voice=a	0	PRED	_	t_1029|gloss=let-him-listen
 8	τῶν	ὁ	l	l-p---mg-	Case=g|Gender=m|Number=p	7	OBJ	_	t_1030|gloss=to-the-[words]
-9	Ἡσιόδου	ἡσίοδος	n	n-s---mg-	Case=g|Gender=m|Number=s	8	ATR	_	t_1031|gloss=of-Hesiod
+9	Ἡσιόδου	Ἡσίοδος	n	n-s---mg-	Case=g|Gender=m|Number=s	8	ATR	_	t_1031|gloss=of-Hesiod
 10	·	·	u	u--------	_	7	AuxK	_	t_1032|gloss=;
 
 
@@ -1418,7 +1418,7 @@
 4	ὃς	ὅς	p	p-s---mn-	Case=n|Gender=m|Number=s	7	SBJ	_	t_1036|gloss=who
 5	αὐτὸς	αὐτός	a	a-s---mn-	Case=n|Gender=m|Number=s	4	ATV	_	t_1037|gloss=himself
 6	πάντα	πᾶς	a	a-p---na-	Case=a|Gender=n|Number=p	7	OBJ	_	t_1038|gloss=everything
-7	νοήσῃ	νόησις	v	v3sasa---	Mood=s|Number=s|Person=3|Tense=a|Voice=a	1	ATR	_	t_1039|gloss=understands
+7	νοήσῃ	νοέω	v	v3sasa---	Mood=s|Number=s|Person=3|Tense=a|Voice=a	1	ATR	_	t_1039|gloss=understands
 8	,	,	u	u--------	_	10	AuxX	_	t_1040|gloss=,
 9	ἐσθλὸς	ἐσθλός	a	a-s---mn-	Case=n|Gender=m|Number=s	18	PNOM	_	t_1041|gloss=good
 10	δʼ	δέ	g	g--------	_	0	COORD	_	t_1042|gloss=but
@@ -1426,7 +1426,7 @@
 12	κἀκεῖνος	ἐκεῖνος	a	a-s---mn-	Case=n|Gender=m|Number=s	18	SBJ	_	t_1045|gloss=that-man
 13	ὃς	ὅς	p	p-s---mn-	Case=n|Gender=m|Number=s	16	SBJ	_	t_1046|gloss=who
 14	εὖ	εὖ	d	d--------	_	15	ADV	_	t_1047|gloss=well
-15	εἰπόντι	εἶπον	v	v-sapamd-	Case=d|Gender=m|Mood=p|Number=s|Tense=a|Voice=a	16	ADV	_	t_1048|gloss=advising
+15	εἰπόντι	λέγω	v	v-sapamd-	Case=d|Gender=m|Mood=p|Number=s|Tense=a|Voice=a	16	ADV	_	t_1048|gloss=advising
 16	πίθηται	πείθω	v	v3sase---	Mood=s|Number=s|Person=3|Tense=a|Voice=e	12	ATR	_	t_1049|gloss=trusts
 17	[0]	[0]	-	---------	_	10	PRED	_	e_35
 18	[1]	[1]	-	---------	_	10	PRED	_	e_36
@@ -1524,7 +1524,7 @@
 5	οἱ	ὁ	l	l-p---mn-	Case=n|Gender=m|Number=p	6	ATR	_	t_1111|gloss=those
 6	προύχοντες	προέχω	v	v-pppamn-	Case=n|Gender=m|Mood=p|Number=p|Tense=p|Voice=a	7	SBJ	_	t_1112|gloss=excelling
 7	,	,	u	u--------	_	3	AuxX	_	t_1113|gloss=,
-8	ὅ	ὅς	l	l-s---mn-	Case=n|Gender=m|Number=s	11	ATR	_	t_1114|gloss=the-[life]-which
+8	ὅ	ὅς	p	p-s---na-	Case=a|Gender=n|Number=s	11	ATR	_	t_1114|gloss=the-[life]-which
 9	τε	τε	d	d--------	_	15	AuxY	_	t_1115|gloss=both
 10	νῦν	νῦν	d	d--------	_	11	ADV	_	t_1116|gloss=just-now
 11	εἰρημένος	ἐρῶ	v	v-srpemn-	Case=n|Gender=m|Mood=p|Number=s|Tense=r|Voice=e	15	SBJ	_	t_1117|gloss=has-been-spoken-of
@@ -1564,7 +1564,7 @@
 20	ταῖς	ὁ	l	l-p---fd-	Case=d|Gender=f|Number=p	21	ATR	_	t_1145|gloss=the
 21	ἐξουσίαις	ἐξουσία	n	n-p---fd-	Case=d|Gender=f|Number=p	19	ATR	_	t_1146|gloss=positions-of-power
 22	ὁμοιοπαθεῖν	ὁμοιοπαθέω	v	v--pna---	Mood=n|Tense=p|Voice=a	15	ADV	_	t_1147|gloss=feel-the-same-way
-23	Σαρδαναπάλλῳ	σαρδανάπαλλος	n	n-s---md-	Case=d|Gender=m|Number=s	22	ADV	_	t_1148|gloss=as-Sardanapallus
+23	Σαρδαναπάλλῳ	Σαρδανάπαλλος	n	n-s---md-	Case=d|Gender=m|Number=s	22	ADV	_	t_1148|gloss=as-Sardanapallus
 24	.	.	u	u--------	_	11	AuxK	_	t_1149|gloss=.
 
 
@@ -1621,7 +1621,7 @@
 5	τιμῶσι	τιμάω	v	v-pppamd-	Case=d|Gender=m|Mood=p|Number=p|Tense=p|Voice=a	3	PNOM	_	t_1176|gloss=those-honoring
 6	μᾶλλον	μᾶλλον	d	d-------c	Degree=c	7	ADV	_	t_1177|gloss=rather
 7	εἶναι	εἰμί	v	v--pna---	Mood=n|Tense=p|Voice=a	1	OBJ	_	t_1178|gloss=to-reside
-8	ἢ	ἤ1	c	c--------	_	6	AuxC	_	t_1179|gloss=than
+8	ἢ	ἤ	c	c--------	_	6	AuxC	_	t_1179|gloss=than
 9	ἐν	ἐν	r	r--------	_	21	AuxP	_	t_1180|gloss=in
 10	τῷ	ὁ	l	l-s---md-	Case=d|Gender=m|Number=s	11	ATR	_	t_1181|gloss=the
 11	τιμωμένῳ	τιμάω	v	v-sppemd-	Case=d|Gender=m|Mood=p|Number=s|Tense=p|Voice=e	9	ADV	_	t_1182|gloss=one-honored
@@ -1631,7 +1631,7 @@
 15	οἰκεῖόν	οἰκεῖος	a	a-s---na-	Case=a|Gender=n|Number=s	17	PNOM	_	t_1187|gloss=something-one's-own
 16	τι	τις	p	p-s---na-	Case=a|Gender=n|Number=s	17	ADV	_	t_1188|gloss=something
 17	καὶ	καί	c	c--------	_	19	COORD	_	t_1189|gloss=and
-18	δυσαφαίρετον	δυσαπάλλακτος	a	a-s---na-	Case=a|Gender=n|Number=s	17	PNOM	_	t_1190|gloss=hard-to-take-away
+18	δυσαφαίρετον	δυσαφαίρετος	a	a-s---na-	Case=a|Gender=n|Number=s	17	PNOM	_	t_1190|gloss=hard-to-take-away
 19	εἶναι	εἰμί	v	v--pna---	Mood=n|Tense=p|Voice=a	20	OBJ	_	t_1191|gloss=to-be
 20	μαντευόμεθα	μαντεύομαι	v	v1ppie---	Mood=i|Number=p|Person=1|Tense=p|Voice=e	14	PRED	_	t_1192|gloss=we-divine
 21	[0]	[0]	-	---------	_	8	ADV	_	e_39
@@ -1739,7 +1739,7 @@
 6	ἔχοντα	ἔχω	v	v-sppama-	Case=a|Gender=m|Mood=p|Number=s|Tense=p|Voice=a	5	ADV	_	t_1256|gloss=possessing
 7	τὴν	ὁ	l	l-s---fa-	Case=a|Gender=f|Number=s	8	ATR	_	t_1257|gloss=the
 8	ἀρετὴν	ἀρετή	n	n-s---fa-	Case=a|Gender=f|Number=s	6	OBJ	_	t_1258|gloss=virtue
-9	ἢ	ἤ1	c	c--------	_	14	COORD	_	t_1259|gloss=or
+9	ἢ	ἤ	c	c--------	_	14	COORD	_	t_1259|gloss=or
 10	ἀπρακτεῖν	ἀπρακτέω	v	v--pna---	Mood=n|Tense=p|Voice=a	9	OBJ	_	t_1260|gloss=to-be-inactive
 11	διὰ	διά	r	r--------	_	10	AuxP	_	t_1261|gloss=throughout
 12	βίου	βίος	n	n-s---mg-	Case=g|Gender=m|Number=s	11	ADV	_	t_1262|gloss=life
@@ -1871,7 +1871,7 @@
 2	μᾶλλον	μᾶλλον	d	d--------	_	9	ADV	_	t_1341|gloss=rather
 3	τὰ	ὁ	l	l-p---na-	Case=a|Gender=n|Number=p	6	ATR	_	t_1342|gloss=the
 4	πρότερον	πρότερος	a	a-s---na-	Case=a|Gender=n|Number=s	5	ADV	_	t_1343|gloss=before
-5	λεχθέντα	λέγω3	v	v-pappna-	Case=a|Gender=n|Mood=p|Number=p|Tense=a|Voice=p	6	ATR	_	t_1344|gloss=mentioned
+5	λεχθέντα	λέγω	v	v-pappna-	Case=a|Gender=n|Mood=p|Number=p|Tense=a|Voice=p	6	ATR	_	t_1344|gloss=mentioned
 6	τέλη	τέλος	n	n-p---na-	Case=a|Gender=n|Number=p	9	OBJ	_	t_1345|gloss=ends
 7	τις	τις	p	p-s---mn-	Case=n|Gender=m|Number=s	9	SBJ	_	t_1346|gloss=one
 8	ἂν	ἄν	d	d--------	_	9	AuxY	_	t_1347|gloss=would
@@ -1922,7 +1922,7 @@
 1	ταῦτα	οὗτος	p	p-p---nn-	Case=n|Gender=n|Number=p	4	SBJ	_	t_1368|gloss=these-points
 2	μὲν	μέν	d	d--------	_	4	AuxY	_	t_1369|gloss=on-the-one-hand
 3	οὖν	οὖν	d	d--------	_	4	AuxY	_	t_1370|gloss=then
-4	ἀφείσθω	ἀφίημι	v	v3spme---	Mood=m|Number=s|Person=3|Tense=p|Voice=e	0	PRED	_	t_1371|gloss=let-be-dismissed
+4	ἀφείσθω	ἀφίημι	v	v3srme---	Mood=m|Number=s|Person=3|Tense=r|Voice=e	0	PRED	_	t_1371|gloss=let-be-dismissed
 5	.	.	u	u--------	_	4	AuxK	_	t_1372|gloss=.
 
 
@@ -1939,10 +1939,10 @@
 7	καὶ	καί	c	c--------	_	25	COORD	_	t_1379|gloss=and
 8	διαπορῆσαι	διαπορέω	v	v--ana---	Mood=n|Tense=a|Voice=a	7	SBJ	_	t_1380|gloss=to-raise-difficulty
 9	πῶς	πῶς	d	d--------	_	10	ADV	_	t_1381|gloss=how
-10	λέγεται	λέγω3	v	v3spie---	Mood=i|Number=s|Person=3|Tense=p|Voice=e	7	OBJ	_	t_1382|gloss=it-is-meant
+10	λέγεται	λέγω	v	v3spie---	Mood=i|Number=s|Person=3|Tense=p|Voice=e	7	OBJ	_	t_1382|gloss=it-is-meant
 11	,	,	u	u--------	_	25	AuxX	_	t_1383|gloss=,
 12	καίπερ	καίπερ	d	d--------	_	17	AuxZ	_	t_1384|gloss=although
-13	προσάντους	πρόσαντος	a	a-p---fa-	Case=a|Gender=f|Number=p	17	PNOM	_	t_1385|gloss=uphill
+13	προσάντους	προσάντης	a	a-s---fg-	Case=g|Gender=f|Number=s	17	PNOM	_	t_1385|gloss=uphill
 14	τῆς	ὁ	l	l-s---fg-	Case=g|Gender=f|Number=s	16	ATR	_	t_1386|gloss=the
 15	τοιαύτης	τοιοῦτος	a	a-s---fg-	Case=g|Gender=f|Number=s	16	ATR	_	t_1387|gloss=such
 16	ζητήσεως	ζήτησις	n	n-s---fg-	Case=g|Gender=f|Number=s	17	SBJ	_	t_1388|gloss=inquiry
@@ -1995,7 +1995,7 @@
 1	ἀμφοῖν	ἄμφω	a	a-d---mg-	Case=d|Gender=m|Number=d	3	ATR	_	t_1422|gloss=of-both
 2	γὰρ	γάρ	d	d--------	_	9	AuxY	_	t_1423|gloss=for
 3	ὄντοιν	εἰμί	v	v-dppamg-	Case=g|Gender=m|Mood=p|Number=d|Tense=p|Voice=a	6	ADV	_	t_1424|gloss=being
-4	φίλοιν	φίλος	a	a-d---fg-	Case=g|Gender=m|Number=d	3	PNOM	_	t_1425|gloss=friends
+4	φίλοιν	φίλος	a	a-d---mg-	Case=g|Gender=m|Number=d	3	PNOM	_	t_1425|gloss=friends
 5	ὅσιον	ὅσιος	a	a-s---nn-	Case=n|Gender=n|Number=s	9	PNOM	_	t_1426|gloss=sacred
 6	προτιμᾶν	προτιμάω	v	v--pna---	Mood=n|Tense=p|Voice=a	9	SBJ	_	t_1427|gloss=to-honor-above
 7	τὴν	ὁ	l	l-s---fa-	Case=a|Gender=f|Number=s	8	ATR	_	t_1428|gloss=the
@@ -2016,14 +2016,14 @@
 6	ταύτην	οὗτος	a	a-s---fa-	Case=a|Gender=f|Number=s	5	ATR	_	t_1436|gloss=this
 7	οὐκ	οὐ	d	d--------	_	8	AuxZ	_	t_1437|gloss=not
 8	ἐποίουν	ποιέω	v	v3piia---	Mood=i|Number=p|Person=3|Tense=i|Voice=a	0	PRED	_	t_1438|gloss=posited
-9	ἰδέας	ἰδέα	n	n-p---ma-	Case=a|Gender=m|Number=p	8	OBJ	_	t_1439|gloss=ideas
+9	ἰδέας	ἰδέα	n	n-p---fa-	Case=a|Gender=f|Number=p	8	OBJ	_	t_1439|gloss=ideas
 10	ἐν	ἐν	r	r--------	_	16	AuxP	_	t_1440|gloss=in
 11	οἷς	ὅς	p	p-p---nd-	Case=d|Gender=n|Number=p	10	ADV	_	t_1441|gloss=cases-in-which
 12	τὸ	ὁ	l	l-s---na-	Case=a|Gender=n|Number=s	13	ATR	_	t_1442|gloss=the
 13	πρότερον	πρότερος	a	a-s---na-	Case=a|Gender=n|Number=s	14	ADV	_	t_1443|gloss=prior
 14	καὶ	καί	c	c--------	_	16	COORD	_	t_1444|gloss=and
 15	ὕστερον	ὕστερος	a	a-s---na-	Case=a|Gender=n|Number=s	14	ADV	_	t_1445|gloss=posterior
-16	ἔλεγον	λέγω3	v	v3piia---	Mood=i|Number=p|Person=3|Tense=i|Voice=a	9	ATR	_	t_1446|gloss=they-spoke-of
+16	ἔλεγον	λέγω	v	v3piia---	Mood=i|Number=p|Person=3|Tense=i|Voice=a	9	ATR	_	t_1446|gloss=they-spoke-of
 17	,	,	u	u--------	_	8	AuxX	_	t_1447|gloss=,
 18	διόπερ	διόπερ	c	c--------	_	8	AuxC	_	t_1448|gloss=which-is-why
 19	οὐ	οὐ	d	d--------	_	24	AuxZ	_	t_1449|gloss=not
@@ -2042,7 +2042,7 @@
 1	τὸ	ὁ	l	l-s---nn-	Case=n|Gender=n|Number=s	3	ATR	_	t_1456|gloss=the
 2	δʼ	δέ	d	d--------	_	4	AuxY	_	t_1457|gloss=but
 3	ἀγαθὸν	ἀγαθός	a	a-s---nn-	Case=n|Gender=n|Number=s	4	SBJ	_	t_1458|gloss=good
-4	λέγεται	λέγω3	v	v3spie---	Mood=i|Number=s|Person=3|Tense=p|Voice=e	0	PRED	_	t_1459|gloss=is-spoken-of
+4	λέγεται	λέγω	v	v3spie---	Mood=i|Number=s|Person=3|Tense=p|Voice=e	0	PRED	_	t_1459|gloss=is-spoken-of
 5	καὶ	καί	c	c--------	_	14	AuxY	_	t_1460|gloss=both
 6	ἐν	ἐν	r	r--------	_	14	AuxP	_	t_1461|gloss=in
 7	τῷ	ὁ	l	l-s---nd-	Case=d|Gender=n|Number=s	8	ATR	_	t_1462|gloss=the
@@ -2111,7 +2111,7 @@
 3	ἐπεὶ	ἐπεί	c	c--------	_	64	AuxC	_	t_1511|gloss=since
 4	τἀγαθὸν	ἀγαθός	a	a-s---nn-	Case=n|Gender=n|Number=s	6	SBJ	_	t_1513|gloss=good
 5	ἰσαχῶς	ἰσαχῶς	d	d--------	_	6	ADV	_	t_1514|gloss=in-as-many-ways
-6	λέγεται	λέγω3	v	v3spie---	Mood=i|Number=s|Person=3|Tense=p|Voice=e	3	ADV	_	t_1515|gloss=is-spoken-of
+6	λέγεται	λέγω	v	v3spie---	Mood=i|Number=s|Person=3|Tense=p|Voice=e	3	ADV	_	t_1515|gloss=is-spoken-of
 7	τῷ	ὁ	l	l-s---nd-	Case=d|Gender=n|Number=s	8	ATR	_	t_1516|gloss=the
 8	ὄντι	εἰμί	v	v-sppand-	Case=d|Gender=n|Mood=p|Number=s|Tense=p|Voice=a	6	ADV	_	t_1517|gloss=being
 9	(	̔	u	u--------	_	70	AuxG	_	t_1518|gloss=(
@@ -2119,8 +2119,8 @@
 11	γὰρ	γάρ	d	d--------	_	51	AuxY	_	t_1520|gloss=for
 12	ἐν	ἐν	r	r--------	_	15	AuxP	_	t_1521|gloss=in
 13	τῷ	ὁ	l	l-s---nd-	Case=d|Gender=n|Number=s	14	ATR	_	t_1522|gloss=the
-14	τί	τίς	p	p-s---nd-	Case=d|Gender=n|Number=s	12	ADV	_	t_1523|gloss=what
-15	λέγεται	λέγω3	v	v3spie---	Mood=i|Number=s|Person=3|Tense=p|Voice=e	51	ADV	_	t_1524|gloss=it-is-spoken-of
+14	τί	τίς	p	p-s---na-	Case=a|Gender=n|Number=s	12	ADV	_	t_1523|gloss=what
+15	λέγεται	λέγω	v	v3spie---	Mood=i|Number=s|Person=3|Tense=p|Voice=e	51	ADV	_	t_1524|gloss=it-is-spoken-of
 16	,	,	u	u--------	_	70	AuxX	_	t_1525|gloss=,
 17	οἷον	οἷος	p	p-s---nn-	Case=a|Gender=n|Number=s	51	AuxC	_	t_1526|gloss=as
 18	ὁ	ὁ	l	l-s---mn-	Case=n|Gender=m|Number=s	19	ATR	_	t_1527|gloss=the
@@ -2159,7 +2159,7 @@
 51	καὶ	καί	c	c--------	_	70	COORD	_	t_1560|gloss=and
 52	ἐν	ἐν	r	r--------	_	55	AuxP	_	t_1561|gloss=in
 53	τόπῳ	τόπος	n	n-s---md-	Case=d|Gender=m|Number=s	52	ADV	_	t_1562|gloss=place
-54	δίαιτα	δίαιτα	n	n-p---nn-	Case=n|Gender=n|Number=p	55	SBJ	_	t_1563|gloss=habitation
+54	δίαιτα	δίαιτα	n	n-s---fn-	Case=n|Gender=f|Number=s	55	SBJ	_	t_1563|gloss=habitation
 55	καὶ	καί	c	c--------	_	72	COORD	_	t_1564|gloss=and
 56	ἕτερα	ἕτερος	a	a-p---nn-	Case=n|Gender=n|Number=p	57	ATR	_	t_1565|gloss=other
 57	τοιαῦτα	τοιοῦτος	p	p-p---nn-	Case=n|Gender=n|Number=p	55	SBJ	_	t_1566|gloss=such-things
@@ -2188,7 +2188,7 @@
 1	οὐ	οὐ	d	d--------	_	8	AuxZ	_	t_1580|gloss=not
 2	γὰρ	γάρ	d	d--------	_	4	AuxY	_	t_1581|gloss=for
 3	ἂν	ἄν	d	d--------	_	4	AuxY	_	t_1582|gloss=would
-4	ἐλέγετʼ	λέγω3	v	v3siie---	Mood=i|Number=s|Person=3|Tense=i|Voice=e	0	PRED	_	t_1583|gloss=be-spoken-of
+4	ἐλέγετʼ	λέγω	v	v3siie---	Mood=i|Number=s|Person=3|Tense=i|Voice=e	0	PRED	_	t_1583|gloss=be-spoken-of
 5	ἐν	ἐν	r	r--------	_	10	AuxP	_	t_1584|gloss=in
 6	πάσαις	πᾶς	a	a-p---fd-	Case=d|Gender=f|Number=p	8	ATR	_	t_1585|gloss=all
 7	ταῖς	ὁ	l	l-p---fd-	Case=d|Gender=f|Number=p	8	ATR	_	t_1586|gloss=the
@@ -2286,7 +2286,7 @@
 6	ποτε	ποτέ	d	d--------	_	8	ADV	_	t_1655|gloss=in-the-world
 7	καὶ	καί	d	d--------	_	8	AuxZ	_	t_1656|gloss=and
 8	βούλονται	βούλομαι	v	v3ppie---	Mood=i|Number=p|Person=3|Tense=p|Voice=e	1	OBJ	_	t_1657|gloss=they-mean
-9	λέγειν	λέγω3	v	v--pna---	Mood=n|Tense=p|Voice=a	8	OBJ	_	t_1658|gloss=to-say
+9	λέγειν	λέγω	v	v--pna---	Mood=n|Tense=p|Voice=a	8	OBJ	_	t_1658|gloss=to-say
 10	αὐτοέκαστον	αὐτοέκαστος	a	a-s---na-	Case=a|Gender=n|Number=s	9	OCOMP	_	t_1659|gloss=each-thing-itself
 11	,	,	u	u--------	_	1	AuxX	_	t_1660|gloss=,
 12	εἴπερ	εἴπερ	c	c--------	_	1	AuxC	_	t_1661|gloss=if-indeed
@@ -2312,7 +2312,7 @@
 # sentence_id = 99
 # translation_lang = en
 # prose_translation = For in respect of that in which man [differs in nothing], they will differ in nothing.
-1	ᾗ	ὅς	p	p-s---nd-	Case=d|Gender=n|Number=s	7	OBJ	_	t_1678|gloss=in-which-respect
+1	ᾗ	ὅς	p	p-s---fd-	Case=d|Gender=f|Number=s	7	OBJ	_	t_1678|gloss=in-which-respect
 2	γὰρ	γάρ	d	d--------	_	6	AuxY	_	t_1679|gloss=for
 3	ἄνθρωπος	ἄνθρωπος	n	n-s---mn-	Case=n|Gender=m|Number=s	7	SBJ	_	t_1680|gloss=man
 4	,	,	u	u--------	_	6	AuxX	_	t_1681|gloss=,
@@ -2373,8 +2373,8 @@
 2	δʼ	δέ	d	d--------	_	3	AuxY	_	t_1715|gloss=but
 3	ἐοίκασιν	ἔοικα	v	v3pria---	Mood=i|Number=p|Person=3|Tense=r|Voice=a	0	PRED	_	t_1716|gloss=seem
 4	οἱ	ὁ	l	l-p---mn-	Case=n|Gender=m|Number=p	5	ATR	_	t_1717|gloss=the
-5	Πυθαγόρειοι	πυθαγόρειος	n	n-p---mn-	Case=n|Gender=m|Number=p	3	SBJ	_	t_1718|gloss=Pythagoreans
-6	λέγειν	λέγω3	v	v--pna---	Mood=n|Tense=p|Voice=a	3	OBJ	_	t_1719|gloss=to-speak
+5	Πυθαγόρειοι	Πυθαγόρειος	n	n-p---mn-	Case=n|Gender=m|Number=p	3	SBJ	_	t_1718|gloss=Pythagoreans
+6	λέγειν	λέγω	v	v--pna---	Mood=n|Tense=p|Voice=a	3	OBJ	_	t_1719|gloss=to-speak
 7	περὶ	περί	r	r--------	_	6	AuxP	_	t_1720|gloss=about
 8	αὐτοῦ	αὐτός	p	p-s---mg-	Case=g|Gender=m|Number=s	7	ADV	_	t_1721|gloss=it
 9	,	,	u	u--------	_	3	AuxX	_	t_1722|gloss=,
@@ -2396,7 +2396,7 @@
 1	οἷς	ὅς	p	p-p---md-	Case=d|Gender=m|Number=p	5	OBJ	_	t_1732|gloss=which
 2	δὴ	δή	d	d--------	_	6	AuxY	_	t_1733|gloss=indeed
 3	καὶ	καί	d	d--------	_	4	AuxZ	_	t_1734|gloss=too
-4	Σπεύσιππος	σπεύσιππος	n	n-s---mn-	Case=n|Gender=m|Number=s	6	SBJ	_	t_1735|gloss=Speusippus
+4	Σπεύσιππος	Σπεύσιππος	n	n-s---mn-	Case=n|Gender=m|Number=s	6	SBJ	_	t_1735|gloss=Speusippus
 5	ἐπακολουθῆσαι	ἐπακολουθέω	v	v--ana---	Mood=n|Tense=a|Voice=a	6	OBJ	_	t_1736|gloss=to-have-followed
 6	δοκεῖ	δοκέω	v	v3spia---	Mood=i|Number=s|Person=3|Tense=p|Voice=a	0	PRED	_	t_1737|gloss=seems
 7	.	.	u	u--------	_	6	AuxK	_	t_1738|gloss=.
@@ -2423,7 +2423,7 @@
 1	τοῖς	ὁ	l	l-p---nd-	Case=d|Gender=n|Number=p	3	ATR	_	t_1747|gloss=the
 2	δὲ	δέ	d	d--------	_	6	AuxY	_	t_1748|gloss=but
 3	λεχθεῖσιν	λέγω	v	v-pappnd-	Case=d|Gender=n|Mood=p|Number=p|Tense=a|Voice=p	6	OBJ	_	t_1749|gloss=things-said
-4	ἀμφισβήτησίς	ἀμφισβητησία	n	n-s---fn-	Case=n|Gender=f|Number=s	6	SBJ	_	t_1750|gloss=disputatiousness
+4	ἀμφισβήτησίς	ἀμφισβήτησις	n	n-s---fn-	Case=n|Gender=f|Number=s	6	SBJ	_	t_1750|gloss=disputatiousness
 5	τις	τις	a	a-s---fn-	Case=n|Gender=f|Number=s	4	ATR	_	t_1751|gloss=a-certain
 6	ὑποφαίνεται	ὑποφαίνω	v	v3spie---	Mood=i|Number=s|Person=3|Tense=p|Voice=e	0	PRED	_	t_1752|gloss=appears-faintly
 7	διὰ	διά	r	r--------	_	6	AuxP	_	t_1753|gloss=because-of
@@ -2436,7 +2436,7 @@
 14	λόγους	λόγος	n	n-p---ma-	Case=a|Gender=m|Number=p	15	SBJ	_	t_1760|gloss=arguments
 15	εἰρῆσθαι	ἐρῶ	v	v--pne---	Mood=n|Tense=p|Voice=e	30	ADV	_	t_1761|gloss=to-have-been-stated
 16	,	,	u	u--------	_	6	AuxX	_	t_1762|gloss=,
-17	λέγεσθαι	λέγω3	v	v--pne---	Mood=n|Tense=p|Voice=e	30	ADV	_	t_1763|gloss=to-be-called
+17	λέγεσθαι	λέγω	v	v--pne---	Mood=n|Tense=p|Voice=e	30	ADV	_	t_1763|gloss=to-be-called
 18	δὲ	δέ	d	d--------	_	30	AuxY	_	t_1764|gloss=but
 19	καθʼ	κατά	r	r--------	_	17	AuxP	_	t_1765|gloss=according-to
 20	ἓν	εἷς	m	m-s---na-	Case=a|Gender=n|Number=s	21	ATR	_	t_1766|gloss=one
@@ -2452,16 +2452,16 @@
 30	δὲ	δέ	d	d--------	_	7	COORD	_	t_1776|gloss=while
 31	ποιητικὰ	ποιητικός	a	a-p---na-	Case=a|Gender=n|Number=p	36	SBJ	_	t_1777|gloss=productive
 32	τούτων	οὗτος	p	p-p---ng-	Case=g|Gender=n|Number=p	31	ATR	_	t_1778|gloss=of-these
-33	ἢ	ἤ1	c	c--------	_	36	AuxY	_	t_1779|gloss=or
+33	ἢ	ἤ	c	c--------	_	36	AuxY	_	t_1779|gloss=or
 34	φυλακτικά	φυλακτικός	a	a-p---na-	Case=a|Gender=n|Number=p	36	PNOM	_	t_1780|gloss=protective
 35	πως	πως	d	d--------	_	46	ADV	_	t_1781|gloss=in-some-way
-36	ἢ	ἤ1	c	c--------	_	42	COORD	_	t_1782|gloss=or
+36	ἢ	ἤ	c	c--------	_	42	COORD	_	t_1782|gloss=or
 37	τῶν	ὁ	l	l-p---ng-	Case=g|Gender=n|Number=p	38	ATR	_	t_1783|gloss=the
 38	ἐναντίων	ἐναντίος	a	a-p---ng-	Case=g|Gender=n|Number=p	36	ADV	_	t_1784|gloss=contraries
 39	κωλυτικὰ	κωλυτικός	a	a-p---na-	Case=a|Gender=n|Number=p	36	PNOM	_	t_1785|gloss=preventive
 40	διὰ	διά	r	r--------	_	42	AuxP	_	t_1786|gloss=on-account-of
 41	ταῦτα	οὗτος	p	p-p---na-	Case=a|Gender=n|Number=p	40	ADV	_	t_1787|gloss=these
-42	λέγεσθαι	λέγω3	v	v--pne---	Mood=n|Tense=p|Voice=e	30	ADV	_	t_1788|gloss=to-be-called
+42	λέγεσθαι	λέγω	v	v--pne---	Mood=n|Tense=p|Voice=e	30	ADV	_	t_1788|gloss=to-be-called
 43	καὶ	καί	c	c--------	_	42	COORD	_	t_1789|gloss=and
 44	τρόπον	τρόπος	n	n-s---ma-	Case=a|Gender=m|Number=s	43	ADV	_	t_1790|gloss=way
 45	ἄλλον	ἄλλος	a	a-s---ma-	Case=a|Gender=m|Number=s	44	ATR	_	t_1791|gloss=another
@@ -2510,7 +2510,7 @@
 8	αὑτὰ	ἑαυτοῦ	p	p-p---na-	Case=a|Gender=n|Number=p	7	ATR	_	t_1820|gloss=themselves
 9	σκεψώμεθα	σκέπτομαι	v	v1pasm---	Mood=s|Number=p|Person=1|Tense=a|Voice=m	0	PRED	_	t_1821|gloss=let-us-consider
 10	εἰ	εἰ	c	c--------	_	9	AuxC	_	t_1822|gloss=whether
-11	λέγεται	λέγω3	v	v3spie---	Mood=i|Number=s|Person=3|Tense=p|Voice=e	10	OBJ	_	t_1823|gloss=is-said
+11	λέγεται	λέγω	v	v3spie---	Mood=i|Number=s|Person=3|Tense=p|Voice=e	10	OBJ	_	t_1823|gloss=is-said
 12	κατὰ	κατά	r	r--------	_	11	AuxP	_	t_1824|gloss=according-to
 13	μίαν	εἷς	m	m-s---fa-	Case=a|Gender=f|Number=s	14	ATR	_	t_1825|gloss=one
 14	ἰδέαν	ἰδέα	n	n-s---fa-	Case=a|Gender=f|Number=s	12	ADV	_	t_1826|gloss=idea
@@ -2535,7 +2535,7 @@
 # sentence_id = 109
 # translation_lang = en
 # prose_translation = Or is it pursued even [together with] all the things that are desired even when isolated, such as practical wisdom, and seeing, and certain pleasures, and honors?
-1	ἢ	ἤ1	d	d--------	_	5	AuxY	_	t_1836|gloss=or
+1	ἢ	ἤ	d	d--------	_	5	AuxY	_	t_1836|gloss=or
 2	ὅσα	ὅσος	a	a-p---nn-	Case=n|Gender=n|Number=p	5	SBJ	_	t_1837|gloss=all-that
 3	καὶ	καί	d	d--------	_	4	AuxZ	_	t_1838|gloss=even
 4	μονούμενα	μονόω	v	v-pppenn-	Case=n|Gender=n|Mood=p|Number=p|Tense=p|Voice=e	5	SBJ	_	t_1839|gloss=being-isolated
@@ -2584,7 +2584,7 @@
 # sentence_id = 111
 # translation_lang = en
 # prose_translation = Or is nothing else [good] apart from the Idea?
-1	ἢ	ἤ1	d	d--------	_	9	AuxY	_	t_1871|gloss=or
+1	ἢ	ἤ	d	d--------	_	9	AuxY	_	t_1871|gloss=or
 2	οὐ	οὐ	d	d--------	_	5	AuxZ	_	t_1872|gloss=not
 3	δʼ	δέ	c	c--------	_	2	AuxZ	_	t_1873|gloss=but
 4	ἄλλο	ἄλλος	a	a-s---na-	Case=a|Gender=n|Number=s	5	ATR	_	t_1874|gloss=other
@@ -2691,7 +2691,7 @@
 1	ἀλλὰ	ἀλλά	d	d--------	_	4	AuxY	_	t_1942|gloss=but
 2	πῶς	πῶς	d	d--------	_	4	ADV	_	t_1943|gloss=in-what-way
 3	δὴ	δή	d	d--------	_	4	AuxY	_	t_1944|gloss=then
-4	λέγεται	λέγω3	v	v3spie---	Mood=i|Number=s|Person=3|Tense=p|Voice=e	0	PRED	_	t_1945|gloss=is-[this]-said
+4	λέγεται	λέγω	v	v3spie---	Mood=i|Number=s|Person=3|Tense=p|Voice=e	0	PRED	_	t_1945|gloss=is-[this]-said
 5	;	;	u	u--------	_	4	AuxK	_	t_1946|gloss=;
 
 
@@ -2721,13 +2721,13 @@
 5	ἀφʼ	ἀπό	r	r--------	_	8	AuxP	_	t_1960|gloss=from
 6	ἑνὸς	εἷς	m	m-s---ng-	Case=g|Gender=n|Number=s	5	PNOM	_	t_1961|gloss=one-thing
 7	εἶναι	εἰμί	v	v--pna---	Mood=n|Tense=p|Voice=a	14	ADV	_	t_1962|gloss=[they]-are-derived
-8	ἢ	ἤ1	c	c--------	_	12	COORD	_	t_1963|gloss=or
+8	ἢ	ἤ	c	c--------	_	12	COORD	_	t_1963|gloss=or
 9	πρὸς	πρός	r	r--------	_	8	AuxP	_	t_1964|gloss=toward
 10	ἓν	εἷς	m	m-s---na-	Case=a|Gender=n|Number=s	9	ADV	_	t_1965|gloss=one-thing
 11	ἅπαντα	ἅπας	a	a-p---na-	Case=a|Gender=n|Number=p	12	OBJ	_	t_1966|gloss=all
 12	συντελεῖν	συντελέω	v	v--pna---	Mood=n|Tense=p|Voice=a	18	OBJ	_	t_1967|gloss=contributing
 13	,	,	u	u--------	_	18	AuxX	_	t_1968|gloss=,
-14	ἢ	ἤ1	c	c--------	_	12	COORD	_	t_1969|gloss=or
+14	ἢ	ἤ	c	c--------	_	12	COORD	_	t_1969|gloss=or
 15	μᾶλλον	μᾶλλον	d	d-------c	Degree=c	14	ADV	_	t_1970|gloss=rather
 16	κατʼ	κατά	r	r--------	_	14	AuxP	_	t_1971|gloss=according-to
 17	ἀναλογίαν	ἀναλογία	n	n-s---fa-	Case=a|Gender=f|Number=s	16	ADV	_	t_1972|gloss=analogy
@@ -2818,7 +2818,7 @@
 8	κοινῇ	κοινῇ	d	d--------	_	9	ADV	_	t_2022|gloss=commonly
 9	κατηγορούμενον	κατηγορέω	v	v-sppenn-	Case=n|Gender=n|Mood=p|Number=s|Tense=p|Voice=e	6	ATR	_	t_2023|gloss=predicated
 10	ἀγαθὸν	ἀγαθός	a	a-s---nn-	Case=n|Gender=n|Number=s	11	PNOM	_	t_2024|gloss=good
-11	ἢ	ἤ1	c	c--------	_	6	COORD	_	t_2025|gloss=or
+11	ἢ	ἤ	c	c--------	_	6	COORD	_	t_2025|gloss=or
 12	χωριστὸν	χωριστός	a	a-s---nn-	Case=n|Gender=n|Number=s	11	PNOM	_	t_2026|gloss=separate
 13	αὐτό	αὐτός	a	a-s---nn-	Case=n|Gender=n|Number=s	5	ATR	_	t_2027|gloss=itself
 14	τι	τις	p	p-s---nn-	Case=n|Gender=n|Number=s	12	ADV	_	t_2028|gloss=something
@@ -2970,7 +2970,7 @@
 4	τί	τίς	p	p-s---na-	Case=a|Gender=n|Number=s	5	ADV	_	t_2130|gloss=what
 5	ὠφεληθήσεται	ὠφελέω	v	v3sfip---	Mood=i|Number=s|Person=3|Tense=f|Voice=p	19	PRED	_	t_2131|gloss=will-be-benefited
 6	ὑφάντης	ὑφάντης	n	n-s---mn-	Case=n|Gender=m|Number=s	7	SBJ	_	t_2132|gloss=a-weaver
-7	ἢ	ἤ1	c	c--------	_	5	COORD	_	t_2133|gloss=or
+7	ἢ	ἤ	c	c--------	_	5	COORD	_	t_2133|gloss=or
 8	τέκτων	τέκτων	n	n-s---mn-	Case=n|Gender=m|Number=s	7	SBJ	_	t_2134|gloss=a-carpenter
 9	πρὸς	πρός	r	r--------	_	5	AuxP	_	t_2135|gloss=with-regard-to
 10	τὴν	ὁ	l	l-s---fa-	Case=a|Gender=f|Number=s	12	ATR	_	t_2136|gloss=the
@@ -2982,10 +2982,10 @@
 16	τοῦτο	οὗτος	p	p-s---na-	Case=a|Gender=n|Number=s	17	ATR	_	t_2142|gloss=this
 17	ἀγαθόν	ἀγαθός	a	a-s---na-	Case=a|Gender=n|Number=s	13	OBJ	_	t_2143|gloss=good
 18	,	,	u	u--------	_	0	AuxX	_	t_2144|gloss=,
-19	ἢ	ἤ1	c	c--------	_	18	COORD	_	t_2145|gloss=or
+19	ἢ	ἤ	c	c--------	_	18	COORD	_	t_2145|gloss=or
 20	πῶς	πῶς	d	d--------	_	24	ADV	_	t_2146|gloss=how
 21	ἰατρικώτερος	ἰατρικός	a	a-s---mnc	Case=n|Degree=c|Gender=m|Number=s	22	PNOM	_	t_2147|gloss=more-skilled-as-a-doctor
-22	ἢ	ἤ1	c	c--------	_	24	COORD	_	t_2148|gloss=or
+22	ἢ	ἤ	c	c--------	_	24	COORD	_	t_2148|gloss=or
 23	στρατηγικώτερος	στρατηγικός	a	a-s---mnc	Case=n|Degree=c|Gender=m|Number=s	22	PNOM	_	t_2149|gloss=more-skilled-as-a-general
 24	ἔσται	εἰμί	v	v3sfim---	Mood=i|Number=s|Person=3|Tense=f|Voice=m	19	PRED	_	t_2150|gloss=will-be
 25	ὁ	ὁ	l	l-s---mn-	Case=n|Gender=m|Number=s	29	ATR	_	t_2151|gloss=the-one-who
@@ -3080,7 +3080,7 @@
 3	γὰρ	γάρ	d	d--------	_	1	AuxY	_	t_2207|gloss=for
 4	ἄλλο	ἄλλος	p	p-s---nn-	Case=n|Gender=n|Number=s	1	SBJ	_	t_2208|gloss=different
 5	ἐν	ἐν	r	r--------	_	1	AuxP	_	t_2209|gloss=in
-6	ἄλλῃ	ἄλλῃ	a	a-s---fd-	Case=d|Gender=f|Number=s	8	ATR	_	t_2210|gloss=different
+6	ἄλλῃ	ἄλλος	a	a-s---fd-	Case=d|Gender=f|Number=s	8	ATR	_	t_2210|gloss=different
 7	πράξει	πρᾶξις	n	n-s---fd-	Case=d|Gender=f|Number=s	8	ADV	_	t_2211|gloss=action
 8	καὶ	καί	c	c--------	_	5	COORD	_	t_2212|gloss=and
 9	τέχνῃ	τέχνη	n	n-s---fd-	Case=d|Gender=f|Number=s	8	ADV	_	t_2213|gloss=art
@@ -3121,7 +3121,7 @@
 # sentence_id = 138
 # translation_lang = en
 # prose_translation = or that for the sake of which the rest are done;
-1	ἢ	ἤ1	c	c--------	_	6	AuxY	_	t_2232|gloss=or
+1	ἢ	ἤ	c	c--------	_	6	AuxY	_	t_2232|gloss=or
 2	οὗ	ὅς	p	p-s---ng-	Case=g|Gender=n|Number=s	3	ADV	_	t_2233|gloss=for-the-sake-of-which
 3	χάριν	χάρις	n	n-s---fa-	_	6	AuxP	_	t_2234|gloss=sake
 4	τὰ	ὁ	l	l-p---nn-	Case=n|Gender=n|Number=p	5	ATR	_	t_2235|gloss=the
@@ -3149,7 +3149,7 @@
 13	ἐν	ἐν	r	r--------	_	32	AuxP	_	t_2251|gloss=in
 14	οἰκοδομικῇ	οἰκοδομικός	a	a-s---fd-	Case=d|Gender=f|Number=s	13	ADV	_	t_2252|gloss=house-building
 15	δʼ	δέ	d	d--------	_	25	AuxY	_	t_2253|gloss=on-the-other-hand
-16	οἰκία	οἰκίον	n	n-s---fn-	Case=n|Gender=f|Number=s	32	SBJ	_	t_2254|gloss=house
+16	οἰκία	οἰκία	n	n-s---fn-	Case=n|Gender=f|Number=s	32	SBJ	_	t_2254|gloss=house
 17	,	,	u	u--------	_	7	AuxX	_	t_2255|gloss=,
 18	ἐν	ἐν	r	r--------	_	33	AuxP	_	t_2256|gloss=in
 19	ἄλλῳ	ἄλλος	p	p-s---nd-	Case=d|Gender=n|Number=s	18	ADV	_	t_2257|gloss=another
@@ -3261,7 +3261,7 @@
 13	ἕτερον	ἕτερος	p	p-s---na-	Case=a|Gender=n|Number=s	12	ADV	_	t_2328|gloss=another
 14	,	,	u	u--------	_	29	AuxX	_	t_2329|gloss=,
 15	οἷον	οἷος	p	p-s---na-	Case=a|Gender=n|Number=s	18	AuxC	_	t_2330|gloss=as
-16	πλοῦτον	πλοῦτος1	n	n-s---ma-	Case=a|Gender=m|Number=s	18	OBJ	_	t_2331|gloss=wealth
+16	πλοῦτον	πλοῦτος	n	n-s---ma-	Case=a|Gender=m|Number=s	18	OBJ	_	t_2331|gloss=wealth
 17	αὐλοὺς	αὐλός	n	n-p---ma-	Case=a|Gender=m|Number=p	18	OBJ	_	t_2332|gloss=flutes
 18	καὶ	καί	c	c--------	_	10	COORD	_	t_2333|gloss=and
 19	ὅλως	ὅλος	d	d--------	_	21	ATR	_	t_2334|gloss=wholly
@@ -3329,7 +3329,7 @@
 # prose_translation = But we call that which is pursued for its own sake more complete than that which is pursued because of something else, and [that which is] never [chosen] because of something else more complete than those things that are choiceworthy both in themselves and because of [that one thing], and we call unqualifiedly complete that which is always choiceworthy in itself and never because of something else.
 1	τελειότερον	τέλειος	a	a-s---nac	Case=a|Degree=c|Gender=n|Number=s	39	PNOM	_	t_2375|gloss=more-complete
 2	δὲ	δέ	d	d--------	_	3	AuxY	_	t_2376|gloss=but
-3	λέγομεν	λέγω3	v	v1ppia---	Mood=i|Number=p|Person=1|Tense=p|Voice=a	0	PRED	_	t_2377|gloss=we-call
+3	λέγομεν	λέγω	v	v1ppia---	Mood=i|Number=p|Person=1|Tense=p|Voice=a	0	PRED	_	t_2377|gloss=we-call
 4	τὸ	ὁ	l	l-s---na-	Case=a|Gender=n|Number=s	7	ATR	_	t_2378|gloss=that-which
 5	καθʼ	κατά	r	r--------	_	7	AuxP	_	t_2379|gloss=in-terms-of
 6	αὑτὸ	ἑαυτοῦ	p	p-s---na-	Case=a|Gender=n|Number=s	5	ATR	_	t_2380|gloss=itself
@@ -3418,7 +3418,7 @@
 27	μηθενὸς	μηδείς	p	p-s---mg-	Case=g|Gender=m|Number=s	29	SBJ	_	t_2448|gloss=nothing
 28	γὰρ	γάρ	d	d--------	_	30	AuxY	_	t_2449|gloss=for
 29	ἀποβαίνοντος	ἀποβαίνω	v	v-sppamg-	Case=g|Gender=m|Mood=p|Number=s|Tense=p|Voice=a	30	ADV	_	t_2450|gloss=resulting
-30	ἑλοίμεθʼ	αἱρέω	v	v1paim---	Mood=i|Number=p|Person=1|Tense=a|Voice=m	0	PRED	_	t_2451|gloss=we-would-choose
+30	ἑλοίμεθʼ	αἱρέω	v	v1paom---	Mood=o|Number=p|Person=1|Tense=a|Voice=m	0	PRED	_	t_2451|gloss=we-would-choose
 31	ἂν	ἄν	d	d--------	_	30	AuxY	_	t_2452|gloss=would
 32	ἕκαστον	ἕκαστος	a	a-s---ma-	Case=a|Gender=m|Number=s	30	OBJ	_	t_2453|gloss=each
 33	αὐτῶν	αὐτός	p	p-p---mg-	Case=g|Gender=m|Number=p	32	ATR	_	t_2454|gloss=of-them
@@ -3495,7 +3495,7 @@
 1	τὸ	ὁ	l	l-s---na-	Case=a|Gender=n|Number=s	3	ATR	_	t_2501|gloss=the
 2	δʼ	δέ	d	d--------	_	4	AuxY	_	t_2502|gloss=but
 3	αὔταρκες	αὐτάρκης	a	a-s---na-	Case=a|Gender=n|Number=s	4	OBJ	_	t_2503|gloss=self-sufficient
-4	λέγομεν	λέγω3	v	v1ppia---	Mood=i|Number=p|Person=1|Tense=p|Voice=a	0	PRED	_	t_2504|gloss=we-say
+4	λέγομεν	λέγω	v	v1ppia---	Mood=i|Number=p|Person=1|Tense=p|Voice=a	0	PRED	_	t_2504|gloss=we-say
 5	οὐκ	οὐ	d	d--------	_	7	AuxZ	_	t_2505|gloss=not
 6	αὐτῷ	αὐτός	p	p-s---md-	Case=d|Gender=m|Number=s	14	OBJ	_	t_2506|gloss=for-him
 7	μόνῳ	μόνος	a	a-s---md-	Case=d|Gender=n|Number=s	6	ATR	_	t_2507|gloss=alone
@@ -3559,7 +3559,7 @@
 12	τοὺς	ὁ	l	l-p---ma-	Case=a|Gender=m|Number=p	13	ATR	_	t_2551|gloss=the
 13	φίλους	φίλος	n	n-p---ma-	Case=a|Gender=m|Number=p	9	OBJ	_	t_2552|gloss=friends
 14	εἰς	εἰς	r	r--------	_	16	AuxP	_	t_2553|gloss=to
-15	ἄπειρον	ἄπειρος1	a	a-s---na-	Case=a|Gender=n|Number=s	14	ADV	_	t_2554|gloss=infinity
+15	ἄπειρον	ἄπειρος	a	a-s---na-	Case=a|Gender=n|Number=s	14	ADV	_	t_2554|gloss=infinity
 16	πρόεισιν	πρόειμι2	v	v3ppia---	Mood=i|Number=p|Person=3|Tense=p|Voice=a	0	PRED	_	t_2555|gloss=goes-on
 17	.	.	u	u--------	_	16	AuxK	_	t_2556|gloss=.
 
@@ -3687,7 +3687,7 @@
 5	εὐδαιμονίαν	εὐδαιμονία	n	n-s---fa-	Case=a|Gender=f|Number=s	8	OBJ	_	t_2634|gloss=happiness
 6	τὸ	ὁ	l	l-s---na-	Case=a|Gender=n|Number=s	8	ATR	_	t_2635|gloss=the
 7	ἄριστον	ἄριστον	a	a-s---na-	Case=a|Gender=n|Number=s	8	OBJ	_	t_2636|gloss=highest-good
-8	λέγειν	λέγω3	v	v--pna---	Mood=n|Tense=p|Voice=a	11	SBJ	_	t_2637|gloss=to-call
+8	λέγειν	λέγω	v	v--pna---	Mood=n|Tense=p|Voice=a	11	SBJ	_	t_2637|gloss=to-call
 9	ὁμολογούμενόν	ὁμολογέω	v	v-sppenn-	Case=n|Gender=n|Mood=p|Number=s|Tense=p|Voice=e	11	PNOM	_	t_2638|gloss=agreed-upon
 10	τι	τις	p	p-s---nn-	Case=n|Gender=n|Number=s	9	ADV	_	t_2639|gloss=something
 11	φαίνεται	φαίνω	v	v3spie---	Mood=i|Number=s|Person=3|Tense=p|Voice=e	14	PRED	_	t_2640|gloss=seems
@@ -3698,7 +3698,7 @@
 16	τί	τίς	p	p-s---nn-	Case=n|Gender=n|Number=s	17	SBJ	_	t_2645|gloss=what
 17	ἐστιν	εἰμί	v	v3spia---	Mood=i|Number=s|Person=3|Tense=p|Voice=a	13	OBJ	_	t_2646|gloss=it-is
 18	ἔτι	ἔτι	d	d--------	_	19	ADV	_	t_2647|gloss=still
-19	λεχθῆναι	λέγω3	v	v--anp---	Mood=n|Tense=a|Voice=p	17	SBJ	_	t_2648|gloss=to-be-stated
+19	λεχθῆναι	λέγω	v	v--anp---	Mood=n|Tense=a|Voice=p	17	SBJ	_	t_2648|gloss=to-be-stated
 20	.	.	u	u--------	_	12	AuxK	_	t_2649|gloss=.
 
 
@@ -3777,7 +3777,7 @@
 3	τέκτονος	τέκτων	n	n-s---mg-	Case=g|Gender=m|Number=s	5	PNOM	_	t_2706|gloss=of-a-carpenter
 4	μὲν	μέν	d	d--------	_	14	AuxY	_	t_2707|gloss=on-the-one-hand
 5	καὶ	καί	c	c--------	_	7	COORD	_	t_2708|gloss=and
-6	σκυτέως	σκυτεύς	d	d--------	_	5	PNOM	_	t_2709|gloss=of-a-leather-worker
+6	σκυτέως	σκυτεύς	n	n-s---mg-	Case=g|Gender=m|Number=s	5	PNOM	_	t_2709|gloss=of-a-leather-worker
 7	ἔστιν	εἰμί	v	v3spia---	Mood=i|Number=s|Person=3|Tense=p|Voice=a	14	PRED	_	t_2710|gloss=there-is
 8	ἔργα	ἔργον	n	n-p---nn-	Case=n|Gender=n|Number=p	10	SBJ	_	t_2711|gloss=functions
 9	τινὰ	τις	p	p-p---nn-	Case=n|Gender=n|Number=p	8	ATR	_	t_2712|gloss=certain
@@ -3799,7 +3799,7 @@
 # sentence_id = 166
 # translation_lang = en
 # prose_translation = Or just as for the eye and hand and foot, and in general for each of the parts, some function is evidently apparent, so too would one posit some function for a human being besides all these?
-1	ἢ	ἤ1	d	d--------	_	23	AuxY	_	t_2725|gloss=or
+1	ἢ	ἤ	d	d--------	_	23	AuxY	_	t_2725|gloss=or
 2	καθάπερ	καθά	c	c--------	_	23	AuxC	_	t_2726|gloss=just-as
 3	ὀφθαλμοῦ	ὀφθαλμός	n	n-s---mg-	Case=g|Gender=m|Number=s	8	ADV	_	t_2727|gloss=of-eye
 4	καὶ	καί	c	c--------	_	8	AuxY	_	t_2728|gloss=and
@@ -3953,7 +3953,7 @@
 2	δὲ	δέ	d	d--------	_	9	AuxY	_	t_2831|gloss=but
 3	καὶ	καί	c	c--------	_	4	AuxZ	_	t_2832|gloss=also
 4	ταύτης	οὗτος	p	p-s---fg-	Case=g|Gender=f|Number=s	5	SBJ	_	t_2833|gloss=of-this
-5	λεγομένης	λέγω3	v	v-sppefg-	Case=g|Gender=f|Mood=p|Number=s|Tense=p|Voice=e	9	ADV	_	t_2834|gloss=being-said
+5	λεγομένης	λέγω	v	v-sppefg-	Case=g|Gender=f|Mood=p|Number=s|Tense=p|Voice=e	9	ADV	_	t_2834|gloss=being-said
 6	τὴν	ὁ	l	l-s---fa-	Case=a|Gender=f|Number=s	8	ATR	_	t_2835|gloss=the
 7	κατʼ	κατά	r	r--------	_	9	AuxP	_	t_2836|gloss=in-accordance-with
 8	ἐνέργειαν	ἐνέργεια	n	n-s---fa-	Case=a|Gender=f|Number=s	7	ADV	_	t_2837|gloss=activity
@@ -3969,7 +3969,7 @@
 2	γὰρ	γάρ	d	d--------	_	4	AuxY	_	t_2841|gloss=for
 3	αὕτη	οὗτος	p	p-s---fn-	Case=n|Gender=f|Number=s	4	SBJ	_	t_2842|gloss=this
 4	δοκεῖ	δοκέω	v	v3spia---	Mood=i|Number=s|Person=3|Tense=p|Voice=a	0	PRED	_	t_2843|gloss=seems
-5	λέγεσθαι	λέγω3	v	v--pne---	Mood=n|Tense=p|Voice=e	4	OBJ	_	t_2844|gloss=to-be-said
+5	λέγεσθαι	λέγω	v	v--pne---	Mood=n|Tense=p|Voice=e	4	OBJ	_	t_2844|gloss=to-be-said
 6	.	.	u	u--------	_	4	AuxK	_	t_2845|gloss=.
 
 
@@ -3986,7 +3986,7 @@
 7	ἐνέργεια	ἐνέργεια	n	n-s---fn-	Case=n|Gender=f|Number=s	3	PNOM	_	t_2852|gloss=activity
 8	κατὰ	κατά	r	r--------	_	10	AuxP	_	t_2853|gloss=in-accordance-with
 9	λόγον	λόγος	n	n-s---ma-	Case=a|Gender=m|Number=s	8	ADV	_	t_2854|gloss=reason
-10	ἢ	ἤ1	c	c--------	_	3	COORD	_	t_2855|gloss=or
+10	ἢ	ἤ	c	c--------	_	3	COORD	_	t_2855|gloss=or
 11	μὴ	μή	d	d--------	_	13	AuxZ	_	t_2856|gloss=not
 12	ἄνευ	ἄνευ	r	r--------	_	10	AuxP	_	t_2857|gloss=without
 13	λόγου	λόγος	n	n-s---mg-	Case=g|Gender=m|Number=s	12	ADV	_	t_2858|gloss=reason
@@ -4035,7 +4035,7 @@
 # text = κιθαριστοῦ μὲν γὰρ κιθαρίζειν , σπουδαίου δὲ τὸ εὖ [0] [1] ·
 # sentence_id = 176
 # translation_lang = en
-# prose_translation = For [to be] a lyre-player is one thing, but [to be] a good [lyre-player] is to [0] play well.
+# prose_translation = For it belongs to a lyre-player to play the lyre, and to a good one to play it well.
 1	κιθαριστοῦ	κιθαριστής	n	n-s---mg-	Case=g|Gender=m|Number=s	4	OBJ	_	t_2896|gloss=of-a-lyre-player
 2	μὲν	μέν	d	d--------	_	7	AuxY	_	t_2897|gloss=on-one-hand
 3	γὰρ	γάρ	d	d--------	_	7	AuxY	_	t_2898|gloss=for
@@ -4126,7 +4126,7 @@
 4	δὲ	δέ	c	c--------	_	6	AuxY	_	t_2952|gloss=nor
 5	μακάριον	μακάριος	a	a-s---nn-	Case=n|Gender=n|Number=s	6	PNOM	_	t_2953|gloss=blessed
 6	καὶ	καί	c	c--------	_	14	COORD	_	t_2954|gloss=and
-7	εὐδαίμονα	εὐδαίμων	a	a-s---fn-	Case=n|Gender=f|Number=s	6	PNOM	_	t_2955|gloss=happy
+7	εὐδαίμονα	εὐδαίμων	a	a-s---fa-	Case=a|Gender=f|Number=s	6	PNOM	_	t_2955|gloss=happy
 8	μία	εἷς	a	a-s---fn-	Case=n|Gender=f|Number=s	9	ATR	_	t_2956|gloss=one
 9	ἡμέρα	ἡμέρα	n	n-s---fn-	Case=n|Gender=f|Number=s	14	SBJ	_	t_2957|gloss=day
 10	οὐ	οὐ	d	d--------	_	13	AuxZ	_	t_2958|gloss=not
@@ -4190,7 +4190,7 @@
 18	τῶν	ὁ	l	l-p---ng-	Case=g|Gender=n|Number=p	19	ATR	_	t_2997|gloss=of-the
 19	τοιούτων	τοιοῦτος	p	p-p---ng-	Case=g|Gender=n|Number=p	17	ATR	_	t_2998|gloss=such-things
 20	εὑρετὴς	εὑρετής	a	a-s---mn-	Case=n|Gender=m|Number=s	21	PNOM	_	t_2999|gloss=discoverer
-21	ἢ	ἤ1	c	c--------	_	24	COORD	_	t_3000|gloss=or
+21	ἢ	ἤ	c	c--------	_	24	COORD	_	t_3000|gloss=or
 22	συνεργὸς	συνεργός	a	a-s---mn-	Case=n|Gender=m|Number=s	21	PNOM	_	t_3001|gloss=collaborator
 23	ἀγαθὸς	ἀγαθός	a	a-s---mn-	Case=n|Gender=m|Number=s	17	ATR	_	t_3002|gloss=good
 24	εἶναι	εἰμί	v	v--pna---	Mood=n|Tense=p|Voice=a	15	SBJ	_	t_3003|gloss=to-be
@@ -4284,7 +4284,7 @@
 # sentence_id = 188
 # translation_lang = en
 # prose_translation = For [it is] usable up to the point that it is useful for the function, but what this is, or what kind of thing it is, [is unclear].
-1	ὃ	ὅς	l	l-s---mn-	Case=n|Gender=m|Number=s	19	SBJ	_	t_3061|gloss=which
+1	ὃ	ὅς	p	p-s---nn-	Case=n|Gender=n|Number=s	19	SBJ	_	t_3061|gloss=which
 2	μὲν	μέν	d	d--------	_	19	AuxY	_	t_3062|gloss=on-the-one-hand
 3	γὰρ	γάρ	d	d--------	_	19	AuxY	_	t_3063|gloss=for
 4	ἐφʼ	ἐπί	r	r--------	_	19	AuxP	_	t_3064|gloss=up-to
@@ -4294,11 +4294,11 @@
 8	τὸ	ὁ	l	l-s---na-	Case=a|Gender=n|Number=s	9	ATR	_	t_3068|gloss=the
 9	ἔργον	ἔργον	n	n-s---na-	Case=a|Gender=n|Number=s	7	ADV	_	t_3069|gloss=function
 10	,	,	u	u--------	_	19	AuxX	_	t_3070|gloss=,
-11	ὃ	ὅς	l	l-s---mn-	Case=n|Gender=n|Number=s	18	SBJ	_	t_3071|gloss=what
+11	ὃ	ὅς	p	p-s---nn-	Case=n|Gender=n|Number=s	18	SBJ	_	t_3071|gloss=what
 12	δὲ	δέ	d	d--------	_	19	AuxY	_	t_3072|gloss=but
 13	τί	τίς	p	p-s---nn-	Case=n|Gender=n|Number=s	14	PNOM	_	t_3073|gloss=what
 14	ἐστιν	εἰμί	v	v3spia---	Mood=i|Number=s|Person=3|Tense=p|Voice=a	15	SBJ	_	t_3074|gloss=is
-15	ἢ	ἤ1	c	c--------	_	18	COORD	_	t_3075|gloss=or
+15	ἢ	ἤ	c	c--------	_	18	COORD	_	t_3075|gloss=or
 16	ποῖόν	ποῖος	p	p-s---nn-	Case=n|Gender=n|Number=s	17	ATR	_	t_3076|gloss=what-kind
 17	τι	τις	p	p-s---nn-	Case=n|Gender=n|Number=s	18	PNOM	_	t_3077|gloss=of-thing
 18	[0]	[0]	-	---------	_	12	PRED	_	e_121
@@ -4397,16 +4397,16 @@
 1	τῶν	ὁ	l	l-p---fg-	Case=g|Gender=f|Number=p	2	ATR	_	t_3136|gloss=of-the
 2	ἀρχῶν	ἀρχή	n	n-p---fg-	Case=g|Gender=f|Number=p	4	ATR	_	t_3137|gloss=first-principles
 3	δʼ	δέ	d	d--------	_	20	AuxY	_	t_3138|gloss=and
-4	αἳ	ὅς	l	l-p---fn-	Case=n|Gender=f|Number=p	7	SBJ	_	t_3139|gloss=which
+4	αἳ	ὅς	p	p-p---fn-	Case=n|Gender=f|Number=p	7	SBJ	_	t_3139|gloss=which
 5	μὲν	μέν	d	d--------	_	20	AuxY	_	t_3140|gloss=on-the-one-hand
 6	ἐπαγωγῇ	ἐπαγωγή	n	n-s---fd-	Case=d|Gender=f|Number=s	7	ADV	_	t_3141|gloss=by-induction
 7	θεωροῦνται	θεωρέω	v	v3ppie---	Mood=i|Number=p|Person=3|Tense=p|Voice=e	20	PRED	_	t_3142|gloss=are-observed
 8	,	,	u	u--------	_	0	AuxX	_	t_3143|gloss=,
-9	αἳ	ὅς	l	l-p---fn-	Case=n|Gender=f|Number=p	22	SBJ	_	t_3144|gloss=which
+9	αἳ	ὅς	p	p-p---fn-	Case=n|Gender=f|Number=p	22	SBJ	_	t_3144|gloss=which
 10	δʼ	δέ	d	d--------	_	20	AuxY	_	t_3145|gloss=and
 11	αἰσθήσει	αἴσθησις	n	n-s---fd-	Case=d|Gender=f|Number=s	22	ADV	_	t_3146|gloss=by-perception
 12	,	,	u	u--------	_	8	AuxX	_	t_3147|gloss=,
-13	αἳ	ὅς	l	l-p---fn-	Case=n|Gender=f|Number=p	22	SBJ	_	t_3148|gloss=which
+13	αἳ	ὅς	p	p-p---fn-	Case=n|Gender=f|Number=p	22	SBJ	_	t_3148|gloss=which
 14	δʼ	δέ	d	d--------	_	20	AuxY	_	t_3149|gloss=and
 15	ἐθισμῷ	ἐθισμός	n	n-s---md-	Case=d|Gender=m|Number=s	22	ADV	_	t_3150|gloss=by-habituation
 16	τινί	τις	a	a-s---md-	Case=d|Gender=m|Number=s	15	ATR	_	t_3151|gloss=some
@@ -4429,7 +4429,7 @@
 2	δὲ	δέ	d	d--------	_	3	AuxY	_	t_3159|gloss=and
 3	πειρατέον	πειρατέος	a	a-s---nn-	Case=n|Gender=n|Number=s	0	PRED	_	t_3160|gloss=we-must-attempt
 4	ἑκάστας	ἕκαστος	a	a-p---fa-	Case=a|Gender=f|Number=p	1	OBJ	_	t_3161|gloss=each
-5	ᾗ	ὅς	p	p-p---na-	Case=a|Gender=n|Number=p	6	OBJ	_	t_3162|gloss=in-the-way
+5	ᾗ	ὅς	p	p-s---fd-	Case=d|Gender=f|Number=s	6	OBJ	_	t_3162|gloss=in-the-way
 6	πεφύκασιν	φύω	v	v3pria---	Mood=i|Number=p|Person=3|Tense=r|Voice=a	1	OBJ	_	t_3163|gloss=they-are-naturally-constituted
 7	,	,	u	u--------	_	3	AuxX	_	t_3164|gloss=,
 8	καὶ	καί	c	c--------	_	3	COORD	_	t_3165|gloss=and
@@ -4461,7 +4461,7 @@
 1	δοκεῖ	δοκέω	v	v3spia---	Mood=i|Number=s|Person=3|Tense=p|Voice=a	0	PRED	_	t_3179|gloss=is-thought
 2	γὰρ	γάρ	d	d--------	_	1	AuxY	_	t_3180|gloss=for
 3	πλεῖον	πλείων	a	a-s---nac	Case=a|Degree=c|Gender=n|Number=s	8	PNOM	_	t_3181|gloss=more
-4	ἢ	ἤ1	c	c--------	_	3	AuxC	_	t_3182|gloss=than
+4	ἢ	ἤ	c	c--------	_	3	AuxC	_	t_3182|gloss=than
 5	ἥμισυ	ἥμισυς	a	a-s---na-	Case=a|Gender=n|Number=s	4	ADV	_	t_3183|gloss=half
 6	τοῦ	ὁ	l	l-s---ng-	Case=g|Gender=n|Number=s	7	ATR	_	t_3184|gloss=of-the
 7	παντὸς	πᾶς	a	a-s---ng-	Case=g|Gender=n|Number=s	5	ATR	_	t_3185|gloss=whole
@@ -4471,7 +4471,7 @@
 11	,	,	u	u--------	_	1	AuxX	_	t_3189|gloss=,
 12	καὶ	καί	c	c--------	_	1	COORD	_	t_3190|gloss=and
 13	πολλὰ	πολύς	a	a-p---na-	Case=a|Gender=n|Number=p	15	SBJ	_	t_3191|gloss=many
-14	συμφανῆ	φανερός	a	a-p---na-	Case=a|Gender=n|Number=p	15	PNOM	_	t_3192|gloss=evident
+14	συμφανῆ	συμφανής	a	a-p---na-	Case=a|Gender=n|Number=p	15	PNOM	_	t_3192|gloss=evident
 15	γίνεσθαι	γίγνομαι	v	v--pne---	Mood=n|Tense=p|Voice=e	12	OBJ	_	t_3193|gloss=become
 16	διʼ	διά	r	r--------	_	15	AuxP	_	t_3194|gloss=on-account-of
 17	αὐτῆς	αὐτός	p	p-s---fg-	Case=g|Gender=f|Number=s	16	ADV	_	t_3195|gloss=it
@@ -4503,7 +4503,7 @@
 17	καὶ	καί	d	d--------	_	20	AuxZ	_	t_3215|gloss=also
 18	ἐκ	ἐκ	r	r--------	_	16	AuxP	_	t_3216|gloss=from
 19	τῶν	ὁ	l	l-p---ng-	Case=g|Gender=n|Number=p	20	ATR	_	t_3217|gloss=the
-20	λεγομένων	λέγω3	v	v-pppeng-	Case=g|Gender=n|Mood=p|Number=p|Tense=p|Voice=e	18	ADV	_	t_3218|gloss=things-said
+20	λεγομένων	λέγω	v	v-pppeng-	Case=g|Gender=n|Mood=p|Number=p|Tense=p|Voice=e	18	ADV	_	t_3218|gloss=things-said
 21	περὶ	περί	r	r--------	_	20	AuxP	_	t_3219|gloss=concerning
 22	αὐτῆς	αὐτός	p	p-s---fg-	Case=g|Gender=f|Number=s	21	ADV	_	t_3220|gloss=it
 23	·	·	u	u--------	_	1	AuxK	_	t_3221|gloss=·
@@ -4518,7 +4518,7 @@
 3	γὰρ	γάρ	d	d--------	_	11	AuxY	_	t_3224|gloss=for
 4	ἀληθεῖ	ἀληθής	a	a-s---nd-	Case=d|Gender=n|Number=s	6	OBJ	_	t_3225|gloss=true
 5	πάντα	πᾶς	a	a-p---na-	Case=a|Gender=n|Number=p	8	ATR	_	t_3226|gloss=all
-6	συνᾴδει	συνᾴδω	v	v3slia---	Mood=i|Number=s|Person=3|Tense=l|Voice=a	11	PRED	_	t_3227|gloss=are-in-harmony
+6	συνᾴδει	συνᾴδω	v	v3spia---	Mood=i|Number=s|Person=3|Tense=p|Voice=a	11	PRED	_	t_3227|gloss=are-in-harmony
 7	τὰ	ὁ	l	l-p---na-	Case=a|Gender=n|Number=p	8	ATR	_	t_3228|gloss=the
 8	ὑπάρχοντα	ὑπάρχω	v	v-pppana-	Case=a|Gender=n|Mood=p|Number=p|Tense=p|Voice=a	6	OBJ	_	t_3229|gloss=existing-facts
 9	,	,	u	u--------	_	0	AuxX	_	t_3230|gloss=,
@@ -4545,7 +4545,7 @@
 8	τῶν	ὁ	l	l-p---ng-	Case=g|Gender=n|Number=p	11	ATR	_	t_3246|gloss=the
 9	μὲν	μέν	d	d--------	_	13	AuxY	_	t_3247|gloss=on-one-hand
 10	ἐκτὸς	ἐκτός	d	d--------	_	11	ADV	_	t_3248|gloss=external
-11	λεγομένων	λέγω3	v	v-pppeng-	Case=g|Gender=n|Mood=p|Number=p|Tense=p|Voice=e	7	ADV	_	t_3249|gloss=being-called
+11	λεγομένων	λέγω	v	v-pppeng-	Case=g|Gender=n|Mood=p|Number=p|Tense=p|Voice=e	7	ADV	_	t_3249|gloss=being-called
 12	τῶν	ὁ	l	l-p---ng-	Case=g|Gender=n|Number=p	13	SBJ	_	t_3250|gloss=the
 13	δὲ	δέ	d	d--------	_	11	COORD	_	t_3251|gloss=on-the-other-hand
 14	περὶ	περί	r	r--------	_	12	AuxP	_	t_3252|gloss=pertaining-to
@@ -4557,7 +4557,7 @@
 20	περὶ	περί	r	r--------	_	19	AuxP	_	t_3258|gloss=pertaining-to
 21	ψυχὴν	ψυχή	n	n-s---fa-	Case=a|Gender=f|Number=s	20	ATR	_	t_3259|gloss=soul
 22	κυριώτατα	κύριος	a	a-p---nas	Case=a|Degree=s|Gender=n|Number=p	24	OBJ	_	t_3260|gloss=most-authoritative
-23	λέγομεν	λέγω3	v	v1ppia---	Mood=i|Number=p|Person=1|Tense=p|Voice=a	29	PRED	_	t_3261|gloss=we-call
+23	λέγομεν	λέγω	v	v1ppia---	Mood=i|Number=p|Person=1|Tense=p|Voice=a	29	PRED	_	t_3261|gloss=we-call
 24	καὶ	καί	c	c--------	_	23	COORD	_	t_3262|gloss=and
 25	μάλιστα	μάλιστα	d	d-------s	Degree=s	24	ADV	_	t_3263|gloss=most-of-all
 26	ἀγαθά	ἀγαθός	a	a-p---na-	Case=a|Gender=n|Number=p	24	OCOMP	_	t_3264|gloss=goods
@@ -4583,7 +4583,7 @@
 1	ὥστε	ὥστε	d	d--------	_	4	AuxY	_	t_3278|gloss=so-that
 2	καλῶς	καλός	d	d--------	_	4	ADV	_	t_3279|gloss=well
 3	ἂν	ἄν	d	d--------	_	4	AuxY	_	t_3280|gloss=would
-4	λέγοιτο	λέγω3	v	v3spoe---	Mood=o|Number=s|Person=3|Tense=p|Voice=e	0	PRED	_	t_3281|gloss=be-stated
+4	λέγοιτο	λέγω	v	v3spoe---	Mood=o|Number=s|Person=3|Tense=p|Voice=e	0	PRED	_	t_3281|gloss=be-stated
 5	κατά	κατά	r	r--------	_	4	AuxP	_	t_3282|gloss=according-to
 6	γε	γε	d	d--------	_	7	AuxZ	_	t_3283|gloss=at-least
 7	ταύτην	οὗτος	a	a-s---fa-	Case=a|Gender=f|Number=s	9	ATR	_	t_3284|gloss=this
@@ -4609,7 +4609,7 @@
 4	ὅτι	ὅτι	c	c--------	_	12	AuxC	_	t_3298|gloss=that
 5	πράξεις	πρᾶξις	n	n-p---fn-	Case=n|Gender=f|Number=p	8	SBJ	_	t_3299|gloss=actions
 6	τινὲς	τις	a	a-p---fn-	Case=n|Gender=f|Number=p	5	ATR	_	t_3300|gloss=certain
-7	λέγονται	λέγω3	v	v3ppie---	Mood=i|Number=p|Person=3|Tense=p|Voice=e	4	ADV	_	t_3301|gloss=are-said
+7	λέγονται	λέγω	v	v3ppie---	Mood=i|Number=p|Person=3|Tense=p|Voice=e	4	ADV	_	t_3301|gloss=are-said
 8	καὶ	καί	c	c--------	_	7	COORD	_	t_3302|gloss=and
 9	ἐνέργειαι	ἐνέργεια	n	n-p---fn-	Case=n|Gender=f|Number=p	8	SBJ	_	t_3303|gloss=activities
 10	τὸ	ὁ	l	l-s---na-	Case=a|Gender=n|Number=s	11	ATR	_	t_3304|gloss=the
@@ -4640,7 +4640,7 @@
 # sentence_id = 203
 # translation_lang = en
 # prose_translation = And this agrees with the account [which calls] the happy person the one who lives well and acts well.
-1	συνᾴδει	συνᾴδω	v	v3slia---	Mood=i|Number=s|Person=3|Tense=l|Voice=a	0	PRED	_	t_3319|gloss=agrees
+1	συνᾴδει	συνᾴδω	v	v3spia---	Mood=i|Number=s|Person=3|Tense=p|Voice=a	0	PRED	_	t_3319|gloss=agrees
 2	δὲ	δέ	d	d--------	_	1	AuxY	_	t_3320|gloss=and
 3	τῷ	ὁ	l	l-s---md-	Case=d|Gender=m|Number=s	4	ATR	_	t_3321|gloss=the
 4	λόγῳ	λόγος	n	n-s---md-	Case=d|Gender=m|Number=s	1	ADV	_	t_3322|gloss=account
@@ -4687,7 +4687,7 @@
 10	ἅπανθʼ	ἅπας	a	a-p---na-	Case=a|Gender=n|Number=p	11	PNOM	_	t_3351|gloss=all
 11	ὑπάρχειν	ὑπάρχω	v	v--pna---	Mood=n|Tense=p|Voice=a	1	SBJ	_	t_3352|gloss=to-fit
 12	τῷ	ὁ	l	l-s---nd-	Case=d|Gender=n|Number=s	13	ATR	_	t_3353|gloss=the
-13	λεχθέντι	λέγω3	v	v-sappnd-	Case=d|Gender=n|Mood=p|Number=s|Tense=a|Voice=p	11	ADV	_	t_3354|gloss=[what]-has-been-said
+13	λεχθέντι	λέγω	v	v-sappnd-	Case=d|Gender=n|Mood=p|Number=s|Tense=a|Voice=p	11	ADV	_	t_3354|gloss=[what]-has-been-said
 14	.	.	u	u--------	_	1	AuxK	_	t_3355|gloss=.
 
 
@@ -4712,12 +4712,12 @@
 15	τοῖς	ὁ	l	l-p---md-	Case=d|Gender=m|Number=p	27	OBJ	_	t_3370|gloss=to-others
 16	δὲ	δέ	d	d--------	_	14	COORD	_	t_3371|gloss=and
 17	ταῦτα	οὗτος	p	p-p---nn-	Case=n|Gender=n|Number=p	18	SBJ	_	t_3372|gloss=these-things
-18	ἢ	ἤ1	c	c--------	_	27	COORD	_	t_3373|gloss=or
+18	ἢ	ἤ	c	c--------	_	27	COORD	_	t_3373|gloss=or
 19	τούτων	οὗτος	p	p-p---ng-	Case=g|Gender=n|Number=p	18	ATR	_	t_3374|gloss=of-these
 20	τι	τις	p	p-s---nn-	Case=n|Gender=n|Number=s	27	PNOM	_	t_3375|gloss=something
 21	μεθʼ	μετά	r	r--------	_	23	AuxP	_	t_3376|gloss=with
 22	ἡδονῆς	ἡδονή	n	n-s---fg-	Case=g|Gender=f|Number=s	21	ADV	_	t_3377|gloss=pleasure
-23	ἢ	ἤ1	c	c--------	_	27	COORD	_	t_3378|gloss=or
+23	ἢ	ἤ	c	c--------	_	27	COORD	_	t_3378|gloss=or
 24	οὐκ	οὐ	d	d--------	_	29	AuxZ	_	t_3379|gloss=not
 25	ἄνευ	ἄνευ	r	r--------	_	23	AuxP	_	t_3380|gloss=without
 26	ἡδονῆς	ἡδονή	n	n-s---fg-	Case=g|Gender=f|Number=s	25	ADV	_	t_3381|gloss=pleasure
@@ -4736,7 +4736,7 @@
 3	καὶ	καί	d	d--------	_	6	AuxZ	_	t_3385|gloss=also
 4	τὴν	ὁ	l	l-s---fa-	Case=a|Gender=f|Number=s	6	ATR	_	t_3386|gloss=the
 5	ἐκτὸς	ἐκτός	d	d--------	_	6	ATR	_	t_3387|gloss=external
-6	εὐετηρίαν	εὐθηνία	n	n-s---fa-	Case=a|Gender=f|Number=s	7	OBJ	_	t_3388|gloss=prosperity
+6	εὐετηρίαν	εὐετηρία	n	n-s---fa-	Case=a|Gender=f|Number=s	7	OBJ	_	t_3388|gloss=prosperity
 7	συμπαραλαμβάνουσιν	συμπαραλαμβάνω	v	v3ppia---	Mood=i|Number=p|Person=3|Tense=p|Voice=a	0	PRED	_	t_3389|gloss=include-along-with-it
 8	.	.	u	u--------	_	7	AuxK	_	t_3390|gloss=.
 
@@ -4752,7 +4752,7 @@
 5	πολλοὶ	πολύς	a	a-p---mn-	Case=n|Gender=m|Number=p	6	SBJ	_	t_3395|gloss=many
 6	καὶ	καί	c	c--------	_	8	COORD	_	t_3396|gloss=and
 7	παλαιοὶ	παλαιός	a	a-p---mn-	Case=n|Gender=m|Number=p	6	SBJ	_	t_3397|gloss=ancient-men
-8	λέγουσιν	λέγω3	v	v3ppia---	Mood=i|Number=p|Person=3|Tense=p|Voice=a	11	PRED	_	t_3398|gloss=state
+8	λέγουσιν	λέγω	v	v3ppia---	Mood=i|Number=p|Person=3|Tense=p|Voice=a	11	PRED	_	t_3398|gloss=state
 9	,	,	u	u--------	_	0	AuxX	_	t_3399|gloss=,
 10	τὰ	ὁ	l	l-p---na-	Case=a|Gender=n|Number=p	16	OBJ	_	t_3400|gloss=the-other-view
 11	δὲ	δέ	c	c--------	_	9	COORD	_	t_3401|gloss=while
@@ -4780,7 +4780,7 @@
 10	ἕν	εἷς	n	n-s---nn-	Case=n|Gender=n|Number=s	9	SBJ	_	t_3416|gloss=one
 11	γέ	γε	d	d--------	_	10	AuxZ	_	t_3417|gloss=indeed
 12	τι	τις	p	p-s---na-	Case=a|Gender=n|Number=s	10	ATR	_	t_3418|gloss=some
-13	ἢ	ἤ1	c	c--------	_	10	AuxC	_	t_3419|gloss=or
+13	ἢ	ἤ	c	c--------	_	10	AuxC	_	t_3419|gloss=or
 14	καὶ	καί	d	d--------	_	16	AuxZ	_	t_3420|gloss=even
 15	τὰ	ὁ	l	l-p---na-	Case=a|Gender=n|Number=p	16	ATR	_	t_3421|gloss=the
 16	πλεῖστα	πλεῖστος	a	a-p---nas	Case=a|Degree=s|Gender=n|Number=p	17	OBJ	_	t_3422|gloss=most
@@ -4796,10 +4796,10 @@
 1	τοῖς	ὁ	l	l-p---md-	Case=d|Gender=m|Number=p	4	ATR	_	t_3425|gloss=to-those
 2	μὲν	μέν	d	d--------	_	11	AuxY	_	t_3426|gloss=on-the-one-hand
 3	οὖν	οὖν	d	d--------	_	11	AuxY	_	t_3427|gloss=therefore
-4	λέγουσι	λέγω3	v	v-pppamd-	Case=d|Gender=m|Mood=p|Number=p|Tense=p|Voice=a	11	ADV	_	t_3428|gloss=saying
+4	λέγουσι	λέγω	v	v-pppamd-	Case=d|Gender=m|Mood=p|Number=p|Tense=p|Voice=a	11	ADV	_	t_3428|gloss=saying
 5	τὴν	ὁ	l	l-s---fa-	Case=a|Gender=f|Number=s	6	ATR	_	t_3429|gloss=the
 6	ἀρετὴν	ἀρετή	n	n-s---fa-	Case=a|Gender=f|Number=s	7	OBJ	_	t_3430|gloss=virtue
-7	ἢ	ἤ1	c	c--------	_	4	COORD	_	t_3431|gloss=or
+7	ἢ	ἤ	c	c--------	_	4	COORD	_	t_3431|gloss=or
 8	ἀρετήν	ἀρετή	n	n-s---fa-	Case=a|Gender=f|Number=s	7	OBJ	_	t_3432|gloss=virtue
 9	τινα	τις	p	p-s---ca-	Case=a|Gender=c|Number=s	7	ATR	_	t_3433|gloss=a-certain
 10	συνῳδός	συνῳδός	a	a-s---mn-	Case=n|Gender=m|Number=s	11	PNOM	_	t_3434|gloss=in-harmony
@@ -4834,7 +4834,7 @@
 5	μικρὸν	μικρός	a	a-s---na-	Case=a|Gender=n|Number=s	1	ADV	_	t_3451|gloss=small
 6	ἐν	ἐν	r	r--------	_	12	AuxP	_	t_3452|gloss=in
 7	κτήσει	κτῆσις	n	n-s---fd-	Case=d|Gender=f|Number=s	8	ADV	_	t_3453|gloss=possession
-8	ἢ	ἤ1	c	c--------	_	6	COORD	_	t_3454|gloss=or
+8	ἢ	ἤ	c	c--------	_	6	COORD	_	t_3454|gloss=or
 9	χρήσει	χρῆσις	n	n-s---fd-	Case=d|Gender=f|Number=s	8	ADV	_	t_3455|gloss=use
 10	τὸ	ὁ	l	l-s---na-	Case=a|Gender=n|Number=s	11	ATR	_	t_3456|gloss=the
 11	ἄριστον	ἄριστον	n	n-s---na-	Case=a|Gender=n|Number=s	12	OBJ	_	t_3457|gloss=best-thing
@@ -4843,7 +4843,7 @@
 14	καὶ	καί	c	c--------	_	13	COORD	_	t_3460|gloss=and
 15	ἐν	ἐν	r	r--------	_	17	AuxP	_	t_3461|gloss=in
 16	ἕξει	ἕξις	n	n-s---fd-	Case=d|Gender=f|Number=s	17	ADV	_	t_3462|gloss=state
-17	ἢ	ἤ1	c	c--------	_	19	COORD	_	t_3463|gloss=or
+17	ἢ	ἤ	c	c--------	_	19	COORD	_	t_3463|gloss=or
 18	ἐνεργείᾳ	ἐνέργεια	n	n-s---fd-	Case=d|Gender=f|Number=s	17	ADV	_	t_3464|gloss=activity
 19	[0]	[0]	-	---------	_	14	PRED	_	e_136
 20	.	.	u	u--------	_	13	AuxK	_	t_3465|gloss=.
@@ -4866,11 +4866,11 @@
 11	οἷον	οἷος	p	p-s---na-	Case=a|Gender=n|Number=s	14	AuxZ	_	t_3476|gloss=as
 12	τῷ	ὁ	l	l-s---md-	Case=d|Gender=m|Number=s	13	ATR	_	t_3477|gloss=the-one
 13	καθεύδοντι	καθεύδω	v	v-sppamd-	Case=d|Gender=m|Mood=p|Number=s|Tense=p|Voice=a	14	ADV	_	t_3478|gloss=sleeping
-14	ἢ	ἤ1	c	c--------	_	8	COORD	_	t_3479|gloss=or
+14	ἢ	ἤ	c	c--------	_	8	COORD	_	t_3479|gloss=or
 15	καὶ	καί	d	d--------	_	16	AuxZ	_	t_3480|gloss=even
 16	ἄλλως	ἄλλως	d	d--------	_	18	ADV	_	t_3481|gloss=otherwise
 17	πως	πως	d	d--------	_	18	ADV	_	t_3482|gloss=somehow
-18	ἐξηργηκότι	ἐξεργάζομαι	v	v-srpamd-	Case=d|Gender=m|Mood=p|Number=s|Tense=r|Voice=a	14	ADV	_	t_3483|gloss=having-become-inactive
+18	ἐξηργηκότι	ἐξαργέω	v	v-srpamd-	Case=d|Gender=m|Mood=p|Number=s|Tense=r|Voice=a	14	ADV	_	t_3483|gloss=having-become-inactive
 19	,	,	u	u--------	_	10	AuxX	_	t_3484|gloss=,
 20	τὴν	ὁ	l	l-s---fa-	Case=a|Gender=f|Number=s	22	ATR	_	t_3485|gloss=the
 21	δʼ	δέ	c	c--------	_	10	COORD	_	t_3486|gloss=but
@@ -4904,7 +4904,7 @@
 # prose_translation = But just as at the Olympic games it is not the finest and strongest who are crowned, but those who compete (for it is from among these that some are victors), so too it is those who act rightly who attain the fine and good things in life.
 1	ὥσπερ	ὥσπερ	c	c--------	_	20	AuxC	_	t_3501|gloss=just-as
 2	δʼ	δέ	d	d--------	_	32	AuxY	_	t_3502|gloss=but
-3	Ὀλυμπίασιν	ὀλυμπία	d	d--------	Case=d|Gender=m|Number=p	9	ADV	_	t_3503|gloss=at-the-Olympic-games
+3	Ὀλυμπίασιν	Ὀλυμπία	d	d--------	Case=d|Gender=m|Number=p	9	ADV	_	t_3503|gloss=at-the-Olympic-games
 4	οὐχ	οὐ	d	d--------	_	7	AuxZ	_	t_3504|gloss=not
 5	οἱ	ὁ	l	l-p---mn-	Case=n|Gender=m|Number=p	6	ATR	_	t_3505|gloss=the
 6	κάλλιστοι	καλός	a	a-p---mns	Case=n|Degree=s|Gender=m|Number=p	7	SBJ	_	t_3506|gloss=finest
@@ -4970,8 +4970,8 @@
 11	ἡδὺ	ἡδύς	a	a-s---nn-	Case=n|Gender=n|Number=s	10	PNOM	_	t_3555|gloss=pleasant
 12	πρὸς	πρός	r	r--------	_	10	AuxP	_	t_3556|gloss=with-reference-to
 13	ὃ	ὅς	p	p-s---nn-	Case=n|Gender=n|Number=s	14	SBJ	_	t_3557|gloss=that-which
-14	λέγεται	λέγω3	v	v3spie---	Mood=i|Number=s|Person=3|Tense=p|Voice=e	12	ADV	_	t_3558|gloss=he-is-said
-15	φιλοτοιοῦτος	φιλοτοιοῦτος	a	a-s---ng-	Case=g|Gender=m|Number=s	14	PNOM	_	t_3559|gloss=fond-of-such-things
+14	λέγεται	λέγω	v	v3spie---	Mood=i|Number=s|Person=3|Tense=p|Voice=e	12	ADV	_	t_3558|gloss=he-is-said
+15	φιλοτοιοῦτος	φιλοτοιοῦτος	a	a-s---mn-	Case=n|Gender=m|Number=s	14	PNOM	_	t_3559|gloss=fond-of-such-things
 16	,	,	u	u--------	_	7	AuxX	_	t_3560|gloss=,
 17	οἷον	οἷος	p	p-s---na-	Case=a|Gender=n|Number=s	10	AuxC	_	t_3561|gloss=for-example
 18	ἵππος	ἵππος	n	n-s---mn-	Case=n|Gender=m|Number=s	28	SBJ	_	t_3562|gloss=a-horse
@@ -5001,7 +5001,7 @@
 6	τὰ	ὁ	l	l-p---na-	Case=a|Gender=n|Number=p	7	ATR	_	t_3577|gloss=the
 7	δίκαια	δίκαιος	a	a-p---na-	Case=a|Gender=n|Number=p	10	SBJ	_	t_3578|gloss=just-things
 8	τῷ	ὁ	l	l-s---md-	Case=d|Gender=m|Number=s	9	ATR	_	t_3579|gloss=to-the
-9	φιλοδικαίῳ	φιλοδικία	a	a-s---md-	Case=d|Gender=m|Number=s	10	ADV	_	t_3580|gloss=lover-of-justice
+9	φιλοδικαίῳ	φιλοδίκαιος	a	a-s---md-	Case=d|Gender=m|Number=s	10	ADV	_	t_3580|gloss=lover-of-justice
 10	καὶ	καί	c	c--------	_	17	COORD	_	t_3581|gloss=and
 11	ὅλως	ὅλος	d	d--------	_	10	ADV	_	t_3582|gloss=in-general
 12	τὰ	ὁ	l	l-p---na-	Case=a|Gender=n|Number=p	10	OBJ	_	t_3583|gloss=the-things
@@ -5068,7 +5068,7 @@
 # text = οὐδὲν δὴ προσδεῖται τῆς ἡδονῆς ὁ βίος αὐτῶν ὥσπερ περιάπτου τινός , ἀλλʼ ἔχει τὴν ἡδονὴν ἐν ἑαυτῷ [0] .
 # sentence_id = 221
 # translation_lang = en
-# prose_translation = Their life needs nothing further at all, as [needing] [0] some appendage, but it has pleasure in itself.
+# prose_translation = Their life has no further need of pleasure, as of some ornament hung about it, but has its pleasure in itself.
 1	οὐδὲν	οὐδείς	p	p-s---na-	Case=a|Gender=n|Number=s	3	ADV	_	t_3628|gloss=nothing
 2	δὴ	δή	d	d--------	_	13	AuxY	_	t_3629|gloss=indeed
 3	προσδεῖται	προσδέομαι	v	v3spie---	Mood=i|Number=s|Person=3|Tense=p|Voice=e	13	PRED	_	t_3630|gloss=needs-further
@@ -5078,7 +5078,7 @@
 7	βίος	βίος	n	n-s---mn-	Case=n|Gender=m|Number=s	3	SBJ	_	t_3634|gloss=life
 8	αὐτῶν	αὐτός	p	p-p---mg-	Case=g|Gender=m|Number=p	7	ATR	_	t_3635|gloss=their
 9	ὥσπερ	ὥσπερ	c	c--------	_	3	AuxC	_	t_3636|gloss=as
-10	περιάπτου	περιάπτω	a	a-s---ng-	Case=g|Gender=m|Number=s	11	ATR	_	t_3637|gloss=appended
+10	περιάπτου	περίαπτος	a	a-s---ng-	Case=g|Gender=m|Number=s	11	ATR	_	t_3637|gloss=appended
 11	τινός	τις	p	p-s---ng-	Case=g|Gender=n|Number=s	19	OBJ	_	t_3638|gloss=something
 12	,	,	u	u--------	_	0	AuxX	_	t_3639|gloss=,
 13	ἀλλʼ	ἀλλά	c	c--------	_	12	COORD	_	t_3640|gloss=but
@@ -5122,7 +5122,7 @@
 4	δίκαιον	δίκαιος	a	a-s---ma-	Case=a|Gender=m|Number=s	15	PNOM	_	t_3665|gloss=just
 5	οὐθεὶς	οὐδείς	p	p-s---mn-	Case=n|Gender=m|Number=s	7	SBJ	_	t_3666|gloss=no-one
 6	ἂν	ἄν	d	d--------	_	7	AuxY	_	t_3667|gloss=would
-7	εἴποι	εἶπον	v	v3saoa---	Mood=o|Number=s|Person=3|Tense=a|Voice=a	15	PRED	_	t_3668|gloss=call
+7	εἴποι	λέγω	v	v3saoa---	Mood=o|Number=s|Person=3|Tense=a|Voice=a	15	PRED	_	t_3668|gloss=call
 8	τὸν	ὁ	l	l-s---ma-	Case=a|Gender=m|Number=s	10	ATR	_	t_3669|gloss=the-one
 9	μὴ	μή	d	d--------	_	10	AuxZ	_	t_3670|gloss=not
 10	χαίροντα	χαίρω	v	v-sppama-	Case=a|Gender=m|Mood=p|Number=s|Tense=p|Voice=a	7	OBJ	_	t_3671|gloss=delighting
@@ -5213,7 +5213,7 @@
 1	κρίνει	κρίνω	v	v3spia---	Mood=i|Number=s|Person=3|Tense=p|Voice=a	0	PRED	_	t_3727|gloss=he-judges
 2	δʼ	δέ	g	g--------	_	1	AuxY	_	t_3728|gloss=but
 3	ὡς	ὡς	c	c--------	_	1	AuxC	_	t_3729|gloss=as
-4	εἴπομεν	εἶπον	v	v1paia---	Mood=i|Number=p|Person=1|Tense=a|Voice=a	3	ADV	_	t_3730|gloss=we-have-said
+4	εἴπομεν	λέγω	v	v1paia---	Mood=i|Number=p|Person=1|Tense=a|Voice=a	3	ADV	_	t_3730|gloss=we-have-said
 5	.	.	u	u--------	_	1	AuxK	_	t_3731|gloss=.
 
 
@@ -5236,7 +5236,7 @@
 13	ταῦτα	οὗτος	p	p-p---nn-	Case=n|Gender=n|Number=p	12	SBJ	_	t_3744|gloss=these-things
 14	κατὰ	κατά	r	r--------	_	12	AuxP	_	t_3745|gloss=according-to
 15	τὸ	ὁ	l	l-s---na-	Case=a|Gender=n|Number=s	17	ATR	_	t_3746|gloss=the
-16	Δηλιακὸν	δηλιακός	a	a-s---na-	Case=a|Gender=n|Number=s	17	ATR	_	t_3747|gloss=Delian
+16	Δηλιακὸν	Δηλιακός	a	a-s---na-	Case=a|Gender=n|Number=s	17	ATR	_	t_3747|gloss=Delian
 17	ἐπίγραμμα	ἐπίγραμμα	n	n-s---na-	Case=a|Gender=n|Number=s	14	ADV	_	t_3748|gloss=inscription
 18	[0]	[0]	-	---------	_	10	PRED	_	e_150
 19	·	·	u	u--------	_	9	AuxK	_	t_3749|gloss=·
@@ -5295,7 +5295,7 @@
 1	ταύτας	οὗτος	p	p-p---fa-	Case=a|Gender=f|Number=p	4	SBJ	_	t_3775|gloss=these
 2	δέ	δέ	d	d--------	_	10	AuxY	_	t_3776|gloss=but
 3	,	,	u	u--------	_	10	AuxX	_	t_3777|gloss=,
-4	ἢ	ἤ1	c	c--------	_	11	COORD	_	t_3778|gloss=or
+4	ἢ	ἤ	c	c--------	_	11	COORD	_	t_3778|gloss=or
 5	μίαν	εἷς	m	m-s---fa-	Case=a|Gender=f|Number=s	14	SBJ	_	t_3779|gloss=one
 6	τούτων	οὗτος	p	p-p---fg-	Case=g|Gender=f|Number=p	8	ATR	_	t_3780|gloss=of-these
 7	τὴν	ὁ	l	l-s---fa-	Case=a|Gender=f|Number=s	8	ATR	_	t_3781|gloss=the
@@ -5323,7 +5323,7 @@
 8	προσδεομένη	προσδέομαι	v	v-sppefn-	Case=n|Gender=f|Mood=p|Number=s|Tense=p|Voice=e	1	PNOM	_	t_3796|gloss=needing-in-addition
 9	,	,	u	u--------	_	1	AuxX	_	t_3797|gloss=,
 10	καθάπερ	καθά	c	c--------	_	1	AuxC	_	t_3798|gloss=just-as
-11	εἴπομεν	εἶπον	v	v1paia---	Mood=i|Number=p|Person=1|Tense=a|Voice=a	10	ADV	_	t_3799|gloss=we-said
+11	εἴπομεν	λέγω	v	v1paia---	Mood=i|Number=p|Person=1|Tense=a|Voice=a	10	ADV	_	t_3799|gloss=we-said
 12	·	·	u	u--------	_	1	AuxK	_	t_3800|gloss=·
 
 
@@ -5333,7 +5333,7 @@
 # prose_translation = For [it is] impossible, or not easy, to do noble acts while being unsupplied with [external] means.
 1	ἀδύνατον	ἀδύνατος	a	a-s---nn-	Case=n|Gender=n|Number=s	3	PNOM	_	t_3801|gloss=impossible
 2	γὰρ	γάρ	d	d--------	_	11	AuxY	_	t_3802|gloss=for
-3	ἢ	ἤ1	c	c--------	_	11	COORD	_	t_3803|gloss=or
+3	ἢ	ἤ	c	c--------	_	11	COORD	_	t_3803|gloss=or
 4	οὐ	οὐ	d	d--------	_	5	AuxZ	_	t_3804|gloss=not
 5	ῥᾴδιον	ῥᾴδιος	a	a-s---nn-	Case=n|Gender=n|Number=s	3	PNOM	_	t_3805|gloss=easy
 6	τὰ	ὁ	l	l-p---na-	Case=a|Gender=n|Number=p	7	ATR	_	t_3806|gloss=the
@@ -5399,9 +5399,9 @@
 6	τὴν	ὁ	l	l-s---fa-	Case=a|Gender=f|Number=s	7	ATR	_	t_3846|gloss=the
 7	ἰδέαν	ἰδέα	n	n-s---fa-	Case=a|Gender=f|Number=s	8	ADV	_	t_3847|gloss=form
 8	παναίσχης	παναίσχρη	d	d--------	_	13	ADV	_	t_3848|gloss=utterly-hideous-in
-9	ἢ	ἤ1	d	d--------	_	13	AuxY	_	t_3849|gloss=or
+9	ἢ	ἤ	d	d--------	_	13	AuxY	_	t_3849|gloss=or
 10	δυσγενὴς	δυσγενής	a	a-s---mn-	Case=n|Gender=m|Number=s	13	SBJ	_	t_3850|gloss=of-low-birth
-11	ἢ	ἤ1	d	d--------	_	13	AuxY	_	t_3851|gloss=or
+11	ἢ	ἤ	d	d--------	_	13	AuxY	_	t_3851|gloss=or
 12	μονώτης	μονώτης	n	n-s---mn-	Case=n|Gender=m|Number=s	13	PNOM	_	t_3852|gloss=solitary
 13	καὶ	καί	c	c--------	_	17	COORD	_	t_3853|gloss=and
 14	ἄτεκνος	ἄτεκνος	a	a-s---mn-	Case=n|Gender=m|Number=s	13	SBJ	_	t_3854|gloss=childless
@@ -5416,10 +5416,10 @@
 23	πάγκακοι	πάγκακος	a	a-p---mn-	Case=n|Gender=m|Number=p	24	ATR	_	t_3863|gloss=utterly-bad
 24	παῖδες	παῖς	n	n-p----n-	Case=n|Number=p	25	SBJ	_	t_3864|gloss=children
 25	εἶεν	εἰμί	v	v3ppoa---	Mood=o|Number=p|Person=3|Tense=p|Voice=a	29	ADV	_	t_3865|gloss=were
-26	ἢ	ἤ1	d	d--------	_	29	AuxY	_	t_3866|gloss=or
+26	ἢ	ἤ	d	d--------	_	29	AuxY	_	t_3866|gloss=or
 27	φίλοι	φίλος	n	n-p---mn-	Case=n|Gender=m|Number=p	26	PNOM	_	t_3867|gloss=friends
 28	,	,	u	u--------	_	33	AuxX	_	t_3868|gloss=,
-29	ἢ	ἤ1	c	c--------	_	21	COORD	_	t_3869|gloss=or-[children/friends]
+29	ἢ	ἤ	c	c--------	_	21	COORD	_	t_3869|gloss=or-[children/friends]
 30	ἀγαθοὶ	ἀγαθός	a	a-p---mn-	Case=n|Gender=m|Number=p	31	PNOM	_	t_3870|gloss=good
 31	ὄντες	εἰμί	v	v-pppamn-	Case=n|Gender=m|Mood=p|Number=p|Tense=p|Voice=a	32	ADV	_	t_3871|gloss=being
 32	τεθνᾶσιν	θνήσκω	v	v3pria---	Mood=i|Number=p|Person=3|Tense=r|Voice=a	29	ADV	_	t_3872|gloss=have-died
@@ -5433,7 +5433,7 @@
 # prose_translation = As we said, then, [happiness] seems also to need in addition such good fortune as this.
 1	καθάπερ	καθά	c	c--------	_	5	AuxC	_	t_3874|gloss=as
 2	οὖν	οὖν	d	d--------	_	5	AuxY	_	t_3875|gloss=then
-3	εἴπομεν	εἶπον	v	v1paia---	Mood=i|Number=p|Person=1|Tense=a|Voice=a	1	ADV	_	t_3876|gloss=we-said
+3	εἴπομεν	λέγω	v	v1paia---	Mood=i|Number=p|Person=1|Tense=a|Voice=a	1	ADV	_	t_3876|gloss=we-said
 4	,	,	u	u--------	_	5	AuxX	_	t_3877|gloss=,
 5	ἔοικε	ἔοικα	v	v3sria---	Mood=i|Number=s|Person=3|Tense=r|Voice=a	0	PRED	_	t_3878|gloss=it-seems
 6	προσδεῖσθαι	προσδέω	v	v--pne---	Mood=n|Tense=p|Voice=e	5	SBJ	_	t_3879|gloss=to-need-in-addition
@@ -5476,20 +5476,20 @@
 4	πότερόν	πότερον	d	d--------	_	9	AuxY	_	t_3904|gloss=whether
 5	ἐστι	εἰμί	v	v3spia---	Mood=i|Number=s|Person=3|Tense=p|Voice=a	3	OBJ	_	t_3905|gloss=is
 6	μαθητὸν	μαθητός	a	a-s---nn-	Case=n|Gender=n|Number=s	9	PNOM	_	t_3906|gloss=a-thing-learned
-7	ἢ	ἤ1	c	c--------	_	9	AuxY	_	t_3907|gloss=or
+7	ἢ	ἤ	c	c--------	_	9	AuxY	_	t_3907|gloss=or
 8	ἐθιστὸν	ἐθιστός	a	a-s---nn-	Case=n|Gender=n|Number=s	9	PNOM	_	t_3908|gloss=a-thing-acquired-by-habituation
-9	ἢ	ἤ1	c	c--------	_	5	COORD	_	t_3909|gloss=or
+9	ἢ	ἤ	c	c--------	_	5	COORD	_	t_3909|gloss=or
 10	καὶ	καί	d	d--------	_	11	AuxZ	_	t_3910|gloss=even
 11	ἄλλως	ἄλλως	d	d--------	_	13	ADV	_	t_3911|gloss=in-some-other
 12	πως	πως	d	d--------	_	13	ADV	_	t_3912|gloss=way
 13	ἀσκητόν	ἀσκητός	a	a-s---nn-	Case=n|Gender=n|Number=s	9	PNOM	_	t_3913|gloss=a-thing-trained
 14	,	,	u	u--------	_	3	AuxX	_	t_3914|gloss=,
-15	ἢ	ἤ1	c	c--------	_	20	AuxY	_	t_3915|gloss=or
+15	ἢ	ἤ	c	c--------	_	20	AuxY	_	t_3915|gloss=or
 16	κατά	κατά	r	r--------	_	20	AuxP	_	t_3916|gloss=according-to
 17	τινα	τις	p	p-s---ca-	Case=a|Gender=c|Number=s	19	ATR	_	t_3917|gloss=some
-18	θείαν	θεῖος1	a	a-s---fa-	Case=a|Gender=f|Number=s	19	ATR	_	t_3918|gloss=divine
+18	θείαν	θεῖος	a	a-s---fa-	Case=a|Gender=f|Number=s	19	ATR	_	t_3918|gloss=divine
 19	μοῖραν	μοῖρα	n	n-s---fa-	Case=a|Gender=f|Number=s	16	ADV	_	t_3919|gloss=allotment
-20	ἢ	ἤ1	c	c--------	_	24	COORD	_	t_3920|gloss=or
+20	ἢ	ἤ	c	c--------	_	24	COORD	_	t_3920|gloss=or
 21	καὶ	καί	d	d--------	_	23	AuxZ	_	t_3921|gloss=even
 22	διὰ	διά	r	r--------	_	20	AuxP	_	t_3922|gloss=through
 23	τύχην	τύχη	n	n-s---fa-	Case=a|Gender=f|Number=s	22	ADV	_	t_3923|gloss=chance
@@ -5557,12 +5557,12 @@
 21	καί	καί	c	c--------	_	19	COORD	_	t_3972|gloss=and
 22	τινα	τις	p	p-s---ca-	Case=a|Gender=c|Number=s	23	ATR	_	t_3973|gloss=some
 23	μάθησιν	μάθησις	n	n-s---fa-	Case=a|Gender=f|Number=s	24	ADV	_	t_3974|gloss=learning
-24	ἢ	ἤ1	c	c--------	_	19	COORD	_	t_3975|gloss=or
+24	ἢ	ἤ	c	c--------	_	19	COORD	_	t_3975|gloss=or
 25	ἄσκησιν	ἄσκησις	n	n-s---fa-	Case=a|Gender=f|Number=s	24	ADV	_	t_3976|gloss=practice
 26	παραγίνεται	παραγίγνομαι	v	v3spie---	Mood=i|Number=s|Person=3|Tense=p|Voice=e	13	ADV	_	t_3977|gloss=comes-to-be-present
 27	,	,	u	u--------	_	10	AuxX	_	t_3978|gloss=,
 28	τῶν	ὁ	l	l-p---ng-	Case=g|Gender=n|Number=p	29	ATR	_	t_3979|gloss=the
-29	θειοτάτων	θεῖος1	a	a-p---ngs	Case=g|Degree=s|Gender=n|Number=p	30	PNOM	_	t_3980|gloss=most-divine
+29	θειοτάτων	θεῖος	a	a-p---ngs	Case=g|Degree=s|Gender=n|Number=p	30	PNOM	_	t_3980|gloss=most-divine
 30	εἶναι	εἰμί	v	v--pna---	Mood=n|Tense=p|Voice=a	11	OBJ	_	t_3981|gloss=to-be
 31	·	·	u	u--------	_	10	AuxK	_	t_3982|gloss=·
 
@@ -5582,7 +5582,7 @@
 9	εἶναι	εἰμί	v	v--pna---	Mood=n|Tense=p|Voice=a	10	OBJ	_	t_3991|gloss=to-be
 10	φαίνεται	φαίνω	v	v3spie---	Mood=i|Number=s|Person=3|Tense=p|Voice=e	0	PRED	_	t_3992|gloss=appears
 11	καὶ	καί	d	d--------	_	14	AuxY	_	t_3993|gloss=and
-12	θεῖόν	θεῖος1	a	a-s---nn-	Case=n|Gender=n|Number=s	14	ATR	_	t_3994|gloss=divine
+12	θεῖόν	θεῖος	a	a-s---nn-	Case=n|Gender=n|Number=s	14	ATR	_	t_3994|gloss=divine
 13	τι	τις	p	p-s---nn-	Case=n|Gender=n|Number=s	9	PNOM	_	t_3995|gloss=something
 14	καὶ	καί	c	c--------	_	13	COORD	_	t_3996|gloss=and
 15	μακάριον	μακάριος	a	a-s---nn-	Case=n|Gender=n|Number=s	14	ATR	_	t_3997|gloss=blessed
@@ -5632,7 +5632,7 @@
 3	ἐστὶν	εἰμί	v	v3spia---	Mood=i|Number=s|Person=3|Tense=p|Voice=a	1	ADV	_	t_4022|gloss=it-is
 4	οὕτω	οὕτως	d	d--------	_	5	ADV	_	t_4023|gloss=thus
 5	βέλτιον	βελτίων	a	a-s---nnc	Case=n|Degree=c|Gender=n|Number=s	3	PNOM	_	t_4024|gloss=better
-6	ἢ	ἤ1	c	c--------	_	5	AuxC	_	t_4025|gloss=than
+6	ἢ	ἤ	c	c--------	_	5	AuxC	_	t_4025|gloss=than
 7	τὸ	ὁ	l	l-s---nn-	Case=n|Gender=n|Number=s	10	ATR	_	t_4026|gloss=the
 8	διὰ	διά	r	r--------	_	10	AuxP	_	t_4027|gloss=because-of
 9	τύχην	τύχη	n	n-s---fa-	Case=a|Gender=f|Number=s	8	ADV	_	t_4028|gloss=fortune
@@ -5731,7 +5731,7 @@
 # text = τῶν δὲ λοιπῶν ἀγαθῶν τὰ μὲν ὑπάρχειν ἀναγκαῖον , τὰ δὲ συνεργὰ καὶ χρήσιμα πέφυκεν ὀργανικῶς [0] .
 # sentence_id = 250
 # translation_lang = en
-# prose_translation = Of the remaining goods, [it is] necessary that some [0] be present [in us], while others are naturally contributory and useful [to it] as instruments.
+# prose_translation = Of the remaining goods, [it is] necessary that some be present [in us], while others are naturally contributory and useful [to it] as instruments.
 1	τῶν	ὁ	l	l-p---ng-	Case=g|Gender=n|Number=p	4	ATR	_	t_4097|gloss=of-the
 2	δὲ	δέ	d	d--------	_	11	AuxY	_	t_4098|gloss=but
 3	λοιπῶν	λοιπός	a	a-p---ng-	Case=g|Gender=n|Number=p	4	ATR	_	t_4099|gloss=remaining
@@ -5819,7 +5819,7 @@
 13	ζῴων	ζῷον	n	n-p---ng-	Case=g|Gender=n|Number=p	10	ATR	_	t_4162|gloss=animals
 14	οὐδὲν	οὐδείς	p	p-s---na-	Case=a|Gender=n|Number=s	16	OBJ	_	t_4163|gloss=nothing
 15	εὔδαιμον	εὐδαίμων	a	a-s---na-	Case=a|Gender=n|Number=s	14	ATR	_	t_4164|gloss=happy
-16	λέγομεν	λέγω3	v	v1ppia---	Mood=i|Number=p|Person=1|Tense=p|Voice=a	0	PRED	_	t_4165|gloss=we-call
+16	λέγομεν	λέγω	v	v1ppia---	Mood=i|Number=p|Person=1|Tense=p|Voice=a	0	PRED	_	t_4165|gloss=we-call
 17	·	·	u	u--------	_	16	AuxK	_	t_4166|gloss=.
 
 
@@ -5878,7 +5878,7 @@
 # prose_translation = But those who are called [so] because of hope are called blessed.
 1	οἱ	ὁ	l	l-p---mn-	Case=n|Gender=m|Number=p	3	ATR	_	t_4196|gloss=those-who
 2	δὲ	δέ	d	d--------	_	7	AuxY	_	t_4197|gloss=but
-3	λεγόμενοι	λέγω3	v	v-pppemn-	Case=n|Gender=m|Mood=p|Number=p|Tense=p|Voice=e	7	SBJ	_	t_4198|gloss=are-called
+3	λεγόμενοι	λέγω	v	v-pppemn-	Case=n|Gender=m|Mood=p|Number=p|Tense=p|Voice=e	7	SBJ	_	t_4198|gloss=are-called
 4	διὰ	διά	r	r--------	_	7	AuxP	_	t_4199|gloss=because-of
 5	τὴν	ὁ	l	l-s---fa-	Case=a|Gender=f|Number=s	6	ATR	_	t_4200|gloss=the
 6	ἐλπίδα	ἐλπίς	n	n-s---fa-	Case=a|Gender=f|Number=s	4	ADV	_	t_4201|gloss=hope
@@ -5894,7 +5894,7 @@
 2	γάρ	γάρ	d	d--------	_	1	AuxY	_	t_4205|gloss=for
 3	,	,	u	u--------	_	1	AuxX	_	t_4206|gloss=,
 4	ὥσπερ	ὥσπερ	c	c--------	_	1	AuxC	_	t_4207|gloss=as
-5	εἴπομεν	εἶπον	v	v1paia---	Mood=i|Number=p|Person=1|Tense=a|Voice=a	4	ExD	_	t_4208|gloss=we-have-said
+5	εἴπομεν	λέγω	v	v1paia---	Mood=i|Number=p|Person=1|Tense=a|Voice=a	4	ExD	_	t_4208|gloss=we-have-said
 6	,	,	u	u--------	_	1	AuxX	_	t_4209|gloss=,
 7	καὶ	καί	c	c--------	_	10	AuxY	_	t_4210|gloss=both
 8	ἀρετῆς	ἀρετή	n	n-s---fg-	Case=g|Gender=f|Number=s	10	ATR	_	t_4211|gloss=of-virtue
@@ -5934,10 +5934,10 @@
 23	καθάπερ	καθά	c	c--------	_	19	AuxC	_	t_4239|gloss=just-as
 24	ἐν	ἐν	r	r--------	_	29	AuxP	_	t_4240|gloss=in
 25	τοῖς	ὁ	l	l-p---md-	Case=d|Gender=m|Number=p	26	ATR	_	t_4241|gloss=the
-26	Τρωικοῖς	τρωικός	a	a-p---md-	Case=d|Gender=m|Number=p	24	ADV	_	t_4242|gloss=Trojan
+26	Τρωικοῖς	Τρωικός	a	a-p---md-	Case=d|Gender=m|Number=p	24	ADV	_	t_4242|gloss=Trojan
 27	περὶ	περί	r	r--------	_	29	AuxP	_	t_4243|gloss=concerning
-28	Πριάμου	πρίαμος	n	n-s---mg-	Case=g|Gender=m|Number=s	27	ADV	_	t_4244|gloss=Priam
-29	μυθεύεται	μυθέομαι	v	v3spie---	Mood=i|Number=s|Person=3|Tense=p|Voice=e	23	ADV	_	t_4245|gloss=is-told-in-tales
+28	Πριάμου	Πρίαμος	n	n-s---mg-	Case=g|Gender=m|Number=s	27	ADV	_	t_4244|gloss=Priam
+29	μυθεύεται	μυθεύω	v	v3spie---	Mood=i|Number=s|Person=3|Tense=p|Voice=e	23	ADV	_	t_4245|gloss=is-told-in-tales
 30	·	·	u	u--------	_	11	AuxK	_	t_4246|gloss=·
 
 
@@ -5975,7 +5975,7 @@
 11	ζῇ	ζάω	v	v3spia---	Mood=i|Number=s|Person=3|Tense=p|Voice=a	9	ADV	_	t_4268|gloss=he-lives
 12	,	,	u	u--------	_	19	AuxX	_	t_4269|gloss=,
 13	κατὰ	κατά	r	r--------	_	18	AuxP	_	t_4270|gloss=according-to
-14	Σόλωνα	σόλων	n	n-s---ma-	Case=a|Gender=m|Number=s	13	ADV	_	t_4271|gloss=Solon
+14	Σόλωνα	Σόλων	n	n-s---ma-	Case=a|Gender=m|Number=s	13	ADV	_	t_4271|gloss=Solon
 15	δὲ	δέ	d	d--------	_	19	COORD	_	t_4272|gloss=but
 16	χρεὼν	χρεών	n	n-s---nn-	Case=n|Gender=n|Number=s	19	PNOM	_	t_4273|gloss=one-must
 17	τέλος	τέλος	n	n-s---na-	Case=a|Gender=n|Number=s	18	OBJ	_	t_4274|gloss=end
@@ -6010,7 +6010,7 @@
 # sentence_id = 263
 # translation_lang = en
 # prose_translation = Or is this itself altogether absurd, especially when, in addition, [we are] among those who say that happiness is some activity?
-1	ἢ	ἤ1	d	d--------	_	17	AuxY	_	t_4293|gloss=or
+1	ἢ	ἤ	d	d--------	_	17	AuxY	_	t_4293|gloss=or
 2	τοῦτό	οὗτος	p	p-s---nn-	Case=n|Gender=n|Number=s	17	SBJ	_	t_4294|gloss=this
 3	γε	γε	d	d--------	_	2	AuxZ	_	t_4295|gloss=at-least
 4	παντελῶς	παντελής	d	d--------	_	5	ADV	_	t_4296|gloss=altogether
@@ -6020,7 +6020,7 @@
 8	τε	τε	d	d--------	_	9	AuxY	_	t_4300|gloss=both
 9	καὶ	καί	c	c--------	_	17	COORD	_	t_4301|gloss=and
 10	τοῖς	ὁ	l	l-p---md-	Case=d|Gender=m|Number=p	11	ATR	_	t_4302|gloss=those
-11	λέγουσιν	λέγω3	v	v-pppamd-	Case=d|Gender=m|Mood=p|Number=p|Tense=p|Voice=a	9	ADV	_	t_4303|gloss=saying
+11	λέγουσιν	λέγω	v	v-pppamd-	Case=d|Gender=m|Mood=p|Number=p|Tense=p|Voice=a	9	ADV	_	t_4303|gloss=saying
 12	ἡμῖν	ἐγώ	p	p1p---md-	Case=d|Gender=m|Number=p|Person=1	11	OBJ	_	t_4304|gloss=we
 13	ἐνέργειάν	ἐνέργεια	n	n-s---fa-	Case=a|Gender=f|Number=s	11	OCOMP	_	t_4305|gloss=activity
 14	τινα	τις	a	a-s---fa-	Case=a|Gender=f|Number=s	13	ATR	_	t_4306|gloss=some
@@ -6037,14 +6037,14 @@
 1	εἰ	εἰ	c	c--------	_	15	AuxC	_	t_4310|gloss=if
 2	δὲ	δέ	d	d--------	_	33	AuxY	_	t_4311|gloss=but
 3	μὴ	μή	d	d--------	_	4	AuxZ	_	t_4312|gloss=not
-4	λέγομεν	λέγω3	v	v1ppia---	Mood=i|Number=p|Person=1|Tense=p|Voice=a	1	ADV	_	t_4313|gloss=we-say
+4	λέγομεν	λέγω	v	v1ppia---	Mood=i|Number=p|Person=1|Tense=p|Voice=a	1	ADV	_	t_4313|gloss=we-say
 5	τὸν	ὁ	l	l-s---ma-	Case=a|Gender=m|Number=s	7	ATR	_	t_4314|gloss=the
 6	τεθνεῶτα	θνήσκω	v	v-srpama-	Case=a|Gender=m|Mood=p|Number=s|Tense=r|Voice=a	7	ATR	_	t_4315|gloss=man-having-died
 7	εὐδαίμονα	εὐδαίμων	a	a-s---ma-	Case=a|Gender=m|Number=s	4	OBJ	_	t_4316|gloss=happy
 8	,	,	u	u--------	_	33	AuxX	_	t_4317|gloss=,
 9	μη	μή	d	d--------	_	13	AuxZ	_	t_4318|gloss=not
 10	δὲ	δέ	c	c--------	_	9	AuxY	_	t_4319|gloss=and
-11	Σόλων	σόλων	n	n-s---mn-	Case=n|Gender=m|Number=s	13	SBJ	_	t_4320|gloss=Solon
+11	Σόλων	Σόλων	n	n-s---mn-	Case=n|Gender=m|Number=s	13	SBJ	_	t_4320|gloss=Solon
 12	τοῦτο	οὗτος	p	p-s---na-	Case=a|Gender=n|Number=s	13	OBJ	_	t_4321|gloss=this
 13	βούλεται	βούλομαι	v	v3spie---	Mood=i|Number=s|Person=3|Tense=p|Voice=e	15	PRED	_	t_4322|gloss=means
 14	,	,	u	u--------	_	8	AuxX	_	t_4323|gloss=,
@@ -6070,7 +6070,7 @@
 34	μὲν	μέν	d	d--------	_	33	AuxY	_	t_4343|gloss=indeed
 35	καὶ	καί	d	d--------	_	36	AuxZ	_	t_4344|gloss=also
 36	τοῦτʼ	οὗτος	p	p-s---nn-	Case=n|Gender=n|Number=s	33	SBJ	_	t_4345|gloss=this
-37	ἀμφισβήτησίν	ἀμφισβητησία	n	n-s---fa-	Case=a|Gender=f|Number=s	33	OBJ	_	t_4346|gloss=dispute
+37	ἀμφισβήτησίν	ἀμφισβήτησις	n	n-s---fa-	Case=a|Gender=f|Number=s	33	OBJ	_	t_4346|gloss=dispute
 38	τινα	τις	p	p-s---ca-	Case=a|Number=s	37	ATR	_	t_4347|gloss=a-certain
 39	·	·	u	u--------	_	8	AuxK	_	t_4348|gloss=.
 
@@ -6180,7 +6180,7 @@
 3	ὅτι	ὅτι	c	c--------	_	14	AuxC	_	t_4426|gloss=that
 4	καὶ	καί	d	d--------	_	6	AuxZ	_	t_4427|gloss=also
 5	τοῖς	ὁ	l	l-p---nd-	Case=d|Gender=n|Number=p	6	ATR	_	t_4428|gloss=the
-6	ἀποστήμασι	ἀπόστασμα	n	n-p---nd-	Case=d|Gender=n|Number=p	11	ADV	_	t_4429|gloss=degrees-of-difference
+6	ἀποστήμασι	ἀπόστημα	n	n-p---nd-	Case=d|Gender=n|Number=p	11	ADV	_	t_4429|gloss=degrees-of-difference
 7	πρὸς	πρός	r	r--------	_	11	AuxP	_	t_4430|gloss=in-relation-to
 8	τοὺς	ὁ	l	l-p---ma-	Case=a|Gender=m|Number=p	9	ATR	_	t_4431|gloss=the
 9	γονεῖς	γονεύς	n	n-p---ma-	Case=a|Gender=m|Number=p	7	ADV	_	t_4432|gloss=parents
@@ -6324,7 +6324,7 @@
 46	καὶ	καί	c	c--------	_	30	COORD	_	t_4537|gloss=and
 47	διὰ	διά	r	r--------	_	46	AuxP	_	t_4538|gloss=on-account-of
 48	τὸ	ὁ	l	l-s---na-	Case=a|Gender=n|Number=s	53	ATR	_	t_4539|gloss=the
-49	μόνιμόν	μόνος	a	a-s---na-	Case=a|Gender=n|Number=s	54	ATR	_	t_4540|gloss=permanent
+49	μόνιμόν	μόνιμος	a	a-s---na-	Case=a|Gender=n|Number=s	54	ATR	_	t_4540|gloss=permanent
 50	τι	τις	p	p-s---na-	Case=a|Gender=n|Number=s	53	ADV	_	t_4541|gloss=something
 51	τὴν	ὁ	l	l-s---fa-	Case=a|Gender=f|Number=s	52	ATR	_	t_4542|gloss=the
 52	εὐδαιμονίαν	εὐδαιμονία	n	n-s---fa-	Case=a|Gender=f|Number=s	53	SBJ	_	t_4543|gloss=happiness
@@ -6363,10 +6363,10 @@
 12	καὶ	καί	c	c--------	_	15	COORD	_	t_4569|gloss=and
 13	πάλιν	πάλιν	d	d--------	_	12	ADV	_	t_4570|gloss=again
 14	ἄθλιον	ἄθλιος	a	a-s---ma-	Case=a|Gender=m|Number=s	12	OCOMP	_	t_4571|gloss=wretched
-15	ἐροῦμεν	λέγω	v	v1pfia---	Mood=i|Number=p|Person=1|Tense=f|Voice=a	3	SBJ	_	t_4572|gloss=we-would-say
+15	ἐροῦμεν	ἐρῶ	v	v1pfia---	Mood=i|Number=p|Person=1|Tense=f|Voice=a	3	SBJ	_	t_4572|gloss=we-would-say
 16	πολλάκις	πολλάκις	d	d--------	_	15	ADV	_	t_4573|gloss=often
 17	,	,	u	u--------	_	26	AuxX	_	t_4574|gloss=,
-18	χαμαιλέοντά	χαμαιλέων	v	v-sppama-	Case=a|Gender=m|Mood=p|Number=s|Tense=p|Voice=a	23	OBJ	_	t_4575|gloss=a-chameleon
+18	χαμαιλέοντά	χαμαιλέων	n	n-s---ma-	Case=a|Gender=m|Number=s	23	OBJ	_	t_4575|gloss=a-chameleon
 19	τινα	τις	a	a-s---ma-	Case=a|Gender=m|Number=s	21	ATR	_	t_4576|gloss=a-certain
 20	τὸν	ὁ	l	l-s---ma-	Case=a|Gender=m|Number=s	21	ATR	_	t_4577|gloss=the
 21	εὐδαίμονα	εὐδαίμων	a	a-s---ma-	Case=a|Gender=m|Number=s	23	SBJ	_	t_4578|gloss=happy-man
@@ -6381,8 +6381,8 @@
 # text = ἢ τὸ μὲν ταῖς τύχαις ἐπακολουθεῖν οὐδαμῶς ὀρθόν [0] ;
 # sentence_id = 275
 # translation_lang = en
-# prose_translation = Or is it [0] not right at all [to say] that [happiness] follows upon fortunes?
-1	ἢ	ἤ1	d	d--------	_	9	AuxY	_	t_4584|gloss=or
+# prose_translation = Or is it not right at all to follow the turns of fortune?
+1	ἢ	ἤ	d	d--------	_	9	AuxY	_	t_4584|gloss=or
 2	τὸ	ὁ	l	l-s---nn-	Case=n|Gender=n|Number=s	6	ATR	_	t_4585|gloss=the
 3	μὲν	μέν	d	d--------	_	9	AuxY	_	t_4586|gloss=indeed
 4	ταῖς	ὁ	l	l-p---fd-	Case=d|Gender=f|Number=p	5	ATR	_	t_4587|gloss=the
@@ -6404,7 +6404,7 @@
 4	ταύταις	οὗτος	p	p-p---fd-	Case=d|Gender=f|Number=p	3	ADV	_	t_4596|gloss=these-things
 5	τὸ	ὁ	l	l-s---nn-	Case=n|Gender=n|Number=s	7	ATR	_	t_4597|gloss=the
 6	εὖ	εὖ	d	d--------	_	7	SBJ	_	t_4598|gloss=faring-well
-7	ἢ	ἤ1	c	c--------	_	35	COORD	_	t_4599|gloss=or
+7	ἢ	ἤ	c	c--------	_	35	COORD	_	t_4599|gloss=or
 8	κακῶς	κακός	d	d--------	_	7	SBJ	_	t_4600|gloss=faring-badly
 9	,	,	u	u--------	_	0	AuxX	_	t_4601|gloss=,
 10	ἀλλὰ	ἀλλά	c	c--------	_	9	COORD	_	t_4602|gloss=but
@@ -6415,7 +6415,7 @@
 15	βίος	βίος	n	n-s---mn-	Case=n|Gender=m|Number=s	11	SBJ	_	t_4607|gloss=life
 16	,	,	u	u--------	_	9	AuxX	_	t_4608|gloss=,
 17	καθάπερ	καθά	c	c--------	_	11	AuxC	_	t_4609|gloss=just-as
-18	εἴπομεν	εἶπον	v	v1pasa---	Mood=s|Number=p|Person=1|Tense=a|Voice=a	17	ExD	_	t_4610|gloss=we-said
+18	εἴπομεν	λέγω	v	v1pasa---	Mood=s|Number=p|Person=1|Tense=a|Voice=a	17	ExD	_	t_4610|gloss=we-said
 19	,	,	u	u--------	_	9	AuxX	_	t_4611|gloss=,
 20	κύριαι	κύριος	a	a-p---fn-	Case=n|Gender=f|Number=p	22	PNOM	_	t_4612|gloss=authoritative
 21	δʼ	δέ	d	d--------	_	31	AuxY	_	t_4613|gloss=and
@@ -6506,7 +6506,7 @@
 9	μάλιστα	μάλιστα	d	d-------s	Degree=s	12	ADV	_	t_4671|gloss=most
 10	καὶ	καί	c	c--------	_	12	COORD	_	t_4672|gloss=and
 11	συνεχέστατα	συνεχής	a	a-p---nas	Case=a|Degree=s|Gender=n|Number=p	10	ADV	_	t_4673|gloss=most-continuously
-12	καταζῆν	καταζάω	v	v--anp---	Mood=n|Tense=a|Voice=p	7	ADV	_	t_4674|gloss=spend-life
+12	καταζῆν	καταζάω	v	v--pna---	Mood=n|Tense=p|Voice=a	7	ADV	_	t_4674|gloss=spend-life
 13	ἐν	ἐν	r	r--------	_	12	AuxP	_	t_4675|gloss=in
 14	αὐταῖς	αὐτός	p	p-p---fd-	Case=d|Gender=f|Number=p	13	ADV	_	t_4676|gloss=them
 15	τοὺς	ὁ	l	l-p---ma-	Case=a|Gender=m|Number=p	16	ATR	_	t_4677|gloss=the
@@ -6557,7 +6557,7 @@
 # prose_translation = For always, or most of all, [happiness] will consist in action and contemplation in accordance with virtue, and will bear fortunes most nobly and in every way altogether fittingly, [he who is] truly good and, as it were, foursquare without reproach.
 1	ἀεὶ	ἀεί	d	d--------	_	7	ADV	_	t_4704|gloss=always
 2	γὰρ	γάρ	d	d--------	_	18	AuxY	_	t_4705|gloss=for
-3	ἢ	ἤ1	c	c--------	_	7	AuxY	_	t_4706|gloss=or
+3	ἢ	ἤ	c	c--------	_	7	AuxY	_	t_4706|gloss=or
 4	μάλιστα	μάλιστα	d	d-------s	Degree=s	7	ADV	_	t_4707|gloss=most-of-all
 5	πάντων	πᾶς	a	a-p---ng-	Case=g|Gender=n|Number=p	9	ATR	_	t_4708|gloss=of-all-things
 6	πράξει	πρᾶξις	v	v3sfia---	Mood=i|Number=s|Person=3|Tense=f|Voice=a	7	PRED	_	t_4709|gloss=will-consist-in-action
@@ -6576,7 +6576,7 @@
 19	πάντῃ	πάντῃ	d	d--------	_	21	ADV	_	t_4722|gloss=in-every-way
 20	πάντως	πάντως	d	d--------	_	21	ADV	_	t_4723|gloss=altogether
 21	ἐμμελῶς	ἐμμελής	d	d--------	_	31	ADV	_	t_4724|gloss=fittingly
-22	ὅ	ὅς	l	l-s---mn-	Case=n|Gender=m|Number=s	31	SBJ	_	t_4725|gloss=he-who
+22	ὅ	ὅς	p	p-s---mn-	Case=n|Gender=m|Number=s	31	SBJ	_	t_4725|gloss=he-who
 23	γʼ	γε	d	d--------	_	22	AuxZ	_	t_4726|gloss=indeed
 24	ὡς	ὡς	d	d--------	_	27	AuxZ	_	t_4727|gloss=as-it-were
 25	ἀληθῶς	ἀληθής	d	d--------	_	31	ADV	_	t_4728|gloss=truly
@@ -6614,7 +6614,7 @@
 19	δὲ	δέ	c	c--------	_	14	COORD	_	t_4753|gloss=and
 20	καὶ	καί	c	c--------	_	22	AuxZ	_	t_4754|gloss=also
 21	τῶν	ὁ	l	l-p---ng-	Case=g|Gender=n|Number=p	22	ATR	_	t_4755|gloss=of-the
-22	ἀντικειμένων	ἀντικείμενος	v	v-pppeng-	Case=g|Gender=n|Mood=p|Number=p|Tense=p|Voice=e	19	ATR	_	t_4756|gloss=opposite-ones
+22	ἀντικειμένων	ἀντίκειμαι	v	v-pppeng-	Case=g|Gender=n|Mood=p|Number=p|Tense=p|Voice=e	19	ATR	_	t_4756|gloss=opposite-ones
 23	,	,	u	u--------	_	69	AuxX	_	t_4757|gloss=,
 24	δῆλον	δῆλος	a	a-s---nn-	Case=n|Gender=n|Number=s	69	PNOM	_	t_4758|gloss=clear
 25	ὡς	ὡς	c	c--------	_	69	AuxC	_	t_4759|gloss=that
@@ -6708,7 +6708,7 @@
 21	ἀναλγησίαν	ἀναλγησία	n	n-s---fa-	Case=a|Gender=f|Number=s	20	ADV	_	t_4833|gloss=insensibility
 22	,	,	u	u--------	_	6	AuxX	_	t_4834|gloss=,
 23	ἀλλὰ	ἀλλά	c	c--------	_	11	COORD	_	t_4835|gloss=but
-24	γεννάδας	γεννάδας	n	n-p---fa-	Case=a|Gender=f|Number=p	26	PNOM	_	t_4836|gloss=noble
+24	γεννάδας	γεννάδας	n	n-s---mn-	Case=n|Gender=m|Number=s	26	PNOM	_	t_4836|gloss=noble
 25	ὢν	εἰμί	v	v-sppamn-	Case=n|Gender=m|Mood=p|Number=s|Tense=p|Voice=a	23	ADV	_	t_4837|gloss=being
 26	καὶ	καί	c	c--------	_	25	COORD	_	t_4838|gloss=and
 27	μεγαλόψυχος	μεγαλόψυχος	a	a-s---mn-	Case=n|Gender=m|Number=s	26	PNOM	_	t_4839|gloss=great-souled
@@ -6729,7 +6729,7 @@
 8	ζωῆς	ζωή	n	n-s---fg-	Case=g|Gender=f|Number=s	5	ATR	_	t_4848|gloss=life
 9	,	,	u	u--------	_	15	AuxX	_	t_4849|gloss=,
 10	καθάπερ	καθά	c	c--------	_	15	AuxC	_	t_4850|gloss=as
-11	εἴπομεν	εἶπον	v	v1pasa---	Mood=s|Number=p|Person=1|Tense=a|Voice=a	10	ADV	_	t_4851|gloss=we-have-said
+11	εἴπομεν	λέγω	v	v1pasa---	Mood=s|Number=p|Person=1|Tense=a|Voice=a	10	ADV	_	t_4851|gloss=we-have-said
 12	,	,	u	u--------	_	15	AuxX	_	t_4852|gloss=,
 13	οὐδεὶς	οὐδείς	p	p-s---mn-	Case=n|Gender=m|Number=s	15	SBJ	_	t_4853|gloss=no-one
 14	ἂν	ἄν	d	d--------	_	15	AuxY	_	t_4854|gloss=would
@@ -6795,7 +6795,7 @@
 34	ἐκ	ἐκ	r	r--------	_	40	AuxP	_	t_4902|gloss=from
 35	τῶν	ὁ	l	l-p---ng-	Case=g|Gender=n|Number=p	37	ATR	_	t_4903|gloss=the
 36	δοθέντων	δίδωμι	v	v-pappng-	Case=g|Gender=n|Mood=p|Number=p|Tense=a|Voice=p	37	ATR	_	t_4904|gloss=given
-37	σκυτῶν	σκυτόω	n	n-p---ng-	Case=g|Gender=n|Number=p	34	ADV	_	t_4905|gloss=leather
+37	σκυτῶν	σκῦτος	n	n-p---ng-	Case=g|Gender=n|Number=p	34	ADV	_	t_4905|gloss=leather
 38	κάλλιστον	καλός	a	a-s---nas	Case=a|Degree=s|Gender=n|Number=s	39	ATR	_	t_4906|gloss=finest
 39	ὑπόδημα	ὑπόδημα	n	n-s---na-	Case=a|Gender=n|Number=s	40	OBJ	_	t_4907|gloss=a-shoe
 40	ποιεῖν	ποιέω	v	v--pna---	Mood=n|Tense=p|Voice=a	32	OBJ	_	t_4908|gloss=makes
@@ -6842,7 +6842,7 @@
 16	γε	γε	d	d--------	_	15	AuxZ	_	t_4935|gloss=at-least
 17	,	,	u	u--------	_	8	AuxX	_	t_4936|gloss=,
 18	ἂν	ἄν	c	c--------	_	12	AuxC	_	t_4937|gloss=if-ever
-19	Πριαμικαῖς	πριαμικός	a	a-p---fd-	Case=d|Gender=f|Number=p	20	ATR	_	t_4938|gloss=priam's
+19	Πριαμικαῖς	Πριαμικός	a	a-p---fd-	Case=d|Gender=f|Number=p	20	ATR	_	t_4938|gloss=Priam's
 20	τύχαις	τύχη	n	n-p---fd-	Case=d|Gender=f|Number=p	21	OBJ	_	t_4939|gloss=misfortunes
 21	περιπέσῃ	περιπίπτω	v	v3sasa---	Mood=s|Number=s|Person=3|Tense=a|Voice=a	18	ADV	_	t_4940|gloss=he-should-fall-into
 22	[0]	[0]	-	---------	_	1	ADV	_	e_189
@@ -6930,7 +6930,7 @@
 1	τί	τίς	p	p-s---na-	Case=a|Gender=n|Number=s	3	SBJ	_	t_5001|gloss=what
 2	οὖν	οὖν	d	d--------	_	3	AuxY	_	t_5002|gloss=then
 3	κωλύει	κωλύω	v	v3spia---	Mood=i|Number=s|Person=3|Tense=p|Voice=a	0	PRED	_	t_5003|gloss=prevents
-4	λέγειν	λέγω3	v	v--pna---	Mood=n|Tense=p|Voice=a	3	OBJ	_	t_5004|gloss=calling
+4	λέγειν	λέγω	v	v--pna---	Mood=n|Tense=p|Voice=a	3	OBJ	_	t_5004|gloss=calling
 5	εὐδαίμονα	εὐδαίμων	a	a-s---ma-	Case=a|Gender=m|Number=s	4	OCOMP	_	t_5005|gloss=happy
 6	τὸν	ὁ	l	l-s---ma-	Case=a|Gender=m|Number=s	11	ATR	_	t_5006|gloss=the-one
 7	κατʼ	κατά	r	r--------	_	10	AuxP	_	t_5007|gloss=in-accordance-with
@@ -6957,7 +6957,7 @@
 # sentence_id = 295
 # translation_lang = en
 # prose_translation = Or must it also be added that [he is] also going to live so, and [is] going to end [his life] according to reason?
-1	ἢ	ἤ1	d	d--------	_	6	AuxY	_	t_5025|gloss=or
+1	ἢ	ἤ	d	d--------	_	6	AuxY	_	t_5025|gloss=or
 2	προσθετέον	προσθετέος	a	a-s---nn-	Case=n|Gender=n|Number=s	6	PRED	_	t_5026|gloss=must-be-added
 3	καὶ	καί	c	c--------	_	6	AuxY	_	t_5027|gloss=also
 4	βιωσόμενον	βιόω	v	v-sfpmma-	Case=a|Gender=m|Mood=p|Number=s|Tense=f|Voice=m	6	ADV	_	t_5028|gloss=going-to-live
@@ -7001,7 +7001,7 @@
 3	οὕτω	οὕτως	d	d--------	_	19	ADV	_	t_5054|gloss=thus
 4	,	,	u	u--------	_	6	AuxX	_	t_5055|gloss=,
 5	μακαρίους	μακάριος	a	a-p---ma-	Case=a|Gender=m|Number=p	17	OBJ	_	t_5056|gloss=blessed
-6	ἐροῦμεν	λέγω	v	v1pfia---	Mood=i|Number=p|Person=1|Tense=f|Voice=a	0	PRED	_	t_5057|gloss=we-shall-call
+6	ἐροῦμεν	ἐρῶ	v	v1pfia---	Mood=i|Number=p|Person=1|Tense=f|Voice=a	0	PRED	_	t_5057|gloss=we-shall-call
 7	τῶν	ὁ	l	l-p---mg-	Case=g|Gender=m|Number=p	8	ATR	_	t_5058|gloss=those
 8	ζώντων	ζάω	v	v-pppamg-	Case=g|Gender=m|Mood=p|Number=p|Tense=p|Voice=a	5	ATR	_	t_5059|gloss=living
 9	οἷς	ὅς	p	p-p---md-	Case=d|Gender=m|Number=p	11	OBJ	_	t_5060|gloss=to-whom
@@ -7009,7 +7009,7 @@
 11	καὶ	καί	c	c--------	_	8	COORD	_	t_5062|gloss=and
 12	ὑπάρξει	ὑπάρχω	v	v3sfia---	Mood=i|Number=s|Person=3|Tense=f|Voice=a	11	ATR	_	t_5063|gloss=will-belong
 13	τὰ	ὁ	l	l-p---nn-	Case=n|Gender=n|Number=p	14	ATR	_	t_5064|gloss=the
-14	λεχθέντα	λέγω3	v	v-pappnn-	Case=n|Gender=n|Mood=p|Number=p|Tense=a|Voice=p	12	SBJ	_	t_5065|gloss=things-said
+14	λεχθέντα	λέγω	v	v-pappnn-	Case=n|Gender=n|Mood=p|Number=p|Tense=a|Voice=p	12	SBJ	_	t_5065|gloss=things-said
 15	,	,	u	u--------	_	6	AuxX	_	t_5066|gloss=,
 16	μακαρίους	μακάριος	a	a-p---ma-	Case=a|Gender=m|Number=p	18	ATR	_	t_5067|gloss=blessed
 17	δʼ	δέ	c	c--------	_	6	COORD	_	t_5068|gloss=but
@@ -7093,7 +7093,7 @@
 27	,	,	u	u--------	_	9	AuxX	_	t_5126|gloss=,
 28	καθόλου	καθόλου	d	d--------	_	30	ADV	_	t_5127|gloss=generally
 29	δὲ	δέ	c	c--------	_	9	COORD	_	t_5128|gloss=but
-30	λεχθὲν	λέγω3	v	v-sappnn-	Case=n|Gender=n|Mood=p|Number=s|Tense=a|Voice=p	31	OBJ	_	t_5129|gloss=what-is-said
+30	λεχθὲν	λέγω	v	v-sappnn-	Case=n|Gender=n|Mood=p|Number=s|Tense=a|Voice=p	31	OBJ	_	t_5129|gloss=what-is-said
 31	καὶ	καί	c	c--------	_	36	COORD	_	t_5130|gloss=and
 32	τύπῳ	τύπος	n	n-s---md-	Case=d|Gender=m|Number=s	31	ADV	_	t_5131|gloss=in-outline
 33	τάχʼ	τάχα	d	d--------	_	36	ADV	_	t_5132|gloss=perhaps
@@ -7148,12 +7148,12 @@
 38	ἕκαστον	ἕκαστος	a	a-s---ma-	Case=a|Gender=m|Number=s	34	SBJ	_	t_5174|gloss=each
 39	περὶ	περί	r	r--------	_	43	AuxP	_	t_5175|gloss=concerning
 40	ζῶντας	ζάω	v	v-pppama-	Case=a|Gender=m|Mood=p|Number=p|Tense=p|Voice=a	39	ADV	_	t_5176|gloss=[those]-living
-41	ἢ	ἤ1	c	c--------	_	34	COORD	_	t_5177|gloss=or
+41	ἢ	ἤ	c	c--------	_	34	COORD	_	t_5177|gloss=or
 42	τελευτήσαντας	τελευτάω	v	v-papama-	Case=a|Gender=m|Mood=p|Number=p|Tense=a|Voice=a	80	ADV	_	t_5178|gloss=[those]-having-died
 43	συμβαίνειν	συμβαίνω	v	v--pna---	Mood=n|Tense=p|Voice=a	41	SBJ	_	t_5179|gloss=happening
 44	πολὺ	πολύς	a	a-s---na-	Case=a|Gender=n|Number=s	45	ADV	_	t_5180|gloss=much
 45	μᾶλλον	μᾶλλον	d	d--------	_	43	ADV	_	t_5181|gloss=more
-46	ἢ	ἤ1	c	c--------	_	45	AuxC	_	t_5182|gloss=than
+46	ἢ	ἤ	c	c--------	_	45	AuxC	_	t_5182|gloss=than
 47	τὰ	ὁ	l	l-p---na-	Case=a|Gender=n|Number=p	48	ATR	_	t_5183|gloss=the
 48	παράνομα	παράνομος	a	a-p---na-	Case=a|Gender=n|Number=p	49	OBJ	_	t_5184|gloss=lawless-deeds
 49	καὶ	καί	c	c--------	_	51	COORD	_	t_5185|gloss=and
@@ -7162,10 +7162,10 @@
 52	ἐν	ἐν	r	r--------	_	51	AuxP	_	t_5188|gloss=in
 53	ταῖς	ὁ	l	l-p---fd-	Case=d|Gender=f|Number=p	54	ATR	_	t_5189|gloss=the
 54	τραγῳδίαις	τραγῳδία	n	n-p---fd-	Case=d|Gender=f|Number=p	52	ADV	_	t_5190|gloss=tragedies
-55	ἢ	ἤ1	c	c--------	_	45	AuxC	_	t_5191|gloss=or
+55	ἢ	ἤ	c	c--------	_	45	AuxC	_	t_5191|gloss=or
 56	πράττεσθαι	πράσσω	v	v--pne---	Mood=n|Tense=p|Voice=e	81	SBJ	_	t_5192|gloss=being-done
 57	,	,	u	u--------	_	58	AuxX	_	t_5193|gloss=,
-58	συλλογιστέον	συλληπτέος	a	a-s---nn-	Case=n|Gender=n|Number=s	0	PRED	_	t_5194|gloss=must-be-taken-into-account
+58	συλλογιστέον	συλλογιστέος	a	a-s---nn-	Case=n|Gender=n|Number=s	0	PRED	_	t_5194|gloss=must-be-taken-into-account
 59	δὴ	δή	d	d--------	_	58	AuxY	_	t_5195|gloss=indeed
 60	καὶ	καί	d	d--------	_	61	AuxZ	_	t_5196|gloss=also
 61	ταύτην	οὗτος	a	a-s---fa-	Case=a|Gender=f|Number=s	63	ATR	_	t_5197|gloss=this
@@ -7184,9 +7184,9 @@
 74	τινος	τις	p	p-s---ng-	Case=g|Gender=n|Number=s	75	ATR	_	t_5210|gloss=any
 75	ἀγαθοῦ	ἀγαθός	a	a-s---ng-	Case=g|Gender=n|Number=s	76	OBJ	_	t_5211|gloss=good
 76	κοινωνοῦσιν	κοινωνέω	v	v3ppia---	Mood=i|Number=p|Person=3|Tense=p|Voice=a	73	ADV	_	t_5212|gloss=they-share-in
-77	ἢ	ἤ1	c	c--------	_	65	AuxC	_	t_5213|gloss=or
+77	ἢ	ἤ	c	c--------	_	65	AuxC	_	t_5213|gloss=or
 78	τῶν	ὁ	l	l-p---ng-	Case=g|Gender=n|Number=p	79	ATR	_	t_5214|gloss=the
-79	ἀντικειμένων	ἀντικείμενος	v	v-pppeng-	Case=g|Gender=n|Mood=p|Number=p|Tense=p|Voice=e	81	ATR	_	t_5215|gloss=opposite-things
+79	ἀντικειμένων	ἀντίκειμαι	v	v-pppeng-	Case=g|Gender=n|Mood=p|Number=p|Tense=p|Voice=e	81	ATR	_	t_5215|gloss=opposite-things
 80	[0]	[0]	-	---------	_	46	ADV	_	e_196
 81	[1]	[1]	-	---------	_	46	ADV	_	e_197
 82	[2]	[2]	-	---------	_	46	ADV	_	e_198
@@ -7219,9 +7219,9 @@
 20	τι	τις	p	p-s---na-	Case=a|Gender=n|Number=s	27	SBJ	_	t_5237|gloss=something
 21	καὶ	καί	d	d--------	_	25	AuxY	_	t_5238|gloss=also
 22	μικρὸν	μικρός	a	a-s---na-	Case=a|Gender=n|Number=s	25	PNOM	_	t_5239|gloss=small
-23	ἢ	ἤ1	c	c--------	_	25	AuxY	_	t_5240|gloss=either
+23	ἢ	ἤ	c	c--------	_	25	AuxY	_	t_5240|gloss=either
 24	ἁπλῶς	ἁπλῶς	d	d--------	_	25	ADV	_	t_5241|gloss=absolutely
-25	ἢ	ἤ1	c	c--------	_	27	COORD	_	t_5242|gloss=or
+25	ἢ	ἤ	c	c--------	_	27	COORD	_	t_5242|gloss=or
 26	ἐκείνοις	ἐκεῖνος	p	p-p---nd-	Case=d|Gender=m|Number=p	25	ADV	_	t_5243|gloss=in-relation-to-those
 27	εἶναι	εἰμί	v	v--pna---	Mood=n|Tense=p|Voice=a	30	OBJ	_	t_5244|gloss=to-be
 28	,	,	u	u--------	_	1	AuxX	_	t_5245|gloss=,
@@ -7312,7 +7312,7 @@
 9	τῶν	ὁ	l	l-p---mg-	Case=g|Gender=m|Number=p	10	ATR	_	t_5314|gloss=of-the
 10	ἐπαινετῶν	ἐπαινετός	n	n-p---mg-	Case=g|Gender=m|Number=p	11	PNOM	_	t_5315|gloss=praiseworthy-things
 11	ἐστὶν	εἰμί	v	v3spia---	Mood=i|Number=s|Person=3|Tense=p|Voice=a	12	SBJ	_	t_5316|gloss=it-is
-12	ἢ	ἤ1	c	c--------	_	4	COORD	_	t_5317|gloss=or
+12	ἢ	ἤ	c	c--------	_	4	COORD	_	t_5317|gloss=or
 13	μᾶλλον	μᾶλλον	d	d--------	_	16	AuxZ	_	t_5318|gloss=rather
 14	τῶν	ὁ	l	l-p---mg-	Case=g|Gender=m|Number=p	15	ATR	_	t_5319|gloss=of-the
 15	τιμίων	τίμιος	a	a-p---mg-	Case=g|Gender=m|Number=p	16	PNOM	_	t_5320|gloss=valuable-things
@@ -7346,7 +7346,7 @@
 4	τὸ	ὁ	l	l-s---na-	Case=a|Gender=n|Number=s	5	ATR	_	t_5334|gloss=the
 5	ἐπαινετὸν	ἐπαινετός	n	n-s---na-	Case=a|Gender=n|Number=s	1	SBJ	_	t_5335|gloss=praiseworthy-thing
 6	τῷ	ὁ	l	l-s---md-	Case=d|Gender=m|Number=s	7	ATR	_	t_5336|gloss=by-the
-7	ποιόν	ποιόω	v	v-sppamd-	Case=d|Gender=m|Mood=p|Number=s|Tense=p|Voice=a	9	ADV	_	t_5337|gloss=being-of-a-certain-quality
+7	ποιόν	ποιός	a	a-s---na-	Case=a|Gender=n|Number=s	9	ADV	_	t_5337|gloss=being-of-a-certain-quality
 8	τι	τις	p	p-s---na-	Case=a|Gender=n|Number=s	7	OBJ	_	t_5338|gloss=something
 9	εἶναι	εἰμί	v	v--pna---	Mood=n|Tense=p|Voice=a	10	OBJ	_	t_5339|gloss=to-be
 10	καὶ	καί	c	c--------	_	1	COORD	_	t_5340|gloss=and
@@ -7453,7 +7453,7 @@
 17	ἀναφορᾶς	ἀναφορά	n	n-s---fg-	Case=g|Gender=f|Number=s	16	ADV	_	t_5420|gloss=reference
 18	,	,	u	u--------	_	7	AuxX	_	t_5421|gloss=,
 19	ὥσπερ	ὥσπερ	c	c--------	_	13	AuxC	_	t_5422|gloss=as
-20	εἴπομεν	εἶπον	v	v1paia---	Mood=i|Number=p|Person=1|Tense=a|Voice=a	19	ADV	_	t_5423|gloss=we-have-said
+20	εἴπομεν	λέγω	v	v1paia---	Mood=i|Number=p|Person=1|Tense=a|Voice=a	19	ADV	_	t_5423|gloss=we-have-said
 21	.	.	u	u--------	_	7	AuxK	_	t_5424|gloss=.
 
 
@@ -7506,7 +7506,7 @@
 9	τῶν	ὁ	l	l-p---mg-	Case=g|Gender=m|Number=p	10	ATR	_	t_5459|gloss=of-the
 10	ἀνδρῶν	ἀνήρ	n	n-p---mg-	Case=g|Gender=m|Number=p	12	ATR	_	t_5460|gloss=men
 11	τοὺς	ὁ	l	l-p---ma-	Case=a|Gender=m|Number=p	12	ATR	_	t_5461|gloss=the
-12	θειοτάτους	θεῖος1	a	a-p---mas	Case=a|Degree=s|Gender=m|Number=p	8	OBJ	_	t_5462|gloss=most-godlike
+12	θειοτάτους	θεῖος	a	a-p---mas	Case=a|Degree=s|Gender=m|Number=p	8	OBJ	_	t_5462|gloss=most-godlike
 13	.	.	u	u--------	_	6	AuxK	_	t_5463|gloss=.
 
 
@@ -7538,7 +7538,7 @@
 9	,	,	u	u--------	_	0	AuxX	_	t_5478|gloss=,
 10	ἀλλʼ	ἀλλά	c	c--------	_	9	COORD	_	t_5479|gloss=but
 11	ὡς	ὡς	c	c--------	_	16	AuxC	_	t_5480|gloss=as
-12	θειότερόν	θεῖος1	a	a-s---nac	Case=a|Degree=c|Gender=n|Number=s	14	ATR	_	t_5481|gloss=more-divine
+12	θειότερόν	θεῖος	a	a-s---nac	Case=a|Degree=c|Gender=n|Number=s	14	ATR	_	t_5481|gloss=more-divine
 13	τι	τις	p	p-s---na-	Case=a|Gender=n|Number=s	16	OBJ	_	t_5482|gloss=something
 14	καὶ	καί	c	c--------	_	13	COORD	_	t_5483|gloss=and
 15	βέλτιον	βελτίων	a	a-s---nac	Case=a|Degree=c|Gender=n|Number=s	14	ADV	_	t_5484|gloss=better
@@ -7735,7 +7735,7 @@
 18	τίμιόν	τίμιος	a	a-s---na-	Case=a|Gender=n|Number=s	20	ATR	_	t_5612|gloss=honorable
 19	τι	τις	p	p-s---na-	Case=a|Gender=n|Number=s	22	OCOMP	_	t_5613|gloss=something
 20	καὶ	καί	c	c--------	_	19	COORD	_	t_5614|gloss=and
-21	θεῖον	θεῖος1	a	a-s---na-	Case=a|Gender=n|Number=s	20	ATR	_	t_5615|gloss=divine
+21	θεῖον	θεῖος	a	a-s---na-	Case=a|Gender=n|Number=s	20	ATR	_	t_5615|gloss=divine
 22	τίθεμεν	τίθημι	v	v1piia---	Mood=i|Number=p|Person=1|Tense=i|Voice=a	12	PRED	_	t_5616|gloss=we-set-down
 23	.	.	u	u--------	_	9	AuxK	_	t_5617|gloss=.
 
@@ -7825,9 +7825,9 @@
 3	τούτων	οὗτος	p	p-p---ng-	Case=g|Gender=n|Number=p	1	ATR	_	t_5672|gloss=of-these
 4	ἔχομεν	ἔχω	v	v1ppia---	Mood=i|Number=p|Person=1|Tense=p|Voice=a	0	PRED	_	t_5673|gloss=we-have
 5	τοὺς	ὁ	l	l-p---ma-	Case=a|Gender=m|Number=p	9	ATR	_	t_5674|gloss=the
-6	Κρητῶν	κρής	n	n-p---mg-	Case=g|Gender=m|Number=p	7	ATR	_	t_5675|gloss=of-cretans
+6	Κρητῶν	Κρής	n	n-p---mg-	Case=g|Gender=m|Number=p	7	ATR	_	t_5675|gloss=of-Cretans
 7	καὶ	καί	c	c--------	_	9	COORD	_	t_5676|gloss=and
-8	Λακεδαιμονίων	λακεδαιμόνιος	n	n-p---mg-	Case=g|Gender=m|Number=p	7	ATR	_	t_5677|gloss=of-lacedaemonians
+8	Λακεδαιμονίων	Λακεδαιμόνιος	n	n-p---mg-	Case=g|Gender=m|Number=p	7	ATR	_	t_5677|gloss=of-Lacedaemonians
 9	νομοθέτας	νομοθέτης	n	n-p---ma-	Case=a|Gender=m|Number=p	4	OBJ	_	t_5678|gloss=lawgivers
 10	,	,	u	u--------	_	4	AuxX	_	t_5679|gloss=,
 11	καὶ	καί	d	d--------	_	4	COORD	_	t_5680|gloss=and
@@ -7905,7 +7905,7 @@
 # prose_translation = And by virtue we mean not that of the body but that of the soul, [that is,] human virtue.
 1	ἀρετὴν	ἀρετή	n	n-s---fa-	Case=a|Gender=f|Number=s	3	OBJ	_	t_5727|gloss=virtue
 2	δὲ	δέ	d	d--------	_	3	AuxY	_	t_5728|gloss=and
-3	λέγομεν	λέγω3	v	v1ppia---	Mood=i|Number=p|Person=1|Tense=p|Voice=a	0	PRED	_	t_5729|gloss=we-mean
+3	λέγομεν	λέγω	v	v1ppia---	Mood=i|Number=p|Person=1|Tense=p|Voice=a	0	PRED	_	t_5729|gloss=we-mean
 4	ἀνθρωπίνην	ἀνθρώπινος	a	a-s---fa-	Case=a|Gender=f|Number=s	1	ATR	_	t_5730|gloss=human
 5	οὐ	οὐ	d	d--------	_	8	AuxZ	_	t_5731|gloss=not
 6	τὴν	ὁ	l	l-s---fa-	Case=a|Gender=f|Number=s	9	ATR	_	t_5732|gloss=the
@@ -7928,7 +7928,7 @@
 4	δὲ	δέ	d	d--------	_	7	AuxY	_	t_5743|gloss=[0]
 5	ψυχῆς	ψυχή	n	n-s---fg-	Case=g|Gender=f|Number=s	6	ATR	_	t_5744|gloss=of-the-soul
 6	ἐνέργειαν	ἐνέργεια	n	n-s---fa-	Case=a|Gender=f|Number=s	7	OCOMP	_	t_5745|gloss=activity
-7	λέγομεν	λέγω3	v	v1ppia---	Mood=i|Number=p|Person=1|Tense=p|Voice=a	0	PRED	_	t_5746|gloss=we-call
+7	λέγομεν	λέγω	v	v1ppia---	Mood=i|Number=p|Person=1|Tense=p|Voice=a	0	PRED	_	t_5746|gloss=we-call
 8	.	.	u	u--------	_	7	AuxK	_	t_5747|gloss=.
 
 
@@ -8047,7 +8047,7 @@
 # sentence_id = 338
 # translation_lang = en
 # prose_translation = Some things about it have been said adequately also in the exoteric discourses, and we should use these.
-1	λέγεται	λέγω3	v	v3spie---	Mood=i|Number=s|Person=3|Tense=p|Voice=e	13	PRED	_	t_5832|gloss=it-is-said
+1	λέγεται	λέγω	v	v3spie---	Mood=i|Number=s|Person=3|Tense=p|Voice=e	13	PRED	_	t_5832|gloss=it-is-said
 2	δὲ	δέ	d	d--------	_	13	AuxY	_	t_5833|gloss=and
 3	περὶ	περί	r	r--------	_	1	AuxP	_	t_5834|gloss=about
 4	αὐτῆς	αὐτός	p	p-s---fg-	Case=g|Gender=f|Number=s	3	ADV	_	t_5835|gloss=it
@@ -8102,7 +8102,7 @@
 12	τὸ	ὁ	l	l-s---nn-	Case=n|Gender=n|Number=s	13	ATR	_	t_5871|gloss=the
 13	μεριστόν	μεριστός	a	a-s---nn-	Case=n|Gender=n|Number=s	10	SBJ	_	t_5872|gloss=divisible-thing
 14	,	,	u	u--------	_	33	AuxX	_	t_5873|gloss=,
-15	ἢ	ἤ1	c	c--------	_	33	COORD	_	t_5874|gloss=or
+15	ἢ	ἤ	c	c--------	_	33	COORD	_	t_5874|gloss=or
 16	τῷ	ὁ	l	l-s---md-	Case=d|Gender=m|Number=s	17	ATR	_	t_5875|gloss=in-the
 17	λόγῳ	λόγος	n	n-s---md-	Case=d|Gender=m|Number=s	21	ADV	_	t_5876|gloss=definition
 18	δύο	δύο	m	m-d---mn-	Case=n|Gender=f|Number=d	19	SBJ	_	t_5877|gloss=two
@@ -8143,7 +8143,7 @@
 8	καὶ	καί	c	c--------	_	6	COORD	_	t_5904|gloss=and
 9	φυτικῷ	φυτικός	a	a-s---nd-	Case=d|Gender=n|Number=s	8	OBJ	_	t_5905|gloss=nutritive
 10	,	,	u	u--------	_	0	AuxX	_	t_5906|gloss=,
-11	λέγω	λέγω3	v	v1spia---	Mood=i|Number=s|Person=1|Tense=p|Voice=a	12	PRED	_	t_5907|gloss=mean
+11	λέγω	λέγω	v	v1spia---	Mood=i|Number=s|Person=1|Tense=p|Voice=a	12	PRED	_	t_5907|gloss=mean
 12	δὲ	δέ	d	d--------	_	10	COORD	_	t_5908|gloss=and-I
 13	τὸ	ὁ	l	l-s---na-	Case=a|Gender=n|Number=s	14	ATR	_	t_5909|gloss=the
 14	αἴτιον	αἴτιος	a	a-s---na-	Case=a|Gender=n|Number=s	11	OBJ	_	t_5910|gloss=cause
@@ -8194,7 +8194,7 @@
 # prose_translation = For [this] is more reasonable than [to posit] some other [end].
 1	εὐλογώτερον	εὔλογος	d	d-------c	Case=n|Degree=c|Gender=n|Number=s	6	PNOM	_	t_5943|gloss=more-reasonable
 2	γὰρ	γάρ	d	d--------	_	6	AuxY	_	t_5944|gloss=for
-3	ἢ	ἤ1	c	c--------	_	1	AuxC	_	t_5945|gloss=than
+3	ἢ	ἤ	c	c--------	_	1	AuxC	_	t_5945|gloss=than
 4	ἄλλην	ἄλλος	p	p-s---fa-	Case=a|Gender=f|Number=s	5	ATR	_	t_5946|gloss=other
 5	τινά	τις	p	p-s---fa-	Case=a|Gender=f|Number=s	7	SBJ	_	t_5947|gloss=some
 6	[0]	[0]	-	---------	_	0	PRED	_	e_226
@@ -8244,7 +8244,7 @@
 19	καὶ	καί	c	c--------	_	22	COORD	_	t_5978|gloss=and
 20	κακὸς	κακός	a	a-s---mn-	Case=n|Gender=m|Number=s	19	SBJ	_	t_5979|gloss=bad
 21	ἥκιστα	ἥκιστος	a	a-p---na-	Case=a|Gender=n|Number=p	22	ADV	_	t_5980|gloss=least
-22	διάδηλοι	διάδηλος	v	v3spoa---	Mood=o|Number=s|Person=3|Tense=p|Voice=a	17	PRED	_	t_5981|gloss=are-distinguishable
+22	διάδηλοι	διάδηλος	a	a-p---mn-	Case=n|Gender=m|Number=p	17	PRED	_	t_5981|gloss=are-distinguishable
 23	καθʼ	κατά	r	r--------	_	22	AuxP	_	t_5982|gloss=during
 24	ὕπνον	ὕπνος	n	n-s---ma-	Case=a|Gender=m|Number=s	23	ADV	_	t_5983|gloss=sleep
 25	(	̔	u	u--------	_	15	AuxG	_	t_5984|gloss=(
@@ -8277,7 +8277,7 @@
 # text = ἀργία γάρ ἐστιν ὁ ὕπνος τῆς ψυχῆς ᾗ λέγεται σπουδαία καὶ φαύλη ) , πλὴν εἰ μὴ κατὰ μικρὸν καὶ διικνοῦνταί τινες τῶν κινήσεων , καὶ ταύτῃ βελτίω γίνεται τὰ φαντάσματα τῶν ἐπιεικῶν ἢ τῶν τυχόντων [0] .
 # sentence_id = 347
 # translation_lang = en
-# prose_translation = For sleep is an inactivity of the soul in respect of that in which it is called good or bad, except that to some small extent certain of the movements penetrate [into it], and in this way the images of decent people become better than those of ordinary people [0].
+# prose_translation = For sleep is an inactivity of the soul in respect of that in which it is called good or bad, except that to some small extent certain of the movements penetrate [into it], and in this way the images of decent people become better than those of ordinary people.
 1	ἀργία	ἀργία	n	n-s---fn-	Case=n|Gender=f|Number=s	3	PNOM	_	t_6003|gloss=inactivity
 2	γάρ	γάρ	d	d--------	_	3	AuxY	_	t_6004|gloss=for
 3	ἐστιν	εἰμί	v	v3spia---	Mood=i|Number=s|Person=3|Tense=p|Voice=a	0	PRED	_	t_6005|gloss=is
@@ -8285,8 +8285,8 @@
 5	ὕπνος	ὕπνος	n	n-s---mn-	Case=n|Gender=m|Number=s	3	SBJ	_	t_6007|gloss=sleep
 6	τῆς	ὁ	l	l-s---fg-	Case=g|Gender=f|Number=s	7	ATR	_	t_6008|gloss=of-the
 7	ψυχῆς	ψυχή	n	n-s---fg-	Case=g|Gender=f|Number=s	5	ATR	_	t_6009|gloss=soul
-8	ᾗ	ὅς	p	p-s---fn-	Case=n|Gender=f|Number=s	9	ADV	_	t_6010|gloss=in-respect-of-which
-9	λέγεται	λέγω3	v	v3spie---	Mood=i|Number=s|Person=3|Tense=p|Voice=e	1	ATR	_	t_6011|gloss=it-is-called
+8	ᾗ	ὅς	p	p-s---fd-	Case=d|Gender=f|Number=s	9	ADV	_	t_6010|gloss=in-respect-of-which
+9	λέγεται	λέγω	v	v3spie---	Mood=i|Number=s|Person=3|Tense=p|Voice=e	1	ATR	_	t_6011|gloss=it-is-called
 10	σπουδαία	σπουδαῖος	a	a-s---fn-	Case=n|Gender=f|Number=s	11	PNOM	_	t_6012|gloss=good
 11	καὶ	καί	c	c--------	_	9	COORD	_	t_6013|gloss=and
 12	φαύλη	φαῦλος	a	a-s---fn-	Case=n|Gender=f|Number=s	11	PNOM	_	t_6014|gloss=bad
@@ -8311,7 +8311,7 @@
 31	φαντάσματα	φάντασμα	n	n-p---nn-	Case=n|Gender=n|Number=p	29	SBJ	_	t_6033|gloss=images
 32	τῶν	ὁ	l	l-p---mg-	Case=g|Gender=m|Number=p	33	ATR	_	t_6034|gloss=of-the
 33	ἐπιεικῶν	ἐπιεικής	a	a-p---mg-	Case=g|Gender=f|Number=p	31	ATR	_	t_6035|gloss=decent
-34	ἢ	ἤ1	c	c--------	_	28	AuxC	_	t_6036|gloss=than
+34	ἢ	ἤ	c	c--------	_	28	AuxC	_	t_6036|gloss=than
 35	τῶν	ὁ	l	l-p---mg-	Case=g|Gender=m|Number=p	36	ATR	_	t_6037|gloss=of-those
 36	τυχόντων	τυγχάνω	v	v-papang-	Case=g|Gender=n|Mood=p|Number=p|Tense=a|Voice=a	37	ADV	_	t_6038|gloss=who-happen[-to-be-ordinary]
 37	[0]	[0]	-	---------	_	34	ADV	_	e_228
@@ -8360,7 +8360,7 @@
 11	,	,	u	u--------	_	1	AuxX	_	t_6068|gloss=,
 12	μετέχουσα	μετέχω	v	v-sppafn-	Case=n|Gender=f|Mood=p|Number=s|Tense=p|Voice=a	1	ADV	_	t_6069|gloss=sharing
 13	μέντοι	μέντοι	d	d--------	_	12	AuxY	_	t_6070|gloss=nevertheless
-14	πῃ	πη	n	n-s---fd-	Case=d|Gender=f|Number=s	12	OBJ	_	t_6071|gloss=in-some-way
+14	πῃ	πη	d	d--------	_	12	OBJ	_	t_6071|gloss=in-some-way
 15	λόγου	λόγος	n	n-s---mg-	Case=g|Gender=m|Number=s	14	ATR	_	t_6072|gloss=of-reason
 16	.	.	u	u--------	_	1	AuxK	_	t_6073|gloss=.
 
@@ -8546,7 +8546,7 @@
 6	μετέχειν	μετέχω	v	v--pna---	Mood=n|Tense=p|Voice=a	5	OBJ	_	t_6199|gloss=to-share-in
 7	,	,	u	u--------	_	5	AuxX	_	t_6200|gloss=,
 8	ὥσπερ	ὥσπερ	c	c--------	_	5	AuxC	_	t_6201|gloss=just-as
-9	εἴπομεν	εἶπον	v	v1paia---	Mood=i|Number=p|Person=1|Tense=a|Voice=a	8	ADV	_	t_6202|gloss=we-said
+9	εἴπομεν	λέγω	v	v1paia---	Mood=i|Number=p|Person=1|Tense=a|Voice=a	8	ADV	_	t_6202|gloss=we-said
 10	·	·	u	u--------	_	5	AuxK	_	t_6203|gloss=·
 
 
@@ -8672,7 +8672,7 @@
 13	νουθέτησις	νουθέτησις	n	n-s---fn-	Case=n|Gender=f|Number=s	18	SBJ	_	t_6289|gloss=admonition
 14	καὶ	καί	d	d--------	_	18	AuxY	_	t_6290|gloss=and
 15	πᾶσα	πᾶς	a	a-s---fn-	Case=n|Gender=f|Number=s	16	ATR	_	t_6291|gloss=all
-16	ἐπιτίμησίς	διόρθωσις	n	n-s---fn-	Case=n|Gender=f|Number=s	18	SBJ	_	t_6292|gloss=reproof
+16	ἐπιτίμησίς	ἐπιτίμησις	n	n-s---fn-	Case=n|Gender=f|Number=s	18	SBJ	_	t_6292|gloss=reproof
 17	τε	τε	d	d--------	_	18	AuxY	_	t_6293|gloss=and
 18	καὶ	καί	c	c--------	_	10	COORD	_	t_6294|gloss=and
 19	παράκλησις	παράκλησις	n	n-s---fn-	Case=n|Gender=f|Number=s	18	SBJ	_	t_6295|gloss=exhortation
@@ -8739,7 +8739,7 @@
 # sentence_id = 367
 # translation_lang = en
 # prose_translation = For we call [some] of them intellectual virtues and [others] moral virtues: wisdom and comprehension and practical wisdom [we call] intellectual, while liberality and temperance [we call] moral virtues.
-1	λέγομεν	λέγω3	v	v1ppia---	Mood=i|Number=p|Person=1|Tense=p|Voice=a	0	PRED	_	t_6338|gloss=we-call
+1	λέγομεν	λέγω	v	v1ppia---	Mood=i|Number=p|Person=1|Tense=p|Voice=a	0	PRED	_	t_6338|gloss=we-call
 2	γὰρ	γάρ	d	d--------	_	1	AuxY	_	t_6339|gloss=for
 3	αὐτῶν	αὐτός	p	p-p---fg-	Case=g|Gender=f|Number=p	4	ATR	_	t_6340|gloss=of-them
 4	τὰς	ὁ	l	l-p---fa-	Case=a|Gender=f|Number=p	8	OBJ	_	t_6341|gloss=the
@@ -8772,21 +8772,21 @@
 # sentence_id = 368
 # translation_lang = en
 # prose_translation = For, speaking about character, we do not say that someone is [happy] because he is wise or intelligent, but because he is gentle or temperate.
-1	λέγοντες	λέγω3	v	v-pppamn-	Case=n|Gender=m|Mood=p|Number=p|Tense=p|Voice=a	7	ADV	_	t_6362|gloss=speaking
+1	λέγοντες	λέγω	v	v-pppamn-	Case=n|Gender=m|Mood=p|Number=p|Tense=p|Voice=a	7	ADV	_	t_6362|gloss=speaking
 2	γὰρ	γάρ	d	d--------	_	7	AuxY	_	t_6363|gloss=for
 3	περὶ	περί	r	r--------	_	1	AuxP	_	t_6364|gloss=about
 4	τοῦ	ὁ	l	l-s---ng-	Case=g|Gender=n|Number=s	5	ATR	_	t_6365|gloss=the
 5	ἤθους	ἦθος	n	n-s---ng-	Case=g|Gender=n|Number=s	3	ADV	_	t_6366|gloss=character
 6	οὐ	οὐ	d	d--------	_	7	AuxZ	_	t_6367|gloss=not
-7	λέγομεν	λέγω3	v	v1ppia---	Mood=i|Number=p|Person=1|Tense=p|Voice=a	0	PRED	_	t_6368|gloss=we-say
+7	λέγομεν	λέγω	v	v1ppia---	Mood=i|Number=p|Person=1|Tense=p|Voice=a	0	PRED	_	t_6368|gloss=we-say
 8	ὅτι	ὅτι	c	c--------	_	12	AuxC	_	t_6369|gloss=that
 9	σοφὸς	σοφός	a	a-s---mn-	Case=n|Gender=m|Number=s	10	PNOM	_	t_6370|gloss=wise
-10	ἢ	ἤ1	c	c--------	_	17	COORD	_	t_6371|gloss=or
+10	ἢ	ἤ	c	c--------	_	17	COORD	_	t_6371|gloss=or
 11	συνετὸς	συνετός	a	a-s---mn-	Case=n|Gender=m|Number=s	10	PNOM	_	t_6372|gloss=intelligent
 12	ἀλλʼ	ἀλλά	c	c--------	_	7	COORD	_	t_6373|gloss=but
 13	ὅτι	ὅτι	c	c--------	_	12	AuxC	_	t_6374|gloss=that
 14	πρᾶος	πρᾶος	a	a-s---mn-	Case=n|Gender=m|Number=s	15	PNOM	_	t_6375|gloss=gentle
-15	ἢ	ἤ1	c	c--------	_	18	COORD	_	t_6376|gloss=or
+15	ἢ	ἤ	c	c--------	_	18	COORD	_	t_6376|gloss=or
 16	σώφρων	σώφρων	a	a-s---mn-	Case=n|Gender=m|Number=s	15	PNOM	_	t_6377|gloss=temperate
 17	[0]	[0]	-	---------	_	8	OBJ	_	e_239
 18	[1]	[1]	-	---------	_	13	OBJ	_	e_240
@@ -8797,7 +8797,7 @@
 # sentence_id = 369
 # translation_lang = en
 # prose_translation = And we also praise the wise [man] in accordance with [his] state [of character].
-1	ἐπαινοῦμεν	ἐπαινέω	v	v1pfia---	Mood=i|Number=p|Person=1|Tense=f|Voice=a	0	PRED	_	t_6379|gloss=we-praise
+1	ἐπαινοῦμεν	ἐπαινέω	v	v1ppia---	Mood=i|Number=p|Person=1|Tense=p|Voice=a	0	PRED	_	t_6379|gloss=we-praise
 2	δὲ	δέ	d	d--------	_	1	AuxY	_	t_6380|gloss=and
 3	καὶ	καί	d	d--------	_	5	AuxZ	_	t_6381|gloss=also
 4	τὸν	ὁ	l	l-s---ma-	Case=a|Gender=m|Number=s	5	ATR	_	t_6382|gloss=the
@@ -8818,5 +8818,5 @@
 4	τὰς	ὁ	l	l-p---fa-	Case=a|Gender=f|Number=p	6	ATR	_	t_6391|gloss=the
 5	ἐπαινετὰς	ἐπαινετός	a	a-p---fa-	Case=a|Gender=f|Number=p	6	ATR	_	t_6392|gloss=praiseworthy
 6	ἀρετὰς	ἀρετή	n	n-p---fa-	Case=a|Gender=f|Number=p	7	OBJ	_	t_6393|gloss=virtues
-7	λέγομεν	λέγω3	v	v1ppia---	Mood=i|Number=p|Person=1|Tense=p|Voice=a	0	PRED	_	t_6394|gloss=we-call
+7	λέγομεν	λέγω	v	v1ppia---	Mood=i|Number=p|Person=1|Tense=p|Voice=a	0	PRED	_	t_6394|gloss=we-call
 8	.	.	u	u--------	_	7	AuxK	_	t_6395|gloss=.

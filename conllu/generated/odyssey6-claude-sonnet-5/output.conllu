@@ -9,7 +9,7 @@
 5	καθεῦδε	καθεύδω	v	v3siia---	Mood=i|Number=s|Person=3|Tense=i|Voice=a	0	PRED	_	t_23190|gloss=slept
 6	πολύτλας	πολύτλας	a	a-s---mn-	Case=n|Gender=m|Number=s	8	ATR	_	t_23191|gloss=much-enduring
 7	δῖος	δῖος	a	a-s---mn-	Case=n|Gender=m|Number=s	8	ATR	_	t_23192|gloss=godlike
-8	Ὀδυσσεὺς	ὀδυσσεύς	n	n-s---mn-	Case=n|Gender=m|Number=s	5	SBJ	_	t_23193|gloss=Odysseus
+8	Ὀδυσσεὺς	Ὀδυσσεύς	n	n-s---mn-	Case=n|Gender=m|Number=s	5	SBJ	_	t_23193|gloss=Odysseus
 9	ὕπνῳ	ὕπνος	n	n-s---md-	Case=d|Gender=m|Number=s	10	OBJ	_	t_23194|gloss=by-sleep
 10	καὶ	καί	c	c--------	_	12	COORD	_	t_23195|gloss=and
 11	καμάτῳ	κάματος	n	n-s---md-	Case=d|Gender=m|Number=s	10	OBJ	_	t_23196|gloss=weariness
@@ -22,11 +22,11 @@
 # translation_lang = en
 # prose_translation = And Athena went to the land and city of the men of the Phaeacians, who formerly used to dwell in spacious Hyperea, near the Cyclopes, men overbearing in their might, who used to despoil them, being stronger than they in force.
 1	αὐτὰρ	ἀτάρ	g	g--------	_	0	COORD	_	t_23199|gloss=but
-2	Ἀθήνη	ἀθήνη	n	n-s---fn-	Case=n|Gender=f|Number=s	3	SBJ	_	t_23200|gloss=Athena
+2	Ἀθήνη	Ἀθήνη	n	n-s---fn-	Case=n|Gender=f|Number=s	3	SBJ	_	t_23200|gloss=Athena
 3	βῆ	βαίνω	v	v3saia---	Mood=i|Number=s|Person=3|Tense=a|Voice=a	1	PRED	_	t_23201|gloss=went
 4	ῥʼ	ἄρα	g	g--------	_	3	AuxY	_	t_23202|gloss=then
 5	ἐς	εἰς	r	r--------	_	3	AuxP	_	t_23203|gloss=to
-6	Φαιήκων	φαίαξ	n	n-p---mg-	Case=g|Gender=m|Number=p	7	ATR	_	t_23204|gloss=of-the-Phaeacians
+6	Φαιήκων	Φαίαξ	n	n-p---mg-	Case=g|Gender=m|Number=p	7	ATR	_	t_23204|gloss=of-the-Phaeacians
 7	ἀνδρῶν	ἀνήρ	n	n-p---mg-	Case=g|Gender=m|Number=p	11	ATR	_	t_23205|gloss=of-men
 8	δῆμόν	δῆμος	n	n-s---ma-	Case=a|Gender=m|Number=s	11	OBJ	_	t_23206|gloss=land
 9	τε	τε	g	g--------	_	11	AuxY	_	t_23207|gloss=and
@@ -40,10 +40,10 @@
 17	ἔναιον	ναίω	v	v3piia---	Mood=i|Number=p|Person=3|Tense=i|Voice=a	7	ATR	_	t_23215|gloss=used-to-dwell
 18	ἐν	ἐν	r	r--------	_	21	AuxP	_	t_23216|gloss=in
 19	εὐρυχόρῳ	εὐρύχορος	a	a-s---fd-	Case=d|Gender=f|Number=s	20	ATR	_	t_23217|gloss=spacious
-20	Ὑπερείῃ	ὑπέρεια	n	n-s---fd-	Case=d|Gender=f|Number=s	18	ADV	_	t_23218|gloss=Hyperea
+20	Ὑπερείῃ	Ὑπέρεια	n	n-s---fd-	Case=d|Gender=f|Number=s	18	ADV	_	t_23218|gloss=Hyperea
 21	,	,	u	u--------	_	17	COORD	_	t_23219|gloss=,
 22	ἀγχοῦ	ἀγχοῦ	d	d--------	_	17	AuxP	_	t_23220|gloss=near
-23	Κυκλώπων	κύκλωψ	n	n-p---mg-	Case=g|Gender=m|Number=p	22	ADV	_	t_23221|gloss=the-Cyclopes
+23	Κυκλώπων	Κύκλωψ	n	n-p---mg-	Case=g|Gender=m|Number=p	22	ADV	_	t_23221|gloss=the-Cyclopes
 24	ἀνδρῶν	ἀνήρ	n	n-p---mg-	Case=g|Gender=m|Number=p	22	ADV	_	t_23222|gloss=men
 25	ὑπερηνορεόντων	ὑπερηνορέων	a	a-p---mg-	Case=g|Gender=m|Number=p	24	ATR	_	t_23223|gloss=overbearing
 26	,	,	u	u--------	_	32	AuxX	_	t_23224|gloss=,
@@ -65,12 +65,12 @@
 1	ἔνθεν	ἔνθεν	d	d--------	_	3	OBJ	_	t_23234|gloss=from-there
 2	ἀναστήσας	ἀνίστημι	v	v-sapamn-	Case=n|Gender=m|Mood=p|Number=s|Tense=a|Voice=a	3	ADV	_	t_23235|gloss=rising-up
 3	ἄγε	ἄγε	v	v3siia---	Mood=i|Number=s|Person=3|Tense=i|Voice=a	30	PRED	_	t_23236|gloss=led
-4	Ναυσίθοος	ναυσίθοος	n	n-s---mn-	Case=n|Gender=m|Number=s	3	SBJ	_	t_23237|gloss=Nausithous
+4	Ναυσίθοος	Ναυσίθοος	n	n-s---mn-	Case=n|Gender=m|Number=s	3	SBJ	_	t_23237|gloss=Nausithous
 5	θεοειδής	θεοειδής	a	a-s---mn-	Case=n|Gender=m|Number=s	4	ATR	_	t_23238|gloss=godlike
 6	,	,	u	u--------	_	30	AuxX	_	t_23239|gloss=,
 7	εἷσεν	ἵζω	v	v3saia---	Mood=i|Number=s|Person=3|Tense=a|Voice=a	30	PRED	_	t_23240|gloss=settled
 8	δὲ	δέ	g	g--------	_	30	AuxY	_	t_23241|gloss=and
-9	Σχερίῃ	σχερία	n	n-s---fd-	Case=d|Gender=f|Number=s	10	OBJ	_	t_23242|gloss=in-Scheria
+9	Σχερίῃ	Σχερία	n	n-s---fd-	Case=d|Gender=f|Number=s	10	OBJ	_	t_23242|gloss=in-Scheria
 10	,	,	u	u--------	_	7	COORD	_	t_23243|gloss=,
 11	ἑκὰς	ἑκάς	d	d--------	_	10	AuxP	_	t_23244|gloss=far
 12	ἀνδρῶν	ἀνήρ	n	n-p---mg-	Case=g|Gender=m|Number=p	11	ADV	_	t_23245|gloss=from-men
@@ -107,10 +107,10 @@
 4	ἤδη	ἤδη	d	d--------	_	8	ADV	_	t_23270|gloss=already
 5	κηρὶ	κήρ	n	n-s---fd-	Case=d|Gender=f|Number=s	6	OBJ	_	t_23271|gloss=in-heart
 6	δαμεὶς	δαμάζω	v	v-sappmn-	Case=n|Gender=m|Mood=p|Number=s|Tense=a|Voice=p	8	ADV	_	t_23272|gloss=subdued
-7	Ἄϊδόσδε	ἀίδης	d	d--------	_	8	OBJ	_	t_23273|gloss=to-Hades
+7	Ἄϊδόσδε	Ἀΐδης	d	d--------	_	8	OBJ	_	t_23273|gloss=to-Hades
 8	βεβήκει	βαίνω	v	v3slia---	Mood=i|Number=s|Person=3|Tense=l|Voice=a	11	PRED	_	t_23274|gloss=had-gone
 9	,	,	u	u--------	_	11	AuxX	_	t_23275|gloss=,
-10	Ἀλκίνοος	ἀλκίνοος	n	n-s---mn-	Case=n|Gender=m|Number=s	13	SBJ	_	t_23276|gloss=Alcinous
+10	Ἀλκίνοος	Ἀλκίνοος	n	n-s---mn-	Case=n|Gender=m|Number=s	13	SBJ	_	t_23276|gloss=Alcinous
 11	δὲ	δέ	g	g--------	_	0	COORD	_	t_23277|gloss=and
 12	τότʼ	τότε	d	d--------	_	13	ADV	_	t_23278|gloss=then
 13	ἦρχε	ἄρχω	v	v3siia---	Mood=i|Number=s|Person=3|Tense=i|Voice=a	11	PRED	_	t_23279|gloss=began-to-rule
@@ -134,10 +134,10 @@
 6	θεά	θεά	n	n-s---fn-	Case=n|Gender=f|Number=s	7	SBJ	_	t_23291|gloss=goddess
 7	,	,	u	u--------	_	3	APOS	_	t_23292|gloss=,
 8	γλαυκῶπις	γλαυκῶπις	a	a-s---fn-	Case=n|Gender=f|Number=s	9	ATR	_	t_23293|gloss=grey-eyed
-9	Ἀθήνη	ἀθήνη	n	n-s---fn-	Case=n|Gender=f|Number=s	7	SBJ	_	t_23294|gloss=Athena
+9	Ἀθήνη	Ἀθήνη	n	n-s---fn-	Case=n|Gender=f|Number=s	7	SBJ	_	t_23294|gloss=Athena
 10	,	,	u	u--------	_	14	AuxX	_	t_23295|gloss=,
 11	νόστον	νόστος	n	n-s---ma-	Case=a|Gender=m|Number=s	14	OBJ	_	t_23296|gloss=return-home
-12	Ὀδυσσῆι	ὀδυσσεύς	n	n-s---md-	Case=d|Gender=m|Number=s	14	OBJ	_	t_23297|gloss=Odysseus
+12	Ὀδυσσῆι	Ὀδυσσεύς	n	n-s---md-	Case=d|Gender=m|Number=s	14	OBJ	_	t_23297|gloss=Odysseus
 13	μεγαλήτορι	μεγαλήτωρ	n	n-s---md-	Case=d|Gender=m|Number=s	12	ATR	_	t_23298|gloss=great-hearted
 14	μητιόωσα	μητιάω	v	v-sppafn-	Case=n|Gender=f|Mood=p|Number=s|Tense=p|Voice=a	3	ADV	_	t_23299|gloss=devising
 15	.	.	u	u--------	_	3	AuxK	_	t_23300|gloss=.
@@ -164,13 +164,13 @@
 15	εἶδος	εἶδος	n	n-s---na-	Case=a|Gender=n|Number=s	14	ADV	_	t_23315|gloss=in-beauty
 16	ὁμοίη	ὅμοιος	a	a-s---fn-	Case=n|Gender=f|Number=s	10	ATR	_	t_23316|gloss=like
 17	,	,	u	u--------	_	11	APOS	_	t_23317|gloss=,
-18	Ναυσικάα	ναυσικάα	n	n-s---fn-	Case=n|Gender=f|Number=s	19	SBJ	_	t_23318|gloss=Nausicaa
+18	Ναυσικάα	Ναυσικάα	n	n-s---fn-	Case=n|Gender=f|Number=s	19	SBJ	_	t_23318|gloss=Nausicaa
 19	,	,	u	u--------	_	11	APOS	_	t_23319|gloss=,
 20	θυγάτηρ	θυγάτηρ	n	n-s---fn-	Case=n|Gender=f|Number=s	19	SBJ	_	t_23320|gloss=daughter
 21	μεγαλήτορος	μεγαλήτωρ	a	a-s---mg-	Case=g|Gender=m|Number=s	22	ATR	_	t_23321|gloss=great-hearted
-22	Ἀλκινόοιο	ἀλκίνοος	n	n-s---mg-	Case=g|Gender=m|Number=s	20	ATR	_	t_23322|gloss=of-Alcinous
+22	Ἀλκινόοιο	Ἀλκίνοος	n	n-s---mg-	Case=g|Gender=m|Number=s	20	ATR	_	t_23322|gloss=of-Alcinous
 23	,	,	u	u--------	_	25	AuxX	_	t_23323|gloss=,
-24	πὰρ	παρά	v	v3ppia---	Mood=i|Number=p|Person=3|Tense=p|Voice=a	36	AuxZ	_	t_23324|gloss=beside-[her]
+24	πὰρ	παρά	r	r--------	_	36	AuxZ	_	t_23324|gloss=beside-[her]
 25	δὲ	δέ	g	g--------	_	5	COORD	_	t_23325|gloss=and
 26	δύʼ	δύο	m	m--------	_	27	ATR	_	t_23326|gloss=two
 27	ἀμφίπολοι	ἀμφίπολος	a	a-p---fn-	Case=n|Gender=f|Number=p	36	SBJ	_	t_23327|gloss=handmaidens
@@ -220,15 +220,15 @@
 17	μιν	μιν	p	p-s---fa-	Case=a|Gender=f|Number=s	20	OBJ	_	t_23358|gloss=to-her
 18	πρὸς	πρός	r	r--------	_	20	AuxZ	_	t_23359|gloss=to
 19	μῦθον	μῦθος	n	n-s---ma-	Case=a|Gender=m|Number=s	20	OBJ	_	t_23360|gloss=a-word
-20	ἔειπεν	εἶπον	v	v3saia---	Mood=i|Number=s|Person=3|Tense=a|Voice=a	16	PRED	_	t_23361|gloss=spoke
+20	ἔειπεν	λέγω	v	v3saia---	Mood=i|Number=s|Person=3|Tense=a|Voice=a	16	PRED	_	t_23361|gloss=spoke
 21	,	,	u	u--------	_	22	AuxX	_	t_23362|gloss=,
 22	εἰδομένη	εἴδομαι	v	v-sppefn-	Case=n|Gender=f|Mood=p|Number=s|Tense=p|Voice=e	20	ADV	_	t_23363|gloss=likening-herself
 23	κούρῃ	κόρη	n	n-s---fd-	Case=d|Gender=f|Number=s	22	OBJ	_	t_23364|gloss=to-the-maiden
 24	ναυσικλειτοῖο	ναυσικλειτός	a	a-s---mg-	Case=g|Gender=m|Number=s	25	ATR	_	t_23365|gloss=famed-for-his-ships
-25	Δύμαντος	δύμας	n	n-s---mg-	Case=g|Gender=m|Number=s	23	ATR	_	t_23366|gloss=of-Dymas
+25	Δύμαντος	Δύμας	n	n-s---mg-	Case=g|Gender=m|Number=s	23	ATR	_	t_23366|gloss=of-Dymas
 26	,	,	u	u--------	_	34	AuxX	_	t_23367|gloss=,
 27	ἥ	ὅς	p	p-s---fn-	Case=n|Gender=f|Number=s	34	SBJ	_	t_23368|gloss=who
-28	οἱ	ὁ	p	p-s---fd-	Case=d|Gender=f|Number=s	31	OBJ	_	t_23369|gloss=to-her
+28	οἱ	ἕ	p	p-s---fd-	Case=d|Gender=f|Number=s	31	OBJ	_	t_23369|gloss=to-her
 29	ὁμηλικίη	ὁμηλικία	n	n-s---fn-	Case=n|Gender=f|Number=s	31	PNOM	_	t_23370|gloss=age-mate
 30	μὲν	μέν	g	g--------	_	34	AuxY	_	t_23371|gloss=indeed
 31	ἔην	εἰμί	v	v3siia---	Mood=i|Number=s|Person=3|Tense=i|Voice=a	34	ATR	_	t_23372|gloss=was
@@ -248,7 +248,7 @@
 3	ἐεισαμένη	εἴδομαι	v	v-sapmfn-	Case=n|Gender=f|Mood=p|Number=s|Tense=a|Voice=m	4	ADV	_	t_23380|gloss=likening-herself
 4	προσέφη	πρόσφημι	v	v3siia---	Mood=i|Number=s|Person=3|Tense=i|Voice=a	0	PRED	_	t_23381|gloss=spoke
 5	γλαυκῶπις	γλαυκῶπις	a	a-s---fn-	Case=n|Gender=f|Number=s	6	ATR	_	t_23382|gloss=grey-eyed
-6	Ἀθήνη	ἀθήνη	n	n-s---fn-	Case=n|Gender=f|Number=s	4	SBJ	_	t_23383|gloss=Athena
+6	Ἀθήνη	Ἀθήνη	n	n-s---fn-	Case=n|Gender=f|Number=s	4	SBJ	_	t_23383|gloss=Athena
 7	·	·	u	u--------	_	4	AuxK	_	t_23384|gloss=·
 
 
@@ -256,7 +256,7 @@
 # sentence_id = 10
 # translation_lang = en
 # prose_translation = Nausicaa, why ever did [your] mother bear you so careless?
-1	Ναυσικάα	ναυσικάα	n	n-s---fv-	Case=v|Gender=f|Number=s	8	ExD	_	t_23385|gloss=Nausicaa
+1	Ναυσικάα	Ναυσικάα	n	n-s---fv-	Case=v|Gender=f|Number=s	8	ExD	_	t_23385|gloss=Nausicaa
 2	,	,	u	u--------	_	1	AuxX	_	t_23386|gloss=,
 3	τί	τίς	p	p-s---na-	Case=a|Gender=n|Number=s	8	ADV	_	t_23387|gloss=why
 4	νύ	νῦν	d	d--------	_	8	ADV	_	t_23388|gloss=now
@@ -274,7 +274,7 @@
 # prose_translation = Your clothes lie here uncared for, splendid as they are, while your marriage is near, for which you must be beautifully clothed yourself and must provide clothing for those who will escort you.
 1	εἵματα	εἷμα	n	n-p---nn-	Case=n|Gender=n|Number=p	4	SBJ	_	t_23395|gloss=clothes
 2	μέν	μέν	g	g--------	_	9	AuxY	_	t_23396|gloss=indeed
-3	τοι	σύ	p	p-s---fd-	Case=d|Gender=f|Number=s	4	OBJ	_	t_23397|gloss=for-you
+3	τοι	σύ	p	p2s---cd-	Case=d|Gender=c|Number=s|Person=2	4	OBJ	_	t_23397|gloss=for-you
 4	κεῖται	κεῖμαι	v	v3spie---	Mood=i|Number=s|Person=3|Tense=p|Voice=e	9	PRED	_	t_23398|gloss=lie-here
 5	ἀκηδέα	ἀκηδής	a	a-p---nn-	Case=n|Gender=n|Number=p	1	ATV	_	t_23399|gloss=uncared-for
 6	σιγαλόεντα	σιγαλόεις	a	a-p---nn-	Case=n|Gender=n|Number=p	1	ATR	_	t_23400|gloss=splendid
@@ -310,7 +310,7 @@
 # prose_translation = For from these things good report goes up among men, and the father and the revered mother rejoice.
 1	ἐκ	ἐκ	r	r--------	_	7	AuxP	_	t_23425|gloss=from
 2	γάρ	γάρ	g	g--------	_	7	AuxY	_	t_23426|gloss=for
-3	τοι	σύ	g	g--------	_	7	AuxY	_	t_23427|gloss=indeed
+3	τοι	τοι	g	g--------	_	7	AuxY	_	t_23427|gloss=indeed
 4	τούτων	οὗτος	a	a-p---ng-	Case=g|Gender=n|Number=p	1	ADV	_	t_23428|gloss=these-things
 5	φάτις	φάτις	n	n-s---fn-	Case=n|Gender=f|Number=s	7	SBJ	_	t_23429|gloss=report
 6	ἀνθρώπους	ἄνθρωπος	n	n-p---ma-	Case=a|Gender=m|Number=p	7	OBJ	_	t_23430|gloss=men
@@ -356,7 +356,7 @@
 11	,	,	u	u--------	_	12	AuxX	_	t_23458|gloss=,
 12	ἐπεὶ	ἐπεί	c	c--------	_	6	AuxC	_	t_23459|gloss=since
 13	οὔ	οὐ	d	d--------	_	18	AuxZ	_	t_23460|gloss=not
-14	τοι	σύ	g	g--------	_	18	AuxY	_	t_23461|gloss=indeed
+14	τοι	τοι	g	g--------	_	18	AuxY	_	t_23461|gloss=indeed
 15	ἔτι	ἔτι	d	d--------	_	18	ADV	_	t_23462|gloss=still
 16	δὴν	δήν	d	d--------	_	18	ADV	_	t_23463|gloss=long
 17	παρθένος	παρθένος	n	n-s---fn-	Case=n|Gender=f|Number=s	18	PNOM	_	t_23464|gloss=a-maiden
@@ -376,10 +376,10 @@
 6	κατὰ	κατά	r	r--------	_	4	AuxP	_	t_23472|gloss=throughout
 7	δῆμον	δῆμος	n	n-s---ma-	Case=a|Gender=m|Number=s	6	ADV	_	t_23473|gloss=land
 8	πάντων	πᾶς	a	a-p---mg-	Case=g|Gender=m|Number=p	9	ATR	_	t_23474|gloss=of-all
-9	Φαιήκων	φαίαξ	n	n-p---mg-	Case=g|Gender=m|Number=p	5	ATR	_	t_23475|gloss=Phaeacians
+9	Φαιήκων	Φαίαξ	n	n-p---mg-	Case=g|Gender=m|Number=p	5	ATR	_	t_23475|gloss=Phaeacians
 10	,	,	u	u--------	_	14	AuxX	_	t_23476|gloss=,
 11	ὅθι	ὅθι	d	d--------	_	14	ADV	_	t_23477|gloss=where
-12	τοι	σύ	p	p-s---fd-	Case=d|Gender=f|Number=s	14	OBJ	_	t_23478|gloss=your
+12	τοι	σύ	p	p2s---cd-	Case=d|Gender=c|Number=s|Person=2	14	OBJ	_	t_23478|gloss=your
 13	γένος	γένος	n	n-s---nn-	Case=n|Gender=n|Number=s	14	SBJ	_	t_23479|gloss=family
 14	ἐστὶ	εἰμί	v	v3spia---	Mood=i|Number=s|Person=3|Tense=p|Voice=a	9	ATR	_	t_23480|gloss=is
 15	καὶ	καί	d	d--------	_	16	AuxZ	_	t_23481|gloss=also
@@ -456,11 +456,11 @@
 2	μὲν	μέν	g	g--------	_	6	AuxY	_	t_23526|gloss=[0]
 3	ἄρʼ	ἄρα	g	g--------	_	6	AuxY	_	t_23527|gloss=then
 4	ὣς	ὡς	d	d--------	_	5	ADV	_	t_23528|gloss=thus
-5	εἰποῦσʼ	εἶπον	v	v-sapafn-	Case=n|Gender=f|Mood=p|Number=s|Tense=a|Voice=a	6	ADV	_	t_23529|gloss=having-spoken
+5	εἰποῦσʼ	λέγω	v	v-sapafn-	Case=n|Gender=f|Mood=p|Number=s|Tense=a|Voice=a	6	ADV	_	t_23529|gloss=having-spoken
 6	ἀπέβη	ἀποβαίνω	v	v3saia---	Mood=i|Number=s|Person=3|Tense=a|Voice=a	0	PRED	_	t_23530|gloss=departed
 7	γλαυκῶπις	γλαυκῶπις	a	a-s---fn-	Case=n|Gender=f|Number=s	8	ATR	_	t_23531|gloss=grey-eyed
-8	Ἀθήνη	ἀθήνη	n	n-s---fn-	Case=n|Gender=f|Number=s	18	SBJ	_	t_23532|gloss=Athena
-9	Οὔλυμπόνδʼ	ὄλυμπόνδε	d	d--------	_	6	OBJ	_	t_23533|gloss=to-Olympus
+8	Ἀθήνη	Ἀθήνη	n	n-s---fn-	Case=n|Gender=f|Number=s	18	SBJ	_	t_23532|gloss=Athena
+9	Οὔλυμπόνδʼ	Ὄλυμπόνδε	d	d--------	_	6	OBJ	_	t_23533|gloss=to-Olympus
 10	,	,	u	u--------	_	12	AuxX	_	t_23534|gloss=,
 11	ὅθι	ὅθι	d	d--------	_	17	ADV	_	t_23535|gloss=where
 12	φασὶ	φημί	v	v3ppia---	Mood=i|Number=p|Person=3|Tense=p|Voice=a	9	ATR	_	t_23536|gloss=they-say
@@ -545,7 +545,7 @@
 7	ἥ	ὅς	p	p-s---fn-	Case=n|Gender=f|Number=s	9	SBJ	_	t_23590|gloss=who
 8	μιν	μιν	p	p-s---fa-	Case=a|Gender=f|Number=s	9	OBJ	_	t_23591|gloss=her
 9	ἔγειρε	ἐγείρω	v	v3saia---	Mood=i|Number=s|Person=3|Tense=a|Voice=a	3	ATR	_	t_23592|gloss=awakened
-10	Ναυσικάαν	ναυσικάα	n	n-s---fa-	Case=a|Gender=f|Number=s	9	OBJ	_	t_23593|gloss=Nausicaa
+10	Ναυσικάαν	Ναυσικάα	n	n-s---fa-	Case=a|Gender=f|Number=s	9	OBJ	_	t_23593|gloss=Nausicaa
 11	ἐύπεπλον	εὔπεπλος	a	a-s---fa-	Case=a|Gender=f|Number=s	10	ATR	_	t_23594|gloss=fair-robed
 12	·	·	u	u--------	_	2	AuxK	_	t_23595|gloss=·
 
@@ -623,7 +623,7 @@
 12	ἵνα	ἵνα	d	d--------	_	14	ADV	_	t_23644|gloss=where
 13	μιν	μιν	p	p-s---ma-	Case=a|Gender=m|Number=s	14	OBJ	_	t_23645|gloss=him
 14	κάλεον	καλέω	v	v3piia---	Mood=i|Number=p|Person=3|Tense=i|Voice=a	10	ATR	_	t_23646|gloss=were-calling
-15	Φαίηκες	φαίαξ	n	n-p---mn-	Case=n|Gender=m|Number=p	14	SBJ	_	t_23647|gloss=Phaeacians
+15	Φαίηκες	Φαίαξ	n	n-p---mn-	Case=n|Gender=m|Number=p	14	SBJ	_	t_23647|gloss=Phaeacians
 16	ἀγαυοί	ἀγαυός	a	a-p---mn-	Case=n|Gender=m|Number=p	15	ATR	_	t_23648|gloss=noble
 17	.	.	u	u--------	_	2	AuxK	_	t_23649|gloss=.
 
@@ -701,7 +701,7 @@
 # prose_translation = Five dear sons of yours were born in the halls, two of them already married, and three are flourishing unmarried young men.
 1	πέντε	πέντε	m	m--------	_	5	ATR	_	t_23699|gloss=five
 2	δέ	δέ	g	g--------	_	0	COORD	_	t_23700|gloss=and
-3	τοι	σύ	p	p-s---md-	Case=d|Gender=m|Number=s	5	ATR	_	t_23701|gloss=your
+3	τοι	σύ	p	p2s---cd-	Case=d|Gender=c|Number=s|Person=2	5	ATR	_	t_23701|gloss=your
 4	φίλοι	φίλος	a	a-p---mn-	Case=n|Gender=m|Number=p	5	ATR	_	t_23702|gloss=dear
 5	υἷες	υἱός	n	n-p---mn-	Case=n|Gender=m|Number=p	9	SBJ	_	t_23703|gloss=sons
 6	ἐνὶ	ἐν	r	r--------	_	8	AuxP	_	t_23704|gloss=in
@@ -793,7 +793,7 @@
 # prose_translation = I do not grudge you the mules, child, nor anything else at all.
 1	οὔ	οὐ	d	d--------	_	2	AuxY	_	t_23754|gloss=not
 2	τε	τε	g	g--------	_	10	AuxY	_	t_23755|gloss=nor
-3	τοι	σύ	p	p-s---fd-	Case=d|Gender=f|Number=s	5	OBJ	_	t_23756|gloss=you
+3	τοι	σύ	p	p2s---cd-	Case=d|Gender=c|Number=s|Person=2	5	OBJ	_	t_23756|gloss=you
 4	ἡμιόνων	ἡμίονος	n	n-p---mg-	Case=g|Gender=m|Number=p	10	OBJ	_	t_23757|gloss=mules
 5	φθονέω	φθονέω	v	v1spia---	Mood=i|Number=s|Person=1|Tense=p|Voice=a	0	PRED	_	t_23758|gloss=I-grudge
 6	,	,	u	u--------	_	7	AuxX	_	t_23759|gloss=,
@@ -819,7 +819,7 @@
 # translation_lang = en
 # prose_translation = But for you the slaves will make ready the high, well-wheeled wagon, fitted with a box above.
 1	ἀτάρ	ἀτάρ	g	g--------	_	4	AuxY	_	t_23769|gloss=but
-2	τοι	σύ	p	p-s---md-	Case=d|Gender=m|Number=s	4	OBJ	_	t_23770|gloss=for-you
+2	τοι	σύ	p	p2s---cd-	Case=d|Gender=c|Number=s|Person=2	4	OBJ	_	t_23770|gloss=for-you
 3	δμῶες	δμώς	n	n-p---mn-	Case=n|Gender=m|Number=p	4	SBJ	_	t_23771|gloss=slaves
 4	ἐφοπλίσσουσιν	ἐφοπλίζω	v	v3pfia---	Mood=i|Number=p|Person=3|Tense=f|Voice=a	0	PRED	_	t_23772|gloss=will-make-ready
 5	ἀπήνην	ἀπήνη	n	n-s---fa-	Case=a|Gender=f|Number=s	4	OBJ	_	t_23773|gloss=wagon
@@ -836,7 +836,7 @@
 # translation_lang = en
 # prose_translation = So he spoke, and called to the servants, and they obeyed.
 1	ὣς	ὡς	d	d--------	_	2	ADV	_	t_23780|gloss=thus
-2	εἰπὼν	εἶπον	v	v-sapamn-	Case=n|Gender=m|Mood=p|Number=s|Tense=a|Voice=a	4	ADV	_	t_23781|gloss=speaking
+2	εἰπὼν	λέγω	v	v-sapamn-	Case=n|Gender=m|Mood=p|Number=s|Tense=a|Voice=a	4	ADV	_	t_23781|gloss=speaking
 3	δμώεσσιν	δμώς	n	n-p---md-	Case=d|Gender=m|Number=p	4	OBJ	_	t_23782|gloss=to-the-servants
 4	ἐκέκλετο	κέλομαι	v	v3saim---	Mood=i|Number=s|Person=3|Tense=a|Voice=m	7	PRED	_	t_23783|gloss=called
 5	,	,	u	u--------	_	7	AuxX	_	t_23784|gloss=,
@@ -1022,7 +1022,7 @@
 9	,	,	u	u--------	_	18	AuxX	_	t_23910|gloss=,
 10	ἔνθʼ	ἔνθα	d	d--------	_	14	ADV	_	t_23911|gloss=there
 11	ἦ	ἦ	d	d--------	_	14	AuxY	_	t_23912|gloss=truly
-12	τοι	σύ	g	g--------	_	14	AuxY	_	t_23913|gloss=indeed
+12	τοι	τοι	g	g--------	_	14	AuxY	_	t_23913|gloss=indeed
 13	πλυνοὶ	πλυνός	n	n-p---mn-	Case=n|Gender=m|Number=p	14	SBJ	_	t_23914|gloss=washing-troughs
 14	ἦσαν	εἰμί	v	v3piia---	Mood=i|Number=p|Person=3|Tense=i|Voice=a	18	ATR	_	t_23915|gloss=were
 15	ἐπηετανοί	ἐπηετανός	a	a-p---mn-	Case=n|Gender=m|Number=p	13	ATR	_	t_23916|gloss=ever-flowing
@@ -1177,7 +1177,7 @@
 # prose_translation = And white-armed Nausicaa began the song for them.
 1	τῇσι	ὁ	p	p-p---fd-	Case=d|Gender=f|Number=p	5	OBJ	_	t_24030|gloss=for-them
 2	δὲ	δέ	g	g--------	_	0	COORD	_	t_24031|gloss=and
-3	Ναυσικάα	ναυσικάα	n	n-s---fn-	Case=n|Gender=f|Number=s	5	SBJ	_	t_24032|gloss=Nausicaa
+3	Ναυσικάα	Ναυσικάα	n	n-s---fn-	Case=n|Gender=f|Number=s	5	SBJ	_	t_24032|gloss=Nausicaa
 4	λευκώλενος	λευκώλενος	a	a-s---fn-	Case=n|Gender=f|Number=s	3	ATR	_	t_24033|gloss=white-armed
 5	ἤρχετο	ἄρχω	v	v3siie---	Mood=i|Number=s|Person=3|Tense=i|Voice=e	2	PRED	_	t_24034|gloss=began
 6	μολπῆς	μολπή	n	n-s---fg-	Case=g|Gender=f|Number=s	5	OBJ	_	t_24035|gloss=song
@@ -1190,18 +1190,18 @@
 # prose_translation = Such as Artemis the archer goes along the mountains, either over towering Taygetus or Erymanthus, delighting in boars and swift deer,
 1	οἵη	οἷος	a	a-s---fn-	Case=n|Gender=f|Number=s	4	PNOM	_	t_24037|gloss=such-as
 2	δʼ	δέ	g	g--------	_	0	COORD	_	t_24038|gloss=and
-3	Ἄρτεμις	ἄρτεμις	n	n-s---fn-	Case=n|Gender=f|Number=s	4	SBJ	_	t_24039|gloss=Artemis
+3	Ἄρτεμις	Ἄρτεμις	n	n-s---fn-	Case=n|Gender=f|Number=s	4	SBJ	_	t_24039|gloss=Artemis
 4	εἶσι	εἶμι	v	v3spia---	Mood=i|Number=s|Person=3|Tense=p|Voice=a	2	PRED	_	t_24040|gloss=goes
 5	κατʼ	κατά	r	r--------	_	4	AuxP	_	t_24041|gloss=over
 6	οὔρεα	ὄρος	n	n-p---na-	Case=a|Gender=n|Number=p	5	ADV	_	t_24042|gloss=mountains
 7	ἰοχέαιρα	ἰοχέαιρα	n	n-s---fn-	Case=n|Gender=f|Number=s	3	ATR	_	t_24043|gloss=the-archer
 8	,	,	u	u--------	_	4	APOS	_	t_24044|gloss=,
-9	ἢ	ἤ1	c	c--------	_	13	AuxY	_	t_24045|gloss=either
+9	ἢ	ἤ	c	c--------	_	13	AuxY	_	t_24045|gloss=either
 10	κατὰ	κατά	r	r--------	_	8	AuxP	_	t_24046|gloss=over
-11	Τηΰγετον	ταύγετον	n	n-s---na-	Case=a|Gender=n|Number=s	13	ADV	_	t_24047|gloss=Taygetus
+11	Τηΰγετον	Ταύγετον	n	n-s---na-	Case=a|Gender=n|Number=s	13	ADV	_	t_24047|gloss=Taygetus
 12	περιμήκετον	περιμήκετος	a	a-s---na-	Case=a|Gender=n|Number=s	11	ATR	_	t_24048|gloss=towering
-13	ἢ	ἤ1	c	c--------	_	10	COORD	_	t_24049|gloss=or
-14	Ἐρύμανθον	ἐρύμανθος	n	n-s---ma-	Case=a|Gender=m|Number=s	13	ADV	_	t_24050|gloss=Erymanthus
+13	ἢ	ἤ	c	c--------	_	10	COORD	_	t_24049|gloss=or
+14	Ἐρύμανθον	Ἐρύμανθος	n	n-s---ma-	Case=a|Gender=m|Number=s	13	ADV	_	t_24050|gloss=Erymanthus
 15	,	,	u	u--------	_	16	AuxX	_	t_24051|gloss=,
 16	τερπομένη	τέρπω	v	v-sppefn-	Case=n|Gender=f|Mood=p|Number=s|Tense=p|Voice=e	4	ADV	_	t_24052|gloss=delighting
 17	κάπροισι	κάπρος	n	n-p---md-	Case=d|Gender=m|Number=p	18	OBJ	_	t_24053|gloss=in-boars
@@ -1223,7 +1223,7 @@
 5	νύμφαι	νύμφη	n	n-p---fn-	Case=n|Gender=f|Number=p	6	SBJ	_	t_24062|gloss=nymphs
 6	,	,	u	u--------	_	12	APOS	_	t_24063|gloss=,
 7	κοῦραι	κόρη	n	n-p---fn-	Case=n|Gender=f|Number=p	6	SBJ	_	t_24064|gloss=daughters
-8	Διὸς	ζεύς	n	n-s---mg-	Case=g|Gender=m|Number=s	7	ATR	_	t_24065|gloss=of-zeus
+8	Διὸς	Ζεύς	n	n-s---mg-	Case=g|Gender=m|Number=s	7	ATR	_	t_24065|gloss=of-Zeus
 9	αἰγιόχοιο	αἰγίοχος	a	a-s---mg-	Case=g|Gender=m|Number=s	8	ATR	_	t_24066|gloss=aegis-bearing
 10	,	,	u	u--------	_	6	AuxX	_	t_24067|gloss=,
 11	ἀγρονόμοι	ἀγρονόμος	a	a-p---fn-	Case=n|Gender=f|Number=p	5	ATR	_	t_24068|gloss=fields-roaming
@@ -1233,7 +1233,7 @@
 15	δέ	δέ	g	g--------	_	0	COORD	_	t_24072|gloss=and
 16	τε	τε	g	g--------	_	14	AuxY	_	t_24073|gloss=and
 17	φρένα	φρήν	n	n-s---fa-	Case=a|Gender=f|Number=s	14	ADV	_	t_24074|gloss=in-heart
-18	Λητώ	λητώ	n	n-s---fn-	Case=n|Gender=f|Number=s	14	SBJ	_	t_24075|gloss=Leto
+18	Λητώ	Λητώ	n	n-s---fn-	Case=n|Gender=f|Number=s	14	SBJ	_	t_24075|gloss=Leto
 19	[0]	[0]	-	---------	_	12	APOS	_	e_184
 20	·	·	u	u--------	_	15	AuxK	_	t_24076|gloss=·
 
@@ -1270,7 +1270,7 @@
 # translation_lang = en
 # prose_translation = So she, the unwed maiden, stood out among her handmaids.
 1	ὣς	ὡς	d	d--------	_	5	ADV	_	t_24097|gloss=so
-2	ἥ	ὅς	l	l-s---fn-	Case=n|Gender=f|Number=s	6	ATR	_	t_24098|gloss=she
+2	ἥ	ὅς	p	p-s---fn-	Case=n|Gender=f|Number=s	6	ATR	_	t_24098|gloss=she
 3	γʼ	γε	g	g--------	_	2	AuxZ	_	t_24099|gloss=indeed
 4	ἀμφιπόλοισι	ἀμφίπολος	a	a-p---fd-	Case=d|Gender=f|Number=p	5	OBJ	_	t_24100|gloss=among-her-handmaids
 5	μετέπρεπε	μεταπρέπω	v	v3siia---	Mood=i|Number=s|Person=3|Tense=i|Voice=a	0	PRED	_	t_24101|gloss=stood-out
@@ -1305,10 +1305,10 @@
 20	θεά	θεά	n	n-s---fn-	Case=n|Gender=f|Number=s	21	SBJ	_	t_24124|gloss=goddess
 21	,	,	u	u--------	_	19	APOS	_	t_24125|gloss=,
 22	γλαυκῶπις	γλαυκῶπις	a	a-s---fn-	Case=n|Gender=f|Number=s	23	ATR	_	t_24126|gloss=grey-eyed
-23	Ἀθήνη	ἀθήνη	n	n-s---fn-	Case=n|Gender=f|Number=s	21	SBJ	_	t_24127|gloss=Athena
+23	Ἀθήνη	Ἀθήνη	n	n-s---fn-	Case=n|Gender=f|Number=s	21	SBJ	_	t_24127|gloss=Athena
 24	,	,	u	u--------	_	19	APOS	_	t_24128|gloss=,
 25	ὡς	ὡς	c	c--------	_	24	AuxC	_	t_24129|gloss=so-that
-26	Ὀδυσεὺς	ὀδυσσεύς	n	n-s---mn-	Case=n|Gender=m|Number=s	30	SBJ	_	t_24130|gloss=Odysseus
+26	Ὀδυσεὺς	Ὀδυσσεύς	n	n-s---mn-	Case=n|Gender=m|Number=s	30	SBJ	_	t_24130|gloss=Odysseus
 27	ἔγροιτο	ἐγείρω	v	v3saom---	Mood=o|Number=s|Person=3|Tense=a|Voice=m	30	OBJ	_	t_24131|gloss=might-wake
 28	,	,	u	u--------	_	30	AuxX	_	t_24132|gloss=,
 29	ἴδοι	εἶδον	v	v3saoa---	Mood=o|Number=s|Person=3|Tense=a|Voice=a	30	OBJ	_	t_24133|gloss=might-see
@@ -1317,8 +1317,8 @@
 32	κούρην	κόρη	n	n-s---fa-	Case=a|Gender=f|Number=s	29	OBJ	_	t_24136|gloss=girl
 33	,	,	u	u--------	_	39	AuxX	_	t_24137|gloss=,
 34	ἥ	ὅς	p	p-s---fn-	Case=n|Gender=f|Number=s	39	SBJ	_	t_24138|gloss=who
-35	οἱ	ὁ	p	p-s---md-	Case=d|Gender=m|Number=s	39	OBJ	_	t_24139|gloss=him
-36	Φαιήκων	φαίαξ	n	n-p---mg-	Case=g|Gender=m|Number=p	37	ATR	_	t_24140|gloss=Phaeacian
+35	οἱ	ἕ	p	p-s---md-	Case=d|Gender=m|Number=s	39	OBJ	_	t_24139|gloss=him
+36	Φαιήκων	Φαίαξ	n	n-p---mg-	Case=g|Gender=m|Number=p	37	ATR	_	t_24140|gloss=Phaeacian
 37	ἀνδρῶν	ἀνήρ	n	n-p---mg-	Case=g|Gender=m|Number=p	38	ATR	_	t_24141|gloss=men's
 38	πόλιν	πόλις	n	n-s---fa-	Case=a|Gender=f|Number=s	39	OBJ	_	t_24142|gloss=city
 39	ἡγήσαιτο	ἡγέομαι	v	v3saom---	Mood=o|Number=s|Person=3|Tense=a|Voice=m	32	ATR	_	t_24143|gloss=might-guide-to
@@ -1373,7 +1373,7 @@
 2	δʼ	δέ	g	g--------	_	8	AuxY	_	t_24168|gloss=and
 3	ἔγρετο	ἐγείρω	v	v3saim---	Mood=i|Number=s|Person=3|Tense=a|Voice=m	8	PRED	_	t_24169|gloss=awoke
 4	δῖος	δῖος	a	a-s---mn-	Case=n|Gender=m|Number=s	5	ATR	_	t_24170|gloss=godlike
-5	Ὀδυσσεύς	ὀδυσσεύς	n	n-s---mn-	Case=n|Gender=m|Number=s	3	SBJ	_	t_24171|gloss=Odysseus
+5	Ὀδυσσεύς	Ὀδυσσεύς	n	n-s---mn-	Case=n|Gender=m|Number=s	3	SBJ	_	t_24171|gloss=Odysseus
 6	,	,	u	u--------	_	8	AuxX	_	t_24172|gloss=,
 7	ἑζόμενος	ἕζομαι	v	v-sppemn-	Case=n|Gender=m|Mood=p|Number=s|Tense=p|Voice=e	9	ADV	_	t_24173|gloss=sitting-up
 8	δʼ	δέ	g	g--------	_	0	COORD	_	t_24174|gloss=and
@@ -1499,11 +1499,11 @@
 # translation_lang = en
 # prose_translation = So speaking, godlike Odysseus crept out from under the thick bushes, and with his stout hand broke off a leafy branch from the thicket, so that it might cover around his body the private parts of a man.
 1	ὣς	ὡς	d	d--------	_	2	ADV	_	t_24251|gloss=so
-2	εἰπὼν	εἶπον	v	v-sapamn-	Case=n|Gender=m|Mood=p|Number=s|Tense=a|Voice=a	4	ADV	_	t_24252|gloss=speaking
+2	εἰπὼν	λέγω	v	v-sapamn-	Case=n|Gender=m|Mood=p|Number=s|Tense=a|Voice=a	4	ADV	_	t_24252|gloss=speaking
 3	θάμνων	θάμνος	n	n-p---mg-	Case=g|Gender=m|Number=p	4	OBJ	_	t_24253|gloss=bushes
 4	ὑπεδύσετο	ὑποδύομαι	v	v3saim---	Mood=i|Number=s|Person=3|Tense=a|Voice=m	10	PRED	_	t_24254|gloss=crept-out-from-under
 5	δῖος	δῖος	a	a-s---mn-	Case=n|Gender=m|Number=s	6	ATR	_	t_24255|gloss=godlike
-6	Ὀδυσσεύς	ὀδυσσεύς	n	n-s---mn-	Case=n|Gender=m|Number=s	4	SBJ	_	t_24256|gloss=Odysseus
+6	Ὀδυσσεύς	Ὀδυσσεύς	n	n-s---mn-	Case=n|Gender=m|Number=s	4	SBJ	_	t_24256|gloss=Odysseus
 7	,	,	u	u--------	_	10	AuxX	_	t_24257|gloss=,
 8	ἐκ	ἐκ	r	r--------	_	13	AuxP	_	t_24258|gloss=out-from
 9	πυκινῆς	πυκνός	a	a-s---fg-	Case=g|Gender=f|Number=s	11	ATR	_	t_24259|gloss=thick
@@ -1547,7 +1547,7 @@
 17	,	,	u	u--------	_	19	AuxX	_	t_24291|gloss=,
 18	ἐν	ἐν	r	r--------	_	22	AuxZ	_	t_24292|gloss=in
 19	δέ	δέ	g	g--------	_	6	COORD	_	t_24293|gloss=and
-20	οἱ	ὁ	p	p-s---md-	Case=d|Gender=m|Number=s	22	OBJ	_	t_24294|gloss=his
+20	οἱ	ἕ	p	p-s---md-	Case=d|Gender=m|Number=s	22	OBJ	_	t_24294|gloss=his
 21	ὄσσε	ὄσσα	n	n-d---nn-	Case=n|Gender=n|Number=d	22	SBJ	_	t_24295|gloss=eyes
 22	δαίεται	δαίω	v	v3spie---	Mood=i|Number=s|Person=3|Tense=p|Voice=e	19	ATR	_	t_24296|gloss=blaze
 23	[0]	[0]	-	---------	_	1	ADV	_	e_189
@@ -1563,7 +1563,7 @@
 2	ὁ	ὁ	p	p-s---mn-	Case=n|Gender=m|Number=s	4	SBJ	_	t_24299|gloss=he
 3	βουσὶ	βοῦς	n	n-p---fd-	Case=d|Gender=f|Number=p	7	ADV	_	t_24300|gloss=among-cattle
 4	μετέρχεται	μετέρχομαι	v	v3spie---	Mood=i|Number=s|Person=3|Tense=p|Voice=e	0	PRED	_	t_24301|gloss=goes
-5	ἢ	ἤ1	c	c--------	_	7	AuxY	_	t_24302|gloss=or
+5	ἢ	ἤ	c	c--------	_	7	AuxY	_	t_24302|gloss=or
 6	ὀίεσσιν	ὄις	n	n-p---fd-	Case=d|Gender=f|Number=p	7	ADV	_	t_24303|gloss=among-sheep
 7	ἠὲ	ἤ	c	c--------	_	4	COORD	_	t_24304|gloss=or
 8	μετʼ	μετά	r	r--------	_	7	AuxP	_	t_24305|gloss=after
@@ -1595,7 +1595,7 @@
 # translation_lang = en
 # prose_translation = So Odysseus was about to come among the fair-haired girls, naked though he was.
 1	ὣς	ὡς	d	d--------	_	5	ADV	_	t_24321|gloss=thus
-2	Ὀδυσεὺς	ὀδυσσεύς	n	n-s---mn-	Case=n|Gender=m|Number=s	5	SBJ	_	t_24322|gloss=Odysseus
+2	Ὀδυσεὺς	Ὀδυσσεύς	n	n-s---mn-	Case=n|Gender=m|Number=s	5	SBJ	_	t_24322|gloss=Odysseus
 3	κούρῃσιν	κόρη	n	n-p---fd-	Case=d|Gender=f|Number=p	6	OBJ	_	t_24323|gloss=girls
 4	ἐυπλοκάμοισιν	εὐπλόκαμος	a	a-p---fd-	Case=d|Gender=f|Number=p	3	ATR	_	t_24324|gloss=fair-haired
 5	ἔμελλε	μέλλω	v	v3siia---	Mood=i|Number=s|Person=3|Tense=i|Voice=a	0	PRED	_	t_24325|gloss=was-about
@@ -1644,7 +1644,7 @@
 # prose_translation = But Alcinous's daughter remained alone.
 1	οἴη	οἶος	a	a-s---fn-	Case=n|Gender=f|Number=s	4	ATV	_	t_24352|gloss=alone
 2	δʼ	δέ	g	g--------	_	0	COORD	_	t_24353|gloss=but
-3	Ἀλκινόου	ἀλκίνοος	n	n-s---mg-	Case=g|Gender=m|Number=s	4	ATR	_	t_24354|gloss=of-Alcinous
+3	Ἀλκινόου	Ἀλκίνοος	n	n-s---mg-	Case=g|Gender=m|Number=s	4	ATR	_	t_24354|gloss=of-Alcinous
 4	θυγάτηρ	θυγάτηρ	n	n-s---fn-	Case=n|Gender=f|Number=s	5	SBJ	_	t_24355|gloss=daughter
 5	μένε	μένω	v	v3siia---	Mood=i|Number=s|Person=3|Tense=i|Voice=a	2	PRED	_	t_24356|gloss=remained
 6	·	·	u	u--------	_	2	AuxK	_	t_24357|gloss=·
@@ -1656,7 +1656,7 @@
 # prose_translation = For in her heart Athena put courage, and took fear from her limbs.
 1	τῇ	ὁ	p	p-s---fd-	Case=d|Gender=f|Number=s	7	OBJ	_	t_24358|gloss=in-her
 2	γὰρ	γάρ	g	g--------	_	8	AuxY	_	t_24359|gloss=for
-3	Ἀθήνη	ἀθήνη	n	n-s---fn-	Case=n|Gender=f|Number=s	8	SBJ	_	t_24360|gloss=Athena
+3	Ἀθήνη	Ἀθήνη	n	n-s---fn-	Case=n|Gender=f|Number=s	8	SBJ	_	t_24360|gloss=Athena
 4	θάρσος	θάρσος	n	n-s---na-	Case=a|Gender=n|Number=s	7	OBJ	_	t_24361|gloss=courage
 5	ἐνὶ	ἐν	r	r--------	_	7	AuxP	_	t_24362|gloss=in
 6	φρεσὶ	φρήν	n	n-p----d-	Case=d|Number=p	5	OBJ	_	t_24363|gloss=heart
@@ -1687,9 +1687,9 @@
 1	ὁ	ὁ	p	p-s---mn-	Case=n|Gender=m|Number=s	4	ATR	_	t_24376|gloss=the
 2	δὲ	δέ	g	g--------	_	0	COORD	_	t_24377|gloss=and
 3	μερμήριξεν	μερμηρίζω	v	v3saia---	Mood=i|Number=s|Person=3|Tense=a|Voice=a	2	PRED	_	t_24378|gloss=pondered
-4	Ὀδυσσεύς	ὀδυσσεύς	n	n-s---mn-	Case=n|Gender=m|Number=s	3	SBJ	_	t_24379|gloss=Odysseus
+4	Ὀδυσσεύς	Ὀδυσσεύς	n	n-s---mn-	Case=n|Gender=m|Number=s	3	SBJ	_	t_24379|gloss=Odysseus
 5	,	,	u	u--------	_	13	AuxX	_	t_24380|gloss=,
-6	ἢ	ἤ1	c	c--------	_	13	AuxY	_	t_24381|gloss=whether
+6	ἢ	ἤ	c	c--------	_	13	AuxY	_	t_24381|gloss=whether
 7	γούνων	γόνυ	n	n-p---ng-	Case=g|Gender=n|Number=p	9	OBJ	_	t_24382|gloss=knees
 8	λίσσοιτο	λίσσομαι	v	v3spoe---	Mood=o|Number=s|Person=3|Tense=p|Voice=e	13	OBJ	_	t_24383|gloss=beg-her
 9	λαβὼν	λαμβάνω	v	v-sapamn-	Case=n|Gender=m|Mood=p|Number=s|Tense=a|Voice=a	8	ADV	_	t_24384|gloss=clasping
@@ -1718,7 +1718,7 @@
 # prose_translation = So then, as he pondered, it seemed to him more profitable to make his plea standing apart with gentle words, lest the girl's heart be angered at him if he clasped her knees.
 1	ὣς	ὡς	d	d--------	_	4	ADV	_	t_24402|gloss=so
 2	ἄρα	ἄρα	g	g--------	_	5	AuxY	_	t_24403|gloss=then
-3	οἱ	ὁ	p	p-s---md-	Case=d|Gender=m|Number=s	5	OBJ	_	t_24404|gloss=to-him
+3	οἱ	ἕ	p	p-s---md-	Case=d|Gender=m|Number=s	5	OBJ	_	t_24404|gloss=to-him
 4	φρονέοντι	φρονέω	v	v-sppamd-	Case=d|Gender=m|Mood=p|Number=s|Tense=p|Voice=a	3	ATV	_	t_24405|gloss=pondering
 5	δοάσσατο	δοάσσατο	v	v3saim---	Mood=i|Number=s|Person=3|Tense=a|Voice=m	0	PRED	_	t_24406|gloss=it-seemed
 6	κέρδιον	κερδίων	a	a-s---nnc	Case=n|Degree=c|Gender=n|Number=s	7	PNOM	_	t_24407|gloss=more-profitable
@@ -1730,7 +1730,7 @@
 12	μειλιχίοισι	μειλίχιος	a	a-p---nd-	Case=d|Gender=n|Number=p	10	ATR	_	t_24413|gloss=gentle
 13	,	,	u	u--------	_	14	AuxX	_	t_24414|gloss=,
 14	μή	μή	c	c--------	_	9	AuxC	_	t_24415|gloss=lest
-15	οἱ	ὁ	p	p-s---md-	Case=d|Gender=m|Number=s	18	OBJ	_	t_24416|gloss=at-him
+15	οἱ	ἕ	p	p-s---md-	Case=d|Gender=m|Number=s	18	OBJ	_	t_24416|gloss=at-him
 16	γοῦνα	γόνυ	n	n-p---na-	Case=a|Gender=n|Number=p	17	OBJ	_	t_24417|gloss=knees
 17	λαβόντι	λαμβάνω	v	v-sapamd-	Case=d|Gender=m|Mood=p|Number=s|Tense=a|Voice=a	15	ATV	_	t_24418|gloss=clasping
 18	χολώσαιτο	χολόω	v	v3saom---	Mood=o|Number=s|Person=3|Tense=a|Voice=m	14	ADV	_	t_24419|gloss=be-angered
@@ -1793,12 +1793,12 @@
 9	εὐρὺν	εὐρύς	a	a-s---ma-	Case=a|Gender=m|Number=s	8	ATR	_	t_24451|gloss=wide
 10	ἔχουσιν	ἔχω	v	v3ppia---	Mood=i|Number=p|Person=3|Tense=p|Voice=a	4	ATR	_	t_24452|gloss=hold
 11	,	,	u	u--------	_	1	AuxX	_	t_24453|gloss=,
-12	Ἀρτέμιδί	ἄρτεμις	n	n-s---fd-	Case=d|Gender=f|Number=s	16	OBJ	_	t_24454|gloss=to-Artemis
+12	Ἀρτέμιδί	Ἄρτεμις	n	n-s---fd-	Case=d|Gender=f|Number=s	16	OBJ	_	t_24454|gloss=to-Artemis
 13	σε	σύ	p	p-s---fa-	Case=a|Gender=f|Number=s	28	OBJ	_	t_24455|gloss=you
 14	ἐγώ	ἐγώ	p	p-s---mn-	Case=n|Gender=m|Number=s	28	SBJ	_	t_24456|gloss=I
 15	γε	γε	g	g--------	_	14	AuxZ	_	t_24457|gloss=indeed
 16	,	,	u	u--------	_	28	APOS	_	t_24458|gloss=,
-17	Διὸς	ζεύς	n	n-s---mg-	Case=g|Gender=m|Number=s	18	ATR	_	t_24459|gloss=of-Zeus
+17	Διὸς	Ζεύς	n	n-s---mg-	Case=g|Gender=m|Number=s	18	ATR	_	t_24459|gloss=of-Zeus
 18	κούρῃ	κόρη	n	n-s---fd-	Case=d|Gender=f|Number=s	16	OBJ	_	t_24460|gloss=to-the-daughter
 19	μεγάλοιο	μέγας	a	a-s---mg-	Case=g|Gender=m|Number=s	17	ATR	_	t_24461|gloss=great
 20	,	,	u	u--------	_	16	AuxX	_	t_24462|gloss=,
@@ -1933,7 +1933,7 @@
 2	δή	δή	g	g--------	_	12	AuxY	_	t_24552|gloss=indeed
 3	ποτε	ποτέ	g	g--------	_	12	ADV	_	t_24553|gloss=once
 4	τοῖον	τοῖος	a	a-s---na-	Case=a|Gender=n|Number=s	10	ATR	_	t_24554|gloss=such-a
-5	Ἀπόλλωνος	ἀπόλλων	n	n-s---mg-	Case=g|Gender=m|Number=s	7	ATR	_	t_24555|gloss=of-Apollo
+5	Ἀπόλλωνος	Ἀπόλλων	n	n-s---mg-	Case=g|Gender=m|Number=s	7	ATR	_	t_24555|gloss=of-Apollo
 6	παρὰ	παρά	r	r--------	_	12	AuxP	_	t_24556|gloss=beside
 7	βωμῷ	βωμός	n	n-s---md-	Case=d|Gender=m|Number=s	6	ADV	_	t_24557|gloss=altar
 8	φοίνικος	φοῖνιξ	n	n-s---mg-	Case=g|Gender=m|Number=s	10	ATR	_	t_24558|gloss=of-a-palm-tree
@@ -1961,7 +1961,7 @@
 11	,	,	u	u--------	_	13	AuxX	_	t_24574|gloss=,
 12	τὴν	ὁ	p	p-s---fa-	Case=a|Gender=f|Number=s	13	ATR	_	t_24575|gloss=that
 13	ὁδὸν	ὁδός	n	n-s---fa-	Case=a|Gender=f|Number=s	9	OBJ	_	t_24576|gloss=journey
-14	ᾗ	ὅς	p	p-s---fn-	_	16	ADV	_	t_24577|gloss=on-which
+14	ᾗ	ὅς	p	p-s---fd-	Case=d|Gender=f|Number=s	16	ADV	_	t_24577|gloss=on-which
 15	δὴ	δή	g	g--------	_	16	AuxY	_	t_24578|gloss=indeed
 16	μέλλεν	μέλλω	v	v3siia---	Mood=i|Number=s|Person=3|Tense=i|Voice=a	13	ATR	_	t_24579|gloss=was-destined
 17	ἐμοὶ	ἐγώ	p	p-s---md-	Case=d|Gender=m|Number=s	20	ADV	_	t_24580|gloss=for-me
@@ -2052,7 +2052,7 @@
 9	θύελλαι	θύελλα	n	n-p---fn-	Case=n|Gender=f|Number=p	8	SBJ	_	t_24641|gloss=storm-winds
 10	νήσου	νῆσος	n	n-s---fg-	Case=g|Gender=f|Number=s	11	OBJ	_	t_24642|gloss=island
 11	ἀπʼ	ἀπό	r	r--------	_	6	AuxP	_	t_24643|gloss=away-from
-12	Ὠγυγίης	ὠγυγία	n	n-s---fg-	Case=g|Gender=f|Number=s	10	ATR	_	t_24644|gloss=Ogygia
+12	Ὠγυγίης	Ὠγυγία	n	n-s---fg-	Case=g|Gender=f|Number=s	10	ATR	_	t_24644|gloss=Ogygia
 13	.	.	u	u--------	_	2	AuxK	_	t_24645|gloss=.
 
 
@@ -2200,7 +2200,7 @@
 7	καὶ	καί	c	c--------	_	19	COORD	_	t_24747|gloss=and
 8	ἄρειον	ἀρείων	a	a-s---nnc	Case=n|Degree=c|Gender=n|Number=s	7	PNOM	_	t_24748|gloss=nobler
 9	,	,	u	u--------	_	19	APOS	_	t_24749|gloss=,
-10	ἢ	ἤ1	c	c--------	_	7	AuxC	_	t_24750|gloss=than
+10	ἢ	ἤ	c	c--------	_	7	AuxC	_	t_24750|gloss=than
 11	ὅθʼ	ὅτε	c	c--------	_	20	AuxC	_	t_24751|gloss=when
 12	ὁμοφρονέοντε	ὁμοφρονέω	v	v-dppamn-	Case=n|Gender=m|Mood=p|Number=d|Tense=p|Voice=a	15	ADV	_	t_24752|gloss=being-like-minded
 13	νοήμασιν	νόημα	n	n-p---nd-	Case=d|Gender=n|Number=p	12	OBJ	_	t_24753|gloss=in-thoughts
@@ -2241,7 +2241,7 @@
 1	τὸν	ὁ	p	p-s---ma-	Case=a|Gender=m|Number=s	7	OBJ	_	t_24774|gloss=him
 2	δʼ	δέ	g	g--------	_	0	COORD	_	t_24775|gloss=and
 3	αὖ	αὖ	d	d--------	_	7	AuxY	_	t_24776|gloss=in-turn
-4	Ναυσικάα	ναυσικάα	n	n-s---fn-	Case=n|Gender=f|Number=s	7	SBJ	_	t_24777|gloss=Nausicaa
+4	Ναυσικάα	Ναυσικάα	n	n-s---fn-	Case=n|Gender=f|Number=s	7	SBJ	_	t_24777|gloss=Nausicaa
 5	λευκώλενος	λευκώλενος	a	a-s---fn-	Case=n|Gender=f|Number=s	4	ATR	_	t_24778|gloss=white-armed
 6	ἀντίον	ἀντίον	a	a-s---na-	Case=a|Gender=n|Number=s	7	ADV	_	t_24779|gloss=in-reply
 7	ηὔδα	αὐδάω	v	v3siia---	Mood=i|Number=s|Person=3|Tense=i|Voice=a	2	PRED	_	t_24780|gloss=spoke
@@ -2270,12 +2270,12 @@
 # sentence_id = 108
 # translation_lang = en
 # prose_translation = And Zeus himself, the Olympian, apportions prosperity to men, to the good and to the bad, to each as he wishes.
-1	Ζεὺς	ζεύς	n	n-s---mn-	Case=n|Gender=m|Number=s	4	SBJ	_	t_24794|gloss=Zeus
+1	Ζεὺς	Ζεύς	n	n-s---mn-	Case=n|Gender=m|Number=s	4	SBJ	_	t_24794|gloss=Zeus
 2	δʼ	δέ	g	g--------	_	0	COORD	_	t_24795|gloss=and
 3	αὐτὸς	αὐτός	a	a-s---mn-	Case=n|Gender=m|Number=s	1	ATV	_	t_24796|gloss=himself
 4	νέμει	νέμω	v	v3spia---	Mood=i|Number=s|Person=3|Tense=p|Voice=a	2	PRED	_	t_24797|gloss=apportions
 5	ὄλβον	ὄλβος	n	n-s---ma-	Case=a|Gender=m|Number=s	4	OBJ	_	t_24798|gloss=prosperity
-6	Ὀλύμπιος	ὀλύμπιος	a	a-s---mn-	Case=n|Gender=m|Number=s	1	ATR	_	t_24799|gloss=olympian
+6	Ὀλύμπιος	Ὀλύμπιος	a	a-s---mn-	Case=n|Gender=m|Number=s	1	ATR	_	t_24799|gloss=Olympian
 7	ἀνθρώποισιν	ἄνθρωπος	n	n-p---md-	Case=d|Gender=m|Number=p	8	OBJ	_	t_24800|gloss=to-men
 8	,	,	u	u--------	_	4	APOS	_	t_24801|gloss=,
 9	ἐσθλοῖς	ἐσθλός	a	a-p---md-	Case=d|Gender=m|Number=p	10	OBJ	_	t_24802|gloss=to-the-good
@@ -2346,12 +2346,12 @@
 # prose_translation = And I will show you the city, and I will tell you the name of the people.
 1	ἄστυ	ἄστυ	n	n-s---na-	Case=a|Gender=n|Number=s	4	OBJ	_	t_24850|gloss=city
 2	δέ	δέ	g	g--------	_	7	AuxY	_	t_24851|gloss=and
-3	τοι	σύ	p	p-s---md-	Case=d|Gender=m|Number=s	4	OBJ	_	t_24852|gloss=to-you
+3	τοι	σύ	p	p2s---cd-	Case=d|Gender=c|Number=s|Person=2	4	OBJ	_	t_24852|gloss=to-you
 4	δείξω	δείκνυμι	v	v1sfia---	Mood=i|Number=s|Person=1|Tense=f|Voice=a	7	PRED	_	t_24853|gloss=I-will-show
 5	,	,	u	u--------	_	7	AuxX	_	t_24854|gloss=,
 6	ἐρέω	ἐρῶ	v	v1sfia---	Mood=i|Number=s|Person=1|Tense=f|Voice=a	7	PRED	_	t_24855|gloss=I-will-tell
 7	δέ	δέ	g	g--------	_	0	COORD	_	t_24856|gloss=and
-8	τοι	σύ	p	p-s---md-	Case=d|Gender=m|Number=s	6	OBJ	_	t_24857|gloss=to-you
+8	τοι	σύ	p	p2s---cd-	Case=d|Gender=c|Number=s|Person=2	6	OBJ	_	t_24857|gloss=to-you
 9	οὔνομα	ὄνομα	n	n-s---na-	Case=a|Gender=n|Number=s	6	OBJ	_	t_24858|gloss=name
 10	λαῶν	λαός	n	n-p---mg-	Case=g|Gender=m|Number=p	9	ATR	_	t_24859|gloss=of-the-people
 11	.	.	u	u--------	_	7	AuxK	_	t_24860|gloss=.
@@ -2361,7 +2361,7 @@
 # sentence_id = 112
 # translation_lang = en
 # prose_translation = The Phaeacians hold this city and land, and I am the daughter of great-hearted Alcinous, on whom the might and strength of the Phaeacians depend.
-1	Φαίηκες	φαίαξ	n	n-p---mn-	Case=n|Gender=m|Number=p	7	SBJ	_	t_24861|gloss=Phaeacians
+1	Φαίηκες	Φαίαξ	n	n-p---mn-	Case=n|Gender=m|Number=p	7	SBJ	_	t_24861|gloss=Phaeacians
 2	μὲν	μέν	g	g--------	_	17	AuxY	_	t_24862|gloss=indeed
 3	τήνδε	ὅδε	p	p-s---fa-	Case=a|Gender=f|Number=s	4	ATR	_	t_24863|gloss=this
 4	πόλιν	πόλις	n	n-s---fa-	Case=a|Gender=f|Number=s	5	OBJ	_	t_24864|gloss=city
@@ -2374,12 +2374,12 @@
 11	ἐγὼ	ἐγώ	p	p-s---fn-	Case=n|Gender=f|Number=s	9	SBJ	_	t_24871|gloss=I
 12	θυγάτηρ	θυγάτηρ	n	n-s---fn-	Case=n|Gender=f|Number=s	9	PNOM	_	t_24872|gloss=daughter
 13	μεγαλήτορος	μεγαλήτωρ	a	a-s---mg-	Case=g|Gender=m|Number=s	14	ATR	_	t_24873|gloss=great-hearted
-14	Ἀλκινόοιο	ἀλκίνοος	n	n-s---mg-	Case=g|Gender=m|Number=s	12	ATR	_	t_24874|gloss=of-Alcinous
+14	Ἀλκινόοιο	Ἀλκίνοος	n	n-s---mg-	Case=g|Gender=m|Number=s	12	ATR	_	t_24874|gloss=of-Alcinous
 15	,	,	u	u--------	_	17	AuxX	_	t_24875|gloss=,
 16	τοῦ	ὁ	p	p-s---mg-	Case=g|Gender=m|Number=s	18	OBJ	_	t_24876|gloss=whom
 17	δʼ	δέ	g	g--------	_	0	COORD	_	t_24877|gloss=and
 18	ἐκ	ἐκ	r	r--------	_	20	AuxP	_	t_24878|gloss=from
-19	Φαιήκων	φαίαξ	n	n-p---mg-	Case=g|Gender=m|Number=p	18	OBJ	_	t_24879|gloss=Phaeacians
+19	Φαιήκων	Φαίαξ	n	n-p---mg-	Case=g|Gender=m|Number=p	18	OBJ	_	t_24879|gloss=Phaeacians
 20	ἔχεται	ἔχω	v	v3spie---	Mood=i|Number=s|Person=3|Tense=p|Voice=e	17	PRED	_	t_24880|gloss=depends
 21	κάρτος	κάρτος	n	n-s---nn-	Case=n|Gender=n|Number=s	24	SBJ	_	t_24881|gloss=might
 22	τε	τε	g	g--------	_	24	AuxY	_	t_24882|gloss=and
@@ -2392,7 +2392,7 @@
 # sentence_id = 113
 # translation_lang = en
 # prose_translation = She spoke, and indeed she ordered her fair-haired handmaids as well.
-1	ἦ	ἦ	v	v3siia---	Mood=i|Number=s|Person=3|Tense=i|Voice=a	3	PRED	_	t_24886|gloss=she-spoke
+1	ἦ	ἠμί	v	v3siia---	Mood=i|Number=s|Person=3|Tense=i|Voice=a	3	PRED	_	t_24886|gloss=she-spoke
 2	ῥα	ἄρα	g	g--------	_	1	AuxY	_	t_24887|gloss=indeed
 3	καὶ	καί	c	c--------	_	0	COORD	_	t_24888|gloss=and
 4	ἀμφιπόλοισιν	ἀμφίπολος	a	a-p---fd-	Case=d|Gender=f|Number=p	6	OBJ	_	t_24889|gloss=handmaids
@@ -2426,13 +2426,13 @@
 # text = ἦ μή πού τινα δυσμενέων φάσθʼ ἔμμεναι ἀνδρῶν ;
 # sentence_id = 116
 # translation_lang = en
-# prose_translation = "Surely this man must be some one of hostile men," she said.
+# prose_translation = "Surely you do not suppose that he is one of our enemies?
 1	ἦ	ἦ	d	d--------	_	6	AuxY	_	t_24903|gloss=surely
 2	μή	μή	d	d--------	_	6	AuxZ	_	t_24904|gloss=not
 3	πού	πού	d	d--------	_	6	AuxY	_	t_24905|gloss=perhaps
 4	τινα	τις	p	p-s---ma-	Case=a|Gender=m|Number=s	7	PNOM	_	t_24906|gloss=some-one
 5	δυσμενέων	δυσμενής	a	a-p---mg-	Case=g|Gender=m|Number=p	8	ATR	_	t_24907|gloss=hostile
-6	φάσθʼ	φημί	v	v--pne---	Mood=n|Tense=p|Voice=e	0	PRED	_	t_24908|gloss=she-said
+6	φάσθʼ	φημί	v	v2ppie---	Mood=i|Number=p|Person=2|Tense=p|Voice=e	0	PRED	_	t_24908|gloss=do-you-suppose
 7	ἔμμεναι	εἰμί	v	v--pna---	Mood=n|Tense=p|Voice=a	6	OBJ	_	t_24909|gloss=to-be
 8	ἀνδρῶν	ἀνήρ	n	n-p---mg-	Case=g|Gender=m|Number=p	4	ATR	_	t_24910|gloss=of-men
 9	;	;	u	u--------	_	6	AuxK	_	t_24911|gloss=;
@@ -2454,7 +2454,7 @@
 10	,	,	u	u--------	_	17	AuxX	_	t_24921|gloss=,
 11	ὅς	ὅς	p	p-s---mn-	Case=n|Gender=m|Number=s	17	SBJ	_	t_24922|gloss=whoever
 12	κεν	ἄν	g	g--------	_	17	AuxZ	_	t_24923|gloss=ever
-13	Φαιήκων	φαίαξ	n	n-p---mg-	Case=g|Gender=m|Number=p	14	ATR	_	t_24924|gloss=of-the-phaeacian
+13	Φαιήκων	Φαίαξ	n	n-p---mg-	Case=g|Gender=m|Number=p	14	ATR	_	t_24924|gloss=of-the-Phaeacian
 14	ἀνδρῶν	ἀνήρ	n	n-p---mg-	Case=g|Gender=m|Number=p	16	ATR	_	t_24925|gloss=men
 15	ἐς	εἰς	r	r--------	_	17	AuxP	_	t_24926|gloss=to
 16	γαῖαν	γαῖα	n	n-s---fa-	Case=a|Gender=f|Number=s	15	OBJ	_	t_24927|gloss=land
@@ -2523,7 +2523,7 @@
 # prose_translation = for all strangers and beggars are from Zeus, and a gift, even [though] small, is welcome.
 1	πρὸς	πρός	r	r--------	_	4	AuxP	_	t_24966|gloss=from
 2	γὰρ	γάρ	g	g--------	_	4	AuxY	_	t_24967|gloss=for
-3	Διός	ζεύς	n	n-s---mg-	Case=g|Gender=m|Number=s	1	PNOM	_	t_24968|gloss=Zeus
+3	Διός	Ζεύς	n	n-s---mg-	Case=g|Gender=m|Number=s	1	PNOM	_	t_24968|gloss=Zeus
 4	εἰσιν	εἰμί	v	v3ppia---	Mood=i|Number=p|Person=3|Tense=p|Voice=a	12	PRED	_	t_24969|gloss=are
 5	ἅπαντες	ἅπας	a	a-p---mn-	Case=n|Gender=m|Number=p	6	ATR	_	t_24970|gloss=all
 6	ξεῖνοί	ξένος	n	n-p---mn-	Case=n|Gender=m|Number=p	9	SBJ	_	t_24971|gloss=strangers
@@ -2587,17 +2587,17 @@
 12	κὰδ	κατά	r	r--------	_	16	AuxZ	_	t_25016|gloss=down
 13	δʼ	δέ	g	g--------	_	0	COORD	_	t_25017|gloss=and
 14	ἄρʼ	ἄρα	g	g--------	_	16	AuxY	_	t_25018|gloss=then
-15	Ὀδυσσῆʼ	ὀδυσσεύς	n	n-s---ma-	Case=a|Gender=m|Number=s	16	OBJ	_	t_25019|gloss=Odysseus
+15	Ὀδυσσῆʼ	Ὀδυσσεύς	n	n-s---ma-	Case=a|Gender=m|Number=s	16	OBJ	_	t_25019|gloss=Odysseus
 16	εἷσαν	ἵζω	v	v3paia---	Mood=i|Number=p|Person=3|Tense=a|Voice=a	13	PRED	_	t_25020|gloss=sat-down
 17	ἐπὶ	ἐπί	r	r--------	_	16	AuxP	_	t_25021|gloss=in
 18	σκέπας	σκέπας	n	n-s---na-	Case=a|Gender=n|Number=s	17	OBJ	_	t_25022|gloss=shelter
 19	,	,	u	u--------	_	21	AuxX	_	t_25023|gloss=,
 20	ὡς	ὡς	d	d--------	_	21	ADV	_	t_25024|gloss=as
 21	ἐκέλευσεν	κελεύω	v	v3saia---	Mood=i|Number=s|Person=3|Tense=a|Voice=a	16	ADV	_	t_25025|gloss=had-bidden
-22	Ναυσικάα	ναυσικάα	n	n-s---fn-	Case=n|Gender=f|Number=s	21	SBJ	_	t_25026|gloss=Nausicaa
+22	Ναυσικάα	Ναυσικάα	n	n-s---fn-	Case=n|Gender=f|Number=s	21	SBJ	_	t_25026|gloss=Nausicaa
 23	θυγάτηρ	θυγάτηρ	n	n-s---fn-	Case=n|Gender=f|Number=s	22	ATR	_	t_25027|gloss=daughter
 24	μεγαλήτορος	μεγαλήτωρ	a	a-s---mg-	Case=g|Gender=m|Number=s	25	ATR	_	t_25028|gloss=great-hearted
-25	Ἀλκινόοιο	ἀλκίνοος	n	n-s---mg-	Case=g|Gender=m|Number=s	23	ATR	_	t_25029|gloss=Alcinous
+25	Ἀλκινόοιο	Ἀλκίνοος	n	n-s---mg-	Case=g|Gender=m|Number=s	23	ATR	_	t_25029|gloss=Alcinous
 26	·	·	u	u--------	_	13	AuxK	_	t_25030|gloss=·
 
 
@@ -2608,7 +2608,7 @@
 1	πὰρ	παρά	r	r--------	_	10	AuxP	_	t_25031|gloss=beside
 2	δʼ	δέ	g	g--------	_	21	AuxY	_	t_25032|gloss=and
 3	ἄρα	ἄρα	g	g--------	_	10	AuxY	_	t_25033|gloss=then
-4	οἱ	ὁ	p	p-s---md-	Case=d|Gender=m|Number=s	1	OBJ	_	t_25034|gloss=him
+4	οἱ	ἕ	p	p-s---md-	Case=d|Gender=m|Number=s	1	OBJ	_	t_25034|gloss=him
 5	φᾶρός	φᾶρος	n	n-s---na-	Case=a|Gender=n|Number=s	8	OBJ	_	t_25035|gloss=mantle
 6	τε	τε	g	g--------	_	8	AuxY	_	t_25036|gloss=and
 7	χιτῶνά	χιτών	n	n-s---ma-	Case=a|Gender=m|Number=s	8	OBJ	_	t_25037|gloss=tunic
@@ -2644,7 +2644,7 @@
 4	ἀμφιπόλοισι	ἀμφίπολος	a	a-p---fd-	Case=d|Gender=f|Number=p	5	OBJ	_	t_25061|gloss=to-the-handmaids
 5	μετηύδα	μεταυδάω	v	v3siia---	Mood=i|Number=s|Person=3|Tense=i|Voice=a	0	PRED	_	t_25062|gloss=spoke
 6	δῖος	δῖος	a	a-s---mn-	Case=n|Gender=m|Number=s	7	ATR	_	t_25063|gloss=godlike
-7	Ὀδυσσεύς	ὀδυσσεύς	n	n-s---mn-	Case=n|Gender=m|Number=s	5	SBJ	_	t_25064|gloss=Odysseus
+7	Ὀδυσσεύς	Ὀδυσσεύς	n	n-s---mn-	Case=n|Gender=m|Number=s	5	SBJ	_	t_25064|gloss=Odysseus
 8	·	·	u	u--------	_	5	AuxK	_	t_25065|gloss=·
 
 
@@ -2725,7 +2725,7 @@
 6	ἀπάνευθεν	ἀπάνευθε	d	d--------	_	7	OBJ	_	t_25112|gloss=apart
 7	ἴσαν	εἶμι	v	v3piia---	Mood=i|Number=p|Person=3|Tense=i|Voice=a	10	PRED	_	t_25113|gloss=went
 8	,	,	u	u--------	_	10	AuxX	_	t_25114|gloss=,
-9	εἶπον	εἶπον	v	v3paia---	Mood=i|Number=p|Person=3|Tense=a|Voice=a	10	PRED	_	t_25115|gloss=told
+9	εἶπον	λέγω	v	v3paia---	Mood=i|Number=p|Person=3|Tense=a|Voice=a	10	PRED	_	t_25115|gloss=told
 10	δʼ	δέ	g	g--------	_	0	COORD	_	t_25116|gloss=and
 11	ἄρα	ἄρα	g	g--------	_	9	AuxY	_	t_25117|gloss=then
 12	κούρῃ	κόρη	n	n-s---fd-	Case=d|Gender=f|Number=s	9	OBJ	_	t_25118|gloss=to-the-girl
@@ -2743,11 +2743,11 @@
 5	χρόα	χρώς	n	n-s---ma-	Case=a|Gender=m|Number=s	6	OBJ	_	t_25124|gloss=skin
 6	νίζετο	νίζω	v	v3siie---	Mood=i|Number=s|Person=3|Tense=i|Voice=e	21	PRED	_	t_25125|gloss=washed
 7	δῖος	δῖος	a	a-s---mn-	Case=n|Gender=m|Number=s	8	ATR	_	t_25126|gloss=godlike
-8	Ὀδυσσεὺς	ὀδυσσεύς	n	n-s---mn-	Case=n|Gender=m|Number=s	6	SBJ	_	t_25127|gloss=Odysseus
+8	Ὀδυσσεὺς	Ὀδυσσεύς	n	n-s---mn-	Case=n|Gender=m|Number=s	6	SBJ	_	t_25127|gloss=Odysseus
 9	ἅλμην	ἅλμη	n	n-s---fa-	Case=a|Gender=f|Number=s	6	OBJ	_	t_25128|gloss=brine
 10	,	,	u	u--------	_	16	AuxX	_	t_25129|gloss=,
 11	ἥ	ὅς	p	p-s---fn-	Case=n|Gender=f|Number=s	16	SBJ	_	t_25130|gloss=which
-12	οἱ	ὁ	p	p-s---md-	Case=d|Gender=m|Number=s	16	OBJ	_	t_25131|gloss=him
+12	οἱ	ἕ	p	p-s---md-	Case=d|Gender=m|Number=s	16	OBJ	_	t_25131|gloss=him
 13	νῶτα	νῶτον	n	n-p---na-	Case=a|Gender=n|Number=p	14	OBJ	_	t_25132|gloss=back
 14	καὶ	καί	c	c--------	_	16	COORD	_	t_25133|gloss=and
 15	εὐρέας	εὐρύς	a	a-p---ma-	Case=a|Gender=m|Number=p	17	ATR	_	t_25134|gloss=broad
@@ -2782,16 +2782,16 @@
 12	εἵματα	εἷμα	n	n-p---na-	Case=a|Gender=n|Number=p	13	OBJ	_	t_25157|gloss=clothes
 13	ἕσσαθʼ	ἕννυμι	v	v3saim---	Mood=i|Number=s|Person=3|Tense=a|Voice=m	11	ADV	_	t_25158|gloss=she-put-on
 14	ἅ	ὅς	p	p-p---na-	Case=a|Gender=n|Number=p	16	OBJ	_	t_25159|gloss=which
-15	οἱ	ὁ	p	p-s---md-	Case=d|Gender=m|Number=s	16	OBJ	_	t_25160|gloss=to-her
+15	οἱ	ἕ	p	p-s---md-	Case=d|Gender=m|Number=s	16	OBJ	_	t_25160|gloss=to-her
 16	πόρε	πόρω	v	v3saia---	Mood=i|Number=s|Person=3|Tense=a|Voice=a	12	ATR	_	t_25161|gloss=had-given
 17	παρθένος	παρθένος	n	n-s---fn-	Case=n|Gender=f|Number=s	16	SBJ	_	t_25162|gloss=maiden
 18	ἀδμής	ἀδμής	a	a-s---fn-	Case=n|Gender=f|Number=s	17	ATR	_	t_25163|gloss=unwedded
 19	,	,	u	u--------	_	2	AuxX	_	t_25164|gloss=,
 20	τὸν	ὁ	p	p-s---ma-	Case=a|Gender=m|Number=s	23	OBJ	_	t_25165|gloss=him
 21	μὲν	μέν	g	g--------	_	33	AuxY	_	t_25166|gloss=indeed
-22	Ἀθηναίη	ἀθήνη	n	n-s---fn-	Case=n|Gender=f|Number=s	23	SBJ	_	t_25167|gloss=Athena
+22	Ἀθηναίη	Ἀθήνη	n	n-s---fn-	Case=n|Gender=f|Number=s	23	SBJ	_	t_25167|gloss=Athena
 23	θῆκεν	τίθημι	v	v3saia---	Mood=i|Number=s|Person=3|Tense=a|Voice=a	33	PRED	_	t_25168|gloss=made
-24	Διὸς	ζεύς	n	n-s---mg-	Case=g|Gender=m|Number=s	25	OBJ	_	t_25169|gloss=of-Zeus
+24	Διὸς	Ζεύς	n	n-s---mg-	Case=g|Gender=m|Number=s	25	OBJ	_	t_25169|gloss=of-Zeus
 25	ἐκγεγαυῖα	ἐκγίγνομαι	v	v-srpafn-	Case=n|Gender=f|Mood=p|Number=s|Tense=r|Voice=a	23	ADV	_	t_25170|gloss=born
 26	μείζονά	μέγας	a	a-s---mac	Case=a|Degree=c|Gender=m|Number=s	29	OCOMP	_	t_25171|gloss=greater
 27	τʼ	τε	g	g--------	_	29	AuxY	_	t_25172|gloss=and
@@ -2808,7 +2808,7 @@
 38	,	,	u	u--------	_	41	AuxX	_	t_25183|gloss=,
 39	ὑακινθίνῳ	ὑακίνθινος	a	a-s---nd-	Case=d|Gender=n|Number=s	40	ATR	_	t_25184|gloss=hyacinth
 40	ἄνθει	ἄνθος	n	n-s---nd-	Case=d|Gender=n|Number=s	41	OBJ	_	t_25185|gloss=flower
-41	ὁμοίας	ὁμοῖος	a	a-p---fa-	Case=a|Gender=f|Number=p	37	ATR	_	t_25186|gloss=like
+41	ὁμοίας	ὅμοιος	a	a-p---fa-	Case=a|Gender=f|Number=p	37	ATR	_	t_25186|gloss=like
 42	.	.	u	u--------	_	33	AuxK	_	t_25187|gloss=.
 
 
@@ -2827,11 +2827,11 @@
 9	ἴδρις	ἴδρις	a	a-s---mn-	Case=n|Gender=m|Number=s	8	ATR	_	t_25196|gloss=skillful
 10	,	,	u	u--------	_	13	AuxX	_	t_25197|gloss=,
 11	ὃν	ὅς	p	p-s---ma-	Case=a|Gender=m|Number=s	13	OBJ	_	t_25198|gloss=whom
-12	Ἥφαιστος	ἥφαιστος	n	n-s---mn-	Case=n|Gender=m|Number=s	14	SBJ	_	t_25199|gloss=Hephaestus
+12	Ἥφαιστος	Ἥφαιστος	n	n-s---mn-	Case=n|Gender=m|Number=s	14	SBJ	_	t_25199|gloss=Hephaestus
 13	δέδαεν	δάω	v	v3saia---	Mood=i|Number=s|Person=3|Tense=a|Voice=a	8	ATR	_	t_25200|gloss=taught
 14	καὶ	καί	c	c--------	_	13	COORD	_	t_25201|gloss=and
-15	Παλλὰς	παλλάς	n	n-s---fn-	Case=n|Gender=f|Number=s	16	ATR	_	t_25202|gloss=Pallas
-16	Ἀθήνη	ἀθήνη	n	n-s---fn-	Case=n|Gender=f|Number=s	14	SBJ	_	t_25203|gloss=Athena
+15	Παλλὰς	Παλλάς	n	n-s---fn-	Case=n|Gender=f|Number=s	16	ATR	_	t_25202|gloss=Pallas
+16	Ἀθήνη	Ἀθήνη	n	n-s---fn-	Case=n|Gender=f|Number=s	14	SBJ	_	t_25203|gloss=Athena
 17	τέχνην	τέχνη	n	n-s---fa-	Case=a|Gender=f|Number=s	13	OBJ	_	t_25204|gloss=craft
 18	παντοίην	παντοῖος	a	a-s---fa-	Case=a|Gender=f|Number=s	17	ATR	_	t_25205|gloss=every-kind-of
 19	,	,	u	u--------	_	21	AuxX	_	t_25206|gloss=,
@@ -2843,7 +2843,7 @@
 25	ὣς	ὡς	d	d--------	_	28	ADV	_	t_25212|gloss=so
 26	ἄρα	ἄρα	g	g--------	_	28	AuxY	_	t_25213|gloss=then
 27	τῷ	ὁ	p	p-s---md-	Case=d|Gender=m|Number=s	28	OBJ	_	t_25214|gloss=on-him
-28	κατέχευε	καταχεύω	v	v3saia---	Mood=i|Number=s|Person=3|Tense=a|Voice=a	2	PRED	_	t_25215|gloss=poured
+28	κατέχευε	καταχέω	v	v3saia---	Mood=i|Number=s|Person=3|Tense=a|Voice=a	2	PRED	_	t_25215|gloss=poured
 29	χάριν	χάρις	n	n-s---fa-	Case=a|Gender=f|Number=s	28	OBJ	_	t_25216|gloss=grace
 30	κεφαλῇ	κεφαλή	n	n-s---fd-	Case=d|Gender=f|Number=s	32	OBJ	_	t_25217|gloss=head
 31	τε	τε	g	g--------	_	32	AuxY	_	t_25218|gloss=and
@@ -2907,7 +2907,7 @@
 6	,	,	u	u--------	_	7	AuxX	_	t_25251|gloss=,
 7	ὄφρα	ὄφρα	c	c--------	_	1	AuxC	_	t_25252|gloss=so-that
 8	τι	τις	p	p-s---na-	Case=a|Gender=n|Number=s	9	OBJ	_	t_25253|gloss=something
-9	εἴπω	εἶπον	v	v1sasa---	Mood=s|Number=s|Person=1|Tense=a|Voice=a	7	ADV	_	t_25254|gloss=I-may-say
+9	εἴπω	λέγω	v	v1sasa---	Mood=s|Number=s|Person=1|Tense=a|Voice=a	7	ADV	_	t_25254|gloss=I-may-say
 10	.	.	u	u--------	_	1	AuxK	_	t_25255|gloss=.
 
 
@@ -2921,10 +2921,10 @@
 4	θεῶν	θεός	n	n-p---mg-	Case=g|Gender=m|Number=p	3	ADV	_	t_25259|gloss=of-the-gods
 5	,	,	u	u--------	_	8	AuxX	_	t_25260|gloss=,
 6	οἳ	ὅς	p	p-p---mn-	Case=n|Gender=m|Number=p	8	SBJ	_	t_25261|gloss=who
-7	Ὄλυμπον	ὄλυμπος	n	n-s---ma-	Case=a|Gender=m|Number=s	8	OBJ	_	t_25262|gloss=Olympus
+7	Ὄλυμπον	Ὄλυμπος	n	n-s---ma-	Case=a|Gender=m|Number=s	8	OBJ	_	t_25262|gloss=Olympus
 8	ἔχουσιν	ἔχω	v	v3ppia---	Mood=i|Number=p|Person=3|Tense=p|Voice=a	4	ATR	_	t_25263|gloss=hold
 9	,	,	u	u--------	_	8	AuxX	_	t_25264|gloss=,
-10	Φαιήκεσσʼ	φαίαξ	n	n-p---md-	Case=d|Gender=m|Number=p	13	OBJ	_	t_25265|gloss=with-the-Phaeacians
+10	Φαιήκεσσʼ	Φαίαξ	n	n-p---md-	Case=d|Gender=m|Number=p	13	OBJ	_	t_25265|gloss=with-the-Phaeacians
 11	ὅδʼ	ὅδε	p	p-s---mn-	Case=n|Gender=m|Number=s	12	ATR	_	t_25266|gloss=this
 12	ἀνὴρ	ἀνήρ	n	n-s---mn-	Case=n|Gender=m|Number=s	13	SBJ	_	t_25267|gloss=man
 13	ἐπιμίσγεται	ἐπιμίσγω	v	v3spie---	Mood=i|Number=s|Person=3|Tense=p|Voice=e	0	PRED	_	t_25268|gloss=has-dealings
@@ -2972,7 +2972,7 @@
 9	ναιετάων	ναιετάω	v	v-sppamn-	Case=n|Gender=m|Mood=p|Number=s|Tense=p|Voice=a	6	ADV	_	t_25298|gloss=dwelling
 10	,	,	u	u--------	_	11	AuxX	_	t_25299|gloss=,
 11	καί	καί	c	c--------	_	0	COORD	_	t_25300|gloss=and
-12	οἱ	ὁ	p	p-s---md-	Case=d|Gender=m|Number=s	13	OBJ	_	t_25301|gloss=to-him
+12	οἱ	ἕ	p	p-s---md-	Case=d|Gender=m|Number=s	13	OBJ	_	t_25301|gloss=to-him
 13	ἅδοι	ἁνδάνω	v	v3saoa---	Mood=o|Number=s|Person=3|Tense=a|Voice=a	11	PRED	_	t_25302|gloss=might-it-please
 14	αὐτόθι	αὐτόθι	d	d--------	_	15	OBJ	_	t_25303|gloss=here
 15	μίμνειν	μίμνω	v	v--pna---	Mood=n|Tense=p|Voice=a	13	OBJ	_	t_25304|gloss=to-remain
@@ -3016,7 +3016,7 @@
 14	πὰρ	παρά	r	r--------	_	18	AuxP	_	t_25330|gloss=beside
 15	δʼ	δέ	g	g--------	_	0	COORD	_	t_25331|gloss=and
 16	ἄρʼ	ἄρα	g	g--------	_	18	AuxY	_	t_25332|gloss=then
-17	Ὀδυσσῆι	ὀδυσσεύς	n	n-s---md-	Case=d|Gender=m|Number=s	14	OBJ	_	t_25333|gloss=Odysseus
+17	Ὀδυσσῆι	Ὀδυσσεύς	n	n-s---md-	Case=d|Gender=m|Number=s	14	OBJ	_	t_25333|gloss=Odysseus
 18	ἔθεσαν	τίθημι	v	v3paia---	Mood=i|Number=p|Person=3|Tense=a|Voice=a	15	PRED	_	t_25334|gloss=they-set
 19	βρῶσίν	βρῶσις	n	n-s---fa-	Case=a|Gender=f|Number=s	22	OBJ	_	t_25335|gloss=food
 20	τε	τε	g	g--------	_	22	AuxY	_	t_25336|gloss=and
@@ -3030,14 +3030,14 @@
 # translation_lang = en
 # prose_translation = So then much-enduring godlike Odysseus drank and ate eagerly.
 1	ἦ	ἦ	d	d--------	_	5	AuxY	_	t_25340|gloss=indeed
-2	τοι	σύ	g	g--------	_	5	AuxY	_	t_25341|gloss=indeed
+2	τοι	τοι	g	g--------	_	5	AuxY	_	t_25341|gloss=indeed
 3	ὁ	ὁ	l	l--------	_	9	ATR	_	t_25342|gloss=he
 4	πῖνε	πίνω	v	v3siia---	Mood=i|Number=s|Person=3|Tense=i|Voice=a	5	PRED	_	t_25343|gloss=was-drinking
 5	καὶ	καί	c	c--------	_	0	COORD	_	t_25344|gloss=and
 6	ἦσθε	ἔσθω	v	v3siia---	Mood=i|Number=s|Person=3|Tense=i|Voice=a	5	PRED	_	t_25345|gloss=was-eating
 7	πολύτλας	πολύτλας	a	a-s---mn-	Case=n|Gender=m|Number=s	9	ATR	_	t_25346|gloss=much-enduring
 8	δῖος	δῖος	a	a-s---mn-	Case=n|Gender=m|Number=s	9	ATR	_	t_25347|gloss=godlike
-9	Ὀδυσσεὺς	ὀδυσσεύς	n	n-s---mn-	Case=n|Gender=m|Number=s	5	SBJ	_	t_25348|gloss=Odysseus
+9	Ὀδυσσεὺς	Ὀδυσσεύς	n	n-s---mn-	Case=n|Gender=m|Number=s	5	SBJ	_	t_25348|gloss=Odysseus
 10	ἁρπαλέως	ἁρπαλέος	d	d--------	_	5	ADV	_	t_25349|gloss=eagerly
 11	·	·	u	u--------	_	5	AuxK	_	t_25350|gloss=.
 
@@ -3059,7 +3059,7 @@
 # translation_lang = en
 # prose_translation = But white-armed Nausicaa had her mind on other things.
 1	αὐτὰρ	ἀτάρ	c	c--------	_	5	AuxY	_	t_25357|gloss=but
-2	Ναυσικάα	ναυσικάα	n	n-s---fn-	Case=n|Gender=f|Number=s	5	SBJ	_	t_25358|gloss=Nausicaa
+2	Ναυσικάα	Ναυσικάα	n	n-s---fn-	Case=n|Gender=f|Number=s	5	SBJ	_	t_25358|gloss=Nausicaa
 3	λευκώλενος	λευκώλενος	a	a-s---fn-	Case=n|Gender=f|Number=s	2	ATR	_	t_25359|gloss=white-armed
 4	ἄλλʼ	ἄλλος	a	a-p---na-	Case=a|Gender=n|Number=p	5	OBJ	_	t_25360|gloss=other-things
 5	ἐνόησεν	νοέω	v	v3saia---	Mood=i|Number=s|Person=3|Tense=a|Voice=a	0	PRED	_	t_25361|gloss=had-in-mind
@@ -3090,7 +3090,7 @@
 18	,	,	u	u--------	_	27	AuxX	_	t_25380|gloss=,
 19	ὤτρυνεν	ὀτρύνω	v	v3saia---	Mood=i|Number=s|Person=3|Tense=a|Voice=a	27	PRED	_	t_25381|gloss=she-urged-on
 20	δʼ	δέ	g	g--------	_	27	AuxY	_	t_25382|gloss=and
-21	Ὀδυσῆα	ὀδυσσεύς	n	n-s---ma-	Case=a|Gender=m|Number=s	19	OBJ	_	t_25383|gloss=Odysseus
+21	Ὀδυσῆα	Ὀδυσσεύς	n	n-s---ma-	Case=a|Gender=m|Number=s	19	OBJ	_	t_25383|gloss=Odysseus
 22	,	,	u	u--------	_	27	AuxX	_	t_25384|gloss=,
 23	ἔπος	ἔπος	n	n-s---na-	Case=a|Gender=n|Number=s	25	OBJ	_	t_25385|gloss=word
 24	τʼ	τε	g	g--------	_	27	AuxY	_	t_25386|gloss=and
@@ -3126,7 +3126,7 @@
 19	σέ	σύ	p	p-s---ma-	Case=a|Gender=m|Number=s	23	SBJ	_	t_25410|gloss=you
 20	φημι	φημί	v	v1spia---	Mood=i|Number=s|Person=1|Tense=p|Voice=a	15	ATR	_	t_25411|gloss=I-tell
 21	πάντων	πᾶς	a	a-p---mg-	Case=g|Gender=m|Number=p	22	ATR	_	t_25412|gloss=of-all
-22	Φαιήκων	φαίαξ	n	n-p---mg-	Case=g|Gender=m|Number=p	23	OBJ	_	t_25413|gloss=of-the-phaeacians
+22	Φαιήκων	Φαίαξ	n	n-p---mg-	Case=g|Gender=m|Number=p	23	OBJ	_	t_25413|gloss=of-the-Phaeacians
 23	εἰδησέμεν	εἴδω	v	v--fna---	Mood=n|Tense=f|Voice=a	20	OBJ	_	t_25414|gloss=you-shall-come-to-know
 24	ὅσσοι	ὅσος	a	a-p---mn-	Case=n|Gender=m|Number=p	26	SBJ	_	t_25415|gloss=[the-number-of]-as-many-as
 25	ἄριστοι	ἄριστος	a	a-p---mns	Case=n|Degree=s|Gender=m|Number=p	26	PNOM	_	t_25416|gloss=are-best
@@ -3191,7 +3191,7 @@
 # text = αὐτὰρ ἐπὴν πόλιος ἐπιβήομεν , ἣν πέρι πύργος ὑψηλός , καλὸς δὲ λιμὴν ἑκάτερθε πόληος , λεπτὴ δʼ εἰσίθμη [0] [1] ·
 # sentence_id = 151
 # translation_lang = en
-# prose_translation = But when we [0] set foot upon the city — around which [is] a high wall, and [there is] a beautiful harbor on either side of the city, and the entrance [is] narrow —
+# prose_translation = But when we set foot upon the city — around which [is] a high wall, and [there is] a beautiful harbor on either side of the city, and the entrance [is] narrow —
 1	αὐτὰρ	ἀτάρ	g	g--------	_	20	AuxY	_	t_25454|gloss=but
 2	ἐπὴν	ἐπήν	c	c--------	_	20	AuxC	_	t_25455|gloss=when
 3	πόλιος	πόλις	n	n-s---fg-	Case=g|Gender=f|Number=s	4	OBJ	_	t_25456|gloss=of-the-city
@@ -3250,7 +3250,7 @@
 4	σφʼ	σφεῖς	p	p-p---md-	Case=d|Gender=m|Number=p	14	OBJ	_	t_25489|gloss=them
 5	ἀγορὴ	ἀγορά	n	n-s---fn-	Case=n|Gender=f|Number=s	14	SBJ	_	t_25490|gloss=assembly-place
 6	καλὸν	καλός	a	a-s---na-	Case=a|Gender=n|Number=s	7	ATR	_	t_25491|gloss=fine
-7	Ποσιδήιον	ποσιδήιος	n	n-s---na-	Case=a|Gender=n|Number=s	14	OBJ	_	t_25492|gloss=of-Poseidon
+7	Ποσιδήιον	Ποσιδήιος	n	n-s---na-	Case=a|Gender=n|Number=s	14	OBJ	_	t_25492|gloss=of-Poseidon
 8	ἀμφίς	ἀμφίς	r	r--------	_	14	AuxP	_	t_25493|gloss=apart
 9	,	,	u	u--------	_	13	AuxX	_	t_25494|gloss=,
 10	ῥυτοῖσιν	ῥυτός	a	a-p---md-	Case=d|Gender=m|Number=p	11	ATR	_	t_25495|gloss=quarried
@@ -3288,7 +3288,7 @@
 # prose_translation = For it is not bow and quiver that the Phaeacians care about, but masts and oars of ships, and the well-balanced ships in which they delight as they cross the grey sea.
 1	οὐ	οὐ	d	d--------	_	5	AuxZ	_	t_25515|gloss=not
 2	γὰρ	γάρ	g	g--------	_	4	AuxY	_	t_25516|gloss=for
-3	Φαιήκεσσι	φαίαξ	n	n-p---md-	Case=d|Gender=m|Number=p	4	OBJ	_	t_25517|gloss=to-the-Phaeacians
+3	Φαιήκεσσι	Φαίαξ	n	n-p---md-	Case=d|Gender=m|Number=p	4	OBJ	_	t_25517|gloss=to-the-Phaeacians
 4	μέλει	μέλω	v	v3spia---	Mood=i|Number=s|Person=3|Tense=p|Voice=a	0	PRED	_	t_25518|gloss=is-a-care
 5	βιὸς	βιός	n	n-s---mn-	Case=n|Gender=m|Number=s	7	SBJ	_	t_25519|gloss=bow
 6	οὐ	οὐ	d	d--------	_	8	AuxZ	_	t_25520|gloss=nor
@@ -3349,7 +3349,7 @@
 2	νύ	νῦν	d	d--------	_	5	ADV	_	t_25557|gloss=now
 3	τις	τις	p	p-s---mn-	Case=n|Gender=m|Number=s	5	SBJ	_	t_25558|gloss=someone
 4	ὧδʼ	ὧδε	d	d--------	_	5	ADV	_	t_25559|gloss=thus
-5	εἴπῃσι	εἶπον	v	v3sasa---	Mood=s|Number=s|Person=3|Tense=a|Voice=a	1	PRED	_	t_25560|gloss=might-say
+5	εἴπῃσι	λέγω	v	v3sasa---	Mood=s|Number=s|Person=3|Tense=a|Voice=a	1	PRED	_	t_25560|gloss=might-say
 6	κακώτερος	κακός	a	a-s---mnc	Case=n|Degree=c|Gender=m|Number=s	3	ATR	_	t_25561|gloss=meaner
 7	ἀντιβολήσας	ἀντιβολέω	v	v-sapamn-	Case=n|Gender=m|Mood=p|Number=s|Tense=a|Voice=a	5	ADV	_	t_25562|gloss=having-met-[me]
 8	·	·	u	u--------	_	1	AuxK	_	t_25563|gloss=·
@@ -3359,10 +3359,10 @@
 # sentence_id = 160
 # translation_lang = en
 # prose_translation = And who is this stranger that follows Nausicaa, both handsome and tall?
-1	τίς	τις	p	p-s---mn-	Case=n|Gender=m|Number=s	10	ATR	_	t_25564|gloss=who
+1	τίς	τίς	p	p-s---mn-	Case=n|Gender=m|Number=s	10	ATR	_	t_25564|gloss=who
 2	δʼ	δέ	g	g--------	_	0	COORD	_	t_25565|gloss=and
 3	ὅδε	ὅδε	p	p-s---mn-	Case=n|Gender=m|Number=s	10	ATR	_	t_25566|gloss=this
-4	Ναυσικάᾳ	ναυσικάα	n	n-s---fd-	Case=d|Gender=f|Number=s	5	OBJ	_	t_25567|gloss=Nausicaa
+4	Ναυσικάᾳ	Ναυσικάα	n	n-s---fd-	Case=d|Gender=f|Number=s	5	OBJ	_	t_25567|gloss=Nausicaa
 5	ἕπεται	ἕπομαι	v	v3spie---	Mood=i|Number=s|Person=3|Tense=p|Voice=e	2	PRED	_	t_25568|gloss=follows
 6	καλός	καλός	a	a-s---mn-	Case=n|Gender=m|Number=s	9	ATR	_	t_25569|gloss=handsome
 7	τε	τε	g	g--------	_	9	AuxY	_	t_25570|gloss=and
@@ -3389,7 +3389,7 @@
 # prose_translation = he will indeed then be a husband for her
 1	πόσις	πόσις	n	n-s---mn-	Case=n|Gender=m|Number=s	4	PNOM	_	t_25580|gloss=husband
 2	νύ	νῦν	d	d--------	_	4	ADV	_	t_25581|gloss=indeed
-3	οἱ	ὁ	p	p-s---fd-	Case=d|Gender=f|Number=s	4	OBJ	_	t_25582|gloss=for-her
+3	οἱ	ἕ	p	p-s---fd-	Case=d|Gender=f|Number=s	4	OBJ	_	t_25582|gloss=for-her
 4	ἔσσεται	εἰμί	v	v3sfim---	Mood=i|Number=s|Person=3|Tense=f|Voice=m	0	PRED	_	t_25583|gloss=will-be
 5	αὐτῇ	αὐτός	a	a-s---fd-	Case=d|Gender=f|Number=s	3	AuxZ	_	t_25584|gloss=her-own
 6	.	.	u	u--------	_	4	AuxK	_	t_25585|gloss=.
@@ -3424,7 +3424,7 @@
 # prose_translation = Or else some much-prayed-for god has come down from heaven for her, having heard her prayer, and he will have her as his wife all her days.
 1	ἤ	ἤ	c	c--------	_	12	AuxY	_	t_25603|gloss=or
 2	τίς	τις	p	p-s---mn-	Case=n|Gender=m|Number=s	6	ATR	_	t_25604|gloss=some
-3	οἱ	ὁ	p	p-s---fd-	Case=d|Gender=f|Number=s	7	OBJ	_	t_25605|gloss=for-her
+3	οἱ	ἕ	p	p-s---fd-	Case=d|Gender=f|Number=s	7	OBJ	_	t_25605|gloss=for-her
 4	εὐξαμένῃ	εὔχομαι	v	v-sapmfd-	Case=d|Gender=f|Mood=p|Number=s|Tense=a|Voice=m	3	ATV	_	t_25606|gloss=having-prayed
 5	πολυάρητος	πολυάρητος	a	a-s---mn-	Case=n|Gender=m|Number=s	6	ATR	_	t_25607|gloss=much-prayed-for
 6	θεὸς	θεός	n	n-s---mn-	Case=n|Gender=m|Number=s	7	SBJ	_	t_25608|gloss=god
@@ -3468,9 +3468,9 @@
 5	ἀτιμάζει	ἀτιμάζω	v	v3spia---	Mood=i|Number=s|Person=3|Tense=p|Voice=a	0	PRED	_	t_25634|gloss=she-despises
 6	κατὰ	κατά	r	r--------	_	8	AuxP	_	t_25635|gloss=throughout
 7	δῆμον	δῆμος	n	n-s---ma-	Case=a|Gender=m|Number=s	6	ADV	_	t_25636|gloss=land
-8	Φαίηκας	φαίαξ	n	n-p---ma-	Case=a|Gender=m|Number=p	5	OBJ	_	t_25637|gloss=Phaeacians
+8	Φαίηκας	Φαίαξ	n	n-p---ma-	Case=a|Gender=m|Number=p	5	OBJ	_	t_25637|gloss=Phaeacians
 9	,	,	u	u--------	_	12	AuxX	_	t_25638|gloss=,
-10	τοί	τοι	p	p-p---mn-	Case=n|Gender=m|Number=p	12	SBJ	_	t_25639|gloss=who
+10	τοί	ὁ	p	p-p---mn-	Case=n|Gender=m|Number=p	12	SBJ	_	t_25639|gloss=who
 11	μιν	μιν	p	p-s---ma-	Case=a|Gender=m|Number=s	12	OBJ	_	t_25640|gloss=her
 12	μνῶνται	μνάομαι	v	v3ppie---	Mood=i|Number=p|Person=3|Tense=p|Voice=e	8	ATR	_	t_25641|gloss=are-wooing
 13	πολέες	πολύς	a	a-p---mn-	Case=n|Gender=m|Number=p	15	ATR	_	t_25642|gloss=many
@@ -3502,7 +3502,7 @@
 # prose_translation = "And I will not blame any other [girl], whoever does such things, who mingles with men, acting against the will of her dear father and mother, before she comes to open marriage."
 1	καὶ	καί	d	d--------	_	3	AuxZ	_	t_25657|gloss=and
 2	δʼ	δέ	g	g--------	_	0	COORD	_	t_25658|gloss=but
-3	ἄλλῃ	ἄλλῃ	a	a-s---fd-	Case=d|Gender=f|Number=s	4	OBJ	_	t_25659|gloss=another
+3	ἄλλῃ	ἄλλος	a	a-s---fd-	Case=d|Gender=f|Number=s	4	OBJ	_	t_25659|gloss=another
 4	νεμεσῶ	νεμεσάω	v	v1spsa---	Mood=s|Number=s|Person=1|Tense=p|Voice=a	2	PRED	_	t_25660|gloss=I-will-blame
 5	,	,	u	u--------	_	13	AuxX	_	t_25661|gloss=,
 6	ἥ	ὅς	p	p-s---fn-	Case=n|Gender=f|Number=s	13	SBJ	_	t_25662|gloss=who
@@ -3563,7 +3563,7 @@
 1	δήεις	δήω	v	v2spia---	Mood=i|Number=s|Person=2|Tense=p|Voice=a	0	PRED	_	t_25705|gloss=you-will-find
 2	ἀγλαὸν	ἀγλαός	a	a-s---na-	Case=a|Gender=n|Number=s	3	ATR	_	t_25706|gloss=splendid
 3	ἄλσος	ἄλσος	n	n-s---na-	Case=a|Gender=n|Number=s	1	OBJ	_	t_25707|gloss=grove
-4	Ἀθήνης	ἀθήνη	n	n-s---fg-	Case=g|Gender=f|Number=s	3	ATR	_	t_25708|gloss=of-Athena
+4	Ἀθήνης	Ἀθήνη	n	n-s---fg-	Case=g|Gender=f|Number=s	3	ATR	_	t_25708|gloss=of-Athena
 5	ἄγχι	ἄγχι	r	r--------	_	1	AuxP	_	t_25709|gloss=near
 6	κελεύθου	κέλευθος	n	n-s---fg-	Case=g|Gender=f|Number=s	5	ADV	_	t_25710|gloss=the-path
 7	αἰγείρων	αἴγειρος	n	n-p---fg-	Case=g|Gender=f|Number=p	3	ATR	_	t_25711|gloss=of-poplars
@@ -3647,7 +3647,7 @@
 8	,	,	u	u--------	_	2	AuxX	_	t_25763|gloss=,
 9	καὶ	καί	d	d--------	_	10	AuxZ	_	t_25764|gloss=and
 10	τότε	τότε	d	d--------	_	15	ADV	_	t_25765|gloss=then
-11	Φαιήκων	φαίαξ	n	n-p---mg-	Case=g|Gender=m|Number=p	14	ATR	_	t_25766|gloss=of-the-Phaeacians
+11	Φαιήκων	Φαίαξ	n	n-p---mg-	Case=g|Gender=m|Number=p	14	ATR	_	t_25766|gloss=of-the-Phaeacians
 12	ἴμεν	εἶμι	v	v--pna---	Mood=n|Tense=p|Voice=a	15	PRED	_	t_25767|gloss=go
 13	ἐς	εἰς	r	r--------	_	12	AuxP	_	t_25768|gloss=into
 14	πόλιν	πόλις	n	n-s---fa-	Case=a|Gender=f|Number=s	13	OBJ	_	t_25769|gloss=city
@@ -3657,7 +3657,7 @@
 18	πατρὸς	πατήρ	n	n-s---mg-	Case=g|Gender=m|Number=s	21	ATR	_	t_25773|gloss=of-father
 19	ἐμοῦ	ἐγώ	a	a-s---mg-	Case=g|Gender=m|Number=s	18	ATR	_	t_25774|gloss=my
 20	μεγαλήτορος	μεγαλήτωρ	a	a-s---mg-	Case=g|Gender=m|Number=s	21	ATR	_	t_25775|gloss=great-hearted
-21	Ἀλκινόοιο	ἀλκίνοος	n	n-s---mg-	Case=g|Gender=m|Number=s	17	ATR	_	t_25776|gloss=Alcinous
+21	Ἀλκινόοιο	Ἀλκίνοος	n	n-s---mg-	Case=g|Gender=m|Number=s	17	ATR	_	t_25776|gloss=Alcinous
 22	.	.	u	u--------	_	15	AuxK	_	t_25777|gloss=.
 
 
@@ -3690,11 +3690,11 @@
 6	τοῖσι	ὁ	p	p-p---md-	Case=d|Gender=m|Number=p	5	OBJ	_	t_25794|gloss=for-them
 7	τέτυκται	τεύχω	v	v3srie---	Mood=i|Number=s|Person=3|Tense=r|Voice=e	0	PRED	_	t_25795|gloss=has-been-made
 8	δώματα	δῶμα	n	n-p---nn-	Case=n|Gender=n|Number=p	7	SBJ	_	t_25796|gloss=halls
-9	Φαιήκων	φαίαξ	n	n-p---mg-	Case=g|Gender=m|Number=p	8	ATR	_	t_25797|gloss=of-the-Phaeacians
+9	Φαιήκων	Φαίαξ	n	n-p---mg-	Case=g|Gender=m|Number=p	8	ATR	_	t_25797|gloss=of-the-Phaeacians
 10	,	,	u	u--------	_	15	AuxX	_	t_25798|gloss=,
 11	οἷος	οἷος	a	a-s---mn-	Case=n|Gender=m|Number=s	15	PNOM	_	t_25799|gloss=such-as
 12	δόμος	δόμος	n	n-s---mn-	Case=n|Gender=m|Number=s	15	SBJ	_	t_25800|gloss=is-the-house
-13	Ἀλκινόοιο	ἀλκίνοος	n	n-s---mg-	Case=g|Gender=m|Number=s	12	ATR	_	t_25801|gloss=of-Alcinous
+13	Ἀλκινόοιο	Ἀλκίνοος	n	n-s---mg-	Case=g|Gender=m|Number=s	12	ATR	_	t_25801|gloss=of-Alcinous
 14	ἥρωος	ἥρως	n	n-s---mg-	Case=g|Gender=m|Number=s	13	ATR	_	t_25802|gloss=the-hero
 15	[0]	[0]	-	---------	_	8	ATR	_	e_207
 16	.	.	u	u--------	_	7	AuxK	_	t_25803|gloss=.
@@ -3757,7 +3757,7 @@
 # prose_translation = And her handmaids sat behind her.
 1	δμωαὶ	δμωή	n	n-p---fn-	Case=n|Gender=f|Number=p	4	SBJ	_	t_25843|gloss=handmaids
 2	δέ	δέ	g	g--------	_	0	COORD	_	t_25844|gloss=and
-3	οἱ	ὁ	p	p-s---fd-	Case=d|Gender=f|Number=s	4	ADV	_	t_25845|gloss=her
+3	οἱ	ἕ	p	p-s---fd-	Case=d|Gender=f|Number=s	4	ADV	_	t_25845|gloss=her
 4	εἵατʼ	ἧμαι	v	v3plim---	Mood=i|Number=p|Person=3|Tense=l|Voice=m	2	PRED	_	t_25846|gloss=sat
 5	ὄπισθεν	ὄπισθεν	d	d--------	_	4	ADV	_	t_25847|gloss=behind
 6	.	.	u	u--------	_	2	AuxK	_	t_25848|gloss=.
@@ -3819,7 +3819,7 @@
 # prose_translation = If that lady herself is kindly disposed toward you in her heart, then there is hope for you afterward to see your dear ones and to reach your well-built house and your native land.
 1	εἴ	εἰ	c	c--------	_	26	AuxC	_	t_25887|gloss=if
 2	κέν	ἄν	g	g--------	_	7	AuxZ	_	t_25888|gloss=perchance
-3	τοι	σύ	p	p-s----d-	Case=d|Number=s	7	OBJ	_	t_25889|gloss=for-you
+3	τοι	σύ	p	p2s---cd-	Case=d|Gender=c|Number=s|Person=2	7	OBJ	_	t_25889|gloss=for-you
 4	κείνη	ἐκεῖνος	a	a-s---fn-	Case=n|Gender=f|Number=s	7	SBJ	_	t_25890|gloss=that-lady
 5	γε	γε	g	g--------	_	4	AuxZ	_	t_25891|gloss=indeed
 6	φίλα	φίλος	a	a-p---na-	Case=a|Gender=n|Number=p	7	OBJ	_	t_25892|gloss=kindly
@@ -3828,7 +3828,7 @@
 9	θυμῷ	θυμός	n	n-s---md-	Case=d|Gender=m|Number=s	8	ADV	_	t_25895|gloss=heart
 10	,	,	u	u--------	_	1	AuxX	_	t_25896|gloss=,
 11	ἐλπωρή	ἐλπωρή	n	n-s---fn-	Case=n|Gender=f|Number=s	26	SBJ	_	t_25897|gloss=hope
-12	τοι	σύ	p	p-s---md-	Case=d|Gender=m|Number=s	26	ADV	_	t_25898|gloss=for-you
+12	τοι	σύ	p	p2s---cd-	Case=d|Gender=c|Number=s|Person=2	26	ADV	_	t_25898|gloss=for-you
 13	ἔπειτα	ἔπειτα	d	d--------	_	26	AuxY	_	t_25899|gloss=afterward
 14	φίλους	φίλος	a	a-p---ma-	Case=a|Gender=m|Number=p	16	OBJ	_	t_25900|gloss=dear-ones
 15	τʼ	τε	g	g--------	_	17	AuxY	_	t_25901|gloss=and
@@ -3906,7 +3906,7 @@
 9	πεζοὶ	πεζός	a	a-p---mn-	Case=n|Gender=m|Number=p	13	ATV	_	t_25947|gloss=on-foot
 10	ἀμφίπολοί	ἀμφίπολος	a	a-p---fn-	Case=n|Gender=f|Number=p	13	SBJ	_	t_25948|gloss=attendants
 11	τʼ	τε	g	g--------	_	13	AuxY	_	t_25949|gloss=and
-12	Ὀδυσεύς	ὀδυσσεύς	n	n-s---mn-	Case=n|Gender=m|Number=s	13	SBJ	_	t_25950|gloss=Odysseus
+12	Ὀδυσεύς	Ὀδυσσεύς	n	n-s---mn-	Case=n|Gender=m|Number=s	13	SBJ	_	t_25950|gloss=Odysseus
 13	τε	τε	g	g--------	_	8	COORD	_	t_25951|gloss=and
 14	,	,	u	u--------	_	16	AuxX	_	t_25952|gloss=,
 15	νόῳ	νόος	n	n-s---md-	Case=d|Gender=m|Number=s	17	ADV	_	t_25953|gloss=with-mind
@@ -3928,14 +3928,14 @@
 6	κλυτὸν	κλυτός	a	a-s---na-	Case=a|Gender=n|Number=s	7	ATR	_	t_25963|gloss=famous
 7	ἄλσος	ἄλσος	n	n-s---na-	Case=a|Gender=n|Number=s	8	OBJ	_	t_25964|gloss=grove
 8	ἵκοντο	ἱκνέομαι	v	v3paim---	Mood=i|Number=p|Person=3|Tense=a|Voice=m	4	PRED	_	t_25965|gloss=came-to
-9	ἱρὸν	ἱερόν	a	a-s---na-	Case=a|Gender=n|Number=s	7	ATR	_	t_25966|gloss=sacred
-10	Ἀθηναίης	ἀθήνη	n	n-s---fg-	Case=g|Gender=f|Number=s	7	ATR	_	t_25967|gloss=of-Athena
+9	ἱρὸν	ἱερός	a	a-s---na-	Case=a|Gender=n|Number=s	7	ATR	_	t_25966|gloss=sacred
+10	Ἀθηναίης	Ἀθήνη	n	n-s---fg-	Case=g|Gender=f|Number=s	7	ATR	_	t_25967|gloss=of-Athena
 11	,	,	u	u--------	_	14	AuxX	_	t_25968|gloss=,
 12	ἵνʼ	ἵνα	d	d--------	_	14	ADV	_	t_25969|gloss=where
 13	ἄρʼ	ἄρα	g	g--------	_	14	AuxY	_	t_25970|gloss=then
 14	ἕζετο	ἕζομαι	v	v3siie---	Mood=i|Number=s|Person=3|Tense=i|Voice=e	7	ATR	_	t_25971|gloss=sat-down
 15	δῖος	δῖος	a	a-s---mn-	Case=n|Gender=m|Number=s	16	ATR	_	t_25972|gloss=godlike
-16	Ὀδυσσεύς	ὀδυσσεύς	n	n-s---mn-	Case=n|Gender=m|Number=s	14	SBJ	_	t_25973|gloss=Odysseus
+16	Ὀδυσσεύς	Ὀδυσσεύς	n	n-s---mn-	Case=n|Gender=m|Number=s	14	SBJ	_	t_25973|gloss=Odysseus
 17	.	.	u	u--------	_	4	AuxK	_	t_25974|gloss=.
 
 
@@ -3946,7 +3946,7 @@
 1	αὐτίκʼ	αὐτίκα	d	d--------	_	3	ADV	_	t_25975|gloss=at-once
 2	ἔπειτʼ	ἔπειτα	d	d--------	_	3	ADV	_	t_25976|gloss=thereafter
 3	ἠρᾶτο	ἀράομαι	v	v3siie---	Mood=i|Number=s|Person=3|Tense=i|Voice=e	0	PRED	_	t_25977|gloss=he-prayed
-4	Διὸς	ζεύς	n	n-s---mg-	Case=g|Gender=m|Number=s	5	ATR	_	t_25978|gloss=of-Zeus
+4	Διὸς	Ζεύς	n	n-s---mg-	Case=g|Gender=m|Number=s	5	ATR	_	t_25978|gloss=of-Zeus
 5	κούρῃ	κόρη	n	n-s---fd-	Case=d|Gender=f|Number=s	3	OBJ	_	t_25979|gloss=to-the-daughter
 6	μεγάλοιο	μέγας	a	a-s---mg-	Case=g|Gender=m|Number=s	4	ATR	_	t_25980|gloss=great
 7	·	·	u	u--------	_	3	AuxK	_	t_25981|gloss=.
@@ -3960,10 +3960,10 @@
 2	μευ	ἐγώ	p	p-s---mg-	Case=g|Gender=m|Number=s	1	OBJ	_	t_25983|gloss=me
 3	,	,	u	u--------	_	7	AuxX	_	t_25984|gloss=,
 4	αἰγιόχοιο	αἰγίοχος	a	a-s---mg-	Case=g|Gender=m|Number=s	5	ATR	_	t_25985|gloss=aegis-bearing
-5	Διὸς	ζεύς	n	n-s---mg-	Case=g|Gender=m|Number=s	6	ATR	_	t_25986|gloss=of-Zeus
+5	Διὸς	Ζεύς	n	n-s---mg-	Case=g|Gender=m|Number=s	6	ATR	_	t_25986|gloss=of-Zeus
 6	τέκος	τέκος	n	n-s---nv-	Case=v|Gender=n|Number=s	7	ExD	_	t_25987|gloss=child
 7	,	,	u	u--------	_	1	APOS	_	t_25988|gloss=,
-8	Ἀτρυτώνη	ἀτρυτώνη	n	n-s---fv-	Case=v|Gender=f|Number=s	7	ExD	_	t_25989|gloss=Unwearied-One
+8	Ἀτρυτώνη	Ἀτρυτώνη	n	n-s---fv-	Case=v|Gender=f|Number=s	7	ExD	_	t_25989|gloss=Unwearied-One
 9	·	·	u	u--------	_	1	AuxK	_	t_25990|gloss=·
 
 
@@ -3999,7 +3999,7 @@
 1	δός	δίδωμι	v	v2sama---	Mood=m|Number=s|Person=2|Tense=a|Voice=a	0	PRED	_	t_26010|gloss=grant
 2	μʼ	ἐγώ	p	p-s---ma-	Case=a|Gender=m|Number=s	1	OBJ	_	t_26011|gloss=me
 3	ἐς	εἰς	r	r--------	_	6	AuxP	_	t_26012|gloss=to
-4	Φαίηκας	φαίαξ	n	n-p---ma-	Case=a|Gender=m|Number=p	3	OBJ	_	t_26013|gloss=Phaeacians
+4	Φαίηκας	Φαίαξ	n	n-p---ma-	Case=a|Gender=m|Number=p	3	OBJ	_	t_26013|gloss=Phaeacians
 5	φίλον	φίλος	a	a-s---ma-	Case=a|Gender=m|Number=s	7	AtvV	_	t_26014|gloss=dear
 6	ἐλθεῖν	ἔρχομαι	v	v--ana---	Mood=n|Tense=a|Voice=a	1	OBJ	_	t_26015|gloss=to-come
 7	ἠδʼ	ἠδέ	c	c--------	_	6	COORD	_	t_26016|gloss=and
@@ -4018,8 +4018,8 @@
 5	τοῦ	ὁ	p	p-s---mg-	Case=g|Gender=m|Number=s	7	OBJ	_	t_26023|gloss=him
 6	δʼ	δέ	g	g--------	_	0	COORD	_	t_26024|gloss=and
 7	ἔκλυε	κλύω	v	v3siia---	Mood=i|Number=s|Person=3|Tense=i|Voice=a	6	PRED	_	t_26025|gloss=heard
-8	Παλλὰς	παλλάς	n	n-s---fn-	Case=n|Gender=f|Number=s	9	ATR	_	t_26026|gloss=Pallas
-9	Ἀθήνη	ἀθήνη	n	n-s---fn-	Case=n|Gender=f|Number=s	7	SBJ	_	t_26027|gloss=Athena
+8	Παλλὰς	Παλλάς	n	n-s---fn-	Case=n|Gender=f|Number=s	9	ATR	_	t_26026|gloss=Pallas
+9	Ἀθήνη	Ἀθήνη	n	n-s---fn-	Case=n|Gender=f|Number=s	7	SBJ	_	t_26027|gloss=Athena
 10	.	.	u	u--------	_	6	AuxK	_	t_26028|gloss=.
 
 
@@ -4056,7 +4056,7 @@
 3	ἐπιζαφελῶς	ἐπιζάφελος	d	d--------	_	4	ADV	_	t_26043|gloss=furiously
 4	μενέαινεν	μενεαίνω	v	v3siia---	Mood=i|Number=s|Person=3|Tense=i|Voice=a	2	PRED	_	t_26044|gloss=raged
 5	ἀντιθέῳ	ἀντίθεος	a	a-s---md-	Case=d|Gender=m|Number=s	6	ATR	_	t_26045|gloss=godlike
-6	Ὀδυσῆι	ὀδυσσεύς	n	n-s---md-	Case=d|Gender=m|Number=s	4	OBJ	_	t_26046|gloss=Odysseus
+6	Ὀδυσῆι	Ὀδυσσεύς	n	n-s---md-	Case=d|Gender=m|Number=s	4	OBJ	_	t_26046|gloss=Odysseus
 7	πάρος	πάρος	c	c--------	_	4	AuxC	_	t_26047|gloss=before
 8	ἣν	ὅς	a	a-s---fa-	Case=a|Gender=f|Number=s	9	ATR	_	t_26048|gloss=his-own
 9	γαῖαν	γαῖα	n	n-s---fa-	Case=a|Gender=f|Number=s	10	OBJ	_	t_26049|gloss=land

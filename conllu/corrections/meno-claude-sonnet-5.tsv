@@ -25,8 +25,274 @@ t_9819	σκοποῦμεν	=	v	v1ppia---	Mood=i|Number=p|Person=1|Tense=p|Voice=
 t_10717	ὑπισχνουμένων	=	v	v-pppemg-	Case=g|Gender=m|Mood=p|Number=p|Tense=p|Voice=e	=	=	=	capital inside the word; participle
 t_11105	ὡμολογήκαμεν	=	=	v1pria---	Mood=i|Number=p|Person=1|Tense=r|Voice=a	=	=	=	capitals inside the word; 1st plural perfect
 t_11181	γιγνομένων	=	v	v-pppemg-	Case=g|Gender=m|Mood=p|Number=p|Tense=p|Voice=e	=	=	=	capital inside the word; participle
-t_12053	=	ὁποτεροσοῦν	a	a-s---nn-	=	=	=	=	indefinite ὁποτεροσοῦν, not a verb
+t_12053	=	ὁπότερος	a	a-s---nn-	=	=	=	=	indefinite ὁποτεροσοῦν, not a verb
 t_510	=	εἰμί	=	=	=	=	=	=	ὦ, present subjunctive of εἰμί, "I may be" (lemma was the particle ὦ)
 t_1625	=	εἰμί	=	=	=	=	=	=	ὦ, present subjunctive of εἰμί, "I may be" (lemma was the particle ὦ)
 t_7918	=	καρτέρημα	=	=	=	=	=	=	καρτερήματα: lemma καρτέρημα (was παράπτωμα; OGA's lemmatiser chose a different word)
 t_12398	=	εὐδοξία	=	=	=	=	=	=	εὐδοξίᾳ: lemma εὐδοξία (was εὐνομία; OGA's lemmatiser chose a different word)
+lemma:γίνομαι	=	γίγνομαι	=	=	=	=	=	=	one word with γίγνομαι, its dictionary spelling
+lemma:γοργίας	=	Γοργίας	=	=	=	=	=	=	a name: a capital
+lemma:δίποδος	=	δίπους	=	=	=	=	=	=	δίπους, not δίποδος
+lemma:δαίδαλος	=	Δαίδαλος	=	=	=	=	=	=	a name: a capital
+lemma:εἶπον	=	λέγω	=	=	=	=	=	=	one verb with λέγω, as the other works have it
+lemma:εὐθύς2	=	εὐθύς	=	=	=	=	=	=	one word with εὐθύς: the homograph number goes
+lemma:εὔδωρος	=	Εὔδωρος	=	=	=	=	=	=	a name: a capital
+lemma:ζεύς	=	Ζεύς	=	=	=	=	=	=	a name: a capital
+lemma:θέογνις	=	Θέογνις	=	=	=	=	=	=	a name: a capital
+lemma:θεμιστοκλῆς	=	Θεμιστοκλῆς	=	=	=	=	=	=	a name: a capital
+lemma:θεοπρόπος	=	θεόμαντις	=	=	=	=	=	=	θεόμαντις, not θεοπρόπος
+lemma:θεσσαλός	=	Θεσσαλός	=	=	=	=	=	=	a name: a capital
+lemma:θεῖος2	=	θεῖος	=	=	=	=	=	=	one word with θεῖος: the homograph number goes
+lemma:θηβαῖος	=	Θηβαῖος	=	=	=	=	=	=	a name: a capital
+lemma:θουκυδίδης	=	Θουκυδίδης	=	=	=	=	=	=	a name: a capital
+lemma:καταγνύναι	=	κατάγνυμι	=	=	=	=	=	=	κατάγνυμι, not καταγνύναι
+lemma:κατεπαείδω	=	κατεπᾴδω	=	=	=	=	=	=	κατεπᾴδω, not κατεπαείδω
+lemma:κλεόφαντος	=	Κλεόφαντος	=	=	=	=	=	=	a name: a capital
+lemma:λάκων	=	Λάκων	=	=	=	=	=	=	a name: a capital
+lemma:λάρισα	=	Λάρισα	=	=	=	=	=	=	a name: a capital
+lemma:λέγω3	=	λέγω	=	=	=	=	=	=	one word with λέγω: the homograph number goes
+lemma:λαρισαῖος	=	Λαρισαῖος	=	=	=	=	=	=	a name: a capital
+lemma:λυσίμαχος	=	Λυσίμαχος	=	=	=	=	=	=	a name: a capital
+lemma:μένων	=	Μένων	=	=	=	=	=	=	a name: a capital
+lemma:μελησίας	=	Μελησίας	=	=	=	=	=	=	a name: a capital
+lemma:νάρκαι	=	νάρκα	=	=	=	=	=	=	νάρκα, not νάρκαι
+lemma:ξάνθιος	=	Ξανθίας	=	=	=	=	=	=	Ξανθίας, not ξάνθιος
+lemma:ξάνθιππος	=	Ξάνθιππος	=	=	=	=	=	=	a name: a capital
+lemma:ξένος1	=	ξένος	=	=	=	=	=	=	one word with ξένος: the homograph number goes
+lemma:πάραλος	=	Πάραλος	=	=	=	=	=	=	a name: a capital
+lemma:πίνδαρος	=	Πίνδαρος	=	=	=	=	=	=	a name: a capital
+lemma:παράκειμαι	=	παρατείνω	=	=	=	=	=	=	παρατείνω, not παράκειμαι
+lemma:παραχώννυμι	=	παρέχω	=	=	=	=	=	=	παρέχω, not παραχώννυμι
+lemma:περικλῆς	=	Περικλῆς	=	=	=	=	=	=	a name: a capital
+lemma:πλευρόν	=	πλευρά	=	=	=	=	=	=	πλευρά, not πλευρόν
+lemma:πλοῦτος1	=	πλοῦτος	=	=	=	=	=	=	one word with πλοῦτος: the homograph number goes
+lemma:πολυκράτης	=	Πολυκράτης	=	=	=	=	=	=	a name: a capital
+lemma:προσαναπληρώω	=	προσαναπληρόω	=	=	=	=	=	=	προσαναπληρόω, not προσαναπληρώω
+lemma:προσερωτάω	=	προσανερωτάω	=	=	=	=	=	=	προσανερωτάω, not προσερωτάω
+lemma:πρωταγόρας	=	Πρωταγόρας	=	=	=	=	=	=	a name: a capital
+lemma:πρόδικος	=	Πρόδικος	=	=	=	=	=	=	a name: a capital
+lemma:σθένω	=	σθένος	=	=	=	=	=	=	σθένος, not σθένω
+lemma:σωκράτης	=	Σωκράτης	=	=	=	=	=	=	a name: a capital
+lemma:σώζω	=	σῴζω	=	=	=	=	=	=	one word with σῴζω, its dictionary spelling
+lemma:τειρεσίης	=	Τειρεσίης	=	=	=	=	=	=	a name: a capital
+lemma:τᾶν	=	ὁ	=	=	=	=	=	=	ὁ, not τᾶν
+lemma:φειδίας	=	Φειδίας	=	=	=	=	=	=	a name: a capital
+lemma:φερσεφόνη	=	Φερσεφόνη	=	=	=	=	=	=	a name: a capital
+lemma:χρώς	=	χρόα	=	=	=	=	=	=	χρόα, not χρώς
+lemma:ψεῦδος	=	ψεῦσμα	=	=	=	=	=	=	ψεῦσμα, not ψεῦδος
+lemma:ἀθήναιος	=	Ἀθηναῖος	=	=	=	=	=	=	one word with Ἀθηναῖος, its dictionary spelling
+lemma:ἀλεξίδημος	=	Ἀλεξίδημος	=	=	=	=	=	=	a name: a capital
+lemma:ἀλευαδεύς	=	Ἀλευάδης	=	=	=	=	=	=	Ἀλευάδης, not ἀλευαδεύς
+lemma:ἀναμιμνῄσκω	=	ἀναμιμνήσκω	=	=	=	=	=	=	one word with ἀναμιμνήσκω, its dictionary spelling
+lemma:ἀναφέρω	=	ἀναρτάω	=	=	=	=	=	=	ἀναρτάω, not ἀναφέρω
+lemma:ἀνθεμίων	=	Ἀνθεμίων	=	=	=	=	=	=	a name: a capital
+lemma:ἀνύω	=	Ἄνυτος	=	=	=	=	=	=	Ἄνυτος, not ἀνύω
+lemma:ἀπέρχομαι	=	ἄπειμι2	=	=	=	=	=	=	ἄπειμι2, not ἀπέρχομαι
+lemma:ἀποθνῄσκω	=	ἀποθνήσκω	=	=	=	=	=	=	one word with ἀποθνήσκω, its dictionary spelling
+lemma:ἀρίστιππος	=	Ἀρίστιππος	=	=	=	=	=	=	a name: a capital
+lemma:ἀριστείδης	=	Ἀριστείδης	=	=	=	=	=	=	a name: a capital
+lemma:ἁμαρτάνω	=	ἡμαρτημένως	=	=	=	=	=	=	ἡμαρτημένως, not ἁμαρτάνω
+lemma:ἄλλῃ	=	ἄλλος	=	=	=	=	=	=	ἄλλος, not ἄλλῃ
+lemma:ἄνυτος	=	Ἄνυτος	=	=	=	=	=	=	a name: a capital
+lemma:ἄριστον	=	ἄριστος	=	=	=	=	=	=	ἄριστος, not ἄριστον
+lemma:ἄω	=	εἰμί	=	=	=	=	=	=	εἰμί, not ἄω
+lemma:ἐμπεδοκλῆς	=	Ἐμπεδοκλῆς	=	=	=	=	=	=	a name: a capital
+lemma:ἐντάσιος	=	ἔντασις	=	=	=	=	=	=	ἔντασις, not ἐντάσιος
+lemma:ἐξακούω	=	ἐξακέομαι	=	=	=	=	=	=	ἐξακέομαι, not ἐξακούω
+lemma:ἐπέμπω	=	πέμπω	=	=	=	=	=	=	πέμπω, not ἐπέμπω
+lemma:ἐπεγερθείς	=	ἐπεγείρω	=	=	=	=	=	=	ἐπεγείρω, not ἐπεγερθείς
+lemma:ἐρέω	=	ἐρῶ	=	=	=	=	=	=	one word with ἐρῶ, its dictionary spelling
+lemma:ἐργαστικός	=	ἐργατικός	=	=	=	=	=	=	ἐργατικός, not ἐργαστικός
+lemma:ἑλλάς	=	Ἑλλάς	=	=	=	=	=	=	a name: a capital
+lemma:ἕλλην	=	Ἕλλην	=	=	=	=	=	=	a name: a capital
+lemma:ἡμεῖς	=	ἥμισυς	=	=	=	=	=	=	ἥμισυς, not ἡμεῖς
+lemma:ἡρακλέης	=	Ἡρακλέης	=	=	=	=	=	=	a name: a capital
+lemma:ἤ1	=	ἤ	=	=	=	=	=	=	one word with ἤ: the homograph number goes
+lemma:ἰσμηνίας	=	Ἰσμηνίας	=	=	=	=	=	=	a name: a capital
+lemma:ἱερεία	=	ἱέρεια	=	=	=	=	=	=	one word with ἱέρεια, its dictionary spelling
+lemma:ὁμοιότατος	=	ὅμοιος	=	=	=	=	=	=	ὅμοιος, not ὁμοιότατος
+lemma:ὁποτεροσοῦν	=	ὁπότερος	=	=	=	=	=	=	ὁπότερος, not ὁποτεροσοῦν
+lemma:ὅμηρος	=	Ὅμηρος	=	=	=	=	=	=	a name: a capital
+lemma:ὑγία	=	ὑγίεια	=	=	=	=	=	=	ὑγίεια, not ὑγία
+lemma:ὑπόμνησις	=	ἀνάμνησις	=	=	=	=	=	=	ἀνάμνησις, not ὑπόμνησις
+lemma:ᾅδης	=	ᾍδης	=	=	=	=	=	=	a name: a capital
+t_42	=	Μένων	=	=	=	=	=	=	Μένων, not μένω
+t_95	=	=	n	n-p---ma-	Case=a|Gender=m|Number=p	=	=	=	accusative masculine plural noun (was aorist active participle nominative masculine singular)
+t_99	=	=	=	=	=	=	=	of-the-Aleuadae	a name: a capital
+t_109	=	=	=	=	=	=	=	Aristippus	a name: a capital
+t_114	=	=	=	=	=	=	=	Thessalians	a name: a capital
+t_168	=	Μένων	=	=	=	=	=	=	Μένων, not μένω
+t_263	=	Μένων	=	=	=	=	=	=	Μένων, not μένω
+t_398	=	=	n	n-s---md-	Case=d|Gender=m|Number=s	=	=	=	masculine (was feminine)
+t_425	=	Μένων	=	=	=	=	=	=	Μένων, not μένω
+t_449	=	=	v	v3siia---	Mood=i|Number=s|Person=3|Tense=i|Voice=a	=	=	he-was-saying	imperfect indicative 3rd (was present imperative 2nd); was glossed "were-saying"
+t_494	=	Μένων	=	=	=	=	=	=	Μένων, not μένω
+t_619	=	=	a	a-s---fg-	Case=g|Gender=f|Number=s	=	=	=	genitive (was nominative)
+t_692	=	Μένων	=	=	=	=	=	=	Μένων, not μένω
+t_698	=	=	n	n-s---na-	Case=a|Gender=n|Number=s	=	=	a-swarm	accusative neuter (was genitive feminine); was glossed "swarm"
+t_709	=	Μένων	=	=	=	=	=	=	Μένων, not μένω
+t_739	=	=	v	v2saim---	Mood=i|Number=s|Person=2|Tense=a|Voice=m	=	=	=	aorist middle indicative 2nd (was present active subjunctive 1st)
+t_786	=	=	v	v2saim---	Mood=i|Number=s|Person=2|Tense=a|Voice=m	=	=	=	middle indicative 2nd (was active subjunctive 1st)
+t_812	=	=	v	v1saia---	Mood=i|Number=s|Person=1|Tense=a|Voice=a	=	=	=	1st singular (was 3rd plural)
+t_823	=	Μένων	=	=	=	=	=	=	Μένων, not μένω
+t_825	=	=	p	p-s---nd-	Case=d|Gender=n|Number=s	=	=	=	dative singular (was accusative plural)
+t_933	=	Μένων	=	=	=	=	=	=	Μένων, not μένω
+t_1020	=	=	n	n-s---nd-	Case=d|Gender=n|Number=s	=	=	=	dative neuter singular noun (was present active indicative 3rd singular)
+t_1081	=	=	n	n-s---md-	Case=d|Gender=m|Number=s	=	=	=	masculine (was feminine)
+t_1346	=	Μένων	=	=	=	=	=	=	Μένων, not μένω
+t_1352	=	=	a	a-d---mn-	Case=n|Gender=m|Number=d	=	=	=	nominative masculine dual adjective (was present active subjunctive 1st singular)
+t_1430	=	Μένων	=	=	=	=	=	=	Μένων, not μένω
+t_1505	=	τίς	=	=	=	=	=	=	τίς, not τις
+t_1556	=	Μένων	=	=	=	=	=	=	Μένων, not μένω
+t_1586	=	=	v	v--ana---	Mood=n|Tense=a|Voice=a	=	=	=	aorist (was present)
+t_1654	=	Μένων	=	=	=	=	=	=	Μένων, not μένω
+t_2019	=	Μένων	=	=	=	=	=	=	Μένων, not μένω
+t_2125	=	πείρω	=	=	=	=	=	=	πείρω, not πειράω
+t_2202	=	=	n	n-s---fd-	Case=d|Gender=f|Number=s	=	=	=	feminine (was masculine)
+t_2205	=	εἶεν	=	=	=	=	=	=	εἶεν, not εἰμί
+t_2219	=	=	v	v3spoa---	Mood=o|Number=s|Person=3|Tense=p|Voice=a	=	=	=	optative (was indicative)
+t_2251	=	=	v	v-sapmmn-	Case=n|Gender=m|Mood=p|Number=s|Tense=a|Voice=m	=	=	=	aorist middle (was present)
+t_2331	=	=	v	v2spia---	Mood=i|Number=s|Person=2|Tense=p|Voice=a	=	=	=	present (was future)
+t_2390	=	=	v	v2spia---	Mood=i|Number=s|Person=2|Tense=p|Voice=a	=	=	=	present (was future)
+t_2467	=	Μένων	=	=	=	=	=	=	Μένων, not μένω
+t_2512	=	Μένων	=	=	=	=	=	=	Μένων, not μένω
+t_2535	=	=	c	c--------	_	=	=	=	conjunction (was accusative neuter singular adjective)
+t_2566	=	=	v	v1sfim---	Mood=i|Number=s|Person=1|Tense=f|Voice=m	=	=	=	future middle (was present)
+t_2665	=	=	v	v2spia---	Mood=i|Number=s|Person=2|Tense=p|Voice=a	=	=	=	present (was future)
+t_2679	=	=	p	p2s---cd-	Case=d|Gender=c|Number=s|Person=2	=	=	=	dative singular pronoun (was masculine)
+t_2687	=	=	n	n-s---fn-	Case=n|Gender=f|Number=s	=	=	=	feminine (was masculine)
+t_2754	=	Μένων	=	=	=	=	=	=	Μένων, not μένω
+t_3051	=	Μένων	=	=	=	=	=	=	Μένων, not μένω
+t_3300	=	Μένων	=	=	=	=	=	=	Μένων, not μένω
+t_3481	=	=	v	v2spia---	Mood=i|Number=s|Person=2|Tense=p|Voice=a	=	=	=	present (was future)
+t_3528	=	εἶεν	=	=	=	=	=	=	εἶεν, not εἰμί
+t_3541	=	Μένων	=	=	=	=	=	=	Μένων, not μένω
+t_3556	=	Μένων	=	=	=	=	=	=	Μένων, not μένω
+t_3593	=	=	n	n-s---fa-	Case=a|Gender=f|Number=s	=	=	=	accusative (was nominative)
+t_3713	=	=	p	p-s---nn-	Case=n|Gender=n|Number=s	=	=	=	nominative neuter singular pronoun (was nominative masculine singular article)
+t_3762	=	Μένων	=	=	=	=	=	=	Μένων, not μένω
+t_3784	=	=	v	v--pna---	Mood=n|Tense=p|Voice=a	=	=	=	present (was aorist)
+t_3840	=	=	n	n-s---ng-	Case=g|Gender=n|Number=s	=	=	=	genitive neuter singular noun (was genitive feminine singular adjective)
+t_3894	=	=	n	n-s---ng-	Case=g|Gender=n|Number=s	=	=	=	genitive neuter singular noun (was genitive feminine singular adjective)
+t_3907	=	=	v	v-sfpmmg-	Case=g|Gender=m|Mood=p|Number=s|Tense=f|Voice=m	=	=	=	future middle (was present)
+t_3935	=	Μένων	=	=	=	=	=	=	Μένων, not μένω
+t_3943	=	=	n	n-s---ng-	Case=g|Gender=n|Number=s	=	=	=	genitive neuter singular noun (was genitive feminine singular adjective)
+t_4083	=	τίς	=	=	=	=	=	=	τίς, not τις
+t_4162	=	=	v	v2spia---	Mood=i|Number=s|Person=2|Tense=p|Voice=a	=	=	=	present (was pluperfect)
+t_4232	=	=	v	v1spse---	Mood=s|Number=s|Person=1|Tense=p|Voice=e	=	=	=	present subjunctive (was perfect indicative)
+t_4291	=	=	n	n-s---mn-	Case=n|Gender=m|Number=s	=	=	=	nominative masculine (was genitive feminine)
+t_4300	=	Μένων	=	=	=	=	=	=	Μένων, not μένω
+t_4325	=	τίς	=	=	=	=	=	=	τίς, not τις
+t_4327	=	=	v	v2spie---	Mood=i|Number=s|Person=2|Tense=p|Voice=e	=	=	=	present indicative 2nd singular (was active)
+t_4455	=	τίς	=	=	=	=	=	=	τίς, not τις
+t_4457	=	ζητέω	=	=	=	=	=	=	ζητέω, not ζήτησις
+t_4473	=	=	p	p-p---ng-	Case=g|Gender=n|Number=p	=	=	=	genitive neuter plural pronoun (was present active participle accusative neuter singular)
+t_4477	=	ζητέω	=	=	=	=	=	=	ζητέω, not ζήτησις
+t_4505	=	Μένων	=	=	=	=	=	=	Μένων, not μένω
+t_4534	=	=	p	p-s---mn-	Case=n|Gender=m|Number=s	=	=	=	nominative masculine singular pronoun (was nominative masculine singular article)
+t_4537	=	=	v	v3spoa---	Mood=o|Number=s|Person=3|Tense=p|Voice=a	=	=	=	optative (was indicative)
+t_4561	=	ζητέω	=	=	=	=	=	=	ζητέω, not ζήτησις
+t_4606	=	τίς	=	=	=	=	=	=	τίς, not τις
+t_4622	=	τίς	=	=	=	=	=	=	τίς, not τις
+t_4626	=	τίς	=	=	=	=	=	=	τίς, not τις
+t_4636	=	=	l	l-p---mg-	Case=g|Gender=m|Number=p	=	=	=	masculine (was neuter)
+t_4637	=	=	n	n-p---mg-	Case=g|Gender=m|Number=p	=	=	=	masculine (was neuter)
+t_4723	=	=	n	n-s---fn-	Case=n|Gender=f|Number=s	=	=	=	nominative (was accusative)
+t_4837	=	=	n	n-s---fa-	Case=a|Gender=f|Number=s	=	=	=	accusative feminine singular noun (was aorist active subjunctive 3rd plural)
+t_4845	=	=	v	v--ana---	Mood=n|Tense=a|Voice=a	=	=	=	aorist (was present)
+t_4899	=	=	p	p-s---nd-	Case=d|Gender=n|Number=s	=	=	=	dative singular (was accusative plural)
+t_4929	=	=	p	p-s---fa-	Case=a|Gender=f|Number=s	=	=	=	accusative feminine singular (was genitive neuter plural)
+t_4950	=	Μένων	=	=	=	=	=	=	Μένων, not μένω
+t_4987	=	=	n	n-d---mn-	Case=n|Gender=m|Number=d	=	=	=	masculine (was feminine)
+t_5014	=	=	v	v2samm---	Mood=m|Number=s|Person=2|Tense=a|Voice=m	=	=	=	middle imperative 2nd singular (was active infinitive)
+t_5306	=	=	v	v3sfim---	Mood=i|Number=s|Person=3|Tense=f|Voice=m	=	=	=	middle (was future indicative 3rd singular)
+t_5359	=	Μένων	=	=	=	=	=	=	Μένων, not μένω
+t_5668	=	=	a	a-s---nn-	Case=n|Gender=n|Number=s	=	=	four-foot	nominative neuter singular adjective (was imperfect active indicative 3rd plural); was glossed "becomes-four-foot"
+t_5672	=	=	a	a-s---fg-	Case=g|Gender=f|Number=s	=	=	=	genitive feminine singular adjective (was genitive feminine singular noun)
+t_5682	=	εἶεν	=	=	=	=	=	=	εἶεν, not εἰμί
+t_5763	=	=	n	n-s---ng-	Case=g|Gender=n|Number=s	=	=	=	neuter (was masculine)
+t_5955	=	Μένων	=	=	=	=	=	=	Μένων, not μένω
+t_5957	=	=	p	p-s---ng-	Case=g|Gender=n|Number=s	=	=	=	genitive neuter singular pronoun (was adverb)
+t_5977	=	=	n	n-s---ng-	Case=g|Gender=n|Number=s	=	=	=	neuter (was masculine)
+t_6188	=	=	v	v3sfia---	Mood=i|Number=s|Person=3|Tense=f|Voice=a	=	=	=	active 3rd (was middle 2nd)
+t_6399	=	=	l	l-s---fn-	Case=n|Gender=f|Number=s	=	=	=	nominative feminine singular article (was nominative feminine singular noun)
+t_6475	=	=	r	r--------	_	=	=	=	preposition (was genitive feminine singular noun)
+t_6480	=	=	l	l-s---ng-	Case=g|Gender=n|Number=s	=	=	=	neuter (was masculine)
+t_6538	=	Μένων	=	=	=	=	=	=	Μένων, not μένω
+t_6553	=	=	p	p-s---mg-	Case=g|Gender=m|Number=s	=	=	=	genitive masculine singular pronoun (was adverb)
+t_6594	=	=	v	v-srpamd-	Case=d|Gender=m|Mood=p|Number=s|Tense=r|Voice=a	=	=	=	perfect (was present)
+t_6787	=	=	=	=	=	=	=	he-was-born	was glossed "you-were-born"
+t_6881	=	=	n	n-s---mn-	Case=n|Gender=m|Number=s	=	=	=	masculine (was feminine)
+t_6915	=	=	n	n-s---mn-	Case=n|Gender=m|Number=s	=	=	=	masculine (was feminine)
+t_6985	=	Μένων	=	=	=	=	=	=	Μένων, not μένω
+t_7011	=	=	v	v1ppoa---	Mood=o|Number=p|Person=1|Tense=p|Voice=a	=	=	=	optative 1st plural (was infinitive)
+t_7145	=	Μένων	=	=	=	=	=	=	Μένων, not μένω
+t_7727	=	=	v	v1ppia---	Mood=i|Number=p|Person=1|Tense=p|Voice=a	=	=	=	present (was perfect)
+t_7757	=	=	v	v3spia---	Mood=i|Number=s|Person=3|Tense=p|Voice=a	=	=	=	present (was future)
+t_8269	=	τοι	=	=	=	=	=	=	τοι, not σύ
+t_8287	=	=	n	n-s---fd-	Case=d|Gender=f|Number=s	=	=	=	dative feminine singular noun (was future active indicative 3rd singular)
+t_8386	=	=	n	n-s---fn-	Case=n|Gender=f|Number=s	=	=	=	nominative feminine singular noun (was present active indicative 3rd singular)
+t_8398	=	Μένων	=	=	=	=	=	=	Μένων, not μένω
+t_8473	=	=	n	n-p---mn-	Case=n|Gender=m|Number=p	=	=	=	masculine (was feminine)
+t_8538	=	Μένων	=	=	=	=	=	=	Μένων, not μένω
+t_8548	=	=	v	v1pasa---	Mood=s|Number=p|Person=1|Tense=a|Voice=a	=	=	=	subjunctive (was indicative)
+t_8633	=	=	=	=	=	=	=	of-the-Athenians	a name: a capital
+t_8671	=	συζητέω	=	=	=	=	=	=	συζητέω, not ζητέω
+t_8686	=	τίς	=	=	=	=	=	=	τίς, not τις
+t_8704	=	τίς	=	=	=	=	=	=	τίς, not τις
+t_8726	=	=	n	n-s---ma-	Case=a|Gender=m|Number=s	=	=	=	accusative masculine singular noun (was accusative neuter singular adjective)
+t_8943	=	=	n	n-s---mg-	Case=g|Gender=m|Number=s	=	=	=	genitive (was vocative)
+t_9000	=	τίς	=	=	=	=	=	=	τίς, not τις
+t_9027	=	=	=	=	=	=	=	Greeks	a name: a capital
+t_9042	=	τίς	=	=	=	=	=	=	τίς, not τις
+t_9091	=	=	a	a-s---fn-	Case=n|Gender=f|Number=s	=	=	=	nominative (was accusative)
+t_9092	=	=	n	n-p---fa-	Case=a|Gender=f|Number=p	=	=	=	feminine (was neuter)
+t_9293	=	=	v	v-sppamn-	Case=n|Gender=m|Mood=p|Number=s|Tense=p|Voice=a	=	=	=	present active participle nominative masculine singular (was genitive feminine plural noun)
+t_9548	=	τίς	=	=	=	=	=	=	τίς, not τις
+t_9554	=	Μένων	=	=	=	=	=	=	Μένων, not μένω
+t_9586	=	τίς	=	=	=	=	=	=	τίς, not τις
+t_9648	=	=	v	v3sasa---	Mood=s|Number=s|Person=3|Tense=a|Voice=a	=	=	he-should-go	aorist active subjunctive 3rd (was future middle indicative 2nd); was glossed "you-might-go"
+t_9670	=	=	=	=	=	=	=	of-the-Athenians	a name: a capital
+t_9840	=	=	p	p-s---fa-	Case=a|Gender=f|Number=s	=	=	=	accusative feminine singular (was genitive neuter plural)
+t_9869	=	Μένων	=	=	=	=	=	=	Μένων, not μένω
+t_10093	=	=	p	p-s---fa-	Case=a|Gender=f|Number=s	=	=	=	accusative feminine singular (was genitive neuter plural)
+t_10103	=	=	a	a-s---mac	Case=a|Degree=c|Gender=m|Number=s	=	=	=	masculine (was neuter)
+t_10177	=	=	n	n-p---mg-	Case=g|Gender=m|Number=p	=	=	teachers	genitive masculine plural noun (was present active participle nominative masculine singular); was glossed "teachers-could-give"
+t_10181	=	=	=	=	=	=	=	of-the-Athenians	a name: a capital
+t_10206	=	=	n	n-s---ma-	Case=a|Gender=m|Number=s	=	=	=	accusative (was vocative)
+t_10242	=	=	=	=	=	=	=	of-the-Athenians	a name: a capital
+t_10274	=	=	v	v3spsa---	Mood=s|Number=s|Person=3|Tense=p|Voice=a	=	=	=	present active subjunctive 3rd singular (was adverb)
+t_10281	=	οἴομαι	=	=	=	=	=	=	οἴομαι, not οἶος
+t_10285	=	=	=	=	=	=	=	of-the-Athenians	a name: a capital
+t_10294	=	=	=	=	=	=	=	Thucydides	a name: a capital
+t_10300	=	=	=	=	=	=	=	Melesias	a name: a capital
+t_10314	=	=	=	=	=	=	=	of-the-Athenians	a name: a capital
+t_10319	=	=	=	=	=	=	=	to-Xanthias	a name: a capital
+t_10324	=	=	=	=	=	=	=	to-Eudorus	a name: a capital
+t_10343	=	=	n	n-s---fd-	Case=d|Gender=f|Number=s	=	=	=	dative feminine singular noun (was interjection)
+t_10355	=	=	p	p-s---ng-	Case=g|Gender=n|Number=s	=	=	=	genitive neuter singular pronoun (was adverb)
+t_10369	=	=	p	p-s---ng-	Case=g|Gender=n|Number=s	=	=	=	genitive neuter singular pronoun (was adverb)
+t_10420	=	=	=	=	=	=	=	Greeks	a name: a capital
+t_10432	=	=	p	p-s---mg-	Case=g|Gender=m|Number=s	=	=	=	genitive masculine singular pronoun (was adverb)
+t_10526	=	Μένων	=	=	=	=	=	=	Μένων, not μένω
+t_10622	=	=	n	n-d---mn-	Case=n|Gender=m|Number=d	=	=	=	masculine (was feminine)
+t_10984	=	=	p	p-s---ng-	Case=g|Gender=n|Number=s	=	=	=	genitive (was accusative)
+t_11094	=	=	n	n-p---mn-	Case=n|Gender=m|Number=p	=	=	=	masculine (was feminine)
+t_11173	=	τίς	=	=	=	=	=	=	τίς, not τις
+t_11188	=	Μένων	=	=	=	=	=	=	Μένων, not μένω
+t_11265	=	τίς	=	=	=	=	=	=	τίς, not τις
+t_11442	=	=	p	p-p---ng-	Case=g|Gender=n|Number=p	=	=	=	genitive neuter plural (was accusative feminine singular)
+t_11627	=	ὅστις	=	=	=	=	=	=	ὅστις, not ὅτι
+t_11718	=	=	v	v3spia---	Mood=i|Number=s|Person=3|Tense=p|Voice=a	=	=	=	present (was imperfect)
+t_11800	=	Μένων	=	=	=	=	=	=	Μένων, not μένω
+t_11845	=	=	n	n-d---mn-	Case=n|Gender=m|Number=d	=	=	=	masculine (was feminine)
+t_11906	=	=	p	p-p---ng-	Case=g|Gender=n|Number=p	=	=	=	genitive neuter plural pronoun (was present active participle accusative neuter singular)
+t_11990	=	=	p	p-s---mn-	Case=n|Gender=m|Number=s	=	=	=	nominative masculine singular pronoun (was nominative masculine singular article)
+t_12054	=	=	p	p-d---ng-	Case=g|Gender=n|Number=d	=	=	=	dual (was plural)
+t_12454	=	Μένων	=	=	=	=	=	=	Μένων, not μένω
+t_12543	=	=	p	p-p---fn-	Case=n|Gender=f|Number=p	=	=	=	nominative feminine plural pronoun (was nominative feminine plural article)
+t_12549	=	Μένων	=	=	=	=	=	=	Μένων, not μένω
+t_12576	=	=	v	v3ppie---	Mood=i|Number=p|Person=3|Tense=p|Voice=e	=	=	=	present indicative 3rd plural (was active)
+t_12603	=	Μένων	=	=	=	=	=	=	Μένων, not μένω
+t_12734	=	Μένων	=	=	=	=	=	=	Μένων, not μένω
+t_12780	=	=	d	d--------	_	=	=	somewhere	adverb (was present active infinitive); was glossed "to-go"
